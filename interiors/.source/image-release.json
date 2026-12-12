@@ -18523,5 +18523,1890 @@
       "all34inventory_release_hashes_valid": true,
       "review_board_image_links_valid": true
     }
-  }
+  },
+  "floor_mattress_variant_generation_history": [
+    {
+      "image": "07-bedroom1-wide.png",
+      "room": "Bedroom 1",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Create a SEPARATE BUDGET FLOOR-MATTRESS DESIGN ALTERNATIVE by editing Image1, the original Bedroom1 photo. Images2-3 are this house's kitchen colour/material realism references ONLY. Keep Image1's exact1536x1024 camera, full framing, room proportions and perspective.\nChange ONLY the sleeping setup:\n1. Completely REMOVE the bed cot: all wooden/upholstered frame, structural base, legs, side rails, footboard AND the tall upholstered headboard. No bedframe, plinth, pallets, carpentry platform or residual vertical headboard.\n2. Retain the same mattress footprint, orientation and wall position, lowered to the finished floor. Show one proper mattress about18–22cm thick on a discreet extremely thin breathable ventilation underlay that stays almost invisible beneath it. The mattress top must visibly read as FLOOR HEIGHT, not a conventional raised bed. It has no constructed base.\n3. Reuse the same ivory textured linen, white sleeping pillows, sage accent pillows and sage coverlet, arranged neatly at this new low height. Pillows lean directly against the existing plain warm-ivory back wall; the removed headboard area becomes matching blank plaster. Keep a visible rounded mattress edge and a short linen drop, not a long bed skirt hiding a raised base.\n4. Add one inexpensive light oatmeal/sandy flat-woven rectangular cotton rug next to the left walking side and at the foot, sized modestly for this compact room, with a clean narrow border. It visually anchors the floor mattress without blocking wardrobe doors or the window curtain. Keep most of the matte oak-look floor visible. No decorative shopping extras.\nEverything else stays exactly as Image1: camera/crop, original wardrobe and handles/loft, single right-wall THREE-PANEL window, oak reveal/pelmet, horizontal charcoal bars, curtain folds, ceiling, walls/skirting, floor planks/direction/finish, garden view, existing daylight and soft shadow direction. Do not add a second window on the blank back wall, new furniture, wall art, plants, lamps, built-in headboard or luxurious decor. Muted natural oak never orange, creamy ivory, sage and oatmeal; photorealistic fine texture. No text or watermark.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png",
+      "review": "Floor-height single mattress with ivory/sage bedding, no cot/frame/legs/headboard; pillows against plain wall and a light flat-weave rug beside it. Original wardrobe, three-panel grilled window/oak pelmet/curtains, floor and camera visually retained.",
+      "id": "floor-mattress-2026-12-12-07-bedroom1-wide",
+      "date": "2026-12-12",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/07-bedroom1-wide.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-wide.png",
+        "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-wide.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+          "size": [
+            1536,
+            1024
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/07-bedroom1-wide.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        }
+      ]
+    },
+    {
+      "image": "08-bedroom2-wide.png",
+      "room": "Bedroom 2",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom1 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom2 WIDE: preserve OLIVE throw/accent cushion (not Bedroom1's sage), existing chunky natural woven foot rug, black wall reading light, floating bedside drawer with plant/books at current mounting height, the single3panel BACK window/pelmet/curtains, plain LEFT wall and balcony outward door/foreground entry leaf. Remove entire upholstered headboard on left; pillows lean directly against that left ivory wall. Do not add a left-wall window or move any door. Floor-mattress front/side edge should read about20cm off floor with no base.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png",
+      "review": "Complete cot/headboard removed; low single mattress with original ivory/olive bedding and chunky foot rug. Plain left wall, lamp/bedside drawer/props, back three-panel window, outward balcony door and foreground entry leaf visually retained.",
+      "id": "floor-mattress-2026-12-12-08-bedroom2-wide",
+      "date": "2026-12-12",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "size": [
+          1490,
+          1055
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/08-bedroom2-wide.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-wide.png",
+        "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+        "size": [
+          1491,
+          1055
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-wide.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+          "size": [
+            1490,
+            1055
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/08-bedroom2-wide.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+          "size": [
+            1536,
+            1024
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/07-bedroom1-wide.png"
+        }
+      ],
+      "dimension_note": "Bedroom2 wide native export is one pixel wider (1491 vs1490); full original composition retained visually without external resizing."
+    },
+    {
+      "image": "09-bedroom3-wide.png",
+      "room": "Bedroom 3",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom1 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom3 WIDE, primarily facing its wardrobe: keep the CLAY/terracotta accent cushion and throw, not sage. Bed lies in the RIGHT FOREGROUND, partly cropped; remove its visible wooden headboard and frame, lower only that same mattress in its existing floor footprint. Naturally more floor/wall will be exposed and less of the low mattress may fall in frame—do not move the camera or add a whole mattress in a new position to display it. Preserve wardrobe's exact corner/doors/lofts/handles, the LEFT grilled three-panel window/pelmet/curtains, existing open ENTRY door/peg rail on right and visible passage. Reuse the existing natural woven rug beside the mattress.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-10ae140e-0eef-493e-901c-59ab35b24eb2.png",
+      "review": "Cropped low floor mattress with clay/ivory textiles and existing woven rug; wooden headboard and cot removed. Wardrobe/corner/loft/pulls, left three-panel window/pelmet/curtains, entry door/peg rail and passage visually retained.",
+      "id": "floor-mattress-2026-12-12-09-bedroom3-wide",
+      "date": "2026-12-12",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/09-bedroom3-wide.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/09-bedroom3-wide.png",
+        "sha256": "14abe7434c6a5704190369add947d8f39af7180c970c8841eeb92e3900e4004d",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/09-bedroom3-wide.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+          "size": [
+            1536,
+            1024
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/09-bedroom3-wide.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+          "size": [
+            1536,
+            1024
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/07-bedroom1-wide.png"
+        }
+      ]
+    },
+    {
+      "image": "07-bedroom1-opposite.png",
+      "room": "Bedroom 1",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom1 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom1 OPPOSITE. Image4 is this SAME bedroom's selected floor version: match its ivory/sage linens, single low mattress and modest light oatmeal flat-weave rug. Bed is cropped in RIGHT foreground, keep that footprint and show only the low mattress portion naturally in frame. Remove entire visible headboard/frame; wall behind stays plain ivory. NO windows are in the foreground after the earlier window-removal correction: keep that wall blank, don't import Image4's window here. Preserve full wardrobe/lofts/handles, left cropped door, open main door/peg rail/robe, distant passage/kitchen, bedroom oak-plank threshold and pale stone beyond. Rug stays inside bedroom, clear of entry door swing and passage.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-7d4d8da2-d43d-4835-a84d-92bb563bd8c7.png",
+      "review": "Opposite view shows low single mattress, ivory/sage textiles, plain wall with no headboard and pale flat-weave rug clear of doorway. Wardrobe, doors/peg rail, passage sightline and stone threshold visually retained.",
+      "id": "floor-mattress-2026-12-12-07-bedroom1-opposite",
+      "date": "2026-12-12",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/07-bedroom1-opposite.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-opposite.png",
+        "sha256": "c86025c112a563914eeae7077eea4c92c76e9e59fef3259be751a1abacbec6a5",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-opposite.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-opposite.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+          "size": [
+            1536,
+            1024
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/07-bedroom1-opposite.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+          "size": [
+            1536,
+            1024
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/07-bedroom1-wide.png"
+        }
+      ]
+    },
+    {
+      "image": "07-bedroom1-detail.png",
+      "room": "Bedroom 1",
+      "view": "detail",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom1 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom1 DETAIL, a tight original bed-corner photograph. Image4 is the SAME bedroom floor-mattress version. Remove the tall upholstered HEADBOARD completely and show plain ivory wall in its place; pillows are lowered against wall on the single floor-height mattress. The source close framing and camera height stay unchanged, so the lowered mattress occupies only the natural lower part of the image—do not invent a platform to keep mattress at old image height and do not zoom out. Keep original framed botanical artwork, charcoal wall reading light, original bedside shelf with plant/vase/books at its current wall position and warm illumination. Reuse exact sage/ivory textile palette/fine weave. Only show the pale flat-weave rug where it naturally enters the bottom crop; no window is in this view.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-08bec311-9b5e-4f23-8ff6-7092711b4d14.png",
+      "review": "Tight detail shows pillows against plain plaster, single floor mattress with rounded edge and pale rug, original ivory/sage textiles. Headboard removed; botanical artwork, reading light and shelf/plant/books retained visually.",
+      "id": "floor-mattress-2026-12-12-07-bedroom1-detail",
+      "date": "2026-12-12",
+      "order": 5,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "size": [
+          1448,
+          1086
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/07-bedroom1-detail.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-detail.png",
+        "sha256": "8b59c9dbde7503807a8be384ddd2ffcc6ce406d9239983688edf4afd266fca08",
+        "size": [
+          1448,
+          1086
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-detail.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-detail.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+          "size": [
+            1448,
+            1086
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/07-bedroom1-detail.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+          "size": [
+            1536,
+            1024
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/07-bedroom1-wide.png"
+        }
+      ]
+    },
+    {
+      "image": "08-bedroom2-opposite.png",
+      "room": "Bedroom 2",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom2 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom2 OPPOSITE. Image4 is this SAME bedroom's floor version. Match its ivory/olive bedding and original natural woven rug. Remove both the visible upholstered headboard AND short wood panel/structural frame at right; plain wall with pillows against it. Lower the cropped RIGHT-foreground mattress in original footprint, no new platform or leg. The foreground wardrobe-side wall remains BLANK with NO window. Keep wardrobe/lofts/handles, peg rail/robe, door/leafs, passage/stair guard and tiny distant study three-panel window with its Roman blind exactly as source. Rug stays inside bedroom and does not obstruct threshold. No new bedside cabinets/decor.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f48766fc-85b2-47ef-9a6c-83345c6fb6bd.png",
+      "review": "Opposite Bedroom2 view has low single mattress, original ivory/olive textiles and natural woven rug with no upholstered/wood headboard or cot. Wardrobe/peg rail, blank wall, door/threshold and distant study/guard visually retained.",
+      "id": "floor-mattress-2026-12-12-08-bedroom2-opposite",
+      "date": "2026-12-12",
+      "order": 6,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/08-bedroom2-opposite.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-opposite.png",
+        "sha256": "b8163717e4cc1d6979edef5057abd9d62ca807422a6873bd79481b8e87f80c66",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-opposite.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-opposite.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+          "size": [
+            1536,
+            1024
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/08-bedroom2-opposite.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+          "size": [
+            1491,
+            1055
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/08-bedroom2-wide.png"
+        }
+      ]
+    },
+    {
+      "image": "08-bedroom2-detail.png",
+      "room": "Bedroom 2",
+      "view": "detail",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom2 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom2 BED-CORNER DETAIL. Image4 is the same room's new low floor-mattress setup. Completely remove upholstered headboard and upholstered structural base; the original ivory pillows/olive accent sit against the left plain wall, and a single18–22cm mattress rests nearly on finished floor. Preserve the exact source close camera/crop; no zoom out. Restore plain wall above lowered pillows; maintain original black wall lamp and floating oak bedside drawer/plant/books at their existing position. Keep the existing cropped window/oak lining/horizontal bars/pelmet/oatmeal curtain at TOP RIGHT; no change in window size/panels/crop. Reuse chunky natural woven rug along visible bottom floor. Bedding remains ivory/olive, no headboard-shaped padded cushions or hidden raised base.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63f6ccd7-d07e-4a11-8c2a-8f8eba1283ed.png",
+      "review": "Bed-corner detail has pillows against plain wall and single low mattress, with no headboard/structural base. Ivory/olive textiles, original woven rug, bedside drawer/plant/books, wall lamp and cropped window/pelmet/curtain visually retained.",
+      "id": "floor-mattress-2026-12-12-08-bedroom2-detail",
+      "date": "2026-12-12",
+      "order": 7,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+        "size": [
+          1490,
+          1055
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/08-bedroom2-detail.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-detail.png",
+        "sha256": "e29c72bc4036a029a3905ff159f8df0c1921fdaaa12b08c58d9354410abf9423",
+        "size": [
+          1490,
+          1055
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-detail.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-detail.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+          "size": [
+            1490,
+            1055
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/08-bedroom2-detail.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+          "size": [
+            1491,
+            1055
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/08-bedroom2-wide.png"
+        }
+      ]
+    },
+    {
+      "image": "09-bedroom3-opposite.png",
+      "room": "Bedroom 3",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Create a separate cost-conscious FLOOR-MATTRESS alternative of Image1. Image1 alone governs its existing room, camera/framing and furniture. Images2-3 are unchanged kitchen palette/photographic-material references only. Image4 is the reviewed Bedroom3 floor-mattress concept, for the very low mattress setup only; never transfer its room layout or sage colours to another room.\nRemove the complete bed cot from Image1, including structural base, side/foot rails, legs and upholstered/wood headboard. No cot, raised bed, solid plinth, pallets, visible carpentry platform or residual vertical headboard. Keep the original mattress footprint/location/orientation, but lower ONE mattress to floor level, around18–22cm thick, on a discreet extremely thin ventilation underlay, nearly invisible. Mattress itself is all the visible height. Existing pillows now rest directly against the plain ivory wall. Retain the source bedding/throw/accent colours, neatly restyled with short linen drop and a visible rounded mattress edge; no bedskirt disguising a high base.\nReuse the existing woven rug, laid alongside/at the foot with modest overlap at the mattress edge; keep clear wardrobe/door circulation and expose the existing matte oak-look floor. No added decor/furniture or custom carpentry. Restore newly exposed floor and plain wall naturally where the frame/headboard were removed.\nEverything else stays exactly Image1: full camera/crop and room size, walls/skirting/ceiling, wardrobe/handles/lofts, window openings and exact glass-panel/grill count, oak linings/pelmets, curtains, doors and opening direction, wall lights and bedside shelving/props, floor planks and joints, plants/artwork, daylight/time/exposure. Photorealistic fine textures, muted natural oak never orange, warm ivory/oatmeal; retain original room accent. No text/watermark.\nTHIS IS Bedroom3 OPPOSITE. Image4 is this SAME room's floor-mattress view. Remove entire LEFT bed cot, visible wooden foot/side rail and upholstered headboard. Keep its original left-wall footprint, lowered to one near-floor mattress, ivory linen with clay/terracotta cushions and throw, pillows directly against plain left wall, original natural clay-toned woven rug beside/foot. Keep room size and source camera, do not copy Image4's reverse view. Preserve the CLOSED OAK SURFACE-SLIDING BATHROOM DOOR on far wall with charcoal top track extending left and vertical pull, the cleared wall beside track, floating shelf, organic mirror/reflection, lamp/vase/books/switch, artwork/reading light, right3panel window with oak pelmet/bars/curtains, and far-right wardrobe edge exactly in place. Do not add a hinged door, low custom bedside platform, new cabinetry or decorative objects. Mattress top must read low at floor, not a normal bed without visible legs.",
+      "refs": [
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-10ae140e-0eef-493e-901c-59ab35b24eb2.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-21a0b8b6-a798-46dd-a8f5-a9c73e93a973.png",
+      "review": "Opposite Bedroom3 view shows one low ivory/clay mattress without cot/headboard, with existing woven rug. Sliding ensuite panel/top track and clear parking wall, shelf/mirror/props, window/bars/pelmet/curtains and camera visually retained.",
+      "id": "floor-mattress-2026-12-12-09-bedroom3-opposite",
+      "date": "2026-12-12",
+      "order": 8,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_git": {
+          "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+          "path": "interiors/images/09-bedroom3-opposite.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "final": {
+        "path": "interiors/variants/floor-mattress/09-bedroom3-opposite.png",
+        "sha256": "3c265d1fba380efe8b5b4ff4998efd83a550bf6c9135e78b6df2e1ee1299b386",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native generated PNG copied byte-for-byte; no raster editing/compositing/crop/resize/recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/09-bedroom3-opposite.png",
+      "render_review": "Compared with source photograph and kitchen palette, checking low single mattress, absence of cot/headboard, retained room/furnishings, accents, daylight and same-room concept reference where supplied. Visual concept only; dimensions/scene preservation not pixel-exact.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite.png",
+          "role": "Original edit target/camera and existing room authority",
+          "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+          "size": [
+            1536,
+            1024
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/09-bedroom3-opposite.png"
+          }
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged kitchen-wide palette/light/material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-wide.png"
+          }
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged kitchen-detail fine texture/photographic material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "recoverable_from_git": {
+            "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "path": "interiors/images/06-kitchen-detail.png"
+          }
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-10ae140e-0eef-493e-901c-59ab35b24eb2.png",
+          "role": "Reviewed floor-mattress concept for low mattress/rug/bedding continuity only; target controls its room, crop and accent colour",
+          "sha256": "14abe7434c6a5704190369add947d8f39af7180c970c8841eeb92e3900e4004d",
+          "size": [
+            1536,
+            1024
+          ],
+          "current_project_path": "interiors/variants/floor-mattress/09-bedroom3-wide.png"
+        }
+      ]
+    }
+  ],
+  "presentation_variants": {
+    "floor-mattress-2026-12-12": {
+      "date": "2026-12-12",
+      "request": "Another bedroom-image version without bed cots, mattress near floor, aesthetically combined with carpet/rug, as a cost-cutting concept.",
+      "scope": "Three bedrooms;8edited variants covering every existing camera in which a bed/cot appears. Bedroom3 wardrobe detail shows no bed and stays shared as its original image.",
+      "is_default": false,
+      "comparison_page": "variants/floor-mattress/index.html",
+      "source_commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+      "design": "One visibly thicker piped ivory mattress, nominal 28–30 cm, on a discreet open roll-up oak slat support nominal 3–4 cm; no cot, frame, headboard, legs or solid plinth. One bound oatmeal low-pile flat-woven cotton rug continues beneath the whole support/mattress, with modest visible side/foot borders. Original sage/olive/clay accents retained; short bedding hems clear rug and floor. Small wall air gap and clear doors, wardrobes, curtains and sliding-door route. Dimensions and material specifications are design intent, not measured product certification.",
+      "cost_intent": "Omit cot/headboard; reuse a compatible mattress and linens where possible. Thicker mattress, correctly sized full rug and slat support may add cost. No price estimate or guaranteed savings; compare the complete setup before buying.",
+      "practical_note": "A clean dry rug creates a defined textile perimeter; it still needs vacuuming and drying and does not provide mattress ventilation by itself. Check actual mattress-maker support requirements, permitted slat gaps and warranty before using this concept. Keep support/underside ventilated, air and clean beneath regularly, use a suitable removable mattress protector, and keep bedding hems and rug edges clear of circulation. No specific mattress, support or washable-rug product has been selected.",
+      "care_sources": [
+        {
+          "title": "Saatva — Can You Put Your Mattress on the Floor?",
+          "url": "https://www.saatva.com/blog/mattress-on-floor/",
+          "supports": "Direct floor contact can trap moisture; consult manufacturer/warranty and air mattress regularly."
+        },
+        {
+          "title": "Emma Japan — Mattress use/care instructions",
+          "url": "https://www.emma-sleep.co.jp/pages/mattress",
+          "supports": "Use in a clean dry place; slatted support beneath can reduce mould risk."
+        }
+      ],
+      "shared_unedited_view": {
+        "path": "images/09-bedroom3-detail.png",
+        "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46",
+        "size": [
+          1536,
+          1024
+        ],
+        "reason": "Wardrobe-only camera contains no bed; shared without duplicate generation or copy."
+      },
+      "originals": "All34canonical photos and all model/drawing files remain byte-identical to initial baseline. Canonical inventory/default image selections are unchanged. Alternative inventory is stored with this variant release.",
+      "review": "User liked the initial concept and requested this refinement. All eight new images assistant-reviewed; user acceptance of refined images pending. Styling concepts, not pixel-exact room preservation guarantees or measured product installations.",
+      "inventory": [
+        {
+          "file": "interiors/images/07-bedroom1-wide-v2.png",
+          "variant_of": "interiors/images/07-bedroom1-wide.png",
+          "is_default": false,
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "file": "interiors/images/08-bedroom2-wide-v2.png",
+          "variant_of": "interiors/images/08-bedroom2-wide.png",
+          "is_default": false,
+          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "file": "interiors/images/09-bedroom3-opposite-v2.png",
+          "variant_of": "interiors/images/09-bedroom3-opposite.png",
+          "is_default": false,
+          "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "file": "interiors/images/09-bedroom3-wide-v2.png",
+          "variant_of": "interiors/images/09-bedroom3-wide.png",
+          "is_default": false,
+          "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "file": "interiors/images/07-bedroom1-opposite-v2.png",
+          "variant_of": "interiors/images/07-bedroom1-opposite.png",
+          "is_default": false,
+          "sha256": "db062038898573514a83e8c067afc5933ec6cbd3d306d5d1bfb9f178977458fa",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "file": "interiors/images/07-bedroom1-detail-v2.png",
+          "variant_of": "interiors/images/07-bedroom1-detail.png",
+          "is_default": false,
+          "sha256": "c687921f0589c29af86762a3b9154004269efc0b80e4234576ece416e030f98b",
+          "size": [
+            1448,
+            1086
+          ]
+        },
+        {
+          "file": "interiors/images/08-bedroom2-opposite-v2.png",
+          "variant_of": "interiors/images/08-bedroom2-opposite.png",
+          "is_default": false,
+          "sha256": "97258552b6378f4ccd42afa412a90a47146a39baf69525d9d8d1b1b886b6e853",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "file": "interiors/images/08-bedroom2-detail-v2.png",
+          "variant_of": "interiors/images/08-bedroom2-detail.png",
+          "is_default": false,
+          "sha256": "4cace1bb01902e8d2332372b03eec76759d199d98f786009fa8ec8cf5b3fbe17",
+          "size": [
+            1490,
+            1055
+          ]
+        }
+      ],
+      "prompt_key": "floor_mattress_refinement_generation_history",
+      "verification": {
+        "all_34_canonical_pngs_byte_unchanged": true,
+        "all_model_and_drawing_baseline_files_byte_unchanged": true,
+        "native_generated_variants_byte_identical": 8,
+        "canonical_inventory_and_default_release_entries_unchanged": true,
+        "local_comparison_and_style_board_links_checked": true,
+        "comparison_pairs": 8,
+        "shared_wardrobe_view_duplicated": false,
+        "page_render_test": "Not performed; in-app browser execution tool unavailable. HTML structure, native details/anchor markup and local asset links checked directly.",
+        "source_snapshot_verified_against_previous_generation": true,
+        "all_8_refinements_visually_reviewed": true
+      },
+      "superseded_configurations": [
+        {
+          "reason": "User liked cot-free concept and requested a taller mattress and a rug underneath the whole mattress, plus practical refinements.",
+          "configuration": {
+            "date": "2026-12-12",
+            "request": "Another bedroom-image version without bed cots, mattress near floor, aesthetically combined with carpet/rug, as a cost-cutting concept.",
+            "scope": "Three bedrooms;8edited variants covering every existing camera in which a bed/cot appears. Bedroom3 wardrobe detail shows no bed and stays shared as its original image.",
+            "is_default": false,
+            "comparison_page": "variants/floor-mattress/index.html",
+            "source_commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+            "design": "Remove cot/frame/base/legs/rails and headboard; keep a single near-floor mattress, original bedding/room accent and plain wall behind pillows. Natural woven rug at foot/side; no expensive new carpentry or decorative shopping additions. Extremely thin ventilation underlay is a design intention, not a verified pictured product.",
+            "cost_intent": "Omit the cot/headboard and reuse mattress, textiles and existing rugs where possible. Bedroom1 pale rug is a concept addition. No prices, bill of quantities or guaranteed savings are asserted.",
+            "practical_note": "Check the actual mattress manufacturer permits this support/floor use. Keep the underside ventilated and air the mattress regularly; the rug is primarily beside/at the foot rather than full carpet support under the whole mattress.",
+            "care_sources": [
+              {
+                "title": "Saatva — Can You Put Your Mattress on the Floor?",
+                "url": "https://www.saatva.com/blog/mattress-on-floor/",
+                "supports": "Direct floor contact can trap moisture; consult manufacturer/warranty and air mattress regularly."
+              },
+              {
+                "title": "Emma Japan — Mattress use/care instructions",
+                "url": "https://www.emma-sleep.co.jp/pages/mattress",
+                "supports": "Use in a clean dry place; slatted support beneath can reduce mould risk."
+              }
+            ],
+            "shared_unedited_view": {
+              "path": "images/09-bedroom3-detail.png",
+              "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46",
+              "size": [
+                1536,
+                1024
+              ],
+              "reason": "Wardrobe-only camera contains no bed; shared without duplicate generation or copy."
+            },
+            "originals": "All34canonical photos and all model/drawing files remain byte-identical to initial baseline. Canonical inventory/default image selections are unchanged. Alternative inventory is stored with this variant release.",
+            "review": "Assistant visual comparison complete; user acceptance pending. These are styling concepts, not measured installation details, product selection or pixel-exact room preservation guarantees.",
+            "inventory": [
+              {
+                "file": "interiors/variants/floor-mattress/07-bedroom1-wide.png",
+                "variant_of": "interiors/images/07-bedroom1-wide.png",
+                "is_default": false,
+                "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+                "size": [
+                  1536,
+                  1024
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/08-bedroom2-wide.png",
+                "variant_of": "interiors/images/08-bedroom2-wide.png",
+                "is_default": false,
+                "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+                "size": [
+                  1491,
+                  1055
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/09-bedroom3-wide.png",
+                "variant_of": "interiors/images/09-bedroom3-wide.png",
+                "is_default": false,
+                "sha256": "14abe7434c6a5704190369add947d8f39af7180c970c8841eeb92e3900e4004d",
+                "size": [
+                  1536,
+                  1024
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/07-bedroom1-opposite.png",
+                "variant_of": "interiors/images/07-bedroom1-opposite.png",
+                "is_default": false,
+                "sha256": "c86025c112a563914eeae7077eea4c92c76e9e59fef3259be751a1abacbec6a5",
+                "size": [
+                  1536,
+                  1024
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/07-bedroom1-detail.png",
+                "variant_of": "interiors/images/07-bedroom1-detail.png",
+                "is_default": false,
+                "sha256": "8b59c9dbde7503807a8be384ddd2ffcc6ce406d9239983688edf4afd266fca08",
+                "size": [
+                  1448,
+                  1086
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/08-bedroom2-opposite.png",
+                "variant_of": "interiors/images/08-bedroom2-opposite.png",
+                "is_default": false,
+                "sha256": "b8163717e4cc1d6979edef5057abd9d62ca807422a6873bd79481b8e87f80c66",
+                "size": [
+                  1536,
+                  1024
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/08-bedroom2-detail.png",
+                "variant_of": "interiors/images/08-bedroom2-detail.png",
+                "is_default": false,
+                "sha256": "e29c72bc4036a029a3905ff159f8df0c1921fdaaa12b08c58d9354410abf9423",
+                "size": [
+                  1490,
+                  1055
+                ]
+              },
+              {
+                "file": "interiors/variants/floor-mattress/09-bedroom3-opposite.png",
+                "variant_of": "interiors/images/09-bedroom3-opposite.png",
+                "is_default": false,
+                "sha256": "3c265d1fba380efe8b5b4ff4998efd83a550bf6c9135e78b6df2e1ee1299b386",
+                "size": [
+                  1536,
+                  1024
+                ]
+              }
+            ],
+            "prompt_key": "floor_mattress_variant_generation_history",
+            "verification": {
+              "all_34_canonical_pngs_byte_unchanged": true,
+              "all_model_and_drawing_baseline_files_byte_unchanged": true,
+              "native_generated_variants_byte_identical": 8,
+              "canonical_inventory_and_default_release_entries_unchanged": true,
+              "local_comparison_and_style_board_links_checked": true,
+              "comparison_pairs": 8,
+              "shared_wardrobe_view_duplicated": false,
+              "page_render_test": "Not performed; in-app browser execution tool unavailable. HTML structure, native details/anchor markup and local asset links checked directly."
+            }
+          }
+        }
+      ],
+      "updated": "2026-12-12",
+      "followup_request": "Increase mattress height, add carpet beneath mattress to improve cleanliness, and consider practical problems and aesthetics.",
+      "source_commit_role": "Commit identifies original architecture/camera photographs only. Refinement edit targets are uncommitted prior variants recorded by hash and recoverable generation output."
+    }
+  },
+  "floor_mattress_refinement_generation_history": [
+    {
+      "image": "07-bedroom1-wide.png",
+      "room": "Bedroom 1",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nTHIS IS Bedroom1 WIDE: preserve sage pillows/throw. Keep mattress on original back wall with wardrobe at left and the existing3panel window at right, no second window on back wall. Rug must extend under the entire mattress including visible front RIGHT corner, not remain a narrow strip at left. Add only the modest exposed border that fits between mattress and wardrobe. Make the single mattress's front/left side clearly thicker than current image, with a faint3–4cm ventilating slat edge below.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png",
+      "review": "Single mattress is visibly thicker with a piped ivory sidewall, supported by subtle open roll-up oak slats. A bound oatmeal flat-weave rug extends under the whole mattress and beyond its exposed edges. Short bedding hems, original sage palette/window/wardrobe/camera retained visually.",
+      "id": "floor-mattress-refinement-2026-12-12-07-bedroom1-wide",
+      "date": "2026-12-12",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-wide.png",
+        "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+        "size": [
+          1536,
+          1024
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-wide.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-07-bedroom1-wide",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-91937e78-2ce2-4c30-a8dd-75512542438d.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-wide.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "e3d119d03e6bb9e0cab5845696bc6998e594233cb69424df8f6583aa6684ab0f",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-wide.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "08-bedroom2-wide.png",
+      "room": "Bedroom 2",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is the reviewed refined Bedroom1 setup: match its single substantial mattress, discreet low roll-up slat support and fully-underneath bound flat-weave rug, NOT its room or sage accent. THIS IS Bedroom2 WIDE: keep source OLIVE throw/cushion, plain left wall, original floating bedside drawer/plant/books and wall light at same positions, original3panel back window/pelmet/curtains, balcony outward leaf and large foreground entry leaf. Replace the chunky partial foot rug with ONE smooth low-pile oatmeal rug extending beneath all mattress corners and visible side/foot borders, but keep doorway/threshold and balcony floor clear. No new headboard/bedframe, no stacked mattresses. Let the thick ivory side panel remain clearly visible above the slats; short olive/ivory hems clear the rug.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-897517a0-67eb-4be7-8eb2-df734c89eb9e.png",
+      "review": "Substantial single ivory mattress on discreet open slats above a fully-underneath bound oatmeal rug; bedding hems end above rug. Original olive accents, wall lamp/floating drawer/props, three-panel window, curtains and doors/camera visually retained.",
+      "id": "floor-mattress-refinement-2026-12-12-08-bedroom2-wide",
+      "date": "2026-12-12",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-wide.png",
+        "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+        "size": [
+          1491,
+          1055
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-wide.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-08-bedroom2-wide",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-455e7478-97fe-4cbd-8251-a5984edc9e42.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-wide.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "83413fedaad6d81dec33b0408fb7684d6dd1e87d7127fbb8bbbae67ddc1c384e",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+        "size": [
+          1491,
+          1055
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-wide.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "09-bedroom3-opposite.png",
+      "room": "Bedroom 3",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is the reviewed revised mattress/rug/support concept only; keep this room's CLAY/terracotta accent, not sage. THIS IS Bedroom3 OPPOSITE: retain LEFT-side mattress footprint/crop. Increase single mattress thickness to28–30cm with visible ivory piped side panel, add only thin3–4cm open roll-up slats, replace old narrow clay runner with one quiet oatmeal/taupe-bound low-pile cotton rug that passes UNDER ENTIRE mattress and extends at visible right/foot edges. Keep the carpet margin modest and clear of bathroom sliding door/parking route. Maintain all existing bedside shelf/plant, organic mirror/mushroom lamp/vase/books/switch, framed art, wall light, far wall CLOSED OAK SLIDING DOOR and long top track/pull, right three-panel window/oak pelmet/horizontal bars/curtains and cropped wardrobe. No headboard, solid platform, furniture additions or new room features.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0d0d8e43-54fd-40f6-bcd5-d365c7304e6d.png",
+      "review": "Thicker single ivory/clay mattress with piped sidewall on subtle open slats; bound low-pile oatmeal rug under whole footprint with exposed side/foot border, throw hem above rug. Sliding ensuite/track/clear route, shelf/mirror/props, window/curtains and room/camera visually retained.",
+      "id": "floor-mattress-refinement-2026-12-12-09-bedroom3-opposite",
+      "date": "2026-12-12",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/09-bedroom3-opposite.png",
+        "sha256": "3c265d1fba380efe8b5b4ff4998efd83a550bf6c9135e78b6df2e1ee1299b386",
+        "size": [
+          1536,
+          1024
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-opposite.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-09-bedroom3-opposite",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-21a0b8b6-a798-46dd-a8f5-a9c73e93a973.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-opposite.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "3c265d1fba380efe8b5b4ff4998efd83a550bf6c9135e78b6df2e1ee1299b386",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/09-bedroom3-opposite-v2.png",
+        "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/09-bedroom3-opposite.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "09-bedroom3-wide.png",
+      "room": "Bedroom 3",
+      "view": "wide",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is this SAME Bedroom3 from the reverse angle with the reviewed thicker single mattress/full rug/slat support: copy those exact sleeping-setup proportions/materials, retain clay/ivory textile accent. THIS wide camera faces wardrobe, with mattress naturally CROPPED at RIGHT FOREGROUND. Do not rotate/move bed or camera to show the full rug or slat base. Show just the visible thick mattress corner/low slat edge and rug border under it, keeping the mat under the entire original mattress footprint offscreen too. Replace visible old chunky partial rug with same low-pile oatmeal bound rug as Image4. Leave the wardrobe/corner/lofts/pulls, LEFT3panel window/pelmet/grill/curtains, open ENTRY door/peg rail, and passage exactly as Image1. Carpet must stop clear of door swing and wardrobe/entry walkway. No headboard or bedframe.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0d0d8e43-54fd-40f6-bcd5-d365c7304e6d.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3f0b71ff-d263-4d09-b2e5-e3a2eb3afc26.png",
+      "review": "Wardrobe-facing camera retains naturally cropped mattress view, now with thicker single piped ivory sidewall and subtle open slats above full-footprint bound oatmeal rug. Clay textiles, wardrobe/window/doors/peg rail/passage and room framing visually retained.",
+      "id": "floor-mattress-refinement-2026-12-12-09-bedroom3-wide",
+      "date": "2026-12-12",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/09-bedroom3-wide.png",
+        "sha256": "14abe7434c6a5704190369add947d8f39af7180c970c8841eeb92e3900e4004d",
+        "size": [
+          1536,
+          1024
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-wide.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-09-bedroom3-wide",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-10ae140e-0eef-493e-901c-59ab35b24eb2.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/09-bedroom3-wide.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "14abe7434c6a5704190369add947d8f39af7180c970c8841eeb92e3900e4004d",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0d0d8e43-54fd-40f6-bcd5-d365c7304e6d.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/09-bedroom3-wide-v2.png",
+        "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/09-bedroom3-wide.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "07-bedroom1-opposite.png",
+      "room": "Bedroom 1",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is this SAME Bedroom1's refined wide view: match mattress thickness/ivory piping, modest roll-up slats and full bound oatmeal rug exactly for this reverse camera. Retain sage/ivory textiles. Mattress is cropped RIGHT FOREGROUND, no need to show its unseen side. Rug goes fully under it with a modest exposed border inside the bedroom, never into passage or under the main-door swing. Keep the blank wall NO WINDOW behind mattress, wardrobe/lofts/pulls, left cropped door, open main door/peg rail/robe and distant passage/kitchen exactly. Do not import Image4's window into this camera, shift furniture or introduce a headboard or raised cot.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3558c0fa-093d-4376-85ce-cf424aa52724.png",
+      "review": "Reverse Bedroom1 angle matches thicker single mattress/piping, low open slats and full bound rug, with sage linens above rug and clear doorway/threshold. Blank wall, wardrobe/lofts, doors/peg rail and passage visually retained.",
+      "id": "floor-mattress-refinement-2026-12-12-07-bedroom1-opposite",
+      "date": "2026-12-12",
+      "order": 5,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-opposite.png",
+        "sha256": "c86025c112a563914eeae7077eea4c92c76e9e59fef3259be751a1abacbec6a5",
+        "size": [
+          1536,
+          1024
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-opposite.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-07-bedroom1-opposite",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-7d4d8da2-d43d-4835-a84d-92bb563bd8c7.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-opposite.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "c86025c112a563914eeae7077eea4c92c76e9e59fef3259be751a1abacbec6a5",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "sha256": "db062038898573514a83e8c067afc5933ec6cbd3d306d5d1bfb9f178977458fa",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-opposite.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "07-bedroom1-detail.png",
+      "room": "Bedroom 1",
+      "view": "detail",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is this SAME Bedroom1 refined setup; match one28–30cm ivory piped mattress on thin3–4cm ventilated roll-up slats and full-footprint bound oatmeal rug, original sage/ivory bedding. THIS is the original tight DETAIL CAMERA: keep crop/angle and lamp/artwork/shelf/plant/books fixed, no zoom-out or added window. Only the mattress edge, part of slat underlay and rug naturally in the lower/left crop need appear; do not invent a footboard/frame to display structure. Keep the mattress lifted a little from rug by open slats, not resting directly on carpeting. No headboard. Preserve warm lighting and fine original textile texture.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d16d4a64-008f-4caf-b2f2-86b6ed46cb31.png",
+      "review": "Detail shows one thicker piped mattress, open low slats and a bound rug continuing underneath, with short sage/ivory linens. No headboard/frame; original lamp/artwork, bedside shelf/plant/books and warm camera composition retained visually.",
+      "id": "floor-mattress-refinement-2026-12-12-07-bedroom1-detail",
+      "date": "2026-12-12",
+      "order": 6,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/07-bedroom1-detail.png",
+        "sha256": "8b59c9dbde7503807a8be384ddd2ffcc6ce406d9239983688edf4afd266fca08",
+        "size": [
+          1448,
+          1086
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-detail.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-07-bedroom1-detail",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-08bec311-9b5e-4f23-8ff6-7092711b4d14.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/07-bedroom1-detail.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "8b59c9dbde7503807a8be384ddd2ffcc6ce406d9239983688edf4afd266fca08",
+          "size": [
+            1448,
+            1086
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97509feb-d7bf-468f-ba2e-1e940c947881.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/07-bedroom1-detail-v2.png",
+        "sha256": "c687921f0589c29af86762a3b9154004269efc0b80e4234576ece416e030f98b",
+        "size": [
+          1448,
+          1086
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/07-bedroom1-detail.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "08-bedroom2-opposite.png",
+      "room": "Bedroom 2",
+      "view": "opposite",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nImage4 is this SAME Bedroom2's reviewed thicker mattress/open slat/full rug setup; retain original olive/ivory textile colours and bed footprint for this OPPOSITE camera. Replace chunky partial carpet with bound oatmeal flat-weave rug beneath complete support/mattress, modest exposed border only where it fits inside bedroom. Keep bedroom-to-passage threshold and door swing clear. No foreground window: wardrobe-side wall stays blank. Keep wardrobe/lofts/handles, peg rail/robe, door leaves, distant study3panel grilled window/Roman blind and passage/stair guard exactly. One substantial ivory mattress with neat sidewall, no headboard or cot, no two-layer stacked mattresses, no added furnishings.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-opposite.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-897517a0-67eb-4be7-8eb2-df734c89eb9e.png"
+      ],
+      "attempts": [],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-111ff2bc-4713-4686-922c-d4967e226e18.png",
+      "review": "Opposite view has one substantial piped ivory mattress, subtle open slats and the full bound oatmeal rug, with short olive/ivory bedding. Door, passage stone threshold, wardrobe, peg rail and original camera retained visually; rug stays out of door route.",
+      "id": "floor-mattress-refinement-2026-12-12-08-bedroom2-opposite",
+      "date": "2026-12-12",
+      "order": 7,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-opposite.png",
+        "sha256": "b8163717e4cc1d6979edef5057abd9d62ca807422a6873bd79481b8e87f80c66",
+        "size": [
+          1536,
+          1024
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-opposite.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-08-bedroom2-opposite",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f48766fc-85b2-47ef-9a6c-83345c6fb6bd.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-opposite.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "b8163717e4cc1d6979edef5057abd9d62ca807422a6873bd79481b8e87f80c66",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-897517a0-67eb-4be7-8eb2-df734c89eb9e.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "sha256": "97258552b6378f4ccd42afa412a90a47146a39baf69525d9d8d1b1b886b6e853",
+        "size": [
+          1536,
+          1024
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-opposite.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    },
+    {
+      "image": "08-bedroom2-detail.png",
+      "room": "bedroom2",
+      "view": "detail",
+      "prompt": "Use case: precise-object-edit. Refine ONLY the separate floor-mattress alternative in Image1. It is the sole camera, room layout, furniture and lighting authority. Images2-3 are unchanged house kitchen palette/material realism only.\nMake these practical sleeping-setup changes:\n1. Replace the very thin floor mattress with ONE visibly thicker, substantial but simple mattress, nominal28–30cm thick (about12in), same width/length/location/orientation. Show one continuous ivory fabric sidewall with fine edge piping, softly rounded square corners and a neat fitted sheet. Do not stack two mattresses, add a topper-looking second block or disguise a raised cot under fabric. The mattress must look appreciably taller than Image1 while staying a low floor-style bed.\n2. Provide a thin open roll-up SLATTED VENTILATION SUPPORT beneath the entire mattress, nominal3–4cm high, with narrow natural-oak slats and genuine air gaps. Its footprint fits under the mattress; it is only subtly visible at the lowest edge, with open shadow/air space. This is a low removable slat mat, not a solid plywood slab, perimeter bedframe, bulky platform, pallets, legs, plinth or headboard. No extra carpentry design.\n3. Put ONE large rectangular LOW-PILE FLAT-WOVEN COTTON RUG beneath the WHOLE support/mattress, replacing the old partial/side rug. The rug is muted oatmeal/sand with a very narrow taupe bound edge, a simple washable-textile appearance, no thick pile or long fringe. It continues underneath ALL mattress corners and has a visible20–30cm border at accessible sides and about35–45cm at foot where room allows. Do not enlarge room/shift furniture to fit the rug; keep wardrobes, door threshold/swing, sliding-door route and curtain hems clear. It is a small bed-zone rug, not wall-to-wall carpet. Show surrounding original oak-look floor.\n4. Keep a barely perceptible gap from the back wall for air rather than pressing the mattress edge tightly against plaster; retain original position overall. Keep existing pillows/duvet/throw and exact room accent colours, neatly tailored on the thicker mattress. Duvet and throw hems end above the rug/floor, leaving some ivory mattress side visible, no trailing dirty fabric. Preserve the simple cot-free/headboard-free aesthetic.\nEvery other part stays exactly Image1: camera/crop/perspective, room dimensions, walls/ceiling/skirting, floor planks/joints, wardrobe profiles/lofts/handles, window dimensions/THREE-panel design/bars/oak lining/pelmet/curtains, doors/hinges or sliding tracks, shelving/nightstand/lamps/plants/art/props, garden/daylight/time/exposure. Do not add decorative objects, new furniture or new windows. Match house muted natural oak never orange, ivory, oatmeal and original textile accent. Photorealistic fine textures. No text/watermark.\nThis is Bedroom 2 DETAIL: Image4 is its newly refined wide view, for matching the single thicker mattress, low open slats, full bound rug and ivory/olive bedding only. Keep Image1's close framing; do not zoom out or invent extra room. Preserve exactly the cropped top-right window, oak lining, horizontal grill, pelmet and ripple curtain; the black reading lamp, floating bedside drawer, plant, books, walls, warm mood and camera. In the small visible bottom floor area, show the bound oatmeal rug continuing under the entire mattress with subtle slat ends between rug and mattress. Lift/shorten duvet and olive throw hems above rug, retaining their material and pattern. No bedframe or headboard.",
+      "refs": [
+        "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-897517a0-67eb-4be7-8eb2-df734c89eb9e.png"
+      ],
+      "attempts": [
+        {
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-aa1f3e0b-c329-41f0-88ef-3c39e1cd539d.png",
+          "output_hint": "Generated images are saved to /Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9 as /Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-aa1f3e0b-c329-41f0-88ef-3c39e1cd539d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+        }
+      ],
+      "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-aa1f3e0b-c329-41f0-88ef-3c39e1cd539d.png",
+      "review": "Close view clearly shows a single thicker ivory piped mattress on low open slats and a bound oatmeal rug continuing underneath. Olive/ivory hems clear the rug; cropped window/grill/curtain, black lamp, floating bedside drawer, plant, books and original close camera retained visually.",
+      "id": "floor-mattress-refinement-2026-12-12-08-bedroom2-detail",
+      "date": "2026-12-12",
+      "order": 8,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "source_target": {
+        "path": "interiors/variants/floor-mattress/08-bedroom2-detail.png",
+        "sha256": "e29c72bc4036a029a3905ff159f8df0c1921fdaaa12b08c58d9354410abf9423",
+        "size": [
+          1490,
+          1055
+        ],
+        "frozen_input_path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-detail.png",
+        "source_state": "Uncommitted separate variant from prior generation, not a Git HEAD image",
+        "recoverable_from_generation": {
+          "history": "floor_mattress_variant_generation_history",
+          "id": "floor-mattress-2026-12-12-08-bedroom2-detail",
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63f6ccd7-d07e-4a11-8c2a-8f8eba1283ed.png"
+        }
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+        "role": "Original camera, room architecture, windows/doors, joinery and fixtures; floor-mattress change only. Model/drawings remain unchanged."
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/tmp/floor-mattress-refinement-2026-12-12/before/08-bedroom2-detail.png",
+          "role": "Frozen previous floor-mattress variant: edit target, camera, architecture, fixtures and lighting authority",
+          "sha256": "e29c72bc4036a029a3905ff159f8df0c1921fdaaa12b08c58d9354410abf9423",
+          "size": [
+            1490,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Unchanged house kitchen palette and photographic material realism only",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-897517a0-67eb-4be7-8eb2-df734c89eb9e.png",
+          "role": "Reviewed thicker-mattress/full-rug/slat-support consistency reference; not a replacement camera or room layout",
+          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "final": {
+        "path": "interiors/images/08-bedroom2-detail-v2.png",
+        "sha256": "4cace1bb01902e8d2332372b03eec76759d199d98f786009fa8ec8cf5b3fbe17",
+        "size": [
+          1490,
+          1055
+        ],
+        "processing": "Selected native built-in imagegen PNG copied byte-for-byte. No raster compositing, crop, resize or recolouring."
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "is_default": false,
+      "variant_of": "images/08-bedroom2-detail.png",
+      "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    }
+  ]
 }

@@ -338,5 +338,39 @@
       937
     ],
     "role": "User-selected correct upper-left window proportion/position from opposite angle. Front view aligns window head to balcony sliding door and raises sill above balcony floor with charcoal below."
+  },
+  "presentation_variants": {
+    "floor-mattress-2026-12-12": {
+      "path": "variants/floor-mattress/index.html",
+      "is_default": false,
+      "role": "Optional cot-free bedroom concept: one thicker 28–30 cm mattress, thin open roll-up slat support, bound oatmeal rug beneath the whole footprint, short original accent linens and no headboard/frame. Original room/camera and kitchen palette remain authorities. Dimensions illustrative; verify actual mattress support requirements.",
+      "wide_views": [
+        {
+          "path": "images/07-bedroom1-wide-v2.png",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "path": "images/08-bedroom2-wide-v2.png",
+          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "path": "images/09-bedroom3-wide-v2.png",
+          "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "prompt_key": "floor_mattress_refinement_generation_history"
+    }
   }
 }

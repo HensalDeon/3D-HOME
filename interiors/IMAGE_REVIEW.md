@@ -1,5 +1,21 @@
 # Interior image register
 
+## Floor-mattress refinement · 12 December 2026
+
+[Compare the cot and refined floor-mattress versions](variants/floor-mattress/index.html). The user liked the first alternatives and requested more mattress height, a rug beneath the whole mattress, and practical/aesthetic improvements. All eight variants now show one substantial piped ivory mattress (nominal 28–30 cm), thin open roll-up oak slats (nominal 3–4 cm), and a bound oatmeal low-pile flat-weave rug underneath the full support/mattress. Short sage/olive/clay bedding hems stay clear of the rug. No cot, headboard, solid platform or new decor is introduced. Rug edges and bedding preserve door, wardrobe, curtain and Bedroom 3 sliding-door routes visually.
+
+| Room | Wide alternative | Other angles |
+|---|---|---|
+| Bedroom 1 | [Floor mattress](images/07-bedroom1-wide-v2.png) | [Opposite](images/07-bedroom1-opposite-v2.png), [detail](images/07-bedroom1-detail-v2.png) |
+| Bedroom 2 | [Floor mattress](images/08-bedroom2-wide-v2.png) | [Opposite](images/08-bedroom2-opposite-v2.png), [detail](images/08-bedroom2-detail-v2.png) |
+| Bedroom 3 | [Floor mattress](images/09-bedroom3-wide-v2.png) | [Opposite](images/09-bedroom3-opposite-v2.png); [wardrobe detail](images/09-bedroom3-detail.png) is shared unchanged because no bed is visible |
+
+Eight native built-in imagegen outputs replace the eight initial variants by direct byte-for-byte copy, without local raster editing, cropping, resizing or recolouring. The eight floor-mattress images are stored with the bedroom originals in `interiors/images` and use `-v2.png` filenames. Each refinement uses a frozen copy of its prior variant as edit/camera authority, unchanged kitchen wide/detail for palette, and a reviewed new view for consistency where supplied. Historical initial prompts/hashes remain recoverable; no duplicate revision PNGs are added to the project. Output canvases match previous variants; Bedroom 2 wide remains 1491 × 1055 versus the 1490 × 1055 canonical source. Assistant visual review complete; refined images await user acceptance.
+
+The full rug helps define a clean perimeter but also needs cleaning and drying; it does not replace underside ventilation. Check the actual mattress maker’s support and slat-spacing requirements, use a suitable removable mattress protector, and air/clean underneath regularly; see [manufacturer care guidance](https://www.saatva.com/blog/mattress-on-floor/). Mattress thickness, slats and washable-cotton rug are design intent, not selected or certified products. Include rug/support costs in any comparison; no prices or savings are guaranteed.
+
+All 34 canonical PNGs, canonical image inventory/default selections and model/drawing baseline files remain unchanged. The non-default inventory is in `presentation_variants.floor-mattress-2026-12-12`; exact prompts, ordered source roles/hashes, original camera reference and final hashes are under `floor_mattress_refinement_generation_history` in [the release manifest](.source/image-release.json). `floor_mattress_variant_generation_history` and the superseded configuration retain the initial thinner-mattress/partial-rug concept history.
+
 ## Front upper-left window height corrected · 7 November 2026
 
 [Front exterior](images/19-exterior-front-wide.png) now aligns the upper-left window head with the balcony sliding-door head and raises the sill above balcony floor level, near the lower quarter of the railing. Plain matte charcoal fills below to the existing white floor band, without a white strip. Same width, three equal glass panels, horizontal safety bars and warm glow retained. The unchanged [parking view](images/21-exterior-south-parking-wide.png) is the correct proportion/position reference; unchanged [Bedroom 1 wide](images/07-bedroom1-wide.png) supplies sash/bar style.
