@@ -1,5 +1,13 @@
 # Interior image register
 
+## Bedroom mirrors and oak ledges · 13 December 2026
+
+Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating oak ledge. The new mirrors are compact and portrait-oriented, with shallow ledges mounted beside the mattresses. Bedroom 1 uses the plaster strip between the pillows and wardrobe. Bedroom 2 uses the wall on the entry side of the existing bedside light. The wide and opposite views show the new pieces. Use the images to judge the look and check fixing positions against the wardrobe and door swings on site. The [release manifest](.source/image-release.json) records the prompts and image hashes.
+
+## Two-tone bedroom styling · 13 December 2026
+
+The **13 December two-tone bedroom update** adds muted grey-sage in Bedroom 1, soft olive-grey in Bedroom 2, and dusty clay in Bedroom 3. The colour runs from the skirting to a straight line above the pillows, approximately 55–65 cm above the mattress surface. Soft ivory bedding, two accent cushions and a textured throw coordinate with each paint colour. See all eight `-v2.png` views on the [comparison page](variants/floor-mattress/index.html). The shades and height are visual references for paint sampling. Exact prompts, inputs and output hashes are in [the release manifest](.source/image-release.json).
+
 ## Floor-mattress refinement · 12 December 2026
 
 [Compare the cot and refined floor-mattress versions](variants/floor-mattress/index.html). The user liked the first alternatives and requested more mattress height, a rug beneath the whole mattress, and practical/aesthetic improvements. All eight variants now show one substantial piped ivory mattress (nominal 28–30 cm), thin open roll-up oak slats (nominal 3–4 cm), and a bound oatmeal low-pile flat-weave rug underneath the full support/mattress. Short sage/olive/clay bedding hems stay clear of the rug. No cot, headboard, solid platform or new decor is introduced. Rug edges and bedding preserve door, wardrobe, curtain and Bedroom 3 sliding-door routes visually.

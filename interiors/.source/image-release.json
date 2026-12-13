@@ -19379,7 +19379,7 @@
       "is_default": false,
       "comparison_page": "variants/floor-mattress/index.html",
       "source_commit": "60e9ba6df7e3d362c8997126669b0551fafe0746",
-      "design": "One visibly thicker piped ivory mattress, nominal 28–30 cm, on a discreet open roll-up oak slat support nominal 3–4 cm; no cot, frame, headboard, legs or solid plinth. One bound oatmeal low-pile flat-woven cotton rug continues beneath the whole support/mattress, with modest visible side/foot borders. Original sage/olive/clay accents retained; short bedding hems clear rug and floor. Small wall air gap and clear doors, wardrobes, curtains and sliding-door route. Dimensions and material specifications are design intent, not measured product certification.",
+      "design": "One visibly thicker piped ivory mattress, nominal 28–30 cm, on a discreet open roll-up oak slat support nominal 3–4 cm; no cot, frame, headboard, legs or solid plinth. One bound oatmeal low-pile flat-woven cotton rug continues beneath the whole support/mattress, with modest visible side/foot borders. Original sage/olive/clay accents retained; short bedding hems clear rug and floor. Small wall air gap and clear doors, wardrobes, curtains and sliding-door route. Dimensions and material specifications are design intent, not measured product certification. A low-sheen, two-tone finish on the wall behind the pillows, with warm off-white above and a straight boundary about 55–65 cm above the mattress. Coordinate two accent cushions and one textured throw with the lower paint. Keep the ivory bedding, curtains, oatmeal rug, mattress on slim wooden slats and visible existing bedside pieces and decor.",
       "cost_intent": "Omit cot/headboard; reuse a compatible mattress and linens where possible. Thicker mattress, correctly sized full rug and slat support may add cost. No price estimate or guaranteed savings; compare the complete setup before buying.",
       "practical_note": "A clean dry rug creates a defined textile perimeter; it still needs vacuuming and drying and does not provide mattress ventilation by itself. Check actual mattress-maker support requirements, permitted slat gaps and warranty before using this concept. Keep support/underside ventilated, air and clean beneath regularly, use a suitable removable mattress protector, and keep bedding hems and rug edges clear of circulation. No specific mattress, support or washable-rug product has been selected.",
       "care_sources": [
@@ -19404,13 +19404,13 @@
         "reason": "Wardrobe-only camera contains no bed; shared without duplicate generation or copy."
       },
       "originals": "All34canonical photos and all model/drawing files remain byte-identical to initial baseline. Canonical inventory/default image selections are unchanged. Alternative inventory is stored with this variant release.",
-      "review": "User liked the initial concept and requested this refinement. All eight new images assistant-reviewed; user acceptance of refined images pending. Styling concepts, not pixel-exact room preservation guarantees or measured product installations.",
+      "review": "All eight active variants visually reviewed. Acceptance of the mirror and ledge placement is pending.",
       "inventory": [
         {
           "file": "interiors/images/07-bedroom1-wide-v2.png",
           "variant_of": "interiors/images/07-bedroom1-wide.png",
           "is_default": false,
-          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
           "size": [
             1536,
             1024
@@ -19420,7 +19420,7 @@
           "file": "interiors/images/08-bedroom2-wide-v2.png",
           "variant_of": "interiors/images/08-bedroom2-wide.png",
           "is_default": false,
-          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
           "size": [
             1491,
             1055
@@ -19430,7 +19430,7 @@
           "file": "interiors/images/09-bedroom3-opposite-v2.png",
           "variant_of": "interiors/images/09-bedroom3-opposite.png",
           "is_default": false,
-          "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
           "size": [
             1536,
             1024
@@ -19440,7 +19440,7 @@
           "file": "interiors/images/09-bedroom3-wide-v2.png",
           "variant_of": "interiors/images/09-bedroom3-wide.png",
           "is_default": false,
-          "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+          "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
           "size": [
             1536,
             1024
@@ -19450,7 +19450,7 @@
           "file": "interiors/images/07-bedroom1-opposite-v2.png",
           "variant_of": "interiors/images/07-bedroom1-opposite.png",
           "is_default": false,
-          "sha256": "db062038898573514a83e8c067afc5933ec6cbd3d306d5d1bfb9f178977458fa",
+          "sha256": "1a71326e9a34baf0d3cf5fe0673337517c32f255783dbc7a09e1f49ca8c4ae94",
           "size": [
             1536,
             1024
@@ -19460,7 +19460,7 @@
           "file": "interiors/images/07-bedroom1-detail-v2.png",
           "variant_of": "interiors/images/07-bedroom1-detail.png",
           "is_default": false,
-          "sha256": "c687921f0589c29af86762a3b9154004269efc0b80e4234576ece416e030f98b",
+          "sha256": "a2f8294767559e16c6479ff01bc3d1332d6ca03cd8817114fac126a696cf34c9",
           "size": [
             1448,
             1086
@@ -19470,7 +19470,7 @@
           "file": "interiors/images/08-bedroom2-opposite-v2.png",
           "variant_of": "interiors/images/08-bedroom2-opposite.png",
           "is_default": false,
-          "sha256": "97258552b6378f4ccd42afa412a90a47146a39baf69525d9d8d1b1b886b6e853",
+          "sha256": "ce52c624cd46ee19f58bc04cdf63333b2f12fba9058bca77419dabd0fe89f870",
           "size": [
             1536,
             1024
@@ -19480,14 +19480,14 @@
           "file": "interiors/images/08-bedroom2-detail-v2.png",
           "variant_of": "interiors/images/08-bedroom2-detail.png",
           "is_default": false,
-          "sha256": "4cace1bb01902e8d2332372b03eec76759d199d98f786009fa8ec8cf5b3fbe17",
+          "sha256": "9c20c182944fd167980a3cad618bcf38e301bb778f2f46c283b9cd75f45a7e5f",
           "size": [
             1490,
             1055
           ]
         }
       ],
-      "prompt_key": "floor_mattress_refinement_generation_history",
+      "prompt_key": "floor_mattress_two_tone_generation_history",
       "verification": {
         "all_34_canonical_pngs_byte_unchanged": true,
         "all_model_and_drawing_baseline_files_byte_unchanged": true,
@@ -19632,9 +19632,25 @@
           }
         }
       ],
-      "updated": "2026-12-12",
-      "followup_request": "Increase mattress height, add carpet beneath mattress to improve cleanliness, and consider practical problems and aesthetics.",
-      "source_commit_role": "Commit identifies original architecture/camera photographs only. Refinement edit targets are uncommitted prior variants recorded by hash and recoverable generation output."
+      "updated": "2026-12-13",
+      "followup_request": "A low-sheen, two-tone finish on the wall behind the pillows, with warm off-white above and a straight boundary about 55–65 cm above the mattress. Coordinate two accent cushions and one textured throw with the lower paint. Keep the ivory bedding, curtains, oatmeal rug, mattress on slim wooden slats and visible existing bedside pieces and decor.",
+      "source_commit_role": "Original camera references are recorded separately from the committed V2 paint edit targets. See the source_target and geometry_reference fields in the active generation history.",
+      "paint_palette": {
+        "bedroom_1": "Muted grey-sage",
+        "bedroom_2": "Soft olive-grey",
+        "bedroom_3": "Dusty clay"
+      },
+      "mirror_ledge_update": {
+        "date": "2026-12-13",
+        "design": "Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating oak ledge. The new mirrors are compact and portrait-oriented, with shallow ledges mounted beside the mattresses. Bedroom 1 uses the plaster strip between the pillows and wardrobe. Bedroom 2 uses the wall on the entry side of the existing bedside light. The wide and opposite views show the new pieces. Use the images to judge the look and check fixing positions against the wardrobe and door swings on site.",
+        "prompt_key": "floor_mattress_mirror_ledge_generation_history",
+        "scope": [
+          "interiors/images/07-bedroom1-wide-v2.png",
+          "interiors/images/07-bedroom1-opposite-v2.png",
+          "interiors/images/08-bedroom2-wide-v2.png",
+          "interiors/images/08-bedroom2-opposite-v2.png"
+        ]
+      }
     }
   },
   "floor_mattress_refinement_generation_history": [
@@ -20407,6 +20423,1065 @@
       "is_default": false,
       "variant_of": "images/08-bedroom2-detail.png",
       "render_review": "Visual review against frozen prior variant, unchanged kitchen palette and new same-room concept where supplied. Single thicker mattress, whole-footprint bound rug, subtle open slats, short hems, original room/camera and clear routes. Nominal dimensions are illustrative, not a measured support installation."
+    }
+  ],
+  "floor_mattress_two_tone_generation_history": [
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Muted grey-sage",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 1: soft muted grey-sage green paint (desaturated herbal grey-green, no mint, no forest green); two sage and muted olive-sage linen cushion covers and one soft textured sage throw.\nFront wide view: the entire central rear wall between the left wardrobe and right curtain is the pillow wall. Its near-horizontal painted seam should follow that wall perspective, around the open plaster roughly 90–125 image pixels above the white pillow tops at centre. Keep window wall completely unpainted. Preserve the existing source crop and sunlight splashes on the pillow wall.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "prior_attempts": [],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9387bc5f-7bc3-4ad5-8d5b-29c9567de079.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Grey-sage lower wall is confined between wardrobe and curtain, with a continuous line above both pillows and sunlight across the boundary. Two sage cushions and one throw sit on the original low mattress arrangement."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Muted grey-sage",
+      "prompt": "Use case: precise-object-edit. Image 1 is the existing two-tone bedroom camera. Make a tiny edit only on top of the mattress: replace the one visible large gray-sage lumbar pillow by two visibly distinct smaller muted grey-sage linen accent cushions placed side by side, independently seamed and subtly different shades of sage. The one on the right is partly cut off by the existing right edge of the photograph; show enough of it to see that there are two. Match Image 4's two coordinated cushion covers. Keep the original two ivory sleeping pillows, neatly folded sage throw, the sage lower bed-wall paint and its level top edge, rug, mattress, slats, floor, ceiling, wardrobes, doors, peg rail, layout, exact camera crop and warm sunlight as in Image 1. Images 2 and 3 are realism/material references. Do not modify the paint, any architecture or camera.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce744174-15c3-409f-9bdd-1430a5b40bb4.png",
+          "role": "First edited candidate, for the localized correction",
+          "sha256": "42dd47f377a0525c9a031bf59a607f565e590f2397108ea95524c31d91d4b257",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9387bc5f-7bc3-4ad5-8d5b-29c9567de079.png",
+          "role": "Edited same-room angle for paint height, colour and textile consistency",
+          "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 1: soft muted grey-sage green paint (desaturated herbal grey-green, no mint, no forest green); two sage and muted olive-sage linen cushion covers and one soft textured sage throw.\nThis reverse camera sees the pillow wall on the RIGHT from the wardrobe’s right edge toward the right image crop. Match the same sage paint from Image4 on only that right-hand wall, beginning cleanly at its corner behind the wardrobe and flowing to the right frame edge. Line appreciably above pillow tips, sloped in image perspective correctly. The wall with the door, short hanging peg rail and wardrobe remains warm off-white, as do the passage and its thresholds. Pillow/cushion group may be naturally cropped by the right edge; do not shift mattress, zoom out or draw furniture in this crop.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-opposite-v2.png",
+              "role": "Committed V2 edit target and camera authority",
+              "sha256": "db062038898573514a83e8c067afc5933ec6cbd3d306d5d1bfb9f178977458fa",
+              "size": [
+                1536,
+                1024
+              ]
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide material and photographic reference",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail material and photographic reference",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ]
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9387bc5f-7bc3-4ad5-8d5b-29c9567de079.png",
+              "role": "Edited same-room angle for paint height, colour and textile consistency",
+              "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+              "size": [
+                1536,
+                1024
+              ]
+            }
+          ],
+          "output": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce744174-15c3-409f-9bdd-1430a5b40bb4.png",
+          "sha256": "42dd47f377a0525c9a031bf59a607f565e590f2397108ea95524c31d91d4b257",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "db062038898573514a83e8c067afc5933ec6cbd3d306d5d1bfb9f178977458fa",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "sha256": "21003ea1cbcfd9efc02e7fae8da4d7d3c314b68bb767f0852139daa20d5283b2",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8d434347-053a-481e-84cc-31fd2d946ae0.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Sage paint appears only on the right pillow wall; doorway, wardrobe, passage, flooring and peg rail retain their positions. Two separate sage cushions show even with the right crop."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Muted grey-sage",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 1: soft muted grey-sage green paint (desaturated herbal grey-green, no mint, no forest green); two sage and muted olive-sage linen cushion covers and one soft textured sage throw.\nTight bedside detail with the wall directly behind the pillows across the left and centre of the frame, to the existing room corner to the right of the pillows near the black reading lamp. Match Image4's sage at the same real-world height, so boundary is visible between pillow tops and the bottom of existing botanical artwork, with perspective exactly as Image1. Right return wall off-white. Preserve the original crop of artwork, black fixture and its warm glow, bedside oak ledge, books and plant. Replace the one lumbar accent cushion with TWO visibly separate rectangular sage accent cushions side by side, matching Image4, keeping ivory pillows behind. Same slats and rug.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-detail-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "c687921f0589c29af86762a3b9154004269efc0b80e4234576ece416e030f98b",
+          "size": [
+            1448,
+            1086
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9387bc5f-7bc3-4ad5-8d5b-29c9567de079.png",
+          "role": "Edited same-room angle for paint height, colour and textile consistency",
+          "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "prior_attempts": [],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-detail-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "c687921f0589c29af86762a3b9154004269efc0b80e4234576ece416e030f98b",
+        "size": [
+          1448,
+          1086
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-detail-v2.png",
+        "sha256": "a2f8294767559e16c6479ff01bc3d1332d6ca03cd8817114fac126a696cf34c9",
+        "size": [
+          1448,
+          1086
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ef615ea4-ecbc-4952-b6b4-7f1c01a7b976.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Sage band ends at the bedside corner. Two coordinated cushions, retained black reading light and warm glow, original botanical print, shelf, books and plant."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Soft olive-grey",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the current two-tone floor-mattress bedroom photograph. The paint and room are already in their final position. Make ONLY one small change: replace the single olive/clay lumbar accent pillow with TWO distinctly separate small square linen accent cushions side by side in front of the existing two large white sleeping pillows. Both accent cushions must be visible, with two separate silhouettes and top edges, matching the exact colour palette of Image 1, one subtly lighter than the other. Do not alter anything else, especially the exact paint line and colour, curtains and window bars. The remainder of the spec below describes what to preserve. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and fit the required two small separate coordinated accent cushions side by side in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 2: muted olive-grey paint (a soft restrained olive-taupe with an evident green undertone, slightly deeper and warmer than sage, never dark khaki or yellow); two muted olive linen accent cushions and one textured olive throw. Retain original warm matte-black lamp and floating oak drawer with plant/books if visible.\nThe pillow wall is the large LEFT wall with the existing reading lamp and oak drawer, extending to the corner just left of the back window and curtain. The window wall stays fully off-white all the way to skirting. Follow the left wall's receding perspective for the one level paint line, clearly above both ivory pillow tops and approximately near the base of the original lamp. Preserve both doors and the passage to them.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3b2fbecb-b8eb-4909-9389-5c11045c5ad1.png",
+          "role": "First edited candidate, for the localized correction",
+          "sha256": "5411c97fd2a851e6e0f6026dc78e59cfedffd6a9232b6383c50191afd2ba158f",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 2: muted olive-grey paint (a soft restrained olive-taupe with an evident green undertone, slightly deeper and warmer than sage, never dark khaki or yellow); two muted olive linen accent cushions and one textured olive throw. Retain original warm matte-black lamp and floating oak drawer with plant/books if visible.\nThe pillow wall is the large LEFT wall with the existing reading lamp and oak drawer, extending to the corner just left of the back window and curtain. The window wall stays fully off-white all the way to skirting. Follow the left wall's receding perspective for the one level paint line, clearly above both ivory pillow tops and approximately near the base of the original lamp. Preserve both doors and the passage to them.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+              "role": "Committed V2 edit target and camera authority",
+              "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+              "size": [
+                1491,
+                1055
+              ]
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide material and photographic reference",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail material and photographic reference",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ]
+            }
+          ],
+          "output": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3b2fbecb-b8eb-4909-9389-5c11045c5ad1.png",
+          "sha256": "5411c97fd2a851e6e0f6026dc78e59cfedffd6a9232b6383c50191afd2ba158f",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+        "size": [
+          1491,
+          1055
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "sha256": "78ac33c153cedd2004aeabcf4f123e7d2183cb1d0e284847f000db62eb9fb535",
+        "size": [
+          1491,
+          1055
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b631e71a-8a58-46f7-924c-78e330a02156.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Olive-grey confined to the left pillow wall and books, plant, original drawer and lamp stay in place. Two small olive cushions, single textured throw, original window, curtains, doors, rug and slats."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Soft olive-grey",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 2: muted olive-grey paint (a soft restrained olive-taupe with an evident green undertone, slightly deeper and warmer than sage, never dark khaki or yellow); two muted olive linen accent cushions and one textured olive throw. Retain original warm matte-black lamp and floating oak drawer with plant/books if visible.\nReverse angle: only the right wall against the pillows gets the olive finish, from existing corner behind the wardrobe’s right edge to the right frame edge, clean and level in wall perspective, clearly above the ivory pillow tips. No olive paint on the wardrobe/peg rail wall, entry door, passage or floor. Replace the one lumbar accent cushion with TWO distinctly separate smaller olive accent cushions side by side in front of the ivory pillows. Do not move bed or rug.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-opposite-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "97258552b6378f4ccd42afa412a90a47146a39baf69525d9d8d1b1b886b6e853",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3b2fbecb-b8eb-4909-9389-5c11045c5ad1.png",
+          "role": "Edited same-room angle for paint height, colour and textile consistency",
+          "sha256": "5411c97fd2a851e6e0f6026dc78e59cfedffd6a9232b6383c50191afd2ba158f",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "prior_attempts": [],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "97258552b6378f4ccd42afa412a90a47146a39baf69525d9d8d1b1b886b6e853",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "sha256": "42af20cb39d98b3a94043f7d454eb652acf4193002aafcbcbd1ff9662367d1de",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-64779ce4-1649-48a6-b791-61500f4ed107.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Olive-grey ends at the wardrobe side; the doorway, peg rail and passage keep their original arrangement and finish. Two olive cushions and the woven throw sit on the low mattress."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Soft olive-grey",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 2: muted olive-grey paint (a soft restrained olive-taupe with an evident green undertone, slightly deeper and warmer than sage, never dark khaki or yellow); two muted olive linen accent cushions and one textured olive throw. Retain original warm matte-black lamp and floating oak drawer with plant/books if visible.\nTight detail: paint the wall carrying the existing black lamp on the LEFT and behind the head of the mattress. Terminate precisely at the existing wall corner beside the right-hand window/curtain. Window wall stays warm off-white below the window. Keep original lamp, its warm pool of light, drawer, books, plant, curtain, window and exact close crop. The boundary must be clearly above pillow tips and near the lamp’s underside, matching Image4’s height in the close camera perspective. TWO distinct small olive linen accent cushions replace the single accent pillow in foreground.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-detail-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "4cace1bb01902e8d2332372b03eec76759d199d98f786009fa8ec8cf5b3fbe17",
+          "size": [
+            1490,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3b2fbecb-b8eb-4909-9389-5c11045c5ad1.png",
+          "role": "Edited same-room angle for paint height, colour and textile consistency",
+          "sha256": "5411c97fd2a851e6e0f6026dc78e59cfedffd6a9232b6383c50191afd2ba158f",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "prior_attempts": [],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-detail-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "4cace1bb01902e8d2332372b03eec76759d199d98f786009fa8ec8cf5b3fbe17",
+        "size": [
+          1490,
+          1055
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-detail-v2.png",
+        "sha256": "9c20c182944fd167980a3cad618bcf38e301bb778f2f46c283b9cd75f45a7e5f",
+        "size": [
+          1490,
+          1055
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-6de74903-a4ae-473f-a016-49e04ddfba5d.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Olive-grey line runs just below the lamp and above the pillows, stopping at the curtain. Two small olive cushions and existing throw, shelf, plant, books and close framing."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Dusty clay",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 3: soft dusty mineral clay paint (muted warm beige clay with a subtle terracotta-pink undertone, no bright orange or blush pink); two muted clay textured cushion covers and one clay throw. Retain all existing lights, mirror, shelf, ceramics, framed artwork and bedside ledge where visible.\nOriginal wide camera: only the far RIGHT wall, where the pillows lean and the short peg rail is mounted, takes the dusty-clay paint. The line appears above the ivory pillow tips and below the peg rail, running toward the existing far-right wall corner behind the open oak door. Do not paint the perpendicular wardrobe wall, door leaf, passage or the left window wall. Keep existing crop of mattress and pillows. Two smaller separate clay accent cushions side by side where within the frame; allow natural crop. No extra props.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8dd80c63-7fa9-44e7-a6ab-34c1c869b60d.png",
+          "role": "Edited same-room angle for paint height, colour and textile consistency",
+          "sha256": "482a10646ec2c9d83b10ab6d7bb93b43663169c53f4c88fd598931e15030c0b8",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "prior_attempts": [],
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-wide-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/09-bedroom3-wide-v2.png",
+        "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ea130d3b-379b-4d01-9ad2-c76a1519ee74.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Dusty clay band only on the far-right pillow wall, below the peg rail. Two clay cushions with the original right crop, clay throw, low slats and existing wardrobe, window and entry."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "paint_colour": "Dusty clay",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the current two-tone floor-mattress bedroom photograph. The paint and room are already in their final position. Make ONLY one small change: replace the single olive/clay lumbar accent pillow with TWO distinctly separate small square linen accent cushions side by side in front of the existing two large white sleeping pillows. Both accent cushions must be visible, with two separate silhouettes and top edges, matching the exact colour palette of Image 1, one subtly lighter than the other. Do not alter anything else, especially the exact paint line and colour, curtains and window bars. The remainder of the spec below describes what to preserve. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and fit the required two small separate coordinated accent cushions side by side in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 3: soft dusty mineral clay paint (muted warm beige clay with a subtle terracotta-pink undertone, no bright orange or blush pink); two muted clay textured cushion covers and one clay throw. Retain all existing lights, mirror, shelf, ceramics, framed artwork and bedside ledge where visible.\nOpposite view: the pillow wall is the LEFT wall at an angle with existing framed print and small black reading light. Stop the paint exactly at left wall's vertical corner near the bedside ledge, around x=277 in Image1. The long central wall containing the asymmetric mirror, long display shelf and sliding bathroom door remains entirely off-white. On the LEFT wall only, seam is visibly above pillow tops; keep original picture, reading light and all shelf details. Preserve the open right walkway and sliding door.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8dd80c63-7fa9-44e7-a6ab-34c1c869b60d.png",
+          "role": "First edited candidate, for the localized correction",
+          "sha256": "482a10646ec2c9d83b10ab6d7bb93b43663169c53f4c88fd598931e15030c0b8",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material and photographic reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material and photographic reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, the existing floor-mattress bedroom photograph. Keep its exact camera, aspect ratio, crop, perspective, architecture and daylight with original shadows. Images 2 and 3 are material realism and house palette references only. If supplied, Image 4 is a previously edited angle of this same bedroom for matching the paint colour, physical paint line height and textiles only; Image 1 always governs geometry and framing.\nPaint only the room wall plane directly behind the pillows, from the top of the existing skirting to one perfectly straight level horizontal edge about 60 cm above the top of the mattress. At the pillow group the line is clearly visible above the tips of the tallest sleeping pillows. A level horizontal line on the actual wall follows the existing perspective vanishing direction in the photograph, like the parallel skirting. Carry this simple continuous solid colour across that one wall only, terminating exactly at the existing corner/wardrobe or where the original curtain occludes it. All other planes retain their original warm off-white, including the upper part of the pillow wall. Preserve skirting, original fine smooth plaster texture, sunlight gradients and cast shadows. Low-sheen smooth washable paint appearance with a very crisp taped boundary, no trim in the paint line, no panelling, no border, no wallpaper, no arches. Never paint the perpendicular walls.\nKeep the same single low substantial ivory mattress, its existing very slim open wooden slat mat, rug footprint and bound oatmeal weave; same position, height, sidewall, proportions and orientation. Keep soft ivory bedding and ivory sleeping pillows, and use exactly two understated coordinated accent cushions in front and a single textured folded throw kept clear of the rug. Keep the existing curtains with softly even folds, same fabric, mount, coverage and position. Preserve every existing bedside light, ledge, other furniture and decor in the same place and original relative scale. Do not add another light, ledge, artwork, vase, other decor or furniture to these views. Preserve any welcome uncluttered area. Do not obstruct access. Retain the exact windows, bars, pelmets, door(s), wardrobe modules and hardware, flooring, skirting, ceiling and ambient exposure; keep warm practical glow where already visible. No headboard, no cot, no elevated frame, no panelling/false ceiling, no text or labels. Natural architectural photography, fine and realistic texture.\nBedroom 3: soft dusty mineral clay paint (muted warm beige clay with a subtle terracotta-pink undertone, no bright orange or blush pink); two muted clay textured cushion covers and one clay throw. Retain all existing lights, mirror, shelf, ceramics, framed artwork and bedside ledge where visible.\nOpposite view: the pillow wall is the LEFT wall at an angle with existing framed print and small black reading light. Stop the paint exactly at left wall's vertical corner near the bedside ledge, around x=277 in Image1. The long central wall containing the asymmetric mirror, long display shelf and sliding bathroom door remains entirely off-white. On the LEFT wall only, seam is visibly above pillow tops; keep original picture, reading light and all shelf details. Preserve the open right walkway and sliding door.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+              "role": "Committed V2 edit target and camera authority",
+              "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+              "size": [
+                1536,
+                1024
+              ]
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide material and photographic reference",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail material and photographic reference",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ]
+            }
+          ],
+          "output": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8dd80c63-7fa9-44e7-a6ab-34c1c869b60d.png",
+          "sha256": "482a10646ec2c9d83b10ab6d7bb93b43663169c53f4c88fd598931e15030c0b8",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-opposite-v2.png",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1",
+        "sha256": "f928d4da3c07e8d1cb5e09c8ff7d27a77182edf9d5770d915bd78c0fd31a95f3",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/09-bedroom3-opposite-v2.png",
+        "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-537c753b-f2b3-474e-b807-5c3744d8b046.png"
+      },
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Clay paint confined to the left wall and stops at the corner by the bedside ledge. Two separate clay cushions with matching throw. The mirror, lights, shelves, sliding door and window retain their placement."
+    }
+  ],
+  "floor_mattress_mirror_ledge_generation_history": [
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing two-tone floor-mattress bedroom photo. Add exactly one compact wall-mounted dressing mirror and a matching shallow floating natural-oak ledge directly beneath it. Image 2 (Bedroom 3 opposite) sets the design language ONLY: softly rounded slightly asymmetric mirror, slim matte-charcoal rim, realistic glass with a subdued physically plausible reflection of existing room surfaces, and short simple floating muted-oak shelf. Make this version smaller and portrait-oriented to fit the narrow bed-side wall, around 25–32 cm wide by 46–52 cm high, at standing face height, with a shelf about 29–33 cm wide and only 8–10 cm deep, softly eased corners, concealed brackets, no legs, drawers or clutter. Mirror bottom around 8–12 cm above the shelf. Keep shelf empty. Both pieces must clearly read as attached to the SAME existing wall plane and aligned; correctly foreshorten the mirror and shelf to this camera and wall perspective. Show subtle attachment shadows and preserve the paint boundary behind them. Place beside the mattress, not directly above the pillow group, with space in front to stand and room for the wardrobe and doors. Image 3 and Image 4 are unchanged kitchen material realism references only. If Image 5 is included it is this same room's approved fixture design and real-world location from another view, not a camera template.\nRetain exactly the Image 1 camera, crop, perspective, straight verticals, ceiling, window geometry, door positions/hinges, wardrobe hardware, flooring, rug, low mattress/slats, two-tone paint colour and line, bedding, bedside light/ledge, books, plant, artwork, curtain folds, daylight and shadows. Only the small mirror and single shallow ledge are added. No other alterations, room reshaping, extra objects, lights, seating, vanity, watermarks or text. Photorealistic.\nIn this exact 1536 × 1024 camera, use the narrow strip of rear pillow wall immediately to LEFT of the mattress, between wardrobe's right edge x=373 and the tall left pillow x≈540. Centre the compact mirror and ledge at about x=453 on this strip. Make the mirror about 78–88 px wide and 134–148 px high in the photograph, around x=411–497 from y=375 to y=512, with the shallow shelf around y=542–550 and not protruding horizontally past the mirror by more than a few pixels. Ledge is above the sage paint boundary, with a slim clearance to it and wardrobe. Mount on off-white plaster only; the left wardrobe's wood door faces and pulls are untouched. Keep the mirror-and-ledge entirely out of the sleeping-pillow zone and keep the room layout and visible floor route.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png",
+          "role": "Current two-tone floor-mattress edit target and camera authority",
+          "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+          "role": "Bedroom 3 mirror and ledge design reference",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material realism reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material realism reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "sha256": "f56053447089442b2a8dde99e0a5b3a6329d520a22b58edda04a3d154ad83a27",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_generation": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9387bc5f-7bc3-4ad5-8d5b-29c9567de079.png"
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0e7a54c2-c010-4fc3-b5de-80786daaca94.png"
+      },
+      "prior_attempts": [],
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Compact portrait mirror and single oak ledge fit the left plaster strip beside the mattress, above the sage edge and clear of the wardrobe face."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing two-tone floor-mattress bedroom photo. Add exactly one compact wall-mounted dressing mirror and a matching shallow floating natural-oak ledge directly beneath it. Image 2 (Bedroom 3 opposite) sets the design language ONLY: softly rounded slightly asymmetric mirror, slim matte-charcoal rim, realistic glass with a subdued physically plausible reflection of existing room surfaces, and short simple floating muted-oak shelf. Make this version smaller and portrait-oriented to fit the narrow bed-side wall, around 25–32 cm wide by 46–52 cm high, at standing face height, with a shelf about 29–33 cm wide and only 8–10 cm deep, softly eased corners, concealed brackets, no legs, drawers or clutter. Mirror bottom around 8–12 cm above the shelf. Keep shelf empty. Both pieces must clearly read as attached to the SAME existing wall plane and aligned; correctly foreshorten the mirror and shelf to this camera and wall perspective. Show subtle attachment shadows and preserve the paint boundary behind them. Place beside the mattress, not directly above the pillow group, with space in front to stand and room for the wardrobe and doors. Image 3 and Image 4 are unchanged kitchen material realism references only. If Image 5 is included it is this same room's approved fixture design and real-world location from another view, not a camera template.\nRetain exactly the Image 1 camera, crop, perspective, straight verticals, ceiling, window geometry, door positions/hinges, wardrobe hardware, flooring, rug, low mattress/slats, two-tone paint colour and line, bedding, bedside light/ledge, books, plant, artwork, curtain folds, daylight and shadows. Only the small mirror and single shallow ledge are added. No other alterations, room reshaping, extra objects, lights, seating, vanity, watermarks or text. Photorealistic.\nOn the RIGHT pillow wall, immediately after the right edge of the wardrobe (plaster starts at x≈1083) and BEFORE the left tip of the ivory pillow at x≈1275. Same fixture as Image5, sized to fit about x=1110–1205 and y=368–527, with the oak shelf just above the sage paint seam near y=555–563. The small mirror must appear narrow in this angled view with foreshortening and the ledge and mirror both fixed to the right-hand plaster wall plane, aligned in the axis of that wall. Mirror reflection is the genuine opposite bedroom surfaces for this angle, never duplicate Image 5's window reflection if not optically plausible. Preserve wardrobe, peg rail, view through door, original green paint edge, shadows, pillow group and bed just as source.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-opposite-v2.png",
+          "role": "Current two-tone floor-mattress edit target and camera authority",
+          "sha256": "21003ea1cbcfd9efc02e7fae8da4d7d3c314b68bb767f0852139daa20d5283b2",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+          "role": "Bedroom 3 mirror and ledge design reference",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material realism reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material realism reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0e7a54c2-c010-4fc3-b5de-80786daaca94.png",
+          "role": "Reviewed same-room fixture position, scale and design in the wide camera",
+          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "sha256": "21003ea1cbcfd9efc02e7fae8da4d7d3c314b68bb767f0852139daa20d5283b2",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_generation": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8d434347-053a-481e-84cc-31fd2d946ae0.png"
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "sha256": "1a71326e9a34baf0d3cf5fe0673337517c32f255783dbc7a09e1f49ca8c4ae94",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3683ca18-c524-46f0-81a8-2ceafd0a8f62.png"
+      },
+      "prior_attempts": [],
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Same mirror and shallow shelf seen in oblique perspective just right of the wardrobe and left of the pillows. Original door, peg rail, low bed and walkway visibly retained."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing two-tone floor-mattress bedroom photo. Add exactly one compact wall-mounted dressing mirror and a matching shallow floating natural-oak ledge directly beneath it. Image 2 (Bedroom 3 opposite) sets the design language ONLY: softly rounded slightly asymmetric mirror, slim matte-charcoal rim, realistic glass with a subdued physically plausible reflection of existing room surfaces, and short simple floating muted-oak shelf. Make this version smaller and portrait-oriented to fit the narrow bed-side wall, around 25–32 cm wide by 46–52 cm high, at standing face height, with a shelf about 29–33 cm wide and only 8–10 cm deep, softly eased corners, concealed brackets, no legs, drawers or clutter. Mirror bottom around 8–12 cm above the shelf. Keep shelf empty. Both pieces must clearly read as attached to the SAME existing wall plane and aligned; correctly foreshorten the mirror and shelf to this camera and wall perspective. Show subtle attachment shadows and preserve the paint boundary behind them. Place beside the mattress, not directly above the pillow group, with space in front to stand and room for the wardrobe and doors. Image 3 and Image 4 are unchanged kitchen material realism references only. If Image 5 is included it is this same room's approved fixture design and real-world location from another view, not a camera template.\nRetain exactly the Image 1 camera, crop, perspective, straight verticals, ceiling, window geometry, door positions/hinges, wardrobe hardware, flooring, rug, low mattress/slats, two-tone paint colour and line, bedding, bedside light/ledge, books, plant, artwork, curtain folds, daylight and shadows. Only the small mirror and single shallow ledge are added. No other alterations, room reshaping, extra objects, lights, seating, vanity, watermarks or text. Photorealistic.\nMount on the LEFT angled pillow wall in the blank area on the entry/near side of the EXISTING black reading lamp and floating drawer. In this 1491x1055 frame, centre about x=122. Mirror silhouette around x=70–175 and y=252–415. Align the shallow ledge underneath with perspective around y=448–463. Both pieces fully visible above the olive paint boundary. Clear space to the right of the pair before the original black lamp at x=227–294. Preserve lamp (including its direction and light spill) and original floating drawer, plant and books. Keep the pair compact and flush to the wall beside the bed; do not place on the wall with the window or the narrow wall by the balcony door.\nImage 5 shows the requested fixture position and shape. Add only this pair to Image 1, above the original olive line, with slightly less projection: mirror x=60–160, roughly y=245–455; ledge x=53–174 around y=485–502. Match Image 1 exactly everywhere else. The important correction relative to Image 5 is that the paint edge remains EXACTLY where it was in Image 1: at y≈535 on the left image edge, rising in a straight line to y≈489 at x≈427, above the pillows. Leave this original line, original room exposure and all original features intact. Do not adjust the paint line or paint over the lower glass. The new ledge must float above the paint line with a small clear off-white gap.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+          "role": "Current two-tone floor-mattress edit target and camera authority",
+          "sha256": "78ac33c153cedd2004aeabcf4f123e7d2183cb1d0e284847f000db62eb9fb535",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+          "role": "Bedroom 3 mirror and ledge design reference",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material realism reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material realism reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-106c14e6-ceb2-4886-b3c4-9ad0b7bb093c.png",
+          "role": "Reviewed same-room fixture position, scale and design in the wide camera",
+          "sha256": "99404cc0e66ad0a2378afe13d5d694f8cb2fc888763de29bcae4201113d047a8",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "sha256": "78ac33c153cedd2004aeabcf4f123e7d2183cb1d0e284847f000db62eb9fb535",
+        "size": [
+          1491,
+          1055
+        ],
+        "recoverable_from_generation": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b631e71a-8a58-46f7-924c-78e330a02156.png"
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
+        "size": [
+          1491,
+          1055
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-c37b36f9-75bc-4808-b9ba-6ab2a99aae5f.png"
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, the existing two-tone floor-mattress bedroom photo. Add exactly one compact wall-mounted dressing mirror and a matching shallow floating natural-oak ledge directly beneath it. Image 2 (Bedroom 3 opposite) sets the design language ONLY: softly rounded slightly asymmetric mirror, slim matte-charcoal rim, realistic glass with a subdued physically plausible reflection of existing room surfaces, and short simple floating muted-oak shelf. Make this version smaller and portrait-oriented to fit the narrow bed-side wall, around 25–32 cm wide by 46–52 cm high, at standing face height, with a shelf about 29–33 cm wide and only 8–10 cm deep, softly eased corners, concealed brackets, no legs, drawers or clutter. Mirror bottom around 8–12 cm above the shelf. Keep shelf empty. Both pieces must clearly read as attached to the SAME existing wall plane and aligned; correctly foreshorten the mirror and shelf to this camera and wall perspective. Show subtle attachment shadows and preserve the paint boundary behind them. Place beside the mattress, not directly above the pillow group, with space in front to stand and room for the wardrobe and doors. Image 3 and Image 4 are unchanged kitchen material realism references only. If Image 5 is included it is this same room's approved fixture design and real-world location from another view, not a camera template.\nRetain exactly the Image 1 camera, crop, perspective, straight verticals, ceiling, window geometry, door positions/hinges, wardrobe hardware, flooring, rug, low mattress/slats, two-tone paint colour and line, bedding, bedside light/ledge, books, plant, artwork, curtain folds, daylight and shadows. Only the small mirror and single shallow ledge are added. No other alterations, room reshaping, extra objects, lights, seating, vanity, watermarks or text. Photorealistic.\nMount on the LEFT angled pillow wall in the blank area on the entry/near side of the EXISTING black reading lamp and floating drawer. In this 1491x1055 frame, centre about x=122. Mirror silhouette around x=70–175 and y=252–415. Align the shallow ledge underneath with perspective around y=448–463. Both pieces fully visible above the olive paint boundary. Clear space to the right of the pair before the original black lamp at x=227–294. Preserve lamp (including its direction and light spill) and original floating drawer, plant and books. Keep the pair compact and flush to the wall beside the bed; do not place on the wall with the window or the narrow wall by the balcony door.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-106c14e6-ceb2-4886-b3c4-9ad0b7bb093c.png"
+        }
+      ],
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Compact mirror and empty ledge on the entry side of the existing sconce and nightstand. The lower paint boundary reads slightly lower at the far-left edge in the generated view. Existing lamp, drawer and passage visually retained."
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the existing two-tone floor-mattress bedroom photo. Add exactly one compact wall-mounted dressing mirror and a matching shallow floating natural-oak ledge directly beneath it. Image 2 (Bedroom 3 opposite) sets the design language ONLY: softly rounded slightly asymmetric mirror, slim matte-charcoal rim, realistic glass with a subdued physically plausible reflection of existing room surfaces, and short simple floating muted-oak shelf. Make this version smaller and portrait-oriented to fit the narrow bed-side wall, around 25–32 cm wide by 46–52 cm high, at standing face height, with a shelf about 29–33 cm wide and only 8–10 cm deep, softly eased corners, concealed brackets, no legs, drawers or clutter. Mirror bottom around 8–12 cm above the shelf. Keep shelf empty. Both pieces must clearly read as attached to the SAME existing wall plane and aligned; correctly foreshorten the mirror and shelf to this camera and wall perspective. Show subtle attachment shadows and preserve the paint boundary behind them. Place beside the mattress, not directly above the pillow group, with space in front to stand and room for the wardrobe and doors. Image 3 and Image 4 are unchanged kitchen material realism references only. If Image 5 is included it is this same room's approved fixture design and real-world location from another view, not a camera template.\nRetain exactly the Image 1 camera, crop, perspective, straight verticals, ceiling, window geometry, door positions/hinges, wardrobe hardware, flooring, rug, low mattress/slats, two-tone paint colour and line, bedding, bedside light/ledge, books, plant, artwork, curtain folds, daylight and shadows. Only the small mirror and single shallow ledge are added. No other alterations, room reshaping, extra objects, lights, seating, vanity, watermarks or text. Photorealistic.\nThe same dressing mirror and ledge are seen on the RIGHT pillow wall between the closet's right edge (x≈1090) and the pillows (x≈1215 onwards), architecturally on the entry/wardrobe end of the bed wall. Put both on existing off-white plaster, immediately beside wardrobe and clearly to the LEFT of pillow centre. Show same size and shape as Image5 in this perspective, foreshortened as appropriate. Aim for narrow projected width around x=1112–1200 and from y≈352 to y≈519 with a short ledge near y≈544–554 just above the original olive boundary. Do not put anything on the wardrobe, door or peg rail wall. Original bedside light and drawer are outside this camera's crop; never redraw them here. Keep the olive line where it already is, preserve existing paint everywhere and keep all pathways. Image1 controls all features and original framing.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-opposite-v2.png",
+          "role": "Current two-tone floor-mattress edit target and camera authority",
+          "sha256": "42af20cb39d98b3a94043f7d454eb652acf4193002aafcbcbd1ff9662367d1de",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+          "role": "Bedroom 3 mirror and ledge design reference",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide material realism reference",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail material realism reference",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-106c14e6-ceb2-4886-b3c4-9ad0b7bb093c.png",
+          "role": "Reviewed same-room fixture position, scale and design in the wide camera",
+          "sha256": "99404cc0e66ad0a2378afe13d5d694f8cb2fc888763de29bcae4201113d047a8",
+          "size": [
+            1491,
+            1055
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "sha256": "42af20cb39d98b3a94043f7d454eb652acf4193002aafcbcbd1ff9662367d1de",
+        "size": [
+          1536,
+          1024
+        ],
+        "recoverable_from_generation": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-64779ce4-1649-48a6-b791-61500f4ed107.png"
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "sha256": "ce52c624cd46ee19f58bc04cdf63333b2f12fba9058bca77419dabd0fe89f870",
+        "size": [
+          1536,
+          1024
+        ],
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-fc68b4b1-a144-4630-99c6-3487ffcd2185.png"
+      },
+      "prior_attempts": [],
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "review": "Same mirror and slim oak ledge appear above the olive edge between the wardrobe and pillows. The original doorway, peg rail and mattress placement remain legible."
     }
   ]
 }

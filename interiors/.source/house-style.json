@@ -343,11 +343,11 @@
     "floor-mattress-2026-12-12": {
       "path": "variants/floor-mattress/index.html",
       "is_default": false,
-      "role": "Optional cot-free bedroom concept: one thicker 28–30 cm mattress, thin open roll-up slat support, bound oatmeal rug beneath the whole footprint, short original accent linens and no headboard/frame. Original room/camera and kitchen palette remain authorities. Dimensions illustrative; verify actual mattress support requirements.",
+      "role": "Optional cot-free bedroom concept: one thicker 28–30 cm mattress, thin open roll-up slat support, bound oatmeal rug beneath the whole footprint, short original accent linens and no headboard/frame. Original room/camera and kitchen palette remain authorities. Dimensions illustrative; verify actual mattress support requirements. A low-sheen, two-tone finish on the wall behind the pillows, with warm off-white above and a straight boundary about 55–65 cm above the mattress. Coordinate two accent cushions and one textured throw with the lower paint. Keep the ivory bedding, curtains, oatmeal rug, mattress on slim wooden slats and visible existing bedside pieces and decor.",
       "wide_views": [
         {
           "path": "images/07-bedroom1-wide-v2.png",
-          "sha256": "8e7ce270a1aa63792964cae4e18a2bd6d5eb94881d2ccd3c1d70a79f41282c36",
+          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
           "size": [
             1536,
             1024
@@ -355,7 +355,7 @@
         },
         {
           "path": "images/08-bedroom2-wide-v2.png",
-          "sha256": "dc0dc0053246bd6c33f3d0c40c7740ca443efee83f653ecfb39dc1f12173cb87",
+          "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
           "size": [
             1491,
             1055
@@ -363,14 +363,25 @@
         },
         {
           "path": "images/09-bedroom3-wide-v2.png",
-          "sha256": "b8ede4fb59265191d0ecfb663a9fed141cfd7ed62bdafa7be703724a288e6520",
+          "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
           "size": [
             1536,
             1024
           ]
         }
       ],
-      "prompt_key": "floor_mattress_refinement_generation_history"
+      "prompt_key": "floor_mattress_two_tone_generation_history",
+      "mirror_ledge_update": {
+        "date": "2026-12-13",
+        "design": "Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating oak ledge. The new mirrors are compact and portrait-oriented, with shallow ledges mounted beside the mattresses. Bedroom 1 uses the plaster strip between the pillows and wardrobe. Bedroom 2 uses the wall on the entry side of the existing bedside light. The wide and opposite views show the new pieces. Use the images to judge the look and check fixing positions against the wardrobe and door swings on site.",
+        "prompt_key": "floor_mattress_mirror_ledge_generation_history",
+        "scope": [
+          "interiors/images/07-bedroom1-wide-v2.png",
+          "interiors/images/07-bedroom1-opposite-v2.png",
+          "interiors/images/08-bedroom2-wide-v2.png",
+          "interiors/images/08-bedroom2-opposite-v2.png"
+        ]
+      }
     }
   }
 }
