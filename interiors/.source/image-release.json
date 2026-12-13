@@ -19404,13 +19404,13 @@
         "reason": "Wardrobe-only camera contains no bed; shared without duplicate generation or copy."
       },
       "originals": "All34canonical photos and all model/drawing files remain byte-identical to initial baseline. Canonical inventory/default image selections are unchanged. Alternative inventory is stored with this variant release.",
-      "review": "All eight active variants visually reviewed. Acceptance of the mirror and ledge placement is pending.",
+      "review": "The eight finishing views were visually reviewed. User acceptance is pending.",
       "inventory": [
         {
           "file": "interiors/images/07-bedroom1-wide-v2.png",
           "variant_of": "interiors/images/07-bedroom1-wide.png",
           "is_default": false,
-          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+          "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
           "size": [
             1536,
             1024
@@ -19420,7 +19420,7 @@
           "file": "interiors/images/08-bedroom2-wide-v2.png",
           "variant_of": "interiors/images/08-bedroom2-wide.png",
           "is_default": false,
-          "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
+          "sha256": "ffeccb59d8f1bb3d1b51b3bdae94a44a3d59e5d759def1cc8636c941e4077407",
           "size": [
             1491,
             1055
@@ -19430,7 +19430,7 @@
           "file": "interiors/images/09-bedroom3-opposite-v2.png",
           "variant_of": "interiors/images/09-bedroom3-opposite.png",
           "is_default": false,
-          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "sha256": "e085dab75b7d02732c5239590e5bafb12855184e6f307ce037ba69c2470b7333",
           "size": [
             1536,
             1024
@@ -19440,7 +19440,7 @@
           "file": "interiors/images/09-bedroom3-wide-v2.png",
           "variant_of": "interiors/images/09-bedroom3-wide.png",
           "is_default": false,
-          "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
+          "sha256": "cd58de803db13935aaa955b893cce9ec36ea5470950c0581931343830a7da455",
           "size": [
             1536,
             1024
@@ -19450,7 +19450,7 @@
           "file": "interiors/images/07-bedroom1-opposite-v2.png",
           "variant_of": "interiors/images/07-bedroom1-opposite.png",
           "is_default": false,
-          "sha256": "1a71326e9a34baf0d3cf5fe0673337517c32f255783dbc7a09e1f49ca8c4ae94",
+          "sha256": "f90490f2176736110dbd3363e970c7e4cd8ef74f60f0db1dbf932e42b56a7260",
           "size": [
             1536,
             1024
@@ -19460,7 +19460,7 @@
           "file": "interiors/images/07-bedroom1-detail-v2.png",
           "variant_of": "interiors/images/07-bedroom1-detail.png",
           "is_default": false,
-          "sha256": "a2f8294767559e16c6479ff01bc3d1332d6ca03cd8817114fac126a696cf34c9",
+          "sha256": "c8b9032b152f922de58bd73027cbac446ad72da57796e9544da3fbc41edb34ec",
           "size": [
             1448,
             1086
@@ -19470,7 +19470,7 @@
           "file": "interiors/images/08-bedroom2-opposite-v2.png",
           "variant_of": "interiors/images/08-bedroom2-opposite.png",
           "is_default": false,
-          "sha256": "ce52c624cd46ee19f58bc04cdf63333b2f12fba9058bca77419dabd0fe89f870",
+          "sha256": "00f64550d8fad196a7efeeed81653891386c917eecc8df717f3315afa0f49a59",
           "size": [
             1536,
             1024
@@ -19480,7 +19480,7 @@
           "file": "interiors/images/08-bedroom2-detail-v2.png",
           "variant_of": "interiors/images/08-bedroom2-detail.png",
           "is_default": false,
-          "sha256": "9c20c182944fd167980a3cad618bcf38e301bb778f2f46c283b9cd75f45a7e5f",
+          "sha256": "8889836e9f2313fef6d3be2471589dc9d18b8ef87a7f8ca9d12ecbc196dabfcf",
           "size": [
             1490,
             1055
@@ -19650,6 +19650,11 @@
           "interiors/images/08-bedroom2-wide-v2.png",
           "interiors/images/08-bedroom2-opposite-v2.png"
         ]
+      },
+      "finishing_update": {
+        "date": "2026-12-13",
+        "description": "Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible.",
+        "prompt_key": "floor_mattress_finishing_generation_history"
       }
     }
   },
@@ -21482,6 +21487,570 @@
       "status": "assistant-reviewed",
       "user_acceptance": "pending",
       "review": "Same mirror and slim oak ledge appear above the olive edge between the wardrobe and pillows. The original doorway, peg rail and mattress placement remain legible."
+    }
+  ],
+  "floor_mattress_finishing_generation_history": [
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nAdd just ONE approximately 60 × 40 cm landscape-format framed vintage botanical print, on the off-white part of the rear wall centered over the mattress and pillow pair, x≈765 and y≈434 on this 1536 × 1024 canvas. Approximate outer image bounds x=667–862, y=365–500, enough space between its bottom and paint line at y≈566. Slim muted natural oak frame, warm ivory mat, simple two olive-sage leafy stems in a restrained ink/watercolour botanical study on cream paper, no writing. Matte glazing with no glare, subtle authentic wall shadow. Keep the existing separate smaller standing mirror and ledge to the left entirely unchanged. Leave the daylight sun streaks. This is the only artwork in this view.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-wide-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d546c51b-3fbe-4756-a1d4-dfa5c8a199a2.png",
+        "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "review": "Single oak-framed botanical on the warm off-white wall, with a tidy sage throw and even curtain folds. The small mirror offsets the composition on the left. Artwork hangs somewhat left of mattress centre.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nAdd the SAME single landscape oak-framed botanical print (two sage leaf stems on warm ivory) from Image 4 to the existing off-white pillow wall at RIGHT, roughly aligned above the center of the pillow group. The mirror and ledge remain at their original positions beside the wardrobe. The art is to the RIGHT of the mirror with a generous gap, at the same approximate height as the mirror and with lower edge just above the paint line. In this oblique camera the framed print will project at about x=1290–1514, y=398–548, slightly foreshortened with edges following wall perspective. Show only what naturally falls within the source crop. Keep the wardrobe and peg rail wall free of new art.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-opposite-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "1a71326e9a34baf0d3cf5fe0673337517c32f255783dbc7a09e1f49ca8c4ae94",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d546c51b-3fbe-4756-a1d4-dfa5c8a199a2.png",
+          "role": "Reviewed same-room styling and artwork reference",
+          "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "1a71326e9a34baf0d3cf5fe0673337517c32f255783dbc7a09e1f49ca8c4ae94",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-opposite-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-feb3ebb5-55f5-4764-a230-05e7f3f4de07.png",
+        "sha256": "f90490f2176736110dbd3363e970c7e4cd8ef74f60f0db1dbf932e42b56a7260",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "review": "Same two-leaf oak-framed botanical to the right of the dressing mirror. Neat sage throw, original doorway, wardrobe and floor route retained visually.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nReplace the EXISTING cropped framed botanical artwork at the TOP left with the single matching landscape oak-framed print from Image 4, same thin oak frame, ivory mat and two muted sage stems. It is still clipped along the top of the image by the current close camera; leave the bottom of its frame near the original y≈153, preserve the art centre and natural scale. It should extend sideways compared with the old cropped portrait picture, with comfortable clearance from the existing black sconce. Keep the plant/books/shelf, pillow arrangement and bed shape, olive-sage paint edge and art crop preference. Do not show the mirror in this close crop.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-detail-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "a2f8294767559e16c6479ff01bc3d1332d6ca03cd8817114fac126a696cf34c9",
+          "size": [
+            1448,
+            1086
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d546c51b-3fbe-4756-a1d4-dfa5c8a199a2.png",
+          "role": "Reviewed same-room styling and artwork reference",
+          "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/07-bedroom1-detail-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "a2f8294767559e16c6479ff01bc3d1332d6ca03cd8817114fac126a696cf34c9",
+        "size": [
+          1448,
+          1086
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/07-bedroom1-detail-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-7cd94838-5e51-4474-830d-d29f02bc4a21.png",
+        "sha256": "c8b9032b152f922de58bd73027cbac446ad72da57796e9544da3fbc41edb34ec",
+        "size": [
+          1448,
+          1086
+        ]
+      },
+      "review": "Matching cropped landscape botanical and soft warm bedside lighting. Two sage accents, clear duvet and rug edges, original bedside ledge with plant and books.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nThe little entry-side charcoal sketch shown in Image 4 is OUTSIDE Image 1's camera. Add no artwork to any visible wall in this wide bedroom view. Refine the existing olive throw at the foot: fold its fringed edge under so that the hanging visible edge is clean and straight and about 12 cm shorter, with a clear ivory mattress sidewall beneath it. Neaten ivory duvet and visible curtain folds with the bottom hem around 1 cm above floor. Keep the mirror and shallow ledge, lamp, plant, floating drawer and existing window partitions in place.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
+          "size": [
+            1491,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-874a82fc-91eb-4491-ab61-6a69fe91bdc7.png",
+          "role": "Reviewed same-room styling and artwork reference",
+          "sha256": "00f64550d8fad196a7efeeed81653891386c917eecc8df717f3315afa0f49a59",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
+        "size": [
+          1491,
+          1055
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-wide-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-331f493f-3d9c-4cd2-8637-420604ab954f.png",
+        "sha256": "ffeccb59d8f1bb3d1b51b3bdae94a44a3d59e5d759def1cc8636c941e4077407",
+        "size": [
+          1491,
+          1055
+        ]
+      },
+      "review": "Olive throw folded cleanly without visible fringe. Neat curtain folds, warm reading light, original mirror and floating ledges in place. Entry sketch falls outside this crop.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nAdd only ONE small portrait-format charcoal-on-ivory sketch of a Kerala palm and low roof, no text, in a slim matte charcoal frame with a soft ivory mat, around A4 including frame. Use the existing little off-white WALL between open entry door leaf and oak wardrobe, on the SAME wall that holds the peg rail, directly above the existing peg rail. In this original 1536×1024 crop, approx x=596–653, y=261–351, safely inside visible plaster, with a distinct gap above peg rail at y≈371. Match the perspective of this wall. Keep the door, rail and hanging garment exactly as they are and visually separate art from the mirror on the right. Only one picture and no real or fictional family portrait. Preserve all other elements.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-opposite-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "ce52c624cd46ee19f58bc04cdf63333b2f12fba9058bca77419dabd0fe89f870",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "ce52c624cd46ee19f58bc04cdf63333b2f12fba9058bca77419dabd0fe89f870",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-opposite.png",
+        "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-opposite-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-874a82fc-91eb-4491-ab61-6a69fe91bdc7.png",
+        "sha256": "00f64550d8fad196a7efeeed81653891386c917eecc8df717f3315afa0f49a59",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "review": "Small framed charcoal palm-and-roof sketch over the entry peg rail. Mirror and bedside wall preserve their visual balance. The throw and duvet edges sit above the rug.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nUse this close crop as the authority for the photo. The entry-side small artwork is off camera, so add no new artwork to the wall. The sconce, plant, books, oak ledge, quilt and two olive cushions are existing. Fold the fringe of the olive textured throw under to leave a clean straight shorter edge with exposed mattress sidewall. Preserve the window edges, lamp's exact position and its subtle warm-white pool of light and keep the curtain in even folds. Keep the same exact existing bed placement, pillows and paint line.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-detail-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "9c20c182944fd167980a3cad618bcf38e301bb778f2f46c283b9cd75f45a7e5f",
+          "size": [
+            1490,
+            1055
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-874a82fc-91eb-4491-ab61-6a69fe91bdc7.png",
+          "role": "Reviewed same-room styling and artwork reference",
+          "sha256": "00f64550d8fad196a7efeeed81653891386c917eecc8df717f3315afa0f49a59",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/08-bedroom2-detail-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "9c20c182944fd167980a3cad618bcf38e301bb778f2f46c283b9cd75f45a7e5f",
+        "size": [
+          1490,
+          1055
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/08-bedroom2-detail-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ddf96c0c-2aba-4e5b-b93a-cd3d1c7ebf8a.png",
+        "sha256": "8889836e9f2313fef6d3be2471589dc9d18b8ef87a7f8ca9d12ecbc196dabfcf",
+        "size": [
+          1490,
+          1055
+        ]
+      },
+      "review": "Clean short olive throw edge, retaining the original lamp, floating drawer and warm pool of light. Both cushions and the low mattress base stay visible.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nThis is the other angle, in which the existing mirror/ledge and the existing framed abstract artwork are entirely OUTSIDE the crop. Add nothing to the walls. Refine the existing clay throw as a narrow, straight band folded across the foot of the mattress, matching the same clay textile and neat fold from Image4. Keep the ivory bedding cleanly tucked and both clay cushion covers exactly as they appear in Image1. Make the oat curtains evenly rippled and each visible hem just clear of the floor. Keep the window grilles, original door and peg rail, oak wardrobe, wall paint, slats, light, rug and every existing feature in this view.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-bc952c38-8ae8-47ca-a788-de0487391600.png",
+          "role": "Reviewed same-room styling and artwork reference",
+          "sha256": "e085dab75b7d02732c5239590e5bafb12855184e6f307ce037ba69c2470b7333",
+          "size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-wide-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/09-bedroom3-wide-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-70b4c147-ae00-4e9d-99df-3e8b22dd94cf.png",
+        "sha256": "cd58de803db13935aaa955b893cce9ec36ea5470950c0581931343830a7da455",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "review": "Clay throw folded into a narrower band, softly even curtains and original wardrobe and door framing. Existing shelf decor is outside this crop.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 with ONLY the small budget styling updates described below. Image 1 remains the sole source for exact framing, original room layout, camera, perspective, canvas, ceiling, wall corners and two-tone paint line and hues, windows and every bar and mullion, oak pelmets, curtains, doors and passage, wardrobe, furniture, mirrors and ledges, flooring, rug and natural daylight. Keep the original existing low ivory mattress exactly positioned on its slim slatted wooden base, same mattress shape and dimensions. Images 2 and 3 are unchanged kitchen palette and texture references only. Image 4, if supplied, is the matched room's styling reference for artwork/textile consistency only. Do not copy its composition or add things that are outside Image 1's crop.\nRefine existing curtains only where visible: the same fabric and colour, in their exact locations with soft, even ripple folds. Where the bottom is visible, hem just clears the floor by roughly 1 cm, with no pooling, without changing curtain mounts, coverage or window. Retain the same two accent cushions and ivory bedding. Neaten the single existing textured throw into a soft straight band across the foot, with enough texture, no dangling hems, and an ivory duvet edge neatly tucked above the rug. Keep the slats and rug exactly in view and don't replace any textiles or recolour them. Keep the existing warm reading lamps and glows where visible, with a consistent soft warm-white 2700 K appearance, and unchanged window daylight and exposure. No new lights, furniture, mirror, ledge, extra decor, fake text or watermarks. Natural photographic realism.\nRetain the SAME cropped abstract print on the far left wall, exact frame, picture and position. Keep the existing asymmetrical charcoal mirror and the long oak shelf directly below it. On THIS long shelf only, MOVE the EXISTING small lit white mushroom lamp close to the EXISTING ceramic vase with dried stems, keeping these two objects grouped toward the shelf's LEFT end (vase center around x=312, lamp center around x=375), with room around both. Remove the two stacked books from the long shelf entirely so roughly the right half of the shelf remains bare for daily use. Do not move or remove the smaller separate leafy plant and its lower ledge, black wall sconce, original artwork, mirror, sliding door, tracks, window or anything else. Match the existing warm lamp light, stucco, clay paint and daylight. Neaten existing clay throw and curtain hems.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-opposite-v2.png",
+          "role": "Committed V2 edit target and camera authority",
+          "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and materials",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and materials",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/09-bedroom3-opposite-v2.png",
+        "git_commit": "e3b1f0ce1896ac55f05a24331d2468b46dd4a18f",
+        "sha256": "09ad5088f29b52b9daab8e31eb739d060cbfba0e475c8c6f77d4bb605401d544",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+        "git_commit": "031d0544ddf56b7a2f7bff565f57f4a4a66ca1d1"
+      },
+      "final": {
+        "path": "interiors/images/09-bedroom3-opposite-v2.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-bc952c38-8ae8-47ca-a788-de0487391600.png",
+        "sha256": "e085dab75b7d02732c5239590e5bafb12855184e6f307ce037ba69c2470b7333",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "review": "Keeps the existing abstract print, mirror and both ledges. Existing lamp and vase grouped at the long ledge's left end, with books taken off to free space. Neater curtains and bedding.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "prior_attempts": []
     }
   ]
 }

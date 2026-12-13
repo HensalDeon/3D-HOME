@@ -1,5 +1,9 @@
 # Interior image register
 
+## Bedroom finishing details · 13 December 2026
+
+Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible. [Compare the eight views](variants/floor-mattress/index.html). [Prompts and image records](.source/image-release.json).
+
 ## Bedroom mirrors and oak ledges · 13 December 2026
 
 Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating oak ledge. The new mirrors are compact and portrait-oriented, with shallow ledges mounted beside the mattresses. Bedroom 1 uses the plaster strip between the pillows and wardrobe. Bedroom 2 uses the wall on the entry side of the existing bedside light. The wide and opposite views show the new pieces. Use the images to judge the look and check fixing positions against the wardrobe and door swings on site. The [release manifest](.source/image-release.json) records the prompts and image hashes.

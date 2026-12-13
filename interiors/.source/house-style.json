@@ -347,7 +347,7 @@
       "wide_views": [
         {
           "path": "images/07-bedroom1-wide-v2.png",
-          "sha256": "ed5fdd78505a141843c9fab2a0fd43ba5c8bbcdd1801a4aa9939829d84f42979",
+          "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
           "size": [
             1536,
             1024
@@ -355,7 +355,7 @@
         },
         {
           "path": "images/08-bedroom2-wide-v2.png",
-          "sha256": "846b27b0a08d2ac4b196758d4c389337a979cf53cc83a06b324692d406657200",
+          "sha256": "ffeccb59d8f1bb3d1b51b3bdae94a44a3d59e5d759def1cc8636c941e4077407",
           "size": [
             1491,
             1055
@@ -363,7 +363,7 @@
         },
         {
           "path": "images/09-bedroom3-wide-v2.png",
-          "sha256": "130c34d39e9cb8cc6eb6f9c3da581ec39e357ded0fa87f3675ef6988b60f94c6",
+          "sha256": "cd58de803db13935aaa955b893cce9ec36ea5470950c0581931343830a7da455",
           "size": [
             1536,
             1024
@@ -381,6 +381,11 @@
           "interiors/images/08-bedroom2-wide-v2.png",
           "interiors/images/08-bedroom2-opposite-v2.png"
         ]
+      },
+      "finishing_update": {
+        "date": "2026-12-13",
+        "description": "Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible.",
+        "prompt_key": "floor_mattress_finishing_generation_history"
       }
     }
   }
