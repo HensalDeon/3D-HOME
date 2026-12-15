@@ -29,14 +29,14 @@ export function addKitchenJoinery({parent,z,box,materials}){
  return g;
 }
 
-export function addDiningAndLiving({parent,z,box,cylinder,rod,materials}){
+export function addDiningAndLiving({parent,z,box,soft=box,cylinder,rod,materials}){
  const d=layout.dining,g=group(parent,'R20 dining table, bench and pendant');
  const [x0,y0,x1,y1]=d.table;
  box(g,x0,y0,x1,y1,z+d.tableTop-.04,z+d.tableTop,materials.oak).name='dining table top';
  for(const x of [x0+.04,x1-.09])for(const y of [y0+.04,y1-.09])box(g,x,y,x+.05,y+.05,z,z+d.tableTop-.04,materials.oak);
  const b=d.bench;
  box(g,...b,z+d.benchSeat-.09,z+d.benchSeat-.04,materials.oak).name='dining bench';
- box(g,b[0]+.01,b[1]+.01,b[2]-.01,b[3]-.01,z+d.benchSeat-.04,z+d.benchSeat,materials.fabric);
+ soft(g,b[0]+.01,b[1]+.01,b[2]-.01,b[3]-.01,z+d.benchSeat-.04,z+d.benchSeat,materials.fabric,.015);
  for(const y of [b[1],b[3]-.04])box(g,b[0]+.03,y,b[2]-.03,y+.04,z,z+d.benchSeat-.09,materials.oak);
  // Woven cane globe pendant, centred over the table; cord to the 2.85 m ceiling.
  const pd=d.pendant,bottom=d.tableTop+pd.bottomAboveTable,r=pd.diameter/2;
@@ -46,11 +46,12 @@ export function addDiningAndLiving({parent,z,box,cylinder,rod,materials}){
  rod(g,[...pd.at,z+bottom+pd.diameter],[...pd.at,z+2.85],.004,materials.noir);
  // L-shaped corner sofa: back along the north wall, backless chaise along the front wall.
  const s=layout.living.sofa,sf=group(parent,'Corner sofa with chaise');
- for(const b of [s.main,s.chaise])box(sf,...b,z+s.base,z+s.seat,materials.fabric);
- box(sf,...s.back,z+s.seat-.07,z+s.backTop,materials.fabric).name='sofa back';
- box(sf,...s.arm,z+s.seat-.07,z+s.armTop,materials.fabric).name='sofa arm';
- for(let y=s.main[1]+.02;y<s.arm[1]-.1;y+=(s.arm[1]-s.main[1])/2)box(sf,s.main[0]+.02,y,s.back[0],y+(s.arm[1]-s.main[1])/2-.04,z+s.seat,z+s.cushionTop,materials.linen);
- box(sf,s.chaise[0]+.02,s.chaise[1]+.02,s.back[0],s.chaise[3]-.02,z+s.seat,z+s.cushionTop,materials.linen).name='chaise cushion';
+ // 15 Dec 2026: upholstery reads as soft rounded forms; footprints and heights are unchanged.
+ for(const b of [s.main,s.chaise])soft(sf,...b,z+s.base,z+s.seat,materials.fabric,.04);
+ soft(sf,...s.back,z+s.seat-.07,z+s.backTop,materials.fabric,.06).name='sofa back';
+ soft(sf,...s.arm,z+s.seat-.07,z+s.armTop,materials.fabric,.06).name='sofa arm';
+ for(let y=s.main[1]+.02;y<s.arm[1]-.1;y+=(s.arm[1]-s.main[1])/2)soft(sf,s.main[0]+.02,y,s.back[0],y+(s.arm[1]-s.main[1])/2-.04,z+s.seat,z+s.cushionTop,materials.linen,.05);
+ soft(sf,s.chaise[0]+.02,s.chaise[1]+.02,s.back[0],s.chaise[3]-.02,z+s.seat,z+s.cushionTop,materials.linen,.05).name='chaise cushion';
  const c=layout.living.coffeeTable,l=group(parent,'R20 round coffee table');
  cylinder(l,...c.centre,z+c.top-.04,z+c.top,c.radius,materials.oak,32);
  cylinder(l,...c.centre,z,z+c.top-.04,c.radius*.55,materials.oak,32);
@@ -65,7 +66,7 @@ export function addRearScreen({parent,z,box,materials}){
  return g;
 }
 
-export function addTerrace({parent,z,box,cylinder,rail,materials}){
+export function addTerrace({parent,z,box,soft=box,cylinder,rail,materials}){
  const t=layout.terrace,g=group(parent,'R20 terrace pergola, bench and planters');
  const p=t.pergola,[x0,y0,x1,y1]=p.box,s=p.post,[bd,bw]=p.beam,top=z+p.height;
  for(const x of [x0,x1-s])for(const y of [y0,y1-s])box(g,x,y,x+s,y+s,z,top,materials.noir).name='pergola post';
@@ -75,7 +76,7 @@ export function addTerrace({parent,z,box,cylinder,rail,materials}){
  box(g,x0,y0,x1,y1,top+.05,top+.065,materials.bamboo).name='bamboo chick-blind shade';
  const b=t.bench;
  box(g,...b.box,z,z+b.seat,materials.ivory).name='masonry bench';
- box(g,b.box[0]+.02,b.box[1]+.02,b.box[2]-.04,b.box[3]-.02,z+b.seat,z+b.seat+.07,materials.linen);
+ soft(g,b.box[0]+.02,b.box[1]+.02,b.box[2]-.04,b.box[3]-.02,z+b.seat,z+b.seat+.07,materials.linen,.03);
  // A seat is a foothold: the guard is raised to 1.10 m above it along the bench.
  rail(g,5.975,b.box[1]-.1,5.975,b.box[3]+.1,z,b.seat+b.guardAboveSeat);
  const tc=t.table;cylinder(g,...tc.centre,z+.7,z+.74,tc.radius,materials.oak,24);cylinder(g,...tc.centre,z,z+.7,.06,materials.noir);

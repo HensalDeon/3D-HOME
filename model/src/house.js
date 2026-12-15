@@ -4,23 +4,33 @@ import {facadeBand} from './facade.js';
 import {revision} from './revision.js';
 import storage from './storage-layout.json' with {type:'json'};
 import fitout from './fitout-layout.json' with {type:'json'};
+import finishes from './finishes.json' with {type:'json'};
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
 import {addKitchenJoinery,addDiningAndLiving,addRearScreen,addTerrace,addWindowDressing,addLivingScreen,windowRoomSide} from './fitout-joinery.js';
 import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE} from './geometry.js';
 export function createHouse(){
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
- const mat=(color,extra={})=>new THREE.MeshStandardMaterial({color,roughness:.8,...extra});
- const materials={wall:mat('#eeeee5'),stone:mat('#d7d5c8'),concrete:mat('#b7bab2',{roughness:.95}),dark:mat('#37413e'),wood:mat('#956b49'),oak:mat('#b69873'),fabric:mat('#d3d4bd'),linen:mat('#f8f4e7'),beige:mat('#ddd0ba'),green:mat('#738e76'),tile:mat('#dce8e2'),glass:mat('#b6d0cf',{transparent:true,opacity:.36,roughness:.17,metalness:.1,depthWrite:false,side:THREE.DoubleSide}),obscured:mat('#bad0cb',{transparent:true,opacity:.75,roughness:.6}),metal:mat('#717b72',{metalness:.55,roughness:.35}),soil:mat('#a3ad8d'),grass:mat('#b5c1a0'),pave:mat('#d9dbc9'),water:mat('#809f98'),white:mat('#f5f3e8'),mirror:mat('#dfe9ea',{metalness:.3,roughness:.15}),
+ // `finish` tags a material for the browser-only textures in realism.js. Material.clone() copies
+ // userData, so the per-level wall, aperture and cutaway clones keep their tag.
+ const mat=(color,extra={},finish)=>{const m=new THREE.MeshStandardMaterial({color,roughness:.8,...extra});if(finish)m.userData.finish=finish;return m;};
+ // 15 Dec 2026: display colours follow the style reference palette via finishes.json.
+ const C=finishes.colours;
+ const materials={wall:mat(C.wall,{roughness:.92},'plaster'),stone:mat(C.stone,{roughness:.55},'stone'),concrete:mat('#b7bab2',{roughness:.95}),dark:mat(C.dark,{roughness:.7}),wood:mat('#956b49'),oak:mat(C.oak,{roughness:.62},'oak'),fabric:mat(C.fabric,{roughness:.95},'fabric'),linen:mat(C.linen,{roughness:.95},'fabric'),beige:mat(C.beige),green:mat('#738e76'),tile:mat('#dce8e2'),glass:mat(C.glass,{transparent:true,opacity:.2,roughness:.04,metalness:0,depthWrite:false,side:THREE.DoubleSide}),obscured:mat('#d9e1de',{transparent:true,opacity:.8,roughness:.45}),metal:mat(C.metal,{metalness:.75,roughness:.32}),soil:mat('#a3ad8d'),grass:mat('#b5c1a0',{roughness:1},'grass'),pave:mat('#d9dbc9'),water:mat('#809f98'),white:mat('#f5f3e8',{roughness:.35}),mirror:mat(C.mirror,{metalness:.9,roughness:.05}),
   // R12 reference palette: medium-tone oak for the panel/shelves/nook, warm beige fronts, near
   // black for the screen, balustrade and plumbing, and a warm emissive for the concealed strips.
   ivory:mat('#e7dece',{roughness:.85}),noir:mat('#1e2220',{roughness:.55}),glow:mat('#f7e3bd',{emissive:'#f0c07a',emissiveIntensity:.95,roughness:.6})};
  // R20 exterior and fit-out finishes from fitout-layout.json, which the drawings read too.
- Object.assign(materials,{wood:mat(fitout.exterior.timber),grain:mat(fitout.exterior.timberGrain),pave:mat(fitout.exterior.paving),
+ Object.assign(materials,{wood:mat(fitout.exterior.timber,{roughness:.75},'timber'),grain:mat(fitout.exterior.timberGrain),pave:mat(fitout.exterior.paving,{roughness:.95},'paver'),
   rearDoor:mat(fitout.exterior.rearDoor,{roughness:.6}),louvre:mat(fitout.exterior.timber,{metalness:.2,roughness:.6}),
-  bathFloor:mat(fitout.bathrooms.floor),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
+  bathFloor:mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
  materials.tile=materials.bathFloor;
+ const bedAccents=Object.fromEntries(Object.entries(finishes.bedAccents).filter(([k])=>k!=='basis').map(([k,c])=>[k,mat(c,{roughness:.95},'fabric')]));
  const V=(x,h,y)=>new THREE.Vector3(x-3,h,4.85-y);
  function box(g,x0,y0,x1,y1,bottom,top,m){if(x1-x0<.00001||y1-y0<.00001||top-bottom<.00001)return;const o=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,top-bottom,y1-y0),m);o.position.copy(V((x0+x1)/2,(bottom+top)/2,(y0+y1)/2));o.castShadow=true;o.receiveShadow=true;g.add(o);return o;}
+ // 15 Dec 2026: upholstery and bedding as rounded boxes. Same plan bounds and heights as box(),
+ // so every clearance test reads the same footprint; only the edges soften.
+ function soft(g,x0,y0,x1,y1,bottom,top,m,radius=.035){if(x1-x0<.00001||y1-y0<.00001||top-bottom<.00001)return;const o=new THREE.Mesh(new RoundedBoxGeometry(x1-x0,top-bottom,y1-y0,3,radius),m);o.position.copy(V((x0+x1)/2,(bottom+top)/2,(y0+y1)/2));o.castShadow=true;o.receiveShadow=true;g.add(o);return o;}
  // An inclined slab whose top face lies on the a-b segment given as (plan y, absolute height).
  // `depth` is the slab's VERTICAL depth below that line, which is how STAIR_STRUCTURE states the
  // waist zone and how stairSoffit() reads it, and the end faces are vertical, so the slab covers
@@ -110,7 +120,7 @@ export function createHouse(){
  }
  function furniture(g,level,z){
   const f=new THREE.Group();g.add(f);furnitureGroups.push(f);
-  function chair(x,y,w=.45,face='y0',seat=materials.fabric){const start=f.children.length;box(f,x-w/2,y-w/2,x+w/2,y+w/2,z+.34,z+.44,seat);box(f,x-w/2,y+w/2-.065,x+w/2,y+w/2,z+.40,z+.80,materials.oak);for(const a of [-1,1])for(const b of [-1,1])rod(f,[x+a*(w/2-.045),y+b*(w/2-.045),z],[x+a*(w/2-.045),y+b*(w/2-.045),z+.35],.025,materials.oak);if(face!=='y0'){const g=new THREE.Group();g.name='Tailoring chair';g.position.copy(V(x,z,y));f.add(g);for(const o of f.children.slice(start,-1))g.attach(o);g.rotation.y=face==='x0'?-Math.PI/2:Math.PI/2;}}
+  function chair(x,y,w=.45,face='y0',seat=materials.fabric){const start=f.children.length;soft(f,x-w/2,y-w/2,x+w/2,y+w/2,z+.34,z+.44,seat,seat===materials.oak?.012:.03);box(f,x-w/2,y+w/2-.065,x+w/2,y+w/2,z+.40,z+.80,materials.oak);for(const a of [-1,1])for(const b of [-1,1])rod(f,[x+a*(w/2-.045),y+b*(w/2-.045),z],[x+a*(w/2-.045),y+b*(w/2-.045),z+.35],.025,materials.oak);if(face!=='y0'){const g=new THREE.Group();g.name='Tailoring chair';g.position.copy(V(x,z,y));f.add(g);for(const o of f.children.slice(start,-1))g.attach(o);g.rotation.y=face==='x0'?-Math.PI/2:Math.PI/2;}}
   // R20 ensuite basin: wall-hung oak vanity, stone counter, under-counter bowl and a mirror cabinet,
   // all inside the published basin footprint. Kitchen and work-area sinks keep the plain basin.
   function vanity(x,y,w,d,axis){
@@ -123,7 +133,14 @@ export function createHouse(){
   }
   function basin(x,y,w,d,axis){if(d<.3)return vanity(x,y,w,d,axis);let b=axis==='x1'?[x-d,y-w/2,x,y+w/2]:axis==='x0'?[x,y-w/2,x+d,y+w/2]:axis==='y1'?[x-w/2,y-d,x+w/2,y]:[x-w/2,y,x+w/2,y+d];box(f,...b,z+.77,z+.86,materials.white);box(f,b[0]+.04,b[1]+.04,b[2]-.04,b[3]-.04,z+.861,z+.87,materials.water);rod(f,[(b[0]+b[2])/2,b[3]-.03,z+.86],[(b[0]+b[2])/2,b[3]-.03,z+1.02],.015,materials.metal);}
   for(const c of plan.levels[level]){const a=c.args;
-   if(c.op==='bed'){const [x0,y0,x1,y1]=a;addStorageBed({parent:f,b:a.slice(0,4),z,box,materials});box(f,x0+.025,y0+.025,x1-.025,y1-.025,z+.3,z+.51,materials.linen);box(f,x0,y0,x0+.07,y1,z+.13,z+.98,materials.oak);box(f,x0+.6,y0+.01,x1-.01,y1-.01,z+.51,z+.55,materials.green);for(let i=0;i<2;i++)box(f,x0+.1,y0+.1+i*(y1-y0)/2,x0+.48,y0+(i+1)*(y1-y0)/2-.1,z+.51,z+.63,materials.linen);}
+   if(c.op==='bed'){const [x0,y0,x1,y1]=a;addStorageBed({parent:f,b:a.slice(0,4),z,box,materials});
+     // 15 Dec 2026: soft bedding and an upholstered headboard as in the canonical bedroom photographs,
+     // with a folded throw in the room's accent colour. Footprint and heights are unchanged.
+     const cx=(x0+x1)/2,cy=(y0+y1)/2,room=rooms.find(r=>r.level===level&&(r.regions??[r.box]).some(b=>cx>=b[0]&&cx<=b[2]&&cy>=b[1]&&cy<=b[3]));
+     const accent=bedAccents[room?.id]??materials.green;
+     soft(f,x0+.025,y0+.025,x1-.025,y1-.025,z+.3,z+.51,materials.linen,.06).name='mattress';soft(f,x0,y0,x0+.07,y1,z+.13,z+.98,materials.fabric,.03).name='upholstered headboard';
+     soft(f,x0+.55,y0+.015,x1-.015,y1-.015,z+.5,z+.535,materials.linen,.016).name='duvet';soft(f,x1-.62,y0+.005,x1-.12,y1-.005,z+.53,z+.56,accent,.014).name='folded throw';
+     for(let i=0;i<2;i++)soft(f,x0+.1,y0+.1+i*(y1-y0)/2,x0+.48,y0+(i+1)*(y1-y0)/2-.1,z+.51,z+.65,materials.linen,.06).name='pillow';}
    if(c.op==='chair'){
     const at=s=>s[0]===a[0]&&s[1]===a[1],workSeat=level==='first'&&storage.study.chairs.some(at);
     // R20: dining and terrace chairs face their tables across +x; tailoring chairs have oak seats.
@@ -154,7 +171,11 @@ export function createHouse(){
   addStorageJoinery({parent:f,level,z,box,materials});
   if(level!=='roof'){
    const storageBoxes=storage.units.filter(u=>u.level===level).flatMap(u=>[...u.segments.map(s=>s.box),...(u.corner?[u.corner]:[])]);
-   addWindowDressing({parent:f,level,z,openings:openingsFor(level),rooms:rooms.filter(r=>r.level===level),storageBoxes,box,materials});
+   // 15 Dec 2026: pelmets are fixed to the wall above each window head, so they take a per-level oak
+   // clone registered with the walls and are cut by the same wall-height plane instead of floating
+   // over the room when the walls are lowered for the floor views.
+   const pelmetOak=materials.oak.clone();wallMaterials.push({material:pelmetOak,level});
+   addWindowDressing({parent:f,level,z,openings:openingsFor(level),rooms:rooms.filter(r=>r.level===level),storageBoxes,box,materials:{...materials,oak:pelmetOak}});
   }
   if(level==='ground'){
    for(const b of [[.15,.22,3.1,.82],[2.5,.82,3.1,1.3],[3.25,8.5,4.4,8.95]]){box(f,...b,z,z+.84,materials.oak);box(f,...b,z+.84,z+.9,materials.stone);}
@@ -199,7 +220,7 @@ export function createHouse(){
    // One soap dispenser, set between the fin and the bowl rather than inside the bowl footprint.
    box(wash,b[2]-.11,b[1]+.04,b[2]-.05,b[1]+.10,z+fin.vanity.counter[1],z+fin.vanity.counter[1]+.14,materials.linen);
    // R20: rectangular table with two chairs and a window-side bench, drum pendant, coffee table.
-   addDiningAndLiving({parent:f,z,box,cylinder,rod,materials});
+   addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});
    addLivingScreen({parent:f,z,box,materials});
    
   }else if(level==='first'){
@@ -221,7 +242,7 @@ export function createHouse(){
    for(const y of [9.07,9.32])rod(f,[3.4,y,z+1.65],[5.6,y,z+1.65],.006,materials.metal);
   }else{
    // R20 terrace: pergola over B4/B5/C4/C5, masonry bench with its raised guard, table and planters.
-   addTerrace({parent:g,z,box,cylinder,rail,materials});
+   addTerrace({parent:g,z,box,soft,cylinder,rail,materials});
   }
  }
  function cladding(g,x0,y0,x1,y1,z0,z1,vertical=false){box(g,x0,y0,x1,y1,z0,z1,materials.wood);if(vertical){for(let x=x0+.12;x<x1;x+=.12)box(g,x,y0-.001,x+.005,y1+.001,z0,z1,materials.grain);}else{for(let h=z0+.13;h<z1;h+=.13)box(g,x0,y0-.001,x1,y1+.001,h,h+.004,materials.grain);}}
@@ -242,7 +263,10 @@ export function createHouse(){
   // Associate every aperture material with the same horizontal cut plane as the walls.
   apertureGroup.traverse(o=>{if(o.isMesh){o.material=o.material.clone();wallMaterials.push({material:o.material,level});}});
   for(const room of rooms.filter(r=>r.level===level)){
-   const m=mat(room.id.includes('bath')?fitout.bathrooms.floor:room.id.includes('bed')||room.id.includes('master')||room.id.includes('child')?'#e4d9c8':room.id.includes('kitchen')||room.id.includes('study')?'#e4deca':'#e8e9de');
+   // 15 Dec 2026: bedrooms take the accepted light-oak wood-look planks; common areas, kitchen and
+   // study the matte pale stone-look tile; ensuites keep their R20 floor (finishes.json, fitout-layout.json).
+   const F=finishes.floors,bath=room.id.includes('bath'),bed=/bed|master|child/.test(room.id);
+   const m=bath?mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'):bed?mat(F.bedroom,{roughness:.82},'plank'):mat(room.id.includes('kitchen')?F.kitchen:room.id.includes('study')?F.study:F.common,{roughness:.8},'floorTile');
    // Stair zones must preserve the stair opening; only use an invisible picking plane there.
    const isStair=room.id.includes('stair')||room.id==='r-head'||room.id==='g-wash'||room.id==='g-media';
    if(isStair){m.transparent=true;m.opacity=0;m.depthWrite=false;}
@@ -442,18 +466,20 @@ export function createHouse(){
   label('Longest beam span',`${FRAME.beams.reduce((m,b)=>Math.max(m,b.span),0).toFixed(2)} m, grid C - size to be designed`,5.925,6.15,LEVELS.first+.6,null,'dimension');
  }
  const site=new THREE.Group();root.add(site);
+ // The road, boundary walls and well keep the neutral pre-December stone; the sandy interior stone is not a site finish.
+ const siteStone=mat('#d7d5c8',{roughness:.9});
  box(site,-2.7,-3,7,13.8,-.26,-.02,materials.grass);box(site,-2.7,-3,0,13.8,-.01,.0,materials.pave);box(site,6,-3,7,13.8,-.01,.0,materials.pave);box(site,3.25,-3,4.4,-.84,0,.012,materials.pave);
- box(site,-3.2,-6.6,7.5,-3,-.1,-.015,materials.stone);
+ box(site,-3.2,-6.6,7.5,-3,-.1,-.015,siteStone);
  line(site,[[-3.2,-4.8,.0],[7.5,-4.8,.0]],'#f2f0df',true);
  // Boundary height is diagrammatic; gate gaps match the nominal site sheet.
- for(const b of [[-2.7,-3,-2.6,13.8],[-2.7,13.7,7,13.8],[6.9,-3,7,13.8],[-.05,-3,3.25,-2.9],[4.4,-3,7,-2.9]])box(site,...b,0,.40,materials.stone);
+ for(const b of [[-2.7,-3,-2.6,13.8],[-2.7,13.7,7,13.8],[6.9,-3,7,13.8],[-.05,-3,3.25,-2.9],[4.4,-3,7,-2.9]])box(site,...b,0,.40,siteStone);
  for(const x of [-2.65,-.05,3.25,4.4])box(site,x,-3,x+.10,-2.9,0,.8,materials.wall);
  line(site,[[-2.6,.7,.025],[-.1,.7,.025],[-.1,5.7,.025],[-2.6,5.7,.025],[-2.6,.7,.025]],'#829175',true);
  const car=new THREE.Group();site.add(car);car.name='Indicative 1.75 × 4.20 m compact car';
  box(car,-2.05,1.1,-.3,5.3,.28,.72,materials.white);box(car,-1.93,2.25,-.42,4.0,.72,1.2,materials.dark);box(car,-1.86,2.40,-.49,3.85,1.20,1.28,materials.white);
  for(const x of [-2.02,-.33])for(const y of [1.88,4.55]){const wheel=new THREE.Mesh(new THREE.CylinderGeometry(.29,.29,.13,20),materials.dark);wheel.rotation.z=Math.PI/2;wheel.position.copy(V(x,.3,y));car.add(wheel);}
  for(const x of [-1.84,-.72])box(car,x,1.09,x+.3,1.105,.48,.61,materials.linen);
- cylinder(site,6.5,-1.7,0,.50,.28,materials.stone);cylinder(site,6.5,-1.7,.50,.51,.21,materials.dark);
+ cylinder(site,6.5,-1.7,0,.50,.28,siteStone);cylinder(site,6.5,-1.7,.50,.51,.21,materials.dark);
  line(site,[[6.15,10.3,.02],[6.85,10.3,.02],[6.85,11.3,.02],[6.15,11.3,.02],[6.15,10.3,.02]],'#859581',true);
  // Lightweight planting outside the nominal walking and parking strips.
  for(const [x,y,r] of [[.7,12.8,.53],[2.9,12.9,.6],[5.1,12.8,.50],[.4,-1.9,.35],[5.3,-1.85,.33]]){cylinder(site,x,y,0,.23,r*.72,materials.soil);const shrub=new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),materials.green);shrub.position.copy(V(x,.45,y));shrub.scale.y=.8;shrub.castShadow=true;site.add(shrub);}

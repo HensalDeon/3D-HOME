@@ -1,0 +1,44 @@
+{
+  "basis": "15 Dec 2026: model display finishes aligned to interiors/STYLE_REFERENCE.md (palette table) and the accepted photographs. These are display colours for the explorer, not paint, tile or product specifications. Exterior timber, doors, paving and the ensuite floor still come from fitout-layout.json.",
+  "colours": {
+    "wall": "#EFEBE3",
+    "wallNote": "Warm ivory plaster (style swatch #E7DECE), held a touch lighter because the same wall mesh also carries the white exterior render.",
+    "stone": "#DDD2BE",
+    "stoneNote": "Honed pale sandy stone: counters, stair treads and risers, slab edges.",
+    "oak": "#B39670",
+    "oakNote": "Muted natural oak joinery, doors, linings and pelmets (style swatch #AE916B).",
+    "fabric": "#D9CDB9",
+    "fabricNote": "Oatmeal upholstery (style swatch).",
+    "linen": "#F3EEE3",
+    "beige": "#DDD0BA",
+    "dark": "#34342F",
+    "darkNote": "Charcoal facade bands, rails and frames (style swatch #30302B).",
+    "metal": "#8C8E8A",
+    "glass": "#DCE6E3",
+    "mirror": "#DDE6E6"
+  },
+  "floors": {
+    "common": "#D8CCB5",
+    "commonNote": "Matte pale beige porcelain stone-look, nominal 600 x 1200 mm (24 Oct 2026 decision). Living, dining, passages, galleries, balconies and work areas.",
+    "kitchen": "#D8CCB5",
+    "kitchenNote": "Same tile family as the common areas (24 Oct 2026).",
+    "study": "#D8CCB5",
+    "bedroom": "#D9BF98",
+    "bedroomNote": "Matte light natural oak wood-look porcelain planks, nominal 200 x 1200 mm at a one-third stagger (8 and 24 Oct 2026 decisions, 07-bedroom1-wide reference)."
+  },
+  "bedAccents": {
+    "basis": "Bed throw colour per bedroom, from the canonical bedroom photographs and the style palette.",
+    "g-bed": "#8B9078",
+    "f-master": "#79765A",
+    "f-child": "#B07D60"
+  },
+  "textures": {
+    "basis": "Procedural textures drawn in the browser by src/realism.js (no image files, no network). Each covers the stated size in metres and modulates the colours above; it never replaces them.",
+    "oakGrainM": 0.6,
+    "exteriorTimberGrainM": 1.2,
+    "commonTile": [0.6, 1.2],
+    "bathTile": [0.6, 0.6],
+    "plank": [0.2, 1.2],
+    "paver": [0.4, 0.4]
+  }
+}

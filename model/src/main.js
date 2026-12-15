@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {createHouse} from './house.js';
+import {applyRealism} from './realism.js';
 import {rooms,LEVELS,plan} from './geometry.js';
 import assets from './assets.json';
 import revisionAssets from './revision-assets.json';
@@ -11,12 +12,15 @@ const viewport=$('#viewport'),scene=new THREE.Scene();scene.background=new THREE
 let renderer;
 try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});}
 catch(e){$('#loading').textContent='This device could not start the 3D view. Enable hardware acceleration or open this file in a WebGL-capable browser.';throw e;}
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;renderer.localClippingEnabled=true;viewport.prepend(renderer.domElement);
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=1.0;renderer.localClippingEnabled=true;viewport.prepend(renderer.domElement);
 const perspective=new THREE.PerspectiveCamera(36,1,.1,150),ortho=new THREE.OrthographicCamera(-10,10,10,-10,.1,150);let camera=perspective;
 const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.09;controls.maxPolarAngle=Math.PI*.495;controls.minDistance=4;controls.maxDistance=65;controls.minZoom=.4;controls.maxZoom=5;
-scene.add(new THREE.HemisphereLight('#fffcef','#8a9b77',1.9));const sun=new THREE.DirectionalLight('#fff7e3',2.8);sun.position.set(-9,18,12);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-15;sun.shadow.camera.right=15;sun.shadow.camera.top=18;sun.shadow.camera.bottom=-15;sun.shadow.normalBias=.04;sun.shadow.bias=-.00015;sun.shadow.camera.far=65;sun.shadow.radius=4;scene.add(sun);scene.add(sun.target);
-const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:'#e9ece3',roughness:1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.28;floor.receiveShadow=true;scene.add(floor);
-const house=createHouse();scene.add(house.root);
+// 15 Dec 2026: the room environment (realism.js) now supplies most of the fill, so the sky light is
+// lower; both stay near-neutral because the palette itself is warm. Neutral tone mapping keeps it true.
+scene.add(new THREE.HemisphereLight('#ffffff','#c4c2b8',.9));const sun=new THREE.DirectionalLight('#fffaf3',2.5);sun.position.set(-9,18,12);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-15;sun.shadow.camera.right=15;sun.shadow.camera.top=18;sun.shadow.camera.bottom=-15;sun.shadow.normalBias=.04;sun.shadow.bias=-.00015;sun.shadow.camera.far=65;sun.shadow.radius=4;scene.add(sun);scene.add(sun.target);
+// Shadow-only ground: the page background shows through, so the horizon never changes tone with the lighting.
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.ShadowMaterial({color:'#3d4a3f',opacity:.2}));floor.rotation.x=-Math.PI/2;floor.position.y=-.28;floor.receiveShadow=true;scene.add(floor);
+const house=createHouse();scene.add(house.root);const realism=applyRealism({renderer,scene,root:house.root});
 const state={mode:'exterior',view:'perspective',cutaway:false,explode:false,wallHeight:2.85,labels:true,dimensions:false,structure:false,furniture:true,site:true,selected:null};
 const horizontalPlanes={};for(const level of Object.keys(LEVELS))horizontalPlanes[level]=new THREE.Plane(new THREE.Vector3(0,-1,0),20);
 const cutPlane=new THREE.Plane(new THREE.Vector3(0,0,-1),.30);
@@ -142,4 +146,4 @@ function animate(time){requestAnimationFrame(animate);
 }
 apply();setCamera('perspective',false);$('#loading').remove();requestAnimationFrame(animate);
 // Read-only QA summary exposes the source and the rendered state without changing it.
-Object.defineProperty(window,'houseExplorer',{value:{get state(){return {...state,selected:state.selected?.id??null};},get audit(){return {revision:revision.status,source:plan.source,sha256:plan.source_sha256,camera:camera.position.toArray(),levelVisibility:Object.fromEntries(Object.entries(house.levels).map(([k,g])=>[k,g.visible])),roofArrivalVisible:house.arrivalStair.visible,counts:house.counts,rooms:rooms.length,levels:LEVELS,geometryMeshes:house.root.children.reduce((n,g)=>{g.traverse(o=>{if(o.isMesh)n++;});return n;},0),renderer:renderer.info.render};}}});
+Object.defineProperty(window,'houseExplorer',{value:{get state(){return {...state,selected:state.selected?.id??null};},get audit(){return {revision:revision.status,source:plan.source,sha256:plan.source_sha256,camera:camera.position.toArray(),levelVisibility:Object.fromEntries(Object.entries(house.levels).map(([k,g])=>[k,g.visible])),roofArrivalVisible:house.arrivalStair.visible,realism,counts:house.counts,rooms:rooms.length,levels:LEVELS,geometryMeshes:house.root.children.reduce((n,g)=>{g.traverse(o=>{if(o.isMesh)n++;});return n;},0),renderer:renderer.info.render};}}});
