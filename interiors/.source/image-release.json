@@ -44,38 +44,52 @@
     },
     "02-living-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37",
-      "review": "Single visible dining-side opening converted to tall three-panel style, oak lining/pelmet, horizontal bars and oatmeal curtains; lower sill partly hidden by sofa. No extra opening added. Source rectangular screen, furniture, stair/TV/basin and daylight visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+      "review": "Both backless benches and the table read behind the perpendicular slatted divider. The sofa arm ends earlier and the original stair, TV joinery, wash area, window and daylight are visually retained.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-dining-for-six",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 a3c62e9d061ac6aa2a1595d979e213457a67f3a117a462a66405e3b71e784d0c; only named user window/door changes supersede it.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+        "role": "Current model guide for the daylight camera and changed furniture positions",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png",
+        "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2663059d-565f-404c-836c-4ffabe5adf6c.png"
       ],
       "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "render_review": "Both backless benches and the table read behind the perpendicular slatted divider. The sofa arm ends earlier and the original stair, TV joinery, wash area, window and daylight are visually retained.",
       "source_camera": "02-living-wide / square-on R19 camera",
-      "design_source": "images/02-ground-floor-overview-wide.png (stairs/support and six-seat dining only)",
+      "design_source": {
+        "path": "model/src/fitout-layout.json",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-02-living-wide",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "dining_six_seat_generation_history",
+      "prompt_id": "2026-12-15-dining-for-six-02-living-wide",
+      "presentation_revision": "2026-12-15-dining-for-six",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
         "path_at_commit": "interiors/images/02-living-wide.png",
-        "sha256": "a3c62e9d061ac6aa2a1595d979e213457a67f3a117a462a66405e3b71e784d0c",
         "size": [
           1536,
           1024
-        ]
+        ],
+        "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37"
       },
       "dimension_review": {
         "source": [
@@ -86,7 +100,7 @@
           1536,
           1024
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Selected native PNG copied byte-for-byte."
       },
       "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
     },
@@ -965,50 +979,64 @@
     },
     "16-dining-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2",
-      "review": "Dining window lowered to cushioned bench-seat level, three-panel sash partly occluded by original screen, oak lining/pelmet, horizontal bars and oatmeal curtains. Artwork, two wishbone chairs, bench/table/props, pendant, door and cropped sofa retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8",
+      "review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-dining-for-six",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 40e21f0d6c02518d55248cbb97d27225c98fd5c3ad24d45c1680d7258988d9b3; only named user window/door changes supersede it.",
+      "geometry_source": {
+        "path": "drawings/compact-v4/02-ground.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "498aabfb45e0315a03ad289bafefc92992dde8da81ee1f79892f5b5b5a7b27a8",
+        "role": "Sheet 03 plan and fit-out envelope, for dimensions and orientation only",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png",
+        "drawings/compact-v4/02-ground.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-16-dining-wide",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "dining_six_seat_generation_history",
+      "prompt_id": "2026-12-15-dining-for-six-16-dining-wide",
+      "presentation_revision": "2026-12-15-dining-for-six",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
         "path_at_commit": "interiors/images/16-dining-wide.png",
-        "sha256": "40e21f0d6c02518d55248cbb97d27225c98fd5c3ad24d45c1680d7258988d9b3",
         "size": [
-          1531,
+          1532,
           1027
-        ]
+        ],
+        "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2"
       },
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "render_review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
       "dimension_review": {
         "source": [
-          1531,
+          1532,
           1027
         ],
         "output": [
           1532,
           1027
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring.",
-        "note": "Native generated canvas differs by one pixel on an axis; source composition compared visually. No resizing/cropping applied."
+        "processing": "Canvas width adjusted by one pixel to match the source; height unchanged."
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
+      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
+      "design_source": {
+        "path": "model/src/fitout-layout.json",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+      }
     },
     "17-front-gallery-wide.png": {
       "status": "assistant-reviewed",
@@ -1051,50 +1079,64 @@
     },
     "02-ground-floor-overview-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-dining-for-six",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "review": "Cropped right-edge dining window carries oak lining/pelmet, horizontal bars and oatmeal curtain; tall lower edge follows bench-height intent. Original artwork, screen, both sofas, stairs, TV/basin, dining set and daylight composition visually retained; no additional opening. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 f83c708e46126a2f5a1a94c42996e692a92a3d9f504c142336304ae87bfab6b0; only named user window/door changes supersede it.",
+      "review": "Both benches and the shifted screen are visible at the dining end, with the sofa arm moved back. The chaise is partly cropped, so use the fit-out model for exact depth. Original stair, joinery, doorways and overall framing visually retained. Native output was one pixel wider than the source.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "42c3b85016bf0c1ade6f270ccc331959be47662d1d51df31b425c51a575725b0",
+        "role": "Approximate model overview, for relative furniture placement only",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png",
+        "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
       ],
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "render_review": "Both benches and the shifted screen are visible at the dining end, with the sofa arm moved back. The chaise is partly cropped, so use the fit-out model for exact depth. Original stair, joinery, doorways and overall framing visually retained. Native output was one pixel wider than the source.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-02-ground-floor-overview-wide",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "dining_six_seat_generation_history",
+      "prompt_id": "2026-12-15-dining-for-six-02-ground-floor-overview-wide",
+      "presentation_revision": "2026-12-15-dining-for-six",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
         "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
-        "sha256": "f83c708e46126a2f5a1a94c42996e692a92a3d9f504c142336304ae87bfab6b0",
         "size": [
-          1672,
+          1671,
           941
-        ]
+        ],
+        "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14"
       },
       "dimension_review": {
         "source": [
-          1672,
+          1671,
           941
         ],
         "output": [
           1671,
           941
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring.",
-        "note": "Native generated canvas differs by one pixel on an axis; source composition compared visually. No resizing/cropping applied."
+        "processing": "Canvas width adjusted by one pixel to match the source; height unchanged."
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
+      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
+      "design_source": {
+        "path": "model/src/fitout-layout.json",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+      }
     },
     "18-rear-gallery-wide.png": {
       "status": "assistant-reviewed",
@@ -1355,16 +1397,16 @@
     },
     "02-living-evening.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898",
-      "review": "One right-wall opening has three-panel charcoal sliding frame, oak lining/pelmet and fine horizontal bars; retained blank back wall, source screen and blue-dusk/warm-practical mood. Lower window partly occluded by sofa. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
+      "revision": "2026-12-15-dining-for-six",
+      "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+      "review": "Matched dining layout to daylight. Two backless benches, no wishbone chairs. The frame is slightly further right in projection than in the daylight render. Kept blue dusk with only the existing practical lights and no lit downlights.",
+      "reviewed_at": "2026-12-15",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-02-living-evening",
+      "prompt_id": "2026-12-15-dining-for-six-02-living-evening",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "dining_six_seat_generation_history",
+      "presentation_revision": "2026-12-15-dining-for-six",
       "dimension_review": {
         "source": [
           1536,
@@ -1374,28 +1416,43 @@
           1536,
           1024
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Selected native PNG copied byte-for-byte."
       },
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 18dddd2d05a5763848e9587bf4de2dba340fe7dd4d8b9500dea197b4c442e7bf; only named user window/door changes supersede it.",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+        "role": "Current model guide for furniture positions in the corresponding daylight camera",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
+      "render_review": "Matched dining layout to daylight. Two backless benches, no wishbone chairs. The frame is slightly further right in projection than in the daylight render. Kept blue dusk with only the existing practical lights and no lit downlights.",
       "variant_of": "02-living-wide.png",
       "default_view": false,
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png",
+        "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
       ],
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
         "path_at_commit": "interiors/images/02-living-evening.png",
-        "sha256": "18dddd2d05a5763848e9587bf4de2dba340fe7dd4d8b9500dea197b4c442e7bf",
         "size": [
           1536,
           1024
-        ]
+        ],
+        "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898"
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
+      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
+      "design_source": {
+        "path": "model/src/fitout-layout.json",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+      }
     }
   },
   "approval": "Latest7November front upper-left window-height correction: assistant comparison complete; user acceptance pending. Earlier scoped approvals retained in history.",
@@ -22346,6 +22403,479 @@
       },
       "prior_attempts": [],
       "review": "Reviewed against the source, both kitchens, Bedroom 3 and Bathroom 1. Dusty clay is limited to the shower end wall and niche, with both frosted windows and the beige side wall visually retained. The original one towel is clay. Three niche bottles, glass brace and profile, oak slider and pulls, mixer and hose, WC, vanity, drain/threshold, mirror and warm lighting remain visually aligned to the source. Tile scale and colour are visual intent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "dining_six_seat_generation_history": [
+    {
+      "id": "2026-12-15-dining-for-six-02-living-wide",
+      "image": "02-living-wide.png",
+      "date": "2026-12-15",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nDAYLIGHT LIVING 1536 × 1024. Image 5 is an early draft: reuse its backless bench positions and lengthened table concept ONLY. Fix the early draft's main mistake: the slatted divider shifted sideways towards the window and narrowed. In the final it translates strictly along the window wall towards the sofa/camera, with the divider spanning ACROSS the dining bay in front of the table's nearer short end. The left upright must be slightly LEFT of its Image 1 position (aim x≈943–966, not 1080); the right upright should be near x≈1230–1250. Projected rectangle is slightly larger at the nearer depth, never narrower, with its top around y≈120–135 and bottom around y≈825–840. This is the same straight-top, thin-slat divider parallel to its original axis, with a small gap to the right window wall. The top still has a clear ceiling gap. The table and both benches are visibly BEHIND its plane, with a narrow floor gap between the feet of the screen and near table end. The nearer end of the room-side backless oak bench projects to the left of the slats with a continuous oatmeal cushion and slender square oak legs matching the window bench; do not copy the modeled solid end panel, chest or storage block. Keep the same sofa arm near x≈1160–1190 and in front of the divider, not touching it. Preserve original daylight, sunlight streaks, window, coffee table, stool, throw, lamp, rug, stairs, door, TV and basin exactly.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-wide.png",
+          "role": "Original photo, authority for camera, architecture, finishes and light",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/02-living-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and realistic material response",
+          "size": [
+            1495,
+            1052
+          ],
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and realistic material response",
+          "size": [
+            1494,
+            1053
+          ],
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+          "role": "Current model guide for the daylight camera and changed furniture positions",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2663059d-565f-404c-836c-4ffabe5adf6c.png",
+          "role": "Early living candidate, for table and bench styling while correcting divider placement",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "1ac209749ef8cf47897afa060fd2b85a3e2461124cb6a690b50be7f8b3d72af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "path_at_commit": "interiors/images/02-living-wide.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37"
+      },
+      "geometry_reference": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+        "role": "Current model guide for the daylight camera and changed furniture positions",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
+      "final": {
+        "path": "interiors/images/02-living-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png",
+        "native_export": {
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+        },
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nLIVING DAYLIGHT, 1536 × 1024. The photograph governs the original stair, ceiling, sink wall, bedroom doorway, warm sun, overall framing and all finishes. The model is useful to see that the room bench extends deep into the picture to the back and its nearer end sits toward the screen, tightly along open left long table edge. The slatted screen/sofa arm move a little closer to camera along same wall, with floor contact visible. Do NOT paste the plain modeled stair, wall, screen dimensions in pixels, floor, bench block, or ceiling configuration over the photo. Keep the screen fully framed as before. Keep right foreground lamp, sofa cushions and draped throw, stool/books, round coffee table and rug. Table's farther short end stays at source depth. Use the right three-panel window and original furniture perspective to infer realistic scale.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2663059d-565f-404c-836c-4ffabe5adf6c.png"
+        }
+      ],
+      "review": "Both backless benches and the table read behind the perpendicular slatted divider. The sofa arm ends earlier and the original stair, TV joinery, wash area, window and daylight are visually retained.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-dining-for-six-02-living-evening",
+      "image": "02-living-evening.png",
+      "date": "2026-12-15",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nEVENING, EXACT 1536 × 1024. Image 5 is the matching daylight camera with the approved-for-consistency furniture edit. Match the moved divider's width and position, shorter sofa arm, longer table and EXACTLY TWO parallel upholstered backless benches. In the source perspective the rectangular divider spans across the dining bay, with left upright around x=930–960 and right upright x=1250–1270, and the room-side bench visible at x≈850–930. Both benches and table are beyond the divider, which remains clear of the sofa arm. Keep the existing Image 1 dark blue dusk outside, amber cane globe, warm wall sconce and cabinet strip, mushroom lamp and corner floor lamp. No ceiling downlights illuminated, no sunlight patches or daylight sky. Maintain original evening exposure, window and ceiling. The floor remains matte. Do not copy daylight shadows, finish changes or other departures from the evening photo.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-evening.png",
+          "role": "Original photo, authority for camera, architecture, finishes and light",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/02-living-evening.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and realistic material response",
+          "size": [
+            1495,
+            1052
+          ],
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and realistic material response",
+          "size": [
+            1494,
+            1053
+          ],
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+          "role": "Current model guide for furniture positions in the corresponding daylight camera",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png",
+          "role": "Reviewed daylight living furniture design and material consistency",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+        }
+      ],
+      "source_target": {
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "path_at_commit": "interiors/images/02-living-evening.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898"
+      },
+      "geometry_reference": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+        "role": "Current model guide for furniture positions in the corresponding daylight camera",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
+      "final": {
+        "path": "interiors/images/02-living-evening.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a6352d88-5502-4ecb-991c-cc9b2b6063fa.png",
+        "native_export": {
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990"
+        },
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990"
+      },
+      "prior_attempts": [],
+      "review": "Matched dining layout to daylight. Two backless benches, no wishbone chairs. The frame is slightly further right in projection than in the daylight render. Kept blue dusk with only the existing practical lights and no lit downlights.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-dining-for-six-02-ground-floor-overview-wide",
+      "image": "02-ground-floor-overview-wide.png",
+      "date": "2026-12-15",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nGROUND-FLOOR OVERVIEW. EXACT ORIGINAL ULTRAWIDE LANDSCAPE CANVAS 1671 × 941, 16:9. Image 1's wide angled camera is inviolate. The approximate Image 4 model camera is farther forward: IGNORE its framing/crop/architecture; infer only the plan sequence from it. Preserve the original broad composition showing stairs left, TV, basin and both doorways, front chaise crop at bottom, daylight floor streaks, rear doorway and artwork. Replace BOTH wishbone chairs with one backless oatmeal bench to the left of the longer oak table. The bench is a visible 1.50 m-long seating run, tightly parallel to the table (roughly where chairs were); the second identical length bench is on the far/window side and visible through the divider. Keep the rear doorway route open. Extend table only toward divider at RIGHT foreground, slide divider toward sofa slightly along that axis and extend window bench to match table. Centre original cane pendant over the changed table, preserving its height and bare-wall gap above artwork. Keep same exact framed artwork. Main sofa arm drawn in at visible right edge, shorter by 30 cm, retaining the throw. At image bottom the existing front-wall return is a shallow 0.66 m chaise, same overall depth as the right run. Its cropped fabric, cushion and pillow continue into the corner with the right sofa; keep it present in the original foreground, just make the chaise slimmer, and keep the coffee table, floor lamp if visible, rug and small dark stool and books in place. Retain original window crop, tiles, stair treads, wall geometry, openings and daylight.\nImportant final placement check: do not move the divider sideways to the window, rotate it, narrow the frame, or put its right stile up against the window edge. The proposed move is a small translation towards the original sofa along the length axis of the table, keeping its crosswise orientation, the same sizable opening between slats, and the stop short of the window wall. In this exact overview, new upright positions should be close to original x=1287 and x=1542, only slightly farther right (about x=1302–1570), matching the original screen's rectangular outline and ceiling gap. Show the table top extending towards and nearly meeting this crosswise divider but separate, and both benches just behind it rather than displaced along the side. Keep daylight furniture scale, no wider cropping. The direct output canvas is 1671 px wide by 941 px high exactly if possible.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+          "role": "Original photo, authority for camera, architecture, finishes and light",
+          "size": [
+            1671,
+            941
+          ],
+          "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/02-ground-floor-overview-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and realistic material response",
+          "size": [
+            1495,
+            1052
+          ],
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and realistic material response",
+          "size": [
+            1494,
+            1053
+          ],
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+          "role": "Approximate model overview, for relative furniture placement only",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "42c3b85016bf0c1ade6f270ccc331959be47662d1d51df31b425c51a575725b0",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png",
+          "role": "Reviewed daylight living furniture design and material consistency",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+        }
+      ],
+      "source_target": {
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
+        "size": [
+          1671,
+          941
+        ],
+        "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14"
+      },
+      "geometry_reference": {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "42c3b85016bf0c1ade6f270ccc331959be47662d1d51df31b425c51a575725b0",
+        "role": "Approximate model overview, for relative furniture placement only",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
+      "final": {
+        "path": "interiors/images/02-ground-floor-overview-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-c10d4a22-5e57-41c3-b26c-b30ee20e79d6.png",
+        "native_export": {
+          "size": [
+            1672,
+            941
+          ],
+          "sha256": "435e0743a640b2b0028f80bf44333a2234d9c8fc89d2f6531e29e8ef3c0547f0"
+        },
+        "size": [
+          1671,
+          941
+        ],
+        "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1"
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nGROUND-FLOOR OVERVIEW. EXACT ORIGINAL ULTRAWIDE LANDSCAPE CANVAS 1671 × 941, 16:9. Image 1's wide angled camera is inviolate. The approximate Image 4 model camera is farther forward: IGNORE its framing/crop/architecture; infer only the plan sequence from it. Preserve the original broad composition showing stairs left, TV, basin and both doorways, front chaise crop at bottom, daylight floor streaks, rear doorway and artwork. Replace BOTH wishbone chairs with one backless oatmeal bench to the left of the longer oak table. The bench is a visible 1.50 m-long seating run, tightly parallel to the table (roughly where chairs were); the second identical length bench is on the far/window side and visible through the divider. Keep the rear doorway route open. Extend table only toward divider at RIGHT foreground, slide divider toward sofa slightly along that axis and extend window bench to match table. Centre original cane pendant over the changed table, preserving its height and bare-wall gap above artwork. Keep same exact framed artwork. Main sofa arm drawn in at visible right edge, shorter by 30 cm, retaining the throw. At image bottom the existing front-wall return is a shallow 0.66 m chaise, same overall depth as the right run. Its cropped fabric, cushion and pillow continue into the corner with the right sofa; keep it present in the original foreground, just make the chaise slimmer, and keep the coffee table, floor lamp if visible, rug and small dark stool and books in place. Retain original window crop, tiles, stair treads, wall geometry, openings and daylight.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-182ab89c-adcc-43be-847b-fbb22b1a4dd2.png"
+        }
+      ],
+      "review": "Both benches and the shifted screen are visible at the dining end, with the sofa arm moved back. The chaise is partly cropped, so use the fit-out model for exact depth. Original stair, joinery, doorways and overall framing visually retained. Native output was one pixel wider than the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-dining-for-six-16-dining-wide",
+      "image": "16-dining-wide.png",
+      "date": "2026-12-15",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nDINING CLOSE WIDE, EXACT original 1532 × 1027 PNG. Image 4 is the plan sheet, for relative positions and dimensions only. Keep Image 1's rear passage and left door jamb and dining window and artwork fixed. Both existing wishbone chairs in the foreground vanish. Add one matching full-length simple backless oak bench with oatmeal cushion in their place, parallel to the long table edge, tucked close, four slim square legs. Make the far-side window bench extend from the left short end of the table (nearest the rear doorway) to its right short end, directly under the window. This and the room-side bench both read 1.50 m, each with one broad unbroken pad. The table's LEFT rear end stays fixed to retain the rear walkway; extend 0.30 m only to the right, towards the divider. Keep the slatted screen just past the right table end, moving slightly further right/sofa-ward along its original axis. Do not change the profile or visible crop of the right-hand sofa. Same pale floor, window, artwork, exact vase with dried branches and smoked pedestal bowl. Pendant centre shifts slightly RIGHT to the longer table centre, same height; keep the entire globe above the top edge of the art with a visible off-white wall gap (no overlap; original dining photo has roughly 25 px gap). Do not move, shrink or replace the art. Ensure all existing architecture and edges and the original 1532-wide 1027-high camera framing remain.\nConserve the precise original native source aspect and 1532 × 1027 output dimensions, required. Treat this as a minimal localized edit to the source pixels, not a new wider composition. Keep untouched pixels outside edited objects and their shadows as close to the original as possible. The bench legs and table legs must remain separate. Use Image1 as the output frame.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/16-dining-wide.png",
+          "role": "Original photo, authority for camera, architecture, finishes and light",
+          "size": [
+            1532,
+            1027
+          ],
+          "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/16-dining-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide palette and realistic material response",
+          "size": [
+            1495,
+            1052
+          ],
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail palette and realistic material response",
+          "size": [
+            1494,
+            1053
+          ],
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/drawings/compact-v4/02-ground.png",
+          "role": "Sheet 03 plan and fit-out envelope, for dimensions and orientation only",
+          "size": [
+            1548,
+            1095
+          ],
+          "sha256": "498aabfb45e0315a03ad289bafefc92992dde8da81ee1f79892f5b5b5a7b27a8",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "project_path": "drawings/compact-v4/02-ground.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png",
+          "role": "Reviewed daylight living furniture design and material consistency",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+        }
+      ],
+      "source_target": {
+        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "path_at_commit": "interiors/images/16-dining-wide.png",
+        "size": [
+          1532,
+          1027
+        ],
+        "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2"
+      },
+      "geometry_reference": {
+        "path": "drawings/compact-v4/02-ground.png",
+        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "sha256": "498aabfb45e0315a03ad289bafefc92992dde8da81ee1f79892f5b5b5a7b27a8",
+        "role": "Sheet 03 plan and fit-out envelope, for dimensions and orientation only",
+        "design_source": {
+          "path": "model/src/fitout-layout.json",
+          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        }
+      },
+      "final": {
+        "path": "interiors/images/16-dining-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3a5e097c-ff4a-4df5-b806-620508bba71c.png",
+        "native_export": {
+          "size": [
+            1531,
+            1027
+          ],
+          "sha256": "001ca1e9ff4603f72a13d510279b31559bc33ffc8d3e93014cd5922224917d8d"
+        },
+        "size": [
+          1532,
+          1027
+        ],
+        "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8"
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1, an existing architectural photo, preserving its exact pixel dimensions, aspect ratio, crop, camera, verticals, exterior views, room layout, windows/grilles/pelmets/curtains, stair and handrail, TV, basin and joinery, all doorways, walls, ceiling, floor tile pattern and matte finish, artwork, existing decor and original lighting mood. Images 2 and 3 are kitchen material and photographic references only, never layout references. Image 4 is a placement guide only for the edited furniture, not a reference for any other element or the camera. When present, Image 5 is the reviewed new living daylight image for material, sofa, bench and screen consistency only. \nOnly edit the dining set, sofa footprint, divider location and pendant location:\n1. The same four-square-leg muted oak rectangular table becomes 1.50 m long × 0.80 m wide with a clean flat top. Same orientation as Image 1. Its short end nearest the rear work entrance stays exactly fixed, maintaining the 0.85 m rear clearance. Extend about 0.30 m only towards the divider and sofa. Retain all original tabletop objects and their relative grouping, including the vase/branches and smoked bowl where present.\n2. Erase both wishbone chairs entirely, including backs, legs and their shadows. Add exactly one visually clear backless room-side bench running PARALLEL to the long table edge on the open walkway side. 1.50 m long, 0.35 m deep, 0.45 m seat height. Quiet muted oak end legs and a single continuous oatmeal upholstered cushion. Bench seat runs the entire table length, is adjacent to the table long edge, and tucks close under it without chair pull-out space. No seat at either short end. Keep a visible strip of cushion and oak edge so the backless bench can be identified as separate from the tabletop.\n3. Extend the original window bench with the same muted oak and oatmeal upholstery to the full 1.50 m table length, along the long edge at the window. The window sill stays at bench seat height. Only TWO parallel backless benches total, facing each other across table; no chairs, backrests, loose stools or short-end seats.\n4. Retain the oatmeal linen L-shaped sofa, existing back, throw, cushions and visible arm. Shorten only the main window-wall run by about 0.30 m at its dining end, two seat cushions plus corner. Where visible the front-wall chaise retains its length, is narrowed to 0.66 m overall depth matching the main run and stays attached to it, with continuous alignment at the original corner. Preserve visible texture and color.\n5. Translate the existing divider about 0.30 m towards the shortened sofa, parallel to itself. Keep its exact rectangular height and width, slim continuous oak perimeter, many thin vertical oak slats, same slat spacing, straight top, the gap below ceiling and gap from window wall. It stands in the narrow gap between the sofa arm (about 6 cm clear) and the table end (about 11 cm clear), never on the bench or through the table. Window daylight remains visible through the slats. Keep central/walkway clear. Update only shadows cast by changed furniture.\n6. Shift the same woven cane globe and black hanger horizontally to centre it over the longer table, keeping physical drop height and original light state. Keep the pre-existing bare-wall gap between the shade and any visible painting. \nDo not alter any other prop or element. Natural photograph, no orange wood, glare, new lights, new furniture apart from the room-side bench, extraneous seats, letters or watermark.\nDINING CLOSE WIDE, EXACT original 1532 × 1027 PNG. Image 4 is the plan sheet, for relative positions and dimensions only. Keep Image 1's rear passage and left door jamb and dining window and artwork fixed. Both existing wishbone chairs in the foreground vanish. Add one matching full-length simple backless oak bench with oatmeal cushion in their place, parallel to the long table edge, tucked close, four slim square legs. Make the far-side window bench extend from the left short end of the table (nearest the rear doorway) to its right short end, directly under the window. This and the room-side bench both read 1.50 m, each with one broad unbroken pad. The table's LEFT rear end stays fixed to retain the rear walkway; extend 0.30 m only to the right, towards the divider. Keep the slatted screen just past the right table end, moving slightly further right/sofa-ward along its original axis. Do not change the profile or visible crop of the right-hand sofa. Same pale floor, window, artwork, exact vase with dried branches and smoked pedestal bowl. Pendant centre shifts slightly RIGHT to the longer table centre, same height; keep the entire globe above the top edge of the art with a visible off-white wall gap (no overlap; original dining photo has roughly 25 px gap). Do not move, shrink or replace the art. Ensure all existing architecture and edges and the original 1532-wide 1027-high camera framing remain.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/16-dining-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/drawings/compact-v4/02-ground.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3d8160f2-bdb3-4063-a4fd-eac30c2917d8.png"
+        }
+      ],
+      "review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }

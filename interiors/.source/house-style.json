@@ -84,12 +84,12 @@
     {
       "file": "images/16-dining-wide.png",
       "group": "Dining",
-      "role": "Dining window lowered to cushioned bench-seat level, three-panel sash partly occluded by original screen, oak lining/pelmet, horizontal bars and oatmeal curtains. Artwork, two wishbone chairs, bench/table/props, pendant, door and cropped sofa retained.",
-      "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2",
+      "role": "Two full-length upholstered benches flank the longer oak table. The cane globe hangs clear above the artwork.",
+      "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Dining floor now reads matte without the previous bright window/furniture reflections, matching the living material. Two near-side chairs, cushioned bench, table, artwork, linen pendant, window and door visually retained. Native imagegen export is 1532 x 1026 rather than source 1531 x 1027; no external resize or crop was applied.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-15-dining-for-six"
     },
     {
       "file": "images/07-bedroom1-wide.png",
@@ -245,28 +245,28 @@
     {
       "file": "images/02-living-wide.png",
       "group": "Living",
-      "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37",
-      "role": "Single visible dining-side opening converted to tall three-panel style, oak lining/pelmet, horizontal bars and oatmeal curtains; lower sill partly hidden by sofa. No extra opening added. Source rectangular screen, furniture, stair/TV/basin and daylight visually retained.",
+      "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+      "role": "Long oak table with two oatmeal-cushioned benches, shorter sofa and shifted slatted divider in daylight.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-15-dining-for-six"
     },
     {
       "file": "images/02-ground-floor-overview-wide.png",
       "group": "Living",
-      "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14",
-      "role": "Cropped right-edge dining window carries oak lining/pelmet, horizontal bars and oatmeal curtain; tall lower edge follows bench-height intent. Original artwork, screen, both sofas, stairs, TV/basin, dining set and daylight composition visually retained; no additional opening.",
+      "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+      "role": "Ground-floor overview with the longer table, two benches, shifted divider and shorter corner-sofa run.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-15-dining-for-six"
     },
     {
       "file": "images/02-living-evening.png",
       "group": "Living",
-      "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898",
-      "role": "One right-wall opening has three-panel charcoal sliding frame, oak lining/pelmet and fine horizontal bars; retained blank back wall, source screen and blue-dusk/warm-practical mood. Lower window partly occluded by sofa.",
+      "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+      "role": "The two-bench dining set and shorter sofa under blue dusk and warm practical lighting.",
       "styling_revision": "2026-10-25-video-inspired-styling",
       "variant_of": "images/02-living-wide.png",
       "role_scope": "Evening lighting example; daytime kitchen/detail remain house material authorities.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-15-dining-for-six"
     },
     {
       "file": "images/19-exterior-front-wide.png",
@@ -297,12 +297,12 @@
   },
   "living_slatted_screen_reference": {
     "path": "images/02-living-wide.png",
-    "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37",
+    "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
     "size": [
       1536,
       1024
     ],
-    "scope": "Existing rectangular frame/slats/placement visually retained during7Nov window edit. Assistant-reviewed; user acceptance pending."
+    "scope": "Rectangular oak screen placed at the shortened sofa arm and longer dining table. Furniture layout follows the 15 December design."
   },
   "window_reference": {
     "path": "images/07-bedroom1-wide.png",
