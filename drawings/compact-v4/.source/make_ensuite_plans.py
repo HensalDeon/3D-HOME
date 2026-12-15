@@ -327,13 +327,15 @@ def ground(p):
  p.line(sf['back'][0],sf['back'][1],sf['back'][0],sf['back'][3],MUTED,.3)
  p.line(c1[0],sf['arm'][1],c1[2],sf['arm'][1],MUTED,.3)
  p.line(c1[0],c0[3],sf['back'][0],c0[3],MUTED,.3)
- for y in [2.9]:p.line(c1[0],y,sf['back'][0],y,MUTED,.3)
+ # Cushion split between the two main-run seats, derived so it stays centred when the sofa changes.
+ y=(c1[1]+sf['arm'][1])/2;p.line(c1[0],y,sf['back'][0],y,MUTED,.3)
  p.rect(3.2,3.4,3.43,4.4);p.text(3.32,3.9,'TV',5,rot=90)
  label(p,3.75,2.25,'LIVING / NE')
- # R20: round coffee table; rectangular dining table, two room-side chairs and a window bench.
+ # R20: round coffee table. 15 Dec 2026: 1.50 x 0.80 m dining table for six between a window bench
+ # and a room-side bench; the north sofa run is 0.30 m shorter to make the room.
  ct=FITOUT['living']['coffeeTable'];p.circle(*ct['centre'],ct['radius'])
  dn=FITOUT['dining'];p.rect(*dn['table']);p.rect(*dn['bench'])
- for seat in dn['chairs']:p.chair(*seat)
+ p.rect(*dn['roomBench'])
  # Slatted oak divider between sofa and dining (accepted 25 Oct 2026 photographs).
  scr=FITOUT['living']['screen']['box'];p.rect(*scr,INK,.4)
  for i in range(1,9):xx=scr[0]+i*(scr[2]-scr[0])/9;p.line(xx,scr[1],xx,scr[3],MUTED,.25)

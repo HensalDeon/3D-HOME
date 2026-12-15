@@ -1,5 +1,11 @@
 # Interior image register
 
+## Dining for six · 15 December 2026
+
+The design now seats six every day. The dining table is 1.50 × 0.80 m, with a full-length window bench and a matching backless room-side bench, three seats each. The two wishbone chairs are gone. To make room without losing the slatted screen, the sofa's run along the north wall is 0.30 m shorter, and the screen has moved 0.30 m towards it. The chaise is narrowed from 0.80 to 0.66 m to match the depth of the main run. The 0.85 m walkway to the rear work area is unchanged, and the front-door route widens to 0.95 m. Drawings, `dimensions.json`, the 3D model and its tests carry the change through `model/src/fitout-layout.json`.
+
+**These photographs now show the superseded dining layout and need regenerating:** [living wide](images/02-living-wide.png), [living evening](images/02-living-evening.png), [ground-floor overview](images/02-ground-floor-overview-wide.png) and [dining](images/16-dining-wide.png). Until then, treat their table, chairs, bench length, screen position and sofa length as historical.
+
 ## Ensuite accent walls · 15 December 2026
 
 Each ensuite picks up the accent colour of its paired bedroom. Use pale grey-sage in Bathroom 1, soft olive-grey in Bathroom 2 and dusty clay in Bathroom 3. Run the narrow satin ceramic tiles in a vertical stack from floor to ceiling on the shower end wall and continue the finish inside the existing niche. Pair a teak duckboard with waffle cotton on the existing towel hooks. Bathroom 1 shows one sage and one oatmeal towel. Bathrooms 2 and 3 each show one accent towel on the hook visible in the source. The images are visual guides for tile sampling.

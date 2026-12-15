@@ -690,10 +690,14 @@ test('R20 dining, living and terrace layouts keep their routes and supports',()=
  const d=fitout.dining,living=plan.dimensions.room_boxes_m['g-living'];
  for(const b of [d.table,d.bench])assert.ok(b[0]>=living[0]&&b[2]<=living[2]&&b[3]<=6.1,'dining set inside living');
  near(6.1-d.table[3],d.clearToRearRouteM);
- for(const [x,,s] of d.chairs)assert.ok(x-s/2>=4.11-1e-6&&x+s/2<=d.table[0],'room-side chairs keep the front-door route');
- const chairs=plan.levels.ground.filter(c=>c.op==='chair').map(c=>c.args.slice(0,2));
- for(const [x,y] of d.chairs)assert.ok(chairs.some(c=>c[0]===x&&c[1]===y),'dining chairs are drawn');
+ // 15 Dec 2026: six every day on two 1.50 m benches (0.50 m a seat), and the front-door route widens.
+ assert.equal(d.seats,6);near(d.table[3]-d.table[1],1.5);near(d.table[2]-d.table[0],.8);
+ for(const b of [d.bench,d.roomBench])assert.ok(b[3]-b[1]>=3*.5-1e-9,'each bench seats three at 0.50 m');
+ assert.ok(d.roomBench[0]-living[0]>=.95-1e-9&&d.roomBench[2]<=d.table[0]+1e-9,'room-side bench keeps 0.95 m for the front-door route');
+ const diningZone=[d.roomBench[0],d.table[1],d.bench[2],d.table[3]];
+ assert.ok(!plan.levels.ground.some(c=>c.op==='chair'&&c.args[0]>=diningZone[0]&&c.args[0]<=diningZone[2]&&c.args[1]>=diningZone[1]&&c.args[1]<=diningZone[3]),'no leftover dining chairs drawn');
  const h0=createHouse();h0.root.updateMatrixWorld(true,true);
+ for(const name of ['dining window bench','dining room-side bench'])assert.ok(h0.levels.ground.getObjectByName(name),`${name} modelled`);
  const globe=h0.levels.ground.getObjectByName('cane globe pendant');assert.ok(globe,'cane globe pendant modelled');
  const gb=new Box3().setFromObject(globe);
  near(Math.round((gb.min.y-LEVELS.ground-d.tableTop)*1000)/1000,d.pendant.bottomAboveTable);
@@ -809,7 +813,7 @@ test('master balcony door opens outward and its leaf sweeps only the drying balc
 
 test('living/dining slatted screen keeps the walkway, the window and the TV view clear',()=>{
  const sc=fitout.living.screen,d=fitout.dining;
- assert.ok(sc.box[0]>d.chairs[0][0]+d.chairs[0][2]/2,'clear of the dining chairs and walkway');
+ assert.ok(sc.box[0]>d.roomBench[2],'clear of the room-side bench and walkway');
  assert.ok(sc.box[3]<d.table[1]&&sc.box[1]>fitout.living.sofa.arm[3],'between sofa arm and table');
  const north=openingsFor('ground').find(o=>o.axis==='v'&&o.x>5&&o.kind==='window');
  assert.ok(north.x-sc.box[2]>=fitout.windows.clearZone,'stops short of the window wall');

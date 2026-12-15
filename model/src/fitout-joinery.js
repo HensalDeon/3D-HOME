@@ -34,10 +34,12 @@ export function addDiningAndLiving({parent,z,box,soft=box,cylinder,rod,materials
  const [x0,y0,x1,y1]=d.table;
  box(g,x0,y0,x1,y1,z+d.tableTop-.04,z+d.tableTop,materials.oak).name='dining table top';
  for(const x of [x0+.04,x1-.09])for(const y of [y0+.04,y1-.09])box(g,x,y,x+.05,y+.05,z,z+d.tableTop-.04,materials.oak);
- const b=d.bench;
- box(g,...b,z+d.benchSeat-.09,z+d.benchSeat-.04,materials.oak).name='dining bench';
- soft(g,b[0]+.01,b[1]+.01,b[2]-.01,b[3]-.01,z+d.benchSeat-.04,z+d.benchSeat,materials.fabric,.015);
- for(const y of [b[1],b[3]-.04])box(g,b[0]+.03,y,b[2]-.03,y+.04,z,z+d.benchSeat-.09,materials.oak);
+ // 15 Dec 2026: two matching benches seat six, the window bench and a backless room-side bench.
+ for(const [b,name] of [[d.bench,'dining window bench'],[d.roomBench,'dining room-side bench']]){
+  box(g,...b,z+d.benchSeat-.09,z+d.benchSeat-.04,materials.oak).name=name;
+  soft(g,b[0]+.01,b[1]+.01,b[2]-.01,b[3]-.01,z+d.benchSeat-.04,z+d.benchSeat,materials.fabric,.015);
+  for(const y of [b[1],b[3]-.04])box(g,b[0]+.03,y,b[2]-.03,y+.04,z,z+d.benchSeat-.09,materials.oak);
+ }
  // Woven cane globe pendant, centred over the table; cord to the 2.85 m ceiling.
  const pd=d.pendant,bottom=d.tableTop+pd.bottomAboveTable,r=pd.diameter/2;
  const globe=cylinder(g,...pd.at,z+bottom,z+bottom+pd.diameter,r,materials.cane,32);

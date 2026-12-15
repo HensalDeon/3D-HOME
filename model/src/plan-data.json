@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "ce88c3f841c505c1da90c41952b7336ec61b0ef7d95f653dd4ede6565837c803",
+  "source_sha256": "b21d0a1db3023c8bf17d51e4369566f2feb9e4781fc27a5968ad3403a0157ae0",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -1241,7 +1241,7 @@
           5.78,
           1.35,
           5.78,
-          3.8,
+          3.5,
           "#25343b",
           0.35
         ],
@@ -1251,9 +1251,9 @@
         "op": "line",
         "args": [
           5.78,
-          3.8,
+          3.5,
           5.12,
-          3.8,
+          3.5,
           "#25343b",
           0.35
         ],
@@ -1263,9 +1263,9 @@
         "op": "line",
         "args": [
           5.12,
-          3.8,
+          3.5,
           5.12,
-          2.15,
+          2.01,
           "#25343b",
           0.35
         ],
@@ -1275,9 +1275,9 @@
         "op": "line",
         "args": [
           5.12,
-          2.15,
+          2.01,
           4.3,
-          2.15,
+          2.01,
           "#25343b",
           0.35
         ],
@@ -1287,7 +1287,7 @@
         "op": "line",
         "args": [
           4.3,
-          2.15,
+          2.01,
           4.3,
           1.35,
           "#25343b",
@@ -1313,7 +1313,7 @@
           5.62,
           1.35,
           5.62,
-          3.8,
+          3.5,
           "#60747c",
           0.3
         ],
@@ -1323,9 +1323,9 @@
         "op": "line",
         "args": [
           5.12,
-          3.65,
+          3.35,
           5.78,
-          3.65,
+          3.35,
           "#60747c",
           0.3
         ],
@@ -1335,9 +1335,9 @@
         "op": "line",
         "args": [
           5.12,
-          2.15,
+          2.01,
           5.62,
-          2.15,
+          2.01,
           "#60747c",
           0.3
         ],
@@ -1347,9 +1347,9 @@
         "op": "line",
         "args": [
           5.12,
-          2.9,
+          2.6799999999999997,
           5.62,
-          2.9,
+          2.6799999999999997,
           "#60747c",
           0.3
         ],
@@ -1400,8 +1400,8 @@
       {
         "op": "rect",
         "args": [
-          4.6,
-          4.05,
+          4.55,
+          3.75,
           5.35,
           5.25
         ],
@@ -1411,27 +1411,19 @@
         "op": "rect",
         "args": [
           5.3,
-          4.15,
+          3.75,
           5.65,
-          5.15
+          5.25
         ],
         "kwargs": {}
       },
       {
-        "op": "chair",
+        "op": "rect",
         "args": [
-          4.3,
-          4.35,
-          0.38
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "chair",
-        "args": [
-          4.3,
-          4.95,
-          0.38
+          4.2,
+          3.75,
+          4.55,
+          5.25
         ],
         "kwargs": {}
       },
@@ -1439,9 +1431,9 @@
         "op": "rect",
         "args": [
           4.6,
-          3.86,
+          3.56,
           5.5,
-          3.94,
+          3.64,
           "#25343b",
           0.4
         ],
@@ -1451,9 +1443,9 @@
         "op": "line",
         "args": [
           4.699999999999999,
-          3.86,
+          3.56,
           4.699999999999999,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1463,9 +1455,9 @@
         "op": "line",
         "args": [
           4.8,
-          3.86,
+          3.56,
           4.8,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1475,9 +1467,9 @@
         "op": "line",
         "args": [
           4.8999999999999995,
-          3.86,
+          3.56,
           4.8999999999999995,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1487,9 +1479,9 @@
         "op": "line",
         "args": [
           5.0,
-          3.86,
+          3.56,
           5.0,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1499,9 +1491,9 @@
         "op": "line",
         "args": [
           5.1,
-          3.86,
+          3.56,
           5.1,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1511,9 +1503,9 @@
         "op": "line",
         "args": [
           5.2,
-          3.86,
+          3.56,
           5.2,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1523,9 +1515,9 @@
         "op": "line",
         "args": [
           5.3,
-          3.86,
+          3.56,
           5.3,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -1535,9 +1527,9 @@
         "op": "line",
         "args": [
           5.4,
-          3.86,
+          3.56,
           5.4,
-          3.94,
+          3.64,
           "#60747c",
           0.25
         ],
@@ -6395,44 +6387,39 @@
       "dining": {
         "level": "ground",
         "table": [
-          4.6,
-          4.05,
+          4.55,
+          3.75,
           5.35,
           5.25
         ],
         "tableTop": 0.75,
         "bench": [
           5.3,
-          4.15,
+          3.75,
           5.65,
-          5.15
+          5.25
         ],
         "benchSeat": 0.45,
-        "chairs": [
-          [
-            4.3,
-            4.35,
-            0.38
-          ],
-          [
-            4.3,
-            4.95,
-            0.38
-          ]
-        ],
         "pendant": {
           "at": [
-            4.975,
-            4.65
+            4.95,
+            4.5
           ],
           "diameter": 0.55,
           "bottomAboveTable": 0.8,
           "type": "woven natural-cane globe pendant, warm 2700 K lamp",
           "control": "own switch on a dimmer"
         },
-        "finish": "muted oak 1.20 x 0.75 m table; two light-oak wishbone chairs with woven paper-cord seats on the room side; oak bench with oatmeal cushion tucked under the window side; woven cane globe pendant centred over the table (25 Oct 2026, from the accepted dining photograph)",
+        "finish": "muted oak 1.50 x 0.80 m table for six: a full-length oak window bench and a matching backless oak room-side bench, three seats each, both with oatmeal cushions; woven cane globe pendant centred over the table (15 Dec 2026, replacing the 1.20 x 0.75 m table and two wishbone chairs of 25 Oct)",
         "clearToRearRouteM": 0.85,
-        "note": "Replaces the round table and three chairs. The table ends at y = 5.25, leaving 0.85 m clear to the rear service route at y = 6.10, and the room-side chairs keep x = 3.25-4.11 open for the front-door route."
+        "note": "15 Dec 2026, user decision: seat six every day and keep the slatted screen. The table ends at y = 5.25, leaving 0.85 m clear to the rear service route at y = 6.10. The room-side bench tucks under the table edge at x = 4.55, so x = 3.25-4.20 (0.95 m) stays open for the front-door route; seated diners still leave about 0.70 m plus the open strip beside the stair.",
+        "roomBench": [
+          4.2,
+          3.75,
+          4.55,
+          5.25
+        ],
+        "seats": 6
       },
       "windows": {
         "date": "2026-11-07",
@@ -6489,9 +6476,9 @@
         "screen": {
           "box": [
             4.6,
-            3.86,
+            3.56,
             5.5,
-            3.94
+            3.64
           ],
           "height": 2.4,
           "frame": 0.05,
@@ -6501,7 +6488,7 @@
           ],
           "gap": 0.035,
           "finish": "muted oak rectangular slatted divider: solid perimeter frame, thin vertical slats, straight top with a gap below the ceiling",
-          "note": "Accepted 25 Oct 2026 photographs. Stands between the sofa's far arm and the dining table, ends 0.28 m short of the north window wall and leaves the walkway beside the dining chairs open. Fixed to the floor and to a ceiling bracket; TO BE DETAILED with the joiner."
+          "note": "Accepted 25 Oct 2026 photographs. Stands between the sofa's far arm and the dining table, ends 0.28 m short of the north window wall and leaves the walkway beside the dining chairs open. Fixed to the floor and to a ceiling bracket; TO BE DETAILED with the joiner. 15 Dec 2026: moved 0.30 m towards the sofa with the shortened sofa run; same 0.06 m gap to the arm and 0.11 m to the table."
         },
         "coffeeTable": {
           "centre": [
@@ -6517,25 +6504,25 @@
             5.62,
             1.35,
             5.78,
-            3.8
+            3.5
           ],
           "main": [
             5.12,
-            2.15,
+            2.01,
             5.78,
-            3.8
+            3.5
           ],
           "chaise": [
             4.3,
             1.35,
             5.78,
-            2.15
+            2.01
           ],
           "arm": [
             5.12,
-            3.65,
+            3.35,
             5.78,
-            3.8
+            3.5
           ],
           "base": 0.12,
           "seat": 0.47,
@@ -6543,7 +6530,7 @@
           "backTop": 0.95,
           "armTop": 0.72,
           "finish": "oatmeal textured-linen L-shaped corner sofa: three-seat run against the north wall and a backless chaise along the front wall into the northeast corner",
-          "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table."
+          "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise."
         },
         "lighting": "Evening scheme from the accepted 02-living-evening image: dimmable dining pendant, the TV-plinth strip and basin wall light on their own switches, and a switched socket in the window corner for the floor lamp. Ceiling downlights are a separate circuit so they can stay off. The mushroom lamps are cordless and rechargeable; no wiring. Electrical layout to be coordinated.",
         "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",

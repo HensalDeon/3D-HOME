@@ -143,10 +143,10 @@ export function createHouse(){
      for(let i=0;i<2;i++)soft(f,x0+.1,y0+.1+i*(y1-y0)/2,x0+.48,y0+(i+1)*(y1-y0)/2-.1,z+.51,z+.65,materials.linen,.06).name='pillow';}
    if(c.op==='chair'){
     const at=s=>s[0]===a[0]&&s[1]===a[1],workSeat=level==='first'&&storage.study.chairs.some(at);
-    // R20: dining and terrace chairs face their tables across +x; tailoring chairs have oak seats.
-    const facesX=(level==='ground'&&fitout.dining.chairs.some(at))||(level==='roof'&&fitout.terrace.chairs.some(at));
-    const dining=level==='ground'&&fitout.dining.chairs.some(at);
-    chair(...a.slice(0,3),workSeat?(a[0]<1.5?'x0':'x1'):facesX?'x1':'y0',workSeat?materials.oak:dining?materials.cord:materials.fabric);
+    // Terrace chairs face their table across +x; tailoring chairs have oak seats. Since 15 Dec 2026 the
+    // dining seats are two benches (fitout-joinery.js), so no ground-floor chair belongs to the dining set.
+    const facesX=level==='roof'&&fitout.terrace.chairs.some(at);
+    chair(...a.slice(0,3),workSeat?(a[0]<1.5?'x0':'x1'):facesX?'x1':'y0',workSeat?materials.oak:materials.fabric);
    }
    if(c.op==='shower'){const[x0,y0,x1,y1]=a;box(f,x0,y0,x1,y1,z+.006,z+.04,materials.tile);
     // R20 recessed tiled niche on the back wall and a slim linear drain along the entry edge.
@@ -219,7 +219,7 @@ export function createHouse(){
    const hook=fin.towelHook;box(wash,hook.at[0]-.012,hook.at[1],hook.at[0]+.012,hook.at[1]+.04,z+hook.z-.012,z+hook.z+.012,materials.noir);
    // One soap dispenser, set between the fin and the bowl rather than inside the bowl footprint.
    box(wash,b[2]-.11,b[1]+.04,b[2]-.05,b[1]+.10,z+fin.vanity.counter[1],z+fin.vanity.counter[1]+.14,materials.linen);
-   // R20: rectangular table with two chairs and a window-side bench, drum pendant, coffee table.
+   // 15 Dec 2026: 1.50 m table for six between two benches, cane pendant, coffee table.
    addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});
    addLivingScreen({parent:f,z,box,materials});
    
