@@ -226,9 +226,9 @@
     {
       "file": "images/01-entrance-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Fine horizontal matte-charcoal safety bars added only behind existing clear glass in main3panel entry window and cropped left window. Source window sizes/dividers, solid oak front door, cladding/colour, two woven chairs, coir mat, steps/paving/planting, charcoal curves and warm entry lighting visually retained.",
-      "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "role": "Running-bond grey approach paving with charcoal borders, dark pebble drip edges and repeated agave, Bird of Paradise, Rhoeo and mondo planting.",
+      "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+      "presentation_revision": "2026-12-15-exterior-landscape"
     },
     {
       "file": "images/14-balcony-wide.png",
@@ -271,18 +271,32 @@
     {
       "file": "images/19-exterior-front-wide.png",
       "group": "Exterior",
-      "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
-      "role": "Upper-left front window shortened and repositioned vertically: head visually aligns with the balcony sliding-door head; sill is raised above the balcony floor near the lower quarter of its railing. Exactly three equal warm-glowing sash panels/two vertical dividers and horizontal charcoal bars retained at the same width/location. Plain matte charcoal continues below sill to the existing white floor band, without white infill or extra surround. Source facade/oak coverage and colour, balcony/sliding door/rail/seating, ground-floor windows, house number23/09, car/gates/well, planting/paving and dusk camera visually retained.",
+      "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+      "role": "Warm grey entry paving with slim charcoal edges, a glimpse of the south drive and sand-grey stepping stones beside the original stone well.",
       "cladding_revision": "2026-10-25-upper-right-strip-restored",
-      "presentation_revision": "2026-11-07-front-upper-window-height"
+      "presentation_revision": "2026-12-15-exterior-landscape"
     },
     {
       "file": "images/21-exterior-south-parking-wide.png",
       "group": "Exterior",
-      "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
-      "role": "Upper-front bedroom window tall/three-panel; horizontal bars on remaining clear windows. Two rear-most side clear windows and their charcoal hoods removed; near-street side windows/hoods and frosted vents retained. Balcony sliding door/roof vent unbarred. Gate-post23/09 restored in targeted follow-up. Current facade/site/car/dusk and oak colour visually retained.",
+      "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+      "role": "Two warm-grey wheel ribbons with a dark pebble centre under the parked car, beyond the herringbone apron. Matching paving and tropical beds at the front.",
       "cladding_revision": "2026-10-25-upper-right-strip-restored",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-15-exterior-landscape"
+    },
+    {
+      "file": "images/20-exterior-rear-backyard-wide.png",
+      "group": "Entrance and outdoor rooms",
+      "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+      "role": "Rear lawn, charcoal-bordered work pad, laterite lawn edge and stepping stones beside the exposed inspection lid.",
+      "presentation_revision": "2026-12-15-exterior-landscape"
+    },
+    {
+      "file": "images/22-exterior-rear-utility-wide.png",
+      "group": "Entrance and outdoor rooms",
+      "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+      "role": "Matching rear work pad, lawn and stepping stones to the retained compost area. Original stand, screen, inspection cover and brick-clad grille remain visible.",
+      "presentation_revision": "2026-12-15-exterior-landscape"
     }
   ],
   "common_floor_reference": {
@@ -293,7 +307,8 @@
   "exterior_retained_oak_reference": {
     "path": "images/01-entrance-wide.png",
     "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
-    "role": "Retained current honey-oak colour; latest exterior changes coverage only."
+    "role": "Retained current honey-oak colour; latest exterior changes coverage only.",
+    "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
   },
   "living_slatted_screen_reference": {
     "path": "images/02-living-wide.png",
@@ -340,7 +355,8 @@
       1678,
       937
     ],
-    "role": "User-selected correct upper-left window proportion/position from opposite angle. Front view aligns window head to balcony sliding door and raises sill above balcony floor with charcoal below."
+    "role": "User-selected correct upper-left window proportion/position from opposite angle. Front view aligns window head to balcony sliding door and raises sill above balcony floor with charcoal below.",
+    "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
   },
   "presentation_variants": {
     "floor-mattress-2026-12-12": {
@@ -391,5 +407,12 @@
         "prompt_key": "floor_mattress_finishing_generation_history"
       }
     }
+  },
+  "exterior_landscape_reference": {
+    "path": "images/19-exterior-front-wide.png",
+    "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+    "date": "2026-12-15",
+    "role": "Warm mid-grey pavers with charcoal borders, dark river pebbles, sand-grey steps and repeated tropical planting.",
+    "prompt_key": "exterior_landscape_generation_history"
   }
 }

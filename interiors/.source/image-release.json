@@ -3,28 +3,41 @@
   "images": {
     "01-entrance-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
-      "review": "Fine horizontal matte-charcoal safety bars added only behind existing clear glass in main3panel entry window and cropped left window. Source window sizes/dividers, solid oak front door, cladding/colour, two woven chairs, coir mat, steps/paving/planting, charcoal curves and warm entry lighting visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+      "review": "Compared with the frozen original entrance and reviewed front. The stone steps and landing, oak door, existing chairs, grille, lighting and planter outlines visually match. Running-bond pavers with charcoal borders and pebble edges stop at the bottom step.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-exterior-landscape",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 d23aaf24f0a0d2ebe4459813a0a34024911396dd1f5cc843e50f7945fb58ff3c; only named user window/door changes supersede it.",
+      "geometry_source": {
+        "path": "interiors/images/01-entrance-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+        "size": [
+          1490,
+          1055
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "Reviewed new 07-bedroom1-wide.png (window design only)",
-        "Original target exterior oak appearance retained"
+        "interiors/images/01-entrance-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-01-entrance-wide",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "prompt_key": "exterior_landscape_generation_history",
+      "presentation_revision": "2026-12-15-exterior-landscape",
+      "prompt_id": "2026-12-15-exterior-landscape-01-entrance-wide",
+      "render_review": "Compared with the frozen original entrance and reviewed front. The stone steps and landing, oak door, existing chairs, grille, lighting and planter outlines visually match. Running-bond pavers with charcoal borders and pebble edges stop at the bottom step.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
         "path_at_commit": "interiors/images/01-entrance-wide.png",
-        "sha256": "d23aaf24f0a0d2ebe4459813a0a34024911396dd1f5cc843e50f7945fb58ff3c",
+        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
         "size": [
           1490,
           1055
@@ -39,7 +52,7 @@
           1490,
           1055
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Selected native imagegen PNG copied byte-for-byte."
       }
     },
     "02-living-wide.png": {
@@ -1181,35 +1194,45 @@
     },
     "19-exterior-front-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
-      "review": "Upper-left front window shortened and repositioned vertically: head visually aligns with the balcony sliding-door head; sill is raised above the balcony floor near the lower quarter of its railing. Exactly three equal warm-glowing sash panels/two vertical dividers and horizontal charcoal bars retained at the same width/location. Plain matte charcoal continues below sill to the existing white floor band, without white infill or extra surround. Source facade/oak coverage and colour, balcony/sliding door/rail/seating, ground-floor windows, house number23/09, car/gates/well, planting/paving and dusk camera visually retained. Assistant visual review only; user acceptance pending.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-front-upper-window-height",
+      "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+      "review": "Compared with the original front elevation and entrance palette. The street, gate and number, stone well and tap, three-panel upper window and facade visually align with the source. Grey rectangular pavers and dark borders stop at the sidewalk. The north path and low repeated front planting remain readable.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-exterior-landscape",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "geometry_source": "Current front photograph from preceding window_pelmet_grill_generation_history; parking reference governs corrected window height.",
-      "style_source": [
-        "21-exterior-south-parking-wide.png (height/proportion reference, unchanged)",
-        "07-bedroom1-wide.png (accepted three-panel window, unchanged)"
-      ],
-      "prompt_file": ".source/image-release.json",
-      "prompt_key": "front_upper_window_height_generation_history",
-      "prompt_id": "2026-11-07-front-upper-window-height",
-      "presentation_revision": "2026-11-07-front-upper-window-height",
-      "superseded": {
+      "geometry_source": {
         "path": "interiors/images/19-exterior-front-wide.png",
-        "sha256": "6111a927156c04af62a3e9db6eab1603857cfd22531aefcfb823b275612198f4",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
         "size": [
           1678,
           937
         ],
-        "recoverable_from": {
-          "history": "window_pelmet_grill_generation_history",
-          "id": "2026-11-07-window-pelmet-grill-and-door-edit-19-exterior-front-wide",
-          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b7d32502-2f18-43d9-8288-c4bc32fe738a.png"
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
         }
       },
-      "render_review": "First shortened candidate sat too high; one targeted vertical refinement selected after comparison to parking view and balcony-door/rail/chair datums.",
+      "style_source": [
+        "interiors/images/01-entrance-wide.png"
+      ],
+      "prompt_file": ".source/image-release.json",
+      "prompt_key": "exterior_landscape_generation_history",
+      "prompt_id": "2026-12-15-exterior-landscape-19-exterior-front-wide",
+      "presentation_revision": "2026-12-15-exterior-landscape",
+      "superseded": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/19-exterior-front-wide.png",
+        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "render_review": "Compared with the original front elevation and entrance palette. The street, gate and number, stone well and tap, three-panel upper window and facade visually align with the source. Grey rectangular pavers and dark borders stop at the sidewalk. The north path and low repeated front planting remain readable.",
       "dimension_review": {
         "source": [
           1678,
@@ -1219,81 +1242,107 @@
           1678,
           937
         ],
-        "processing": "Selected native generated PNG copied byte-for-byte; no local compositing, raster edits, crop, resize or recolouring."
+        "processing": "Selected native imagegen PNG copied byte-for-byte."
       },
       "cladding_revision": "exterior-upper-right-strip-restored-2026-10-25"
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
-      "review": "Rear ground-right window now tall three-panel with horizontal bars; new matching upper-right window sits within horizontal-oak panel, oak retained around it and original sconce moved left. Basin-side clear window barred at original size; frosted balcony/roof vents remain unbarred. Open balcony railing/laundry/left-end screen, basin/door/pergola, landscaping/paving and dusk framing retained visually. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+      "review": "A central lawn replaces the broad tile field, with the grey work pad along the back of the house. Stepping stones and shade planting on the left retain access to the inspection lid, and the south-side ribbons are visible at right. Original rear windows, laundry, door and work sink remain visually aligned. No service objects imported from the wider utility angle.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-exterior-landscape",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-15-exterior-landscape",
+      "prompt_id": "2026-12-15-exterior-landscape-20-exterior-rear-backyard-wide",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "Reviewed new 07-bedroom1-wide.png (window design only)",
-        "Original target exterior oak appearance retained"
+        "interiors/images/01-entrance-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png"
       ],
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 a3c206e1572ce704747e162c547f10251775d8537ed20b73c7e3855e412d945c; only named user window/door changes supersede it.",
-      "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "a3c206e1572ce704747e162c547f10251775d8537ed20b73c7e3855e412d945c",
+      "render_review": "A central lawn replaces the broad tile field, with the grey work pad along the back of the house. Stepping stones and shade planting on the left retain access to the inspection lid, and the south-side ribbons are visible at right. Original rear windows, laundry, door and work sink remain visually aligned. No service objects imported from the wider utility angle.",
+      "geometry_source": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
         "size": [
-          1676,
+          1677,
+          938
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "prompt_file": ".source/image-release.json",
+      "prompt_key": "exterior_landscape_generation_history",
+      "superseded": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
+        "size": [
+          1677,
           938
         ]
       },
       "dimension_review": {
         "source": [
-          1676,
+          1677,
           938
         ],
         "output": [
           1677,
           938
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring.",
-        "note": "Native generated canvas differs by one pixel on an axis; source composition compared visually. No resizing/cropping applied."
+        "processing": "Selected native imagegen PNG copied byte-for-byte."
       }
     },
     "21-exterior-south-parking-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
-      "review": "Upper-front bedroom window tall/three-panel; horizontal bars on remaining clear windows. Two rear-most side clear windows and their charcoal hoods removed; near-street side windows/hoods and frosted vents retained. Balcony sliding door/roof vent unbarred. Gate-post23/09 restored in targeted follow-up. Current facade/site/car/dusk and oak colour visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+      "review": "The selected correction puts both ribbons in the private bay directly under the parked car, with a herringbone entry apron. The separate lane beyond the left dividing wall follows the original pavement. The facade, existing gates, well and 23 09 post remain visually aligned with the source.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-exterior-landscape",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 7cdfe13e8b6bb254f92c3b114d67a3a20fdf0037391ffbf40d2b5218ce9b8989; only named user window/door changes supersede it.",
+      "geometry_source": {
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
+        "size": [
+          1678,
+          937
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "Reviewed new 07-bedroom1-wide.png (window design only)",
-        "Original target exterior oak appearance retained"
+        "interiors/images/01-entrance-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e8bd9e1d-14fc-41db-ae25-5c8445360fd8.png"
       ],
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-21-exterior-south-parking-wide",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "exterior_landscape_generation_history",
+      "prompt_id": "2026-12-15-exterior-landscape-21-exterior-south-parking-wide",
+      "presentation_revision": "2026-12-15-exterior-landscape",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
         "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
-        "sha256": "7cdfe13e8b6bb254f92c3b114d67a3a20fdf0037391ffbf40d2b5218ce9b8989",
+        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
         "size": [
           1678,
           937
         ]
       },
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "render_review": "The selected correction puts both ribbons in the private bay directly under the parked car, with a herringbone entry apron. The separate lane beyond the left dividing wall follows the original pavement. The facade, existing gates, well and 23 09 post remain visually aligned with the source.",
       "dimension_review": {
         "source": [
           1678,
@@ -1303,34 +1352,49 @@
           1678,
           937
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Selected native imagegen PNG copied byte-for-byte."
       },
       "cladding_revision": "exterior-upper-right-strip-restored-2026-10-25"
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
-      "review": "Same rear changes shown in original oblique utility camera, using reviewed straight rear as extra consistency input: upper-right three-panel window in oak with sconce left, ground-right tall three-panel, fine horizontal bars on clear windows. Frosted vents/roof vent unbarred; open railing/laundry, left-end screen, bins/logos/car/well/landscaping and dusk scene visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+      "review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-exterior-landscape",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-15-exterior-landscape",
+      "prompt_id": "2026-12-15-exterior-landscape-22-exterior-rear-utility-wide",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "Reviewed new 07-bedroom1-wide.png (window design only)",
-        "Original target exterior oak appearance retained"
+        "interiors/images/01-entrance-wide.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cd1cc788-087a-4812-af7b-3f4b5217ab28.png"
       ],
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 eb15ff7e150b60f6378494a54bc8850ba52f450a924371856364b8f04ac6b39c; only named user window/door changes supersede it.",
+      "render_review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
+      "geometry_source": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
+        "size": [
+          1678,
+          937
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
+      "prompt_key": "exterior_landscape_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "eb15ff7e150b60f6378494a54bc8850ba52f450a924371856364b8f04ac6b39c",
+        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
         "size": [
           1678,
           937
@@ -1345,7 +1409,7 @@
           1678,
           937
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Selected native imagegen PNG copied byte-for-byte."
       }
     },
     "10-study-storage.png": {
@@ -22876,6 +22940,515 @@
         }
       ],
       "review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "exterior_landscape_generation_history": [
+    {
+      "id": "2026-12-15-exterior-landscape-19-exterior-front-wide",
+      "image": "19-exterior-front-wide.png",
+      "order": 1,
+      "date": "2026-12-15",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nFRONT ELEVATION, 1678 × 937. Preserve the source building and street exactly, especially the upper-left THREE equal glazed panels and their current raised sill, the curved charcoal frames, small upper-right timber strip and every original light. Keep vertical land/sky framing. Change only the strip of PRIVATE ground above the public sidewalk line around y=855 and plants inside the existing front beds. LEFT bay with car: continuous mid-grey herringbone apron at gate, then a subtle glimpse of two paver ribbons with dark pebble separation near the parked car where visible. Keep the grey car position, gate and white planter perimeter unchanged. Centre pedestrian approach between planter and house number: running-bond grey paving with two charcoal border rows, up to the first stair riser; stairs remain pale stone. RIGHT of the facade and behind the stone well, show the north path as irregular warm sand-grey stepping slabs in dark grey pebbles, reaching along the side, with sparse narrow shade planting along the outside boundary wall. The stone well at the front right and tap stay pixel-aligned. Keep the left frangipani and all sky/neighbours. Preserve the planter wall and caps; step/drive materials never run into street or sidewalk. Do not reinterpret the house, balcony, windows, wall outlines, private front gates or exterior foliage silhouettes above the site.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Pre-edit exterior photo, camera, architecture and lighting authority",
+          "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Frozen pre-edit entrance photo, exterior oak, charcoal and render colour",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/19-exterior-front-wide.png",
+        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/19-exterior-front-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
+        "size": [
+          1678,
+          937
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "final": {
+        "path": "interiors/images/19-exterior-front-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+        "native_export": {
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Selected native imagegen PNG copied byte-for-byte.",
+      "prior_attempts": [],
+      "review": "Compared with the original front elevation and entrance palette. The street, gate and number, stone well and tap, three-panel upper window and facade visually align with the source. Grey rectangular pavers and dark borders stop at the sidewalk. The north path and low repeated front planting remain readable.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-exterior-landscape-21-exterior-south-parking-wide",
+      "image": "21-exterior-south-parking-wide.png",
+      "order": 2,
+      "date": "2026-12-15",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit only paving and tucked-in front bed planting in Image 1, the EXACT original 1678 × 937 photo. Image 2 is untouched oak reference. Image 3 is reviewed front for grey paving, matching charcoal border and repeated agave/Bird of Paradise/Rhoeo. Image 4 is a rejected attempt whose ONLY useful changes are planting and simple grey herringbone at the private inner gate apron. Its mistake was placing two wheel ribbons on the wrong side of the white pier.\nCRITICAL: Leave the ENTIRE long lane on the LEFT of the thick white divider/pier at x≈410–516 exactly as it appears in Image 1, including all its original paving. No ribbon drive anywhere to the LEFT of that white divider. KEEP IT PIXEL-ALIGNED. Leave the original street and public sidewalk and all wall geometry untouched.\nBoth wheel ribbons go directly underneath THE PARKED GREY CAR at x≈520–670 in this photo, on its actual driving corridor, to the RIGHT of the long white divider/pier and to the LEFT of the house corner/front bed. From the same private gate behind the car a full grey herringbone apron goes to the back of its tires; then the two distinct warm grey paver ribbons run towards the far end of the car's actual bay (their farther extent occluded by the car). Make the dark pebble centre visible in a short but clear section behind the car's bumper between the rear tires, and show each actual rear tire resting on its own paver ribbon. Keep the same car and its exact position. Match Image 3 grey rectangular pavers and charcoal borders in the centre pedestrian entry, drip pebbles and grouped low plants inside the existing beds. Do not create a lane beyond any other gate or across a wall. Fully preserve actual house facade, window grilles, steps, wall lights, planter outline, boundary piers, gates, number 23 09, well and tap, frangipani, neighbours, camera, fixed outline and sunset. Preserve original pixel size. No background or building edits.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+          "role": "Pre-edit exterior photo, camera, architecture and lighting authority",
+          "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Frozen pre-edit entrance photo, exterior oak, charcoal and render colour",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+          "role": "Reviewed front landscape, pavers, border, pebbles and planting",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e8bd9e1d-14fc-41db-ae25-5c8445360fd8.png",
+          "role": "Rejected parking draft for palette comparison while correcting its misplaced wheel tracks",
+          "sha256": "9bf20c1e1f4cd6ee23657c2c5b370fbb849f4352178270f9d16b642528232ef5",
+          "size": [
+            1678,
+            937
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
+        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
+        "size": [
+          1678,
+          937
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "final": {
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-fe955e3f-3436-491c-a864-4f4b8dfc7258.png",
+        "native_export": {
+          "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Selected native imagegen PNG copied byte-for-byte.",
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nSOUTH PARKING, EXACT 1678 × 937. Foreground perspective shows the private car with its rear toward us and front pointing into plot, and a long paved lane far LEFT of a white boundary pier. Do not merge these distinct lanes, move any gates or walls, or pave public/adjacent access. Prioritize the private drive section directly under and ahead of the car, between the left white pier and the house on its right. Change the visible multicolour in that private area to a full monochrome grey herringbone turning apron from the open gate to just behind the car, then two rows of distinct long wheel tracks, not four: the dark pebble centre starts just behind the parked car's rear tyres and passes between those tyres, each tyre above its own warm-grey ribbon. Keep the full street sidewalk unchanged; the long left access in Image 1 already lies on the far side of the inner boundary pier and should stay separate. Continue the same grey paver palette and narrow charcoal border to the pedestrian entry beyond the front planter. Retain every gate leaf, wall and pier. Keep the well at right and tap/cap, existing path/camera, front frangipani at left, facade and street. Use the same planting grouping and scale as Image 3, only inside beds originally visible. Add a slim dark-pebble drip edge along the planting-free exposed side of the house. Preserve the three upper front window panels, metal grille, all fixtures and the rooftop rail.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e8bd9e1d-14fc-41db-ae25-5c8445360fd8.png"
+        }
+      ],
+      "review": "The selected correction puts both ribbons in the private bay directly under the parked car, with a herringbone entry apron. The separate lane beyond the left dividing wall follows the original pavement. The facade, existing gates, well and 23 09 post remain visually aligned with the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-exterior-landscape-01-entrance-wide",
+      "image": "01-entrance-wide.png",
+      "order": 3,
+      "date": "2026-12-15",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nENTRANCE CLOSE VIEW, EXACT 1490 × 1055. The first two references intentionally show the same pre-edit entrance: use its close composition and colour exactly. Replace ONLY the existing mixed grey patchwork path below the lowest step, throughout the visible foreground, with warm-mid-grey rectangular 200 × 100 mm concrete pavers in horizontal running bond, matte, and two slender charcoal rows along both path edges. Match the centre approach in Image 3. Preserve the three pale honed steps, all stair nosings and upper landing, tall oak door and coir doormat, oak siding, wall and downlights, window glass and charcoal grilles, two woven chairs, porch slab, dark curved frame and every existing planter wall/cap/size. Replant ONLY those exact planter volumes: broad green Bird of Paradise, compact foxtail agave, violet-green Rhoeo and a neat rim of mondo grass, one little warm spike per visible bed or subtle light effect from within the original beds. Match Image 3 plant scale; no giant leaf obstruction of door/chairs. Show a narrow dark river-pebble drip strip where planted ground touches the building at the edges, without placing stones on the steps, changing the approach width or cutting through planter walls. Keep lighting, shadows and oak tones. No car, gate, well or additional background because they are out of frame.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Pre-edit exterior photo, camera, architecture and lighting authority",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Frozen pre-edit entrance photo, exterior oak, charcoal and render colour",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+          "role": "Reviewed front landscape, pavers, border, pebbles and planting",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/01-entrance-wide.png",
+        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+        "size": [
+          1490,
+          1055
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/01-entrance-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+        "size": [
+          1490,
+          1055
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "final": {
+        "path": "interiors/images/01-entrance-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ee595085-ff52-45df-bd6b-4a2a6a24e730.png",
+        "native_export": {
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ]
+        },
+        "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+        "size": [
+          1490,
+          1055
+        ]
+      },
+      "processing": "Selected native imagegen PNG copied byte-for-byte.",
+      "prior_attempts": [],
+      "review": "Compared with the frozen original entrance and reviewed front. The stone steps and landing, oak door, existing chairs, grille, lighting and planter outlines visually match. Running-bond pavers with charcoal borders and pebble edges stop at the bottom step.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-exterior-landscape-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "order": 4,
+      "date": "2026-12-15",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nSTRAIGHT REAR 20, EXACT SOURCE 1677 × 938. The photo is from behind the rear garden, looking back toward the house. The south parking strip is on image RIGHT and north walkway is image LEFT. The straight rear source has no compost bins, no brick pit, no car and no timber service screen visible in its crop. Do not draw them, move them into the lawn, or invent any built object; the oblique 22 shows them from elsewhere. Use the service layout: immediately outside the original work step and outdoor sink, a restrained rectangular grey running-bond paver work pad, about 2 m deep from the rear wall, extending across the working edge, stops just beyond the steps and plant bed. In this image it occupies a roughly horizontal strip just in front of house at y≈777–824, with its charcoal far-outside band clear across. Convert the broad foreground/centre existing tile field from around y≈825 to the bottom edge to muted real lawn; a short red-brown laterite line at lawn/bed edge; no wide paved foreground and no generic ornamental courtyard. LEFT: keep the original concrete septic inspection lid at x≈165–340 and y≈858–898, completely uncovered. A walking-width dark river-pebble lane turns gently from the work pad to the left edge of the picture, irregular sand-grey steps going past the cover toward the compost area off camera. Connect the narrow visible left-side walk alongside the house, preserve boundaries and add narrow lady palms/ferns/philodendron only along that wall. RIGHT: keep the original side passage along the house and convert only the visible segment to two parallel grey ribbon tracks with subtle dark pebble centre, continuing beside the lawn, with no car added. Behind the lawn border use repeated low green broad-leaf planting, Rhoeo, agave and mondo and restrained height. Preserve every facade detail, all laundry, potted plants fixed on the work landing, exactly the wide crops and dusk. No clipping of the existing foreground foliage if intact and no change to the real palms outside the rear boundary.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Pre-edit exterior photo, camera, architecture and lighting authority",
+          "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Frozen pre-edit entrance photo, exterior oak, charcoal and render colour",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+          "role": "Reviewed front landscape, pavers, border, pebbles and planting",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
+        "size": [
+          1677,
+          938
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png",
+        "native_export": {
+          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Selected native imagegen PNG copied byte-for-byte.",
+      "prior_attempts": [],
+      "review": "A central lawn replaces the broad tile field, with the grey work pad along the back of the house. Stepping stones and shade planting on the left retain access to the inspection lid, and the south-side ribbons are visible at right. Original rear windows, laundry, door and work sink remain visually aligned. No service objects imported from the wider utility angle.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-15-exterior-landscape-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "order": 5,
+      "date": "2026-12-15",
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Output the same exterior as Image 5, the edited rear utility photo, at the same 1678 × 937 native canvas. Make one minuscule edit beneath the parked silver car, around x=1200–1340 and y=640–681. The continuous twin warm grey paver stripes in Image 5 stop just before the rear tires, leaving a green turf patch under the tires and bumper. REMOVE all this tiny green turf patch under the car from view. Continue the LEFT and RIGHT existing paver stripes straight forward underneath their respective rear tires, same alignment and width, and fill their central gap beneath the bumper with the existing dark river pebbles. Tires stay absolutely fixed; edit the ground surface only. Keep the turf of the large central lawn unchanged. Preserve every other pixel and detail of Image 5, including brick pit, green compost bins/stand/labels, plants, house, framing, dusk and the inspection cover. The other images are references only: Image 1 original exterior for retained architecture and utility features; Image 2 frozen entrance for exterior colours; Image 3 front edit for paver material; Image 4 straight rear for matching lawn and pad. Do not alter more than the tiny green turf patch under the car.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Pre-edit exterior photo, camera, architecture and lighting authority",
+          "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Frozen pre-edit entrance photo, exterior oak, charcoal and render colour",
+          "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+          "role": "Reviewed front landscape, pavers, border, pebbles and planting",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png",
+          "role": "Reviewed straight rear for shared lawn, work pad, west-edge path and planting layout",
+          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cd1cc788-087a-4812-af7b-3f4b5217ab28.png",
+          "role": "First utility landscape candidate, used as the base for a localized surface correction",
+          "sha256": "b39c16ceb1496c265bb16117acfdd2e4ff5dd8168c720eab6a961d0f35f43846",
+          "size": [
+            1678,
+            937
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
+        "size": [
+          1678,
+          937
+        ],
+        "role": "Source photo fixes camera, elevation, site and built elements",
+        "site_reference": {
+          "path": "drawings/compact-v4/01-site.png",
+          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
+          "role": "Site arrangement and nominal landscape zones"
+        }
+      },
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e4b97b5a-a402-4db5-86f0-6980c28d833e.png",
+        "native_export": {
+          "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Selected native imagegen PNG copied byte-for-byte.",
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nREAR UTILITY VIEW, EXACT 1678 × 937. Same rear landscape as Image 4, seen from Image 1's original camera. Keep Image 1's geometry, every utility object and their original positions. Existing two green compost bins with original white logos and lids, metal legs/stand and black catch bowls, in front of original left brown timber slatted screen: keep exactly where they are; do not add another set. The brick-clad pit with metal rectangular grille in right foreground and the concrete inspection cover in left foreground remain unchanged, individually recognizable, entirely reachable and uncovered. Gray car at right stays where it is. Any reflected/small signs already visible retained.\nMatch Image 4: a shallow approximately 2 m rectangular warm grey running bond work pad directly at base of the same rear work step and outdoor sink, extending across working edge with narrow charcoal border; work pad stops around one-third of the way from house towards the rear boundary (in this image near y≈730–760, following perspective) and is visually separate from a broad central green lawn that continues through foreground. Low thin red-brown laterite edging along their shared straight boundary and wherever the lawn meets a narrow planting bed. Left lane is dark river pebbles with a succession of large irregular relatively flat warm sand-grey stepping slabs. It must connect from the pad diagonally left to the compost bin stand and also reach the original concrete inspection cover at left foreground. Keep bin base dry and accessible. Show lady palms and a few ferns along left boundary where existing plants occur and retain original mature flowering tree. Right of house and lawn is the narrow two-ribbon vehicle strip; behind/under original car and along the RIGHT boundary, two clear warm-grey bands with dark pebbles between, stopping around the retained brick grille access. Do not suggest a second car driveway elsewhere. Keep the exposure, sky and neighbours, all timber/window positions including upstairs windows and clothes rail, built canopy, rear steps, work sink and door as Image 1. Preserve warm dusk and the dark monochrome texture of pebbles.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cd1cc788-087a-4812-af7b-3f4b5217ab28.png"
+        },
+        {
+          "prompt": "Use case: precise-object-edit. Landscape materials and plants ONLY. Image 1 is the absolute authority for exact camera position, crop, scene perspective, native canvas size, building massing and surfaces, oak/charcoal/white tones, all architecture, door and window locations including mullions and grilles, every facade and existing fixture, balcony furniture, roof rails, neighbouring houses and distant/background trees, sky, exposure and time of day. Image 2 is the unchanged pre-edit entrance photograph, for existing exterior building finish only. Image 3, if present, is the reviewed front landscape for materials and plants only. Image 4, if present, is the matching rear view for consistency of the shared layout only. Never borrow a different camera or feature placement from a reference.\nUse one matte warm mid-grey rectangular concrete paver, nominal 200 × 100 mm, with narrow sand joints. Drive apron in herringbone; pedestrian runs and rear pad in running bond. Two rows of charcoal pavers form a neat thin border. The first about 3 m behind the vehicle gate stay fully paved for turning. Beyond that on the SOUTH car side use two continuous straight 0.65 m wheel ribbons along the driveway axis, with a 0.85 m dark grey river pebble center and narrow pebble margins alongside, and the unchanged car sits with wheels on the ribbons where visible. No invented ribbons in other plot zones. Use dark grey pebble drip strips roughly 300–450 mm along exposed house bases with discreet charcoal edging as space permits. The NORTH walking route on the opposite side of the house uses large flat irregular split-finish sand-grey stone steps about 500–700 mm across, at comfortable close walking intervals, in dark grey pebbles. Narrow strip along boundary only, with repeated upright lady palms and a few philodendron and ferns, clear walking lane and access covers. Keep the stone-clad well, rim, tap, surround and their exact position intact. \nIn front, retain existing walls, charcoal planter caps and existing frangipani tree. Plant inside original beds with restrained repeated green Bird of Paradise foliage, a few foxtail agave rosettes, purple-green Rhoeo and one neat low mondo grass edge. Where visible use two or three discreet warm stake uplights in planting beds only with a soft existing dusk glow, no new lamps attached to house or walls. In rear photographs only: same grey paver pad about 2 m deep immediately outside rear work door and the existing work/store stations, charcoal border, a neat real lawn beyond, low cut muted red-brown laterite lawn/bed edge, irregular stepping slabs in a dark pebble lane from pad to compost bins; preserve every existing service object, including bins, stand, labels, slatted screen, brick-clad grilled pit and inspection lids exactly where they were. Keep access unobstructed. Repeat restrained planting along existing boundary. Change ONLY landscape elements actually visible. Keep every built boundary wall, cap, gate and house number exactly as Image 1, street footpath and street paving entirely unchanged, same parked car and angle. No cladding, new structure, roof/wall lights, neon, fountain, statue, wall plants, gloss, white gravel, artificial-looking lawn, text or watermark. Preserve photographic realism and natural scale.\nREAR UTILITY VIEW, EXACT 1678 × 937. Same rear landscape as Image 4, seen from Image 1's original camera. Keep Image 1's geometry, every utility object and their original positions. Existing two green compost bins with original white logos and lids, metal legs/stand and black catch bowls, in front of original left brown timber slatted screen: keep exactly where they are; do not add another set. The brick-clad pit with metal rectangular grille in right foreground and the concrete inspection cover in left foreground remain unchanged, individually recognizable, entirely reachable and uncovered. Gray car at right stays where it is. Any reflected/small signs already visible retained.\nMatch Image 4: a shallow approximately 2 m rectangular warm grey running bond work pad directly at base of the same rear work step and outdoor sink, extending across working edge with narrow charcoal border; work pad stops around one-third of the way from house towards the rear boundary (in this image near y≈730–760, following perspective) and is visually separate from a broad central green lawn that continues through foreground. Low thin red-brown laterite edging along their shared straight boundary and wherever the lawn meets a narrow planting bed. Left lane is dark river pebbles with a succession of large irregular relatively flat warm sand-grey stepping slabs. It must connect from the pad diagonally left to the compost bin stand and also reach the original concrete inspection cover at left foreground. Keep bin base dry and accessible. Show lady palms and a few ferns along left boundary where existing plants occur and retain original mature flowering tree. Right of house and lawn is the narrow two-ribbon vehicle strip; behind/under original car and along the RIGHT boundary, two clear warm-grey bands with dark pebbles between, stopping around the retained brick grille access. Do not suggest a second car driveway elsewhere. Keep the exposure, sky and neighbours, all timber/window positions including upstairs windows and clothes rail, built canopy, rear steps, work sink and door as Image 1. Preserve warm dusk and the dark monochrome texture of pebbles.\nImage 5 is the selected close landscape candidate. Copy its lawn, work pad, all paths and plants, laterite edges, bins, pit and house in exact arrangement. Make one localized correction to Image 5 only: the two wheel ribbons on the right lane currently begin behind the car with a little green grass still lying beneath its tires. Extend the IDENTICAL two parallel grey wheel ribbons and dark grey pebble gap forward until they pass directly underneath the stationary silver car's two visible rear tires at x≈1211 and 1320, making those tires rest upon the pavers. Preserve the exact visible car, brick pit, house and every other feature and camera pixel alignment. All wheel ribbons remain in the original right lane. Exact 1678×937 canvas.",
+          "refs": [
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png",
+            "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cd1cc788-087a-4812-af7b-3f4b5217ab28.png"
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2a652003-e5f3-4e7a-8268-24b204fbcad6.png"
+        }
+      ],
+      "review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }

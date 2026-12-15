@@ -1,5 +1,19 @@
 # Interior image register
 
+## Exterior landscape update · 15 December 2026
+
+The five exterior views show warm mid-grey concrete paving with charcoal borders, dark pebble drip strips and repeated tropical planting. The south vehicle bay uses two wheel tracks beyond the apron, and the north walking route uses irregular sand-grey stone slabs. The rear garden uses a compact work pad, a lawn with laterite edging and a stepping-stone route. The oblique rear view shows the compost bins, their screen and the brick-clad pit. Their placement is guided by that source view. The renders show the landscape intent. Use the site plan and site measurements for installation.
+
+| View | Landscape review |
+|---|---|
+| [19-exterior-front-wide.png](images/19-exterior-front-wide.png) | Warm grey entry paving with slim charcoal edges, a glimpse of the south drive and sand-grey stepping stones beside the original stone well. |
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | Two warm-grey wheel ribbons with a dark pebble centre under the parked car, beyond the herringbone apron. Matching paving and tropical beds at the front. |
+| [01-entrance-wide.png](images/01-entrance-wide.png) | Running-bond grey approach paving with charcoal borders, dark pebble drip edges and repeated agave, Bird of Paradise, Rhoeo and mondo planting. |
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | Rear lawn, charcoal-bordered work pad, laterite lawn edge and stepping stones beside the exposed inspection lid. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | Matching rear work pad, lawn and stepping stones to the retained compost area. Original stand, screen, inspection cover and brick-clad grille remain visible. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and output hashes](.source/image-release.json).
+
 ## Dining for six · 15 December 2026
 
 The design now seats six every day. The dining table is 1.50 × 0.80 m, with a full-length window bench and a matching backless room-side bench, three seats each. The two wishbone chairs are gone. To make room without losing the slatted screen, the sofa's run along the north wall is 0.30 m shorter, and the screen has moved 0.30 m towards it. The chaise is narrowed from 0.80 to 0.66 m to match the depth of the main run. The 0.85 m walkway to the rear work area is unchanged, and the front-door route widens to 0.95 m. Drawings, `dimensions.json`, the 3D model and its tests carry the change through `model/src/fitout-layout.json`.
