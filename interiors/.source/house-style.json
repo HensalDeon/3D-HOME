@@ -205,20 +205,23 @@
     {
       "file": "images/11-bathroom1-wide.png",
       "group": "Bathrooms",
-      "role": "Stone, oak vanity, white ceramic, dark fittings and gentle mirror light.",
-      "sha256": "8134bbdfbdeaf7d625f9edc3569aa7c96a6be9cb3666c90d69d749ff2787619d"
+      "role": "Pale grey-sage vertical-stack shower end wall and niche, with a teak duckboard, sage and oatmeal waffle towels, pale stone, oak vanity and soft mirror light.",
+      "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+      "presentation_revision": "2026-12-15-ensuite-accent-walls"
     },
     {
       "file": "images/12-bathroom2-wide.png",
       "group": "Bathrooms",
-      "role": "Stone, oak vanity, white ceramic, dark fittings and gentle mirror light.",
-      "sha256": "58ae4c24a9a243dcf09c125044df24b40ad7f413659419813cd83eb1594a585a"
+      "role": "Soft olive-grey vertical-stack shower end wall and niche, with a teak duckboard and olive-grey waffle towel on the original vanity-side hook.",
+      "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+      "presentation_revision": "2026-12-15-ensuite-accent-walls"
     },
     {
       "file": "images/13-bathroom3-wide.png",
       "group": "Bathrooms",
-      "role": "Stone, oak vanity, white ceramic, dark fittings and gentle mirror light.",
-      "sha256": "9aae5e0a1897224ecf5ec7f2522d15529a210cb8005a79dc009c879724a77d08"
+      "role": "Dusty-clay vertical-stack shower end wall and niche, with a teak duckboard and clay waffle towel. Beige side walls frame both original frosted windows.",
+      "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+      "presentation_revision": "2026-12-15-ensuite-accent-walls"
     },
     {
       "file": "images/01-entrance-wide.png",

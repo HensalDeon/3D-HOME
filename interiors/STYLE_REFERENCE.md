@@ -6,6 +6,8 @@ Open the [visual reference board](STYLE_REFERENCE.html) for the photographs, pal
 
 ## Governing references
 
+**Ensuite accent walls, 15 December.** Each ensuite picks up the accent colour of its paired bedroom. Use pale grey-sage in Bathroom 1, soft olive-grey in Bathroom 2 and dusty clay in Bathroom 3. Run the narrow satin ceramic tiles in a vertical stack from floor to ceiling on the shower end wall and continue the finish inside the existing niche. Pair a teak duckboard with waffle cotton on the existing towel hooks. Bathroom 1 shows one sage and one oatmeal towel. Bathrooms 2 and 3 each show one accent towel on the hook visible in the source. The images are visual guides for tile sampling. [Exact prompts, inputs and output hashes](.source/image-release.json).
+
 **Bedroom finishing details, 13 December.** Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible. [View the bedroom comparisons](variants/floor-mattress/index.html).
 
 **Bedroom mirror and ledge update, 13 December.** Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating oak ledge. The new mirrors are compact and portrait-oriented, with shallow ledges mounted beside the mattresses. Bedroom 1 uses the plaster strip between the pillows and wardrobe. Bedroom 2 uses the wall on the entry side of the existing bedside light. The wide and opposite views show the new pieces. Use the images to judge the look and check fixing positions against the wardrobe and door swings on site. The [release manifest](.source/image-release.json) records the prompts and image hashes.
@@ -111,7 +113,9 @@ Fluting is a local joinery treatment visible in the user's earlier stair/TV refe
 | `09-bedroom3-wide`, `09-bedroom3-detail`, `09-bedroom3-opposite` | Same base palette; clay cushion, matte ivory wardrobe with fine-grained oak accent bay and recessed charcoal pulls; matching oatmeal ripple-fold curtains clear of wardrobe doors |
 | `10-study-wide`, `10-study-storage` | Retained family/tailoring workspace; ivory shared cabinet, natural oak, soft tropical daylight |
 | `10-passage-wide`, `17-front-gallery-wide` | Light walls and floor, oak and charcoal edges, restrained framed art, daylight and greenery |
-| `11-bathroom1-wide`, `12-bathroom2-wide`, `13-bathroom3-wide` | Pale stone tiles, oak vanity, white sanitaryware, dark fittings, soft mirror glow and textured towels |
+| `11-bathroom1-wide` | Pale grey-sage vertical-stack shower end wall and niche, with a teak duckboard, sage and oatmeal waffle towels, pale stone, oak vanity and soft mirror light. |
+| `12-bathroom2-wide` | Soft olive-grey vertical-stack shower end wall and niche, with a teak duckboard and olive-grey waffle towel on the original vanity-side hook. |
+| `13-bathroom3-wide` | Dusty-clay vertical-stack shower end wall and niche, with a teak duckboard and clay waffle towel. Beige side walls frame both original frosted windows. |
 | `14-balcony-wide`, `15-terrace-wide` | Same pale surfaces, natural timber/woven seating and tropical context; terrace daylight is cooler and brighter |
 
 `05-wash-wide.png` is an earlier geometry-led revision and is not a primary photographic benchmark. Rejected direct renders are excluded from the style-reference library. Their inclusion in the working image folder does not make them style authorities.

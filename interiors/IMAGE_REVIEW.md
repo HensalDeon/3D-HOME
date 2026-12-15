@@ -1,5 +1,17 @@
 # Interior image register
 
+## Ensuite accent walls · 15 December 2026
+
+Each ensuite picks up the accent colour of its paired bedroom. Use pale grey-sage in Bathroom 1, soft olive-grey in Bathroom 2 and dusty clay in Bathroom 3. Run the narrow satin ceramic tiles in a vertical stack from floor to ceiling on the shower end wall and continue the finish inside the existing niche. Pair a teak duckboard with waffle cotton on the existing towel hooks. Bathroom 1 shows one sage and one oatmeal towel. Bathrooms 2 and 3 each show one accent towel on the hook visible in the source. The images are visual guides for tile sampling.
+
+| View | Finish |
+|---|---|
+| [11-bathroom1-wide.png](images/11-bathroom1-wide.png) | Pale grey-sage vertical-stack shower end wall and niche, with a teak duckboard, sage and oatmeal waffle towels, pale stone, oak vanity and soft mirror light. |
+| [12-bathroom2-wide.png](images/12-bathroom2-wide.png) | Soft olive-grey vertical-stack shower end wall and niche, with a teak duckboard and olive-grey waffle towel on the original vanity-side hook. |
+| [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Dusty-clay vertical-stack shower end wall and niche, with a teak duckboard and clay waffle towel. Beige side walls frame both original frosted windows. |
+
+The three photographs were reviewed visually. User acceptance is pending. [Exact prompts, inputs and output hashes](.source/image-release.json).
+
 ## Bedroom finishing details · 13 December 2026
 
 Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible. [Compare the eight views](variants/floor-mattress/index.html). [Prompts and image records](.source/image-release.json).

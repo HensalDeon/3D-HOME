@@ -880,51 +880,56 @@
     },
     "11-bathroom1-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "00dd5e32d3ca317d20fab3f89d88251bad4ce36234afdc252f1442953e3adbe5",
-      "review": "Stone counter with under-counter basin, mirror cabinet lit beneath, stoneware counter set, tiled niche with three amber bottles, large-format floor and waffle mat. Assistant visual review only; no pixel-exact geometry or measured placement certification.",
-      "reviewed_at": "2026-10-23",
-      "revision": "2026-10-23-house-finish-edit",
+      "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+      "review": "Reviewed against the source and both kitchen references. Sage tile is confined to the end wall and niche. The frosted window, three bottles, slider and flush pull, glass edge and charcoal profile, fixture placement, WC, vanity, mirror and linear drain visually match the source. One sage and one oatmeal waffle towel, with the sage towel reflected in the mirror. The slatted mat follows the source mat footprint. Tile scale and colour are visual intent.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-ensuite-accent-walls",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "pre-edit photograph at Git 7f2136ec45715d62b453b395612474c332264c2d",
+      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "house_finish_generation_history"
+      "prompt_key": "ensuite_accent_wall_generation_history"
     },
     "12-bathroom2-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "4b4f0c10543f320487f5c131c21a336bd376afd951f8c82f51a7ee132a79a641",
-      "review": "Coordinated stone counter/basin, mirror cabinet, stoneware counter set, tiled niche, large-format floor and waffle mat. Assistant visual review only; no pixel-exact geometry or measured placement certification.",
-      "reviewed_at": "2026-10-23",
-      "revision": "2026-10-23-house-finish-edit",
+      "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+      "review": "Reviewed against the source, both kitchens, the Bedroom 2 paint and Bathroom 1. Olive-grey is warmer than the sage reference and confined to the shower end wall and niche, including the relevant reflection. The original one towel is olive-grey. The slider and both flush pulls, frosted window, three niche bottles, hand spray, glass, drain/threshold, WC, vanity and mirror are visually retained. Tile scale and colour are visual intent.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-ensuite-accent-walls",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "pre-edit photograph at Git 7f2136ec45715d62b453b395612474c332264c2d",
+      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "house_finish_generation_history"
+      "prompt_key": "ensuite_accent_wall_generation_history"
     },
     "13-bathroom3-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "a0067cb596218181e9b4179ae95ba5fcd873497c250751b306ae02a966b9f06f",
-      "review": "Coordinated stone counter/basin, mirror cabinet, stoneware counter set, tiled niche, large-format floor and waffle mat; both source windows retained. Assistant visual review only; no pixel-exact geometry or measured placement certification.",
-      "reviewed_at": "2026-10-23",
-      "revision": "2026-10-23-house-finish-edit",
+      "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+      "review": "Reviewed against the source, both kitchens, Bedroom 3 and Bathroom 1. Dusty clay is limited to the shower end wall and niche, with both frosted windows and the beige side wall visually retained. The original one towel is clay. Three niche bottles, glass brace and profile, oak slider and pulls, mixer and hose, WC, vanity, drain/threshold, mirror and warm lighting remain visually aligned to the source. Tile scale and colour are visual intent.",
+      "reviewed_at": "2026-12-15",
+      "revision": "2026-12-15-ensuite-accent-walls",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "pre-edit photograph at Git 7f2136ec45715d62b453b395612474c332264c2d",
+      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide-v2.png",
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "house_finish_generation_history"
+      "prompt_key": "ensuite_accent_wall_generation_history"
     },
     "14-balcony-wide.png": {
       "status": "assistant-reviewed",
@@ -22051,6 +22056,298 @@
       "status": "assistant-reviewed",
       "user_acceptance": "pending",
       "prior_attempts": []
+    }
+  ],
+  "ensuite_accent_wall_generation_history": [
+    {
+      "image": "11-bathroom1-wide.png",
+      "date": "2026-12-15",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the original ensuite architectural photograph. Keep its exact 1451 × 1084 canvas, framing, fixed camera and perspective. Image 1 is the authority for every room surface, object and position. Images 2 and 3 are unchanged kitchen wide and detail for material response and natural photographic realism only. Image 4 is the paired bedroom, from which only the colour family of the lower two-tone paint is borrowed. Image 5, if present, is the reviewed Bathroom 1 for the tile scale, grout, sheen, teak mat construction and waffle towel styling only.\nMake exactly these localized changes:\n1. Replace the existing beige finish on ONLY the flat shower end wall inside the glass zone, the far wall containing the wide high frosted window and recessed niche. Keep its precise outline bounded by the original left and right wall corners, original ceiling edge and original floor edge. Use floor-to-ceiling handmade zellige-look glazed ceramic tiles, nominal 6.5 × 20 cm, long edge VERTICAL, stacked in a tight rectilinear grid with all rows horizontally aligned, no stagger. About 14 tile widths across a 0.9 m wall. Fine tone-on-tone grout, modest irregular glaze, gentle shade variations and subtle satin highlights, not glossy. Continue the same colour and tile inside the original niche, including its back and visible returns, while preserving the niche's position, dimensions and all three exact amber bottles. Use an unobtrusive matching slim trim at the two vertical wall junctions. Maintain existing depth, shadow and believable occlusion through the transparent glass. The rest of the walls, every side wall and the vanity wall keep their large beige tiles, including where seen in reflections. Allow the new tile to show in the existing mirror reflection only where that mirror already reflects the shower end wall. Leave the original window frame, glass, opening, sill and visible leaves unchanged.\n2. Replace the beige woven floor mat with one low removable natural teak duckboard, exact same footprint, position, angle, perspective and crop. Slender parallel flat timber slats across the shorter dimension, with small actual open gaps and natural soft contact shadows. Restrained natural muted honey wood, no orange, thick framing or tall platform.\n3. Restyle the existing hanging towels to soft cotton with a fine waffle weave. Preserve hardware, positions, hanging silhouette and reflections. Correctly recolour every reflection of an edited towel. Do not duplicate towels or add hooks.\nPreserve literally everything else, including exact original flush oak surface-sliding door with charcoal inset pull, no hinges; mirror cabinet and warm underglow; floating oak vanity, pale honed countertop, under-counter basin and black tap; soap/toothbrush tray; white close-coupled WC; exact frameless glass screen, boundary hardware and its charcoal side/top profile; linear drain and floor joints; original shower head, mixer and handheld spray wherever originally visible; ceiling downlight, exposure and time of day. Do not introduce fixtures or rearrange anything. No other wall or floor retile, glazing glare, white joints, marble, terrazzo, gold, patterned tiles, print, watermarks or new decor. Photorealistic, natural texture and light.\nBathroom 1: the new tile is pale grey-sage, a slightly lighter, desaturated mineral version of the lower Bedroom 1 paint, still distinctly sage and not mint. In Image 1 the back wall fills about x=413 to 712 between corners at y≈131–707. One continuous tile finish above and below the original window and beside the niche. The existing long towel on the left is grey-sage and its reflection in the mirror is grey-sage; the right hand towel beside the vanity stays oatmeal. Both are in the same places as Image 1. Preserve the original slim slot drain at the base of the end wall and the exact foreground cropped mat outline. Keep the existing shower controls; do not invent a handheld spray or hose if not visible in the original.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/11-bathroom1-wide.png",
+          "role": "Original ensuite photograph, camera and geometry authority",
+          "sha256": "00dd5e32d3ca317d20fab3f89d88251bad4ce36234afdc252f1442953e3adbe5",
+          "size": [
+            1451,
+            1084
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/11-bathroom1-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, house palette and material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, material response and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png",
+          "role": "Paired bedroom two-tone paint, accent colour only",
+          "sha256": "5b059939fed23e3ef438c307aeca327b2eac3d08c23e17c6c65bb5b34ca13de2",
+          "size": [
+            1536,
+            1024
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/07-bedroom1-wide-v2.png"
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "00dd5e32d3ca317d20fab3f89d88251bad4ce36234afdc252f1442953e3adbe5",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "00dd5e32d3ca317d20fab3f89d88251bad4ce36234afdc252f1442953e3adbe5",
+        "size": [
+          1451,
+          1084
+        ],
+        "role": "Original crop, geometry, fixture positions and scene"
+      },
+      "final": {
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png",
+        "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "prior_attempts": [],
+      "review": "Reviewed against the source and both kitchen references. Sage tile is confined to the end wall and niche. The frosted window, three bottles, slider and flush pull, glass edge and charcoal profile, fixture placement, WC, vanity, mirror and linear drain visually match the source. One sage and one oatmeal waffle towel, with the sage towel reflected in the mirror. The slatted mat follows the source mat footprint. Tile scale and colour are visual intent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "image": "12-bathroom2-wide.png",
+      "date": "2026-12-15",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the original ensuite architectural photograph. Keep its exact 1451 × 1084 canvas, framing, fixed camera and perspective. Image 1 is the authority for every room surface, object and position. Images 2 and 3 are unchanged kitchen wide and detail for material response and natural photographic realism only. Image 4 is the paired bedroom, from which only the colour family of the lower two-tone paint is borrowed. Image 5, if present, is the reviewed Bathroom 1 for the tile scale, grout, sheen, teak mat construction and waffle towel styling only.\nMake exactly these localized changes:\n1. Replace the existing beige finish on ONLY the flat shower end wall inside the glass zone, the far wall containing the wide high frosted window and recessed niche. Keep its precise outline bounded by the original left and right wall corners, original ceiling edge and original floor edge. Use floor-to-ceiling handmade zellige-look glazed ceramic tiles, nominal 6.5 × 20 cm, long edge VERTICAL, stacked in a tight rectilinear grid with all rows horizontally aligned, no stagger. About 14 tile widths across a 0.9 m wall. Fine tone-on-tone grout, modest irregular glaze, gentle shade variations and subtle satin highlights, not glossy. Continue the same colour and tile inside the original niche, including its back and visible returns, while preserving the niche's position, dimensions and all three exact amber bottles. Use an unobtrusive matching slim trim at the two vertical wall junctions. Maintain existing depth, shadow and believable occlusion through the transparent glass. The rest of the walls, every side wall and the vanity wall keep their large beige tiles, including where seen in reflections. Allow the new tile to show in the existing mirror reflection only where that mirror already reflects the shower end wall. Leave the original window frame, glass, opening, sill and visible leaves unchanged.\n2. Replace the beige woven floor mat with one low removable natural teak duckboard, exact same footprint, position, angle, perspective and crop. Slender parallel flat timber slats across the shorter dimension, with small actual open gaps and natural soft contact shadows. Restrained natural muted honey wood, no orange, thick framing or tall platform.\n3. Restyle the existing hanging towels to soft cotton with a fine waffle weave. Preserve hardware, positions, hanging silhouette and reflections. Correctly recolour every reflection of an edited towel. Do not duplicate towels or add hooks.\nPreserve literally everything else, including exact original flush oak surface-sliding door with charcoal inset pull, no hinges; mirror cabinet and warm underglow; floating oak vanity, pale honed countertop, under-counter basin and black tap; soap/toothbrush tray; white close-coupled WC; exact frameless glass screen, boundary hardware and its charcoal side/top profile; linear drain and floor joints; original shower head, mixer and handheld spray wherever originally visible; ceiling downlight, exposure and time of day. Do not introduce fixtures or rearrange anything. No other wall or floor retile, glazing glare, white joints, marble, terrazzo, gold, patterned tiles, print, watermarks or new decor. Photorealistic, natural texture and light.\nBathroom 2: use a soft pale olive-grey, a little warmer and more olive than Bathroom 1, visibly green with a restrained warm grey undertone, lighter than the bedroom paint. Shower end wall is approximately x=528–812, with the top at y≈175 and floor edge y≈682. Keep the HIGH window and RIGHT-offset niche exactly at their source locations. Tile only that back wall and inside the niche. Show the muted olive accent in the thin sliver of the mirror that actually reflects that wall; preserve the existing reflected frosted window and beige reflected side wall. This source has exactly one real towel, on the existing right hook by the vanity (x≈970); make that one pale olive-grey waffle cotton and include its existing reflection if visible. Leave the empty LEFT wall empty. Keep the exact shower head, glass brace, single handheld spray, hose and fittings, floor threshold/drain and original wood sliding door edges and flush black pulls.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/12-bathroom2-wide.png",
+          "role": "Original ensuite photograph, camera and geometry authority",
+          "sha256": "4b4f0c10543f320487f5c131c21a336bd376afd951f8c82f51a7ee132a79a641",
+          "size": [
+            1451,
+            1084
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/12-bathroom2-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, house palette and material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, material response and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
+          "role": "Paired bedroom two-tone paint, accent colour only",
+          "sha256": "ffeccb59d8f1bb3d1b51b3bdae94a44a3d59e5d759def1cc8636c941e4077407",
+          "size": [
+            1491,
+            1055
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/08-bedroom2-wide-v2.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png",
+          "role": "Reviewed ensuite 1, tile format, joint, sheen, mat and towel styling",
+          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+          "size": [
+            1451,
+            1084
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "4b4f0c10543f320487f5c131c21a336bd376afd951f8c82f51a7ee132a79a641",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "4b4f0c10543f320487f5c131c21a336bd376afd951f8c82f51a7ee132a79a641",
+        "size": [
+          1451,
+          1084
+        ],
+        "role": "Original crop, geometry, fixture positions and scene"
+      },
+      "final": {
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-482e6d6a-4c3a-4f9b-a565-839ed583f6ca.png",
+        "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "prior_attempts": [],
+      "review": "Reviewed against the source, both kitchens, the Bedroom 2 paint and Bathroom 1. Olive-grey is warmer than the sage reference and confined to the shower end wall and niche, including the relevant reflection. The original one towel is olive-grey. The slider and both flush pulls, frosted window, three niche bottles, hand spray, glass, drain/threshold, WC, vanity and mirror are visually retained. Tile scale and colour are visual intent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "image": "13-bathroom3-wide.png",
+      "date": "2026-12-15",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1, the original ensuite architectural photograph. Keep its exact 1451 × 1084 canvas, framing, fixed camera and perspective. Image 1 is the authority for every room surface, object and position. Images 2 and 3 are unchanged kitchen wide and detail for material response and natural photographic realism only. Image 4 is the paired bedroom, from which only the colour family of the lower two-tone paint is borrowed. Image 5, if present, is the reviewed Bathroom 1 for the tile scale, grout, sheen, teak mat construction and waffle towel styling only.\nMake exactly these localized changes:\n1. Replace the existing beige finish on ONLY the flat shower end wall inside the glass zone, the far wall containing the wide high frosted window and recessed niche. Keep its precise outline bounded by the original left and right wall corners, original ceiling edge and original floor edge. Use floor-to-ceiling handmade zellige-look glazed ceramic tiles, nominal 6.5 × 20 cm, long edge VERTICAL, stacked in a tight rectilinear grid with all rows horizontally aligned, no stagger. About 14 tile widths across a 0.9 m wall. Fine tone-on-tone grout, modest irregular glaze, gentle shade variations and subtle satin highlights, not glossy. Continue the same colour and tile inside the original niche, including its back and visible returns, while preserving the niche's position, dimensions and all three exact amber bottles. Use an unobtrusive matching slim trim at the two vertical wall junctions. Maintain existing depth, shadow and believable occlusion through the transparent glass. The rest of the walls, every side wall and the vanity wall keep their large beige tiles, including where seen in reflections. Allow the new tile to show in the existing mirror reflection only where that mirror already reflects the shower end wall. Leave the original window frame, glass, opening, sill and visible leaves unchanged.\n2. Replace the beige woven floor mat with one low removable natural teak duckboard, exact same footprint, position, angle, perspective and crop. Slender parallel flat timber slats across the shorter dimension, with small actual open gaps and natural soft contact shadows. Restrained natural muted honey wood, no orange, thick framing or tall platform.\n3. Restyle the existing hanging towels to soft cotton with a fine waffle weave. Preserve hardware, positions, hanging silhouette and reflections. Correctly recolour every reflection of an edited towel. Do not duplicate towels or add hooks.\nPreserve literally everything else, including exact original flush oak surface-sliding door with charcoal inset pull, no hinges; mirror cabinet and warm underglow; floating oak vanity, pale honed countertop, under-counter basin and black tap; soap/toothbrush tray; white close-coupled WC; exact frameless glass screen, boundary hardware and its charcoal side/top profile; linear drain and floor joints; original shower head, mixer and handheld spray wherever originally visible; ceiling downlight, exposure and time of day. Do not introduce fixtures or rearrange anything. No other wall or floor retile, glazing glare, white joints, marble, terrazzo, gold, patterned tiles, print, watermarks or new decor. Photorealistic, natural texture and light.\nBathroom 3: use dusty clay, a slightly lighter warm mineral clay-beige from the bedroom's lower paint, softly pink-brown and subdued, neither orange nor saturated. The back wall is only the far planar wall approximately x=553–839 with top y≈183 and bottom y≈693, containing the high frosted end window and the LEFT-offset niche. Preserve both REAL windows, especially the smaller side window (around x=940–996) on the PERPENDICULAR RIGHT side wall which must stay large-format beige. The mirror still reflects the high rear window and the niche at the far-left portion only; tint just those visible end-wall surfaces. This source has exactly one real towel at x≈1000 on its existing vanity-side hook. Make it dusty clay fine waffle cotton, retain any reflected portion on its existing mirror, and never add a second towel or hook. Preserve the window latches, hand spray, hose, shower glass brace, door edges and two visible flush pulls, WC and vanity at their original exact positions.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/13-bathroom3-wide.png",
+          "role": "Original ensuite photograph, camera and geometry authority",
+          "sha256": "a0067cb596218181e9b4179ae95ba5fcd873497c250751b306ae02a966b9f06f",
+          "size": [
+            1451,
+            1084
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/13-bathroom3-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, house palette and material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, material response and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/06-kitchen-detail.png"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide-v2.png",
+          "role": "Paired bedroom two-tone paint, accent colour only",
+          "sha256": "cd58de803db13935aaa955b893cce9ec36ea5470950c0581931343830a7da455",
+          "size": [
+            1536,
+            1024
+          ],
+          "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+          "project_path": "interiors/images/09-bedroom3-wide-v2.png"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png",
+          "role": "Reviewed ensuite 1, tile format, joint, sheen, mat and towel styling",
+          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+          "size": [
+            1451,
+            1084
+          ]
+        }
+      ],
+      "source_target": {
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "a0067cb596218181e9b4179ae95ba5fcd873497c250751b306ae02a966b9f06f",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "git_commit": "20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+        "sha256": "a0067cb596218181e9b4179ae95ba5fcd873497c250751b306ae02a966b9f06f",
+        "size": [
+          1451,
+          1084
+        ],
+        "role": "Original crop, geometry, fixture positions and scene"
+      },
+      "final": {
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b4681f3e-637f-4dba-83ca-f471607c360c.png",
+        "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "prior_attempts": [],
+      "review": "Reviewed against the source, both kitchens, Bedroom 3 and Bathroom 1. Dusty clay is limited to the shower end wall and niche, with both frosted windows and the beige side wall visually retained. The original one towel is clay. Three niche bottles, glass brace and profile, oak slider and pulls, mixer and hose, WC, vanity, drain/threshold, mirror and warm lighting remain visually aligned to the source. Tile scale and colour are visual intent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
     }
   ]
 }
