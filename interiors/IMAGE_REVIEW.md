@@ -1,5 +1,18 @@
 # Interior image register
 
+## Stair window in the interior photos · 16 December 2026
+
+The ground-floor stair landing has one 0.80 × 1.20 m two-panel window with a slim oak lining, charcoal sash and horizontal safety bars. The TV view shows the full opening, while the storage and overview cameras show the portion inside their left edges. The first-floor passage now shows continuous ivory plaster above the stair and retains the distant study window and Roman blind.
+
+| View | Visual review |
+|---|---|
+| [03-stair-tv-wide.png](images/03-stair-tv-wide.png) | One portrait two-panel window sits just inside the corner above the stone landing. Its oak reveal and charcoal bars sit behind the first baluster and handrail. The opening is slightly narrower than the projected guide. The original camera and joinery layout are visually retained. |
+| [04-storage-wide.png](images/04-storage-wide.png) | The left edge crops the window and the first baluster remains in front of the glass. The sill renders about 30 px lower than the guide, close to the first oak nosing. The steps and rails retain their original configuration. |
+| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source. |
+| [10-passage-wide.png](images/10-passage-wide.png) | Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](STAIR_WINDOW_INTERIORS_PROMPT.md). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
+
 ## Rear garden depth · 16 December 2026
 
 The two rear photographs depict the planned 4.03 m setback with the narrow 1.00 m north footpath and wider 2.63 m south drive. Both use the new model camera guides and carry through the dusk palette, stacked frosted fan vents and tall barred windows. A white front-loading washer sits beside the rear sink counter. Use the site plan for measured distances and positions.
@@ -25,8 +38,6 @@ The 16 December model places two stacked 0.80 × 1.20 m stair windows 2.35 m beh
 | [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Round white exhaust fan in the north side vent beside the mirror. The rear shower vent stays plain. |
 
 Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](WINDOWS_VENTS_FANS_PROMPT.md).
-
-**Out of date, checked against the model on 16 December 2026.** [03-stair-tv-wide.png](images/03-stair-tv-wide.png), [04-storage-wide.png](images/04-storage-wide.png) and [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) show a blank wall where the ground-floor stair window should be. [10-passage-wide.png](images/10-passage-wide.png) shows a high window on the stair wall that is not in the model. [Edit brief](STAIR_WINDOW_INTERIORS_PROMPT.md). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
 
 ## Exterior landscape update · 15 December 2026
 

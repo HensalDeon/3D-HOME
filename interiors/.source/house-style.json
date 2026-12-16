@@ -188,12 +188,12 @@
     {
       "file": "images/10-passage-wide.png",
       "group": "Passage and gallery",
-      "role": "Distant study window tall/low-sill with three panels, oak reveal/horizontal bars and raised Roman blind only. Visible high stair-window slice gets lining/bars only. Foreground stairs/guard/handrail, passage/artwork/light, header and floor visually retained.",
-      "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
+      "role": "Continuous ivory stair wall above the passage, with the tall barred study window and Roman blind in the distance.",
+      "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414",
       "revision": "R19",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Passage stone floor matched to the living matte appearance, without the prior bright reflective band. Fine paired grooves added to visible stone treads. Stair/guard geometry, oak rails, picture/light and distant study benches/chairs/machines/window visually retained.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-16-stair-window-interiors"
     },
     {
       "file": "images/17-front-gallery-wide.png",
@@ -253,10 +253,10 @@
     {
       "file": "images/02-ground-floor-overview-wide.png",
       "group": "Living",
-      "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
-      "role": "Ground-floor overview with the longer table, two benches, shifted divider and shorter corner-sofa run.",
+      "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
+      "role": "Ground-floor overview with the cropped stair window, two dining benches, oak divider and corner sofa.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-15-dining-for-six"
+      "presentation_revision": "2026-12-16-stair-window-interiors"
     },
     {
       "file": "images/02-living-evening.png",
@@ -444,5 +444,20 @@
       "images/22-exterior-rear-utility-wide.png"
     ],
     "role": "Raised overview and garden-level utility view based on the planned 4.03 m rear setback."
+  },
+  "stair_window_interiors_reference": {
+    "date": "2026-12-16",
+    "prompt_key": "stair_window_interiors_generation_history",
+    "model_audit": {
+      "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+      "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+    },
+    "images": [
+      "images/03-stair-tv-wide.png",
+      "images/04-storage-wide.png",
+      "images/02-ground-floor-overview-wide.png",
+      "images/10-passage-wide.png"
+    ],
+    "role": "Ground-floor stair window placement and the first-floor passage wall correction."
   }
 }

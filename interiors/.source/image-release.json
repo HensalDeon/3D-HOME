@@ -119,30 +119,69 @@
     },
     "03-stair-tv-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
-      "review": "Under-cabinet light now falls diffusely on matte stone-look floor, without a mirrored LED band. Fine paired grooves on lower stone steps; upper oak tread caps retained. TV, cabinets, basin/mirror, sofa crop and bedroom wood-look floor visually retained. Assistant visual review only; generated photographs are illustrative rather than pixel-identical or measured surface specifications.",
-      "reviewed_at": "2026-10-24",
-      "revision": "2026-10-24-common-stone-matte-floor",
-      "method": "built-in-imagegen-floor-finish-edit",
-      "geometry_source": "Pre-edit canonical photograph at 2ff86b6c42e8a8a0d527b9bcec18c0e9a81abe04, SHA-256 d4082c0b8798a91ecb2c399fbc6724741beb2a59cdfc8ce218b69c021465cd94",
+      "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+      "review": "One portrait two-panel window sits just inside the corner above the stone landing. Its oak reveal and charcoal bars sit behind the first baluster and handrail. The opening is slightly narrower than the projected guide. The original camera and joinery layout are visually retained.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-stair-window-interiors",
+      "method": "built-in-imagegen-precise-object-edit",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/03-stair-tv-wide.png",
+          "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+          "size": [
+            1531,
+            1027
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+          "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "03-stair-tv-wide",
+          "planEye": [
+            5.0,
+            4.65,
+            1.15
+          ],
+          "planTarget": [
+            0,
+            4.65,
+            1.15
+          ],
+          "verticalFov": 48,
+          "viewOffsetPx": [
+            0,
+            40
+          ]
+        }
+      },
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+        "interiors/images/02-living-wide.png",
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png"
       ],
       "user_approval": "pending",
-      "render_review": "Compared against original target, selected living floor reference where applicable and frozen kitchen wide/detail palette references. Non-floor room elements visually retained; not certified pixel-identical geometry.",
+      "render_review": "One portrait two-panel window sits just inside the corner above the stone landing. Its oak reveal and charcoal bars sit behind the first baluster and handrail. The opening is slightly narrower than the projected guide. The original camera and joinery layout are visually retained.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "common_stone_matte_floor_generation_history",
-      "prompt_id": "common-stone-matte-floor-2026-10-24-03-stair-tv-wide",
-      "presentation_revision": "common-stone-matte-floor-2026-10-24",
+      "prompt_key": "stair_window_interiors_generation_history",
+      "prompt_id": "2026-12-16-stair-window-interiors-03-stair-tv-wide",
+      "presentation_revision": "2026-12-16-stair-window-interiors",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "2ff86b6c42e8a8a0d527b9bcec18c0e9a81abe04",
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
         "path_at_commit": "interiors/images/03-stair-tv-wide.png",
-        "sha256": "d4082c0b8798a91ecb2c399fbc6724741beb2a59cdfc8ce218b69c021465cd94",
+        "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
         "size": [
           1531,
           1027
@@ -157,35 +196,72 @@
           1531,
           1027
         ],
-        "processing": "Native built-in imagegen output copied without external raster editing/resizing/cropping."
+        "processing": "Resampled from 1533 × 1026 to the original 1531 × 1027 canvas with sips."
       }
     },
     "04-storage-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
-      "review": "Foreground floor matched to living matte stone, reducing marble-like veining and reflected cabinet glow. Fine grooves on cropped stone steps; oak treads retained. TV, joinery, vase, basin/mirror, lighting and bedroom doorway visually retained. Assistant visual review only; generated photographs are illustrative rather than pixel-identical or measured surface specifications.",
-      "reviewed_at": "2026-10-24",
-      "revision": "2026-10-24-common-stone-matte-floor",
-      "method": "built-in-imagegen-floor-finish-edit",
-      "geometry_source": "Pre-edit canonical photograph at 2ff86b6c42e8a8a0d527b9bcec18c0e9a81abe04, SHA-256 05d51309262f4d7daa10e0d0168bddafc6e8f9d0b57bf71ff8889871f276d8d8",
+      "sha256": "bde6597ba03b610cac4ebe888e623256fa5a2f16578f43c2d3a333b18891835a",
+      "review": "The left edge crops the window and the first baluster remains in front of the glass. The sill renders about 30 px lower than the guide, close to the first oak nosing. The steps and rails retain their original configuration.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-stair-window-interiors",
+      "method": "built-in-imagegen-precise-object-edit",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/04-storage-wide.png",
+          "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+          "size": [
+            1531,
+            1027
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+          "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "04-storage-wide",
+          "planEye": [
+            4.6,
+            4.2,
+            1.15
+          ],
+          "planTarget": [
+            0,
+            4.2,
+            1.15
+          ],
+          "verticalFov": 38.6,
+          "viewOffsetPx": [
+            242,
+            161
+          ]
+        }
+      },
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+        "interiors/images/03-stair-tv-wide.png"
       ],
       "user_approval": "pending",
-      "render_review": "Compared against original target, selected living floor reference where applicable and frozen kitchen wide/detail palette references. Non-floor room elements visually retained; not certified pixel-identical geometry.",
+      "render_review": "The left edge crops the window and the first baluster remains in front of the glass. The sill renders about 30 px lower than the guide, close to the first oak nosing. The steps and rails retain their original configuration.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "common_stone_matte_floor_generation_history",
-      "prompt_id": "common-stone-matte-floor-2026-10-24-04-storage-wide",
-      "presentation_revision": "common-stone-matte-floor-2026-10-24",
+      "prompt_key": "stair_window_interiors_generation_history",
+      "prompt_id": "2026-12-16-stair-window-interiors-04-storage-wide",
+      "presentation_revision": "2026-12-16-stair-window-interiors",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "2ff86b6c42e8a8a0d527b9bcec18c0e9a81abe04",
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
         "path_at_commit": "interiors/images/04-storage-wide.png",
-        "sha256": "05d51309262f4d7daa10e0d0168bddafc6e8f9d0b57bf71ff8889871f276d8d8",
+        "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
         "size": [
           1531,
           1027
@@ -200,7 +276,7 @@
           1531,
           1027
         ],
-        "processing": "Native built-in imagegen output copied without external raster editing/resizing/cropping."
+        "processing": "Resampled from 1532 × 1027 to the original 1531 × 1027 canvas with sips."
       }
     },
     "05-wash-wide.png": {
@@ -819,32 +895,42 @@
     },
     "10-passage-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
-      "review": "Distant study window tall/low-sill with three panels, oak reveal/horizontal bars and raised Roman blind only. Visible high stair-window slice gets lining/bars only. Foreground stairs/guard/handrail, passage/artwork/light, header and floor visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414",
+      "review": "Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-stair-window-interiors",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
-      ],
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 5278c2ccdfe07157826e33fef12fcfcf94afd578df14baed5aa044c5d5fe3afc; only named user window/door changes supersede it.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-10-passage-wide",
+      "style_source": [],
+      "render_review": "Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained.",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/10-passage-wide.png",
+          "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "model_observation": "The high window shown on the south wall is not in the model. The real first-floor stair window is largely hidden behind the flight in the model view, and the photograph's stair covers that area."
+      },
+      "prompt_id": "2026-12-16-stair-window-interiors-10-passage-wide",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "stair_window_interiors_generation_history",
+      "presentation_revision": "2026-12-16-stair-window-interiors",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
         "path_at_commit": "interiors/images/10-passage-wide.png",
-        "sha256": "5278c2ccdfe07157826e33fef12fcfcf94afd578df14baed5aa044c5d5fe3afc",
+        "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
         "size": [
           1451,
           1084
@@ -859,7 +945,7 @@
           1451,
           1084
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Native imagegen PNG copied directly."
       },
       "window_treatment": "Tall3panel low-sill study window, oak reveal/horizontal bars and full-drop oatmeal Roman blind. No pelmet or side curtains."
     },
@@ -1210,46 +1296,72 @@
     },
     "02-ground-floor-overview-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-dining-for-six",
+      "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-stair-window-interiors",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "review": "Both benches and the shifted screen are visible at the dining end, with the sofa arm moved back. The chaise is partly cropped, so use the fit-out model for exact depth. Original stair, joinery, doorways and overall framing visually retained. Native output was one pixel wider than the source.",
+      "review": "One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "42c3b85016bf0c1ade6f270ccc331959be47662d1d51df31b425c51a575725b0",
-        "role": "Approximate model overview, for relative furniture placement only",
-        "design_source": {
-          "path": "model/src/fitout-layout.json",
-          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
+          "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+          "size": [
+            1671,
+            941
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+          "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "02-ground-floor-overview-wide",
+          "planEye": [
+            5.0,
+            2.2,
+            1.55
+          ],
+          "planTarget": [
+            2.2,
+            4.9,
+            1.3
+          ],
+          "verticalFov": 58.3,
+          "viewOffsetPx": [
+            80,
+            125
+          ],
+          "crop": "1536 x 865 from the top, to match the photograph's aspect ratio"
         }
       },
       "style_source": [
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png",
-        "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
+        "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+        "interiors/images/03-stair-tv-wide.png"
       ],
-      "render_review": "Both benches and the shifted screen are visible at the dining end, with the sofa arm moved back. The chaise is partly cropped, so use the fit-out model for exact depth. Original stair, joinery, doorways and overall framing visually retained. Native output was one pixel wider than the source.",
+      "render_review": "One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "dining_six_seat_generation_history",
-      "prompt_id": "2026-12-15-dining-for-six-02-ground-floor-overview-wide",
-      "presentation_revision": "2026-12-15-dining-for-six",
+      "prompt_key": "stair_window_interiors_generation_history",
+      "prompt_id": "2026-12-16-stair-window-interiors-02-ground-floor-overview-wide",
+      "presentation_revision": "2026-12-16-stair-window-interiors",
       "finish_revision": "common-stone-matte-floor-2026-10-24",
       "floor_reference": "images/02-living-wide.png",
       "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
       "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
       "superseded": {
-        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
         "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
+        "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
         "size": [
           1671,
           941
-        ],
-        "sha256": "231b11e8c4d656260eb6e7b9e4931145a802f2d03e5cddeb6705defd98405e14"
+        ]
       },
       "dimension_review": {
         "source": [
@@ -1260,7 +1372,7 @@
           1671,
           941
         ],
-        "processing": "Canvas width adjusted by one pixel to match the source; height unchanged."
+        "processing": "Resampled from 1672 × 941 to the original 1671 × 941 canvas with sips."
       },
       "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
       "design_source": {
@@ -24921,6 +25033,1053 @@
       },
       "processing": "Resampled the 1677 × 938 generated PNG to the original 1678 × 937 canvas using sips, with a one-pixel adjustment on each axis.",
       "review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "stair_window_interiors_generation_history": [
+    {
+      "id": "2026-12-16-stair-window-interiors-03-stair-tv-wide",
+      "image": "03-stair-tv-wide.png",
+      "date": "2026-12-16",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Edit only Image 1, 1531 × 1027. Freeze the photo’s room, camera, stair treads and all balusters and oak handrail. Add a small portrait window to the stair wall above the landing at the left, as marked in Image 2. Its outer corners are (222,224), (410,224), (410,509), (222,509) in Image 1. Start the left oak jamb immediately to the right of the existing vertical inside wall corner. At the bottom, leave the short band of ivory wall above the landing. Its right side runs through the space behind the first and up to the second baluster, with both unchanged black balusters and the oak handrail visible in front of the glass wherever they cross. Its top is slightly above the bottom end of the handrail. Create a clean recessed opening with a thin pale natural oak lining, slim charcoal sash and exactly two clear glazed vertical panels with one center mullion and nine thin evenly spaced horizontal safety bars. Show soft tropical foliage and pale boundary wall in the glass. See Image 3 for charcoal metal and grille detailing, Images 4 and 5 for the oak and warm neutral palette. No dressing on this window. Window assembly is precisely 0.80 m wide × 1.20 m tall, two-thirds as wide as tall. Keep illumination diffuse and mellow, with only a slight lift on the oak reveal and close landing. Keep the original placement, crop and appearance of all elements outside this tiny wall region, including TV, furniture, stairs, rail, joinery and underlighting, bedroom, basin and decor. Exact canvas 1531 × 1027.",
+      "brief": {
+        "path": "interiors/STAIR_WINDOW_INTERIORS_PROMPT.md",
+        "sha256": "c967766309b95b70d57c94b8ccd604f4060325c060fc4d4854a51551e1299fd2"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/03-stair-tv-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/03-stair-tv-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+          "role": "Model projection for stair window position and proportion",
+          "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-wide.png",
+          "role": "Living room window for oak reveal, charcoal sash and bars",
+          "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/images/02-living-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide for palette and lighting",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "project_path": "interiors/images/06-kitchen-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail for material realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "project_path": "interiors/images/06-kitchen-detail.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        }
+      ],
+      "source_target": {
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+        "path_at_commit": "interiors/images/03-stair-tv-wide.png",
+        "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/03-stair-tv-wide.png",
+          "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+          "size": [
+            1531,
+            1027
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+          "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "03-stair-tv-wide",
+          "planEye": [
+            5.0,
+            4.65,
+            1.15
+          ],
+          "planTarget": [
+            0,
+            4.65,
+            1.15
+          ],
+          "verticalFov": 48,
+          "viewOffsetPx": [
+            0,
+            40
+          ]
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Retouch Image 1 in place at its original 1531 × 1027 landscape canvas and identical framing. Add only one small portrait window to the blank warm-ivory wall BEHIND the staircase, over the top landing of the short stone starter run. Image 2 is solely the location and scale guide. In Image 1 the outer trim occupies x≈222–410, y≈224–509 measured from top left. Its left jamb sits nearly flush with the wall corner at x≈220, its sill lies about 20 px above the landing, and the original first two slim vertical black balusters (x≈376 and 408) plus their sloping oak handrail remain intact and occlude the opening where they cross. Keep every stair, stair profile and railing pixel in place visibly. Do not shift the window left onto the side wall or right and up along the flight.\nThe whole opening is visible in portrait 2:3 proportions (0.80 m wide × 1.20 m high). Recessed slim muted oak reveal, slim matte charcoal sash with exactly TWO clear glass panels and a single central vertical mullion. Thin uniformly spaced horizontal charcoal safety grill bars across the glass, about nine bars. Image 3 shows the living window finish and grill style; use its style on this smaller two-panel opening. Images 4 and 5 guide oak colour and material response. A plain pale boundary wall and softly blurred tropical greenery seen through the clear glass. No pelmet, curtain, blind, frost, extra border or sill furniture. Gentle diffuse daylight catches the reveal and nearest landing.\nPreserve Image 1 exactly in all other respects, especially the camera and wall corners, ceilings, all steps and balusters and handrail, sofa slice, under-stair TV and reflection, storage joinery and lights, vase, mirror, basin, bedroom doorway and floor. Warm exposure identical outside the immediate window area. This is a local photographic edit. Keep the original size and exact crop. No text or watermark.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/03-stair-tv-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-wide.png",
+              "role": "Living room window for oak reveal, charcoal sash and bars",
+              "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/images/02-living-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide for palette and lighting",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ],
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 5,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail for material realism",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ],
+              "project_path": "interiors/images/06-kitchen-detail.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d080e37d-5f60-4fbe-ae92-47bb8fe73ba9.png",
+          "export": {
+            "sha256": "b4625bc06488a3fda2575c74b2946c19eee9ccf45f19c1a709ba043bbe559af1",
+            "size": [
+              1532,
+              1027
+            ]
+          },
+          "review": "Window sill nearly touches the landing trim and the daylight patch reads too strongly."
+        },
+        {
+          "prompt": "Retouch Image 1 in place at its original 1531 × 1027 landscape canvas and identical framing. Add only one small portrait window to the blank warm-ivory wall BEHIND the staircase, over the top landing of the short stone starter run. Image 2 is solely the location and scale guide. In Image 1 the outer trim occupies x≈222–410, y≈224–509 measured from top left. Its left jamb sits nearly flush with the wall corner at x≈220, its sill lies about 20 px above the landing, and the original first two slim vertical black balusters (x≈376 and 408) plus their sloping oak handrail remain intact and occlude the opening where they cross. Keep every stair, stair profile and railing pixel in place visibly. Do not shift the window left onto the side wall or right and up along the flight.\nThe whole opening is visible in portrait 2:3 proportions (0.80 m wide × 1.20 m high). Recessed slim muted oak reveal, slim matte charcoal sash with exactly TWO clear glass panels and a single central vertical mullion. Thin uniformly spaced horizontal charcoal safety grill bars across the glass, about nine bars. Image 3 shows the living window finish and grill style; use its style on this smaller two-panel opening. Images 4 and 5 guide oak colour and material response. A plain pale boundary wall and softly blurred tropical greenery seen through the clear glass. No pelmet, curtain, blind, frost, extra border or sill furniture. Gentle diffuse daylight catches the reveal and nearest landing.\nPreserve Image 1 exactly in all other respects, especially the camera and wall corners, ceilings, all steps and balusters and handrail, sofa slice, under-stair TV and reflection, storage joinery and lights, vase, mirror, basin, bedroom doorway and floor. Warm exposure identical outside the immediate window area. This is a local photographic edit. Keep the original size and exact crop. No text or watermark.\nThe coordinates specify the outside of the oak lining. Align the top edge at y=224, bottom edge at y=509, the left at x=222, and the right behind the SECOND original baluster at x=410. It should be about 188 pixels wide by 285 high. The left vertical corner seam runs continuously into the area above and below the opening. The daylight gently lifts the inside reveal only with very slight spill onto the stone; avoid distinct bright patches or any departure from the original exposure, floor texture or joinery.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/03-stair-tv-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "288d0dc8e89a93a18215378c0eb84a60d04a93bbf2e0863711d28b298395b435",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-wide.png",
+              "role": "Living room window for oak reveal, charcoal sash and bars",
+              "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/images/02-living-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide for palette and lighting",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ],
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 5,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail for material realism",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ],
+              "project_path": "interiors/images/06-kitchen-detail.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ab2dc1da-5633-4797-89f4-95bf3be8d035.png",
+          "export": {
+            "sha256": "b853b8f9894496c5056f9dfefcd9b2274c9ec885740d6c119d98b8275bfaf110",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "Sill sits too close to the landing and the first baluster bows across the glass."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/03-stair-tv-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9d5c1e98-bc90-4c64-945b-107954dc2cd3.png",
+        "native_export": {
+          "sha256": "b02d7add15590bc5605074b873f2d156562239e6c6c66ae0850a794eeb6a6864",
+          "size": [
+            1533,
+            1026
+          ]
+        },
+        "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1533 × 1026 to the original 1531 × 1027 canvas with sips.",
+      "review": "One portrait two-panel window sits just inside the corner above the stone landing. Its oak reveal and charcoal bars sit behind the first baluster and handrail. The opening is slightly narrower than the projected guide. The original camera and joinery layout are visually retained.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-stair-window-interiors-04-storage-wide",
+      "image": "04-storage-wide.png",
+      "date": "2026-12-16",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Precisely retouch the extreme left edge of photo 1 (1531 × 1027). Put the right-hand slice of the stair window from photo 3 into the wall as positioned by the flat guide 2. The top-left 11.2% of the photo width is the only area being edited. The upper oak trim is at y=6 px. The right oak jamb is at x=172 px. The entire bottom oak trim sits at y=389–396 px, just ABOVE the point where the original first black baluster meets the projecting wood stair nosing at y=418. Leave a visible strip of ivory plaster between the window bottom and the stone landing edge y=446. The original foreground handrail and baluster at x=151 stay exactly in place in front of the glass. Behind them, horizontally barred clear glazing, a thin charcoal frame and oak lining with soft palms beyond, matching photo 3. The window continues out through the left image edge. Keep the exact staircase and both its stone and oak nosings in photo 1, with all furniture, fittings, artwork, room lighting, flooring and decor. Preserve the entire photo framing and resolution. Add only the cropped window.",
+      "brief": {
+        "path": "interiors/STAIR_WINDOW_INTERIORS_PROMPT.md",
+        "sha256": "c967766309b95b70d57c94b8ccd604f4060325c060fc4d4854a51551e1299fd2"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/04-storage-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+          "role": "Model projection for stair window position and proportion",
+          "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 3,
+          "path": "/tmp/hensal-stair-interiors-03-final.png",
+          "role": "Reviewed TV and stair view for the same window finish and detailing",
+          "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/03-stair-tv-wide.png"
+        }
+      ],
+      "source_target": {
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+        "path_at_commit": "interiors/images/04-storage-wide.png",
+        "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/04-storage-wide.png",
+          "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+          "size": [
+            1531,
+            1027
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+          "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "04-storage-wide",
+          "planEye": [
+            4.6,
+            4.2,
+            1.15
+          ],
+          "planTarget": [
+            0,
+            4.2,
+            1.15
+          ],
+          "verticalFov": 38.6,
+          "viewOffsetPx": [
+            242,
+            161
+          ]
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Local photo edit of Image 1 only, retaining its exact 1531 × 1027 crop. Add the visible cropped right portion of the SAME two-panel stair window from the reviewed Image 3, projecting it on the blank warm ivory wall behind the stair at the extreme LEFT as shown by Image 2. The left part of the opening and its left jamb are naturally outside the photo. Make the visible window touch the left image edge, with the existing plaster above a top edge only about 6–12 px below the top of the photo, the right oak jamb at x≈172 px, and the sill around y≈394 px, just above the stone landing. Show only the visible right segment of the two-panel opening. Its central sash divider might be around x≈55–65. Preserve the original sloping oak rail and vertical charcoal baluster at x≈151 with its base on the same stair tread. They cross in front of this window. The second baluster stays where it is right of the frame. No baluster, handrail, stair, or wall changes. Image 2 determines opening placement only. Image 3 determines light oak reveal, charcoal frame and horizontal bar style, and the same soft tropical foliage and pale boundary wall in the clear glazing. Very gentle daylight, no hard rays, no curtains, pelmet or blind.\nKeep Image 1 intact visually everywhere else: exact camera, under-stair cupboards, TV, LED glow, vase, sink, mirror, stairs, pale matte floor, bedroom and doorway, lights and original warm exposure. This is a tiny localized addition at the left edge. Do not zoom to fit the entire opening. Return original landscape size and framing, no text or watermark.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a2a08143-4545-43d4-bb21-8c788a0d7128.png",
+          "export": {
+            "sha256": "49e9052c39c2c624e0e1c22d294eccec2190bde2688603a47f0896c8bcecc839",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "The window runs down to the first oak nosing."
+        },
+        {
+          "prompt": "Local photo edit of Image 1 only, retaining its exact 1531 × 1027 crop. Add the visible cropped right portion of the SAME two-panel stair window from the reviewed Image 3, projecting it on the blank warm ivory wall behind the stair at the extreme LEFT as shown by Image 2. The left part of the opening and its left jamb are naturally outside the photo. Make the visible window touch the left image edge, with the existing plaster above a top edge only about 6–12 px below the top of the photo, the right oak jamb at x≈172 px, and the sill around y≈394 px, just above the stone landing. Show only the visible right segment of the two-panel opening. Its central sash divider might be around x≈55–65. Preserve the original sloping oak rail and vertical charcoal baluster at x≈151 with its base on the same stair tread. They cross in front of this window. The second baluster stays where it is right of the frame. No baluster, handrail, stair, or wall changes. Image 2 determines opening placement only. Image 3 determines light oak reveal, charcoal frame and horizontal bar style, and the same soft tropical foliage and pale boundary wall in the clear glazing. Very gentle daylight, no hard rays, no curtains, pelmet or blind.\nKeep Image 1 intact visually everywhere else: exact camera, under-stair cupboards, TV, LED glow, vase, sink, mirror, stairs, pale matte floor, bedroom and doorway, lights and original warm exposure. This is a tiny localized addition at the left edge. Do not zoom to fit the entire opening. Return original landscape size and framing, no text or watermark.\nThe cropped window's ENTIRE sill must stay at about 38% of the photo height (y=394), roughly 52 px above the end landing and 24 px above the first black post's base on the wood stair tread. There is a distinct band of warm plaster BELOW the window, behind that black baluster and above both the stone landing and first oak nosing. The window right edge is 11.2% across the canvas. Follow the blue opening position in Image 2 and the original photo's stair, preserving the margin below the window and the exact original treads and rail.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-6326836d-9efc-425a-8a5c-55387cc885d0.png",
+          "export": {
+            "sha256": "f7b2589fe302c1826c370e67d9d2a7db3407d77c3b9f79ac1c14fd5d4560d5e9",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "The sill is low and the stone landing trim drifts."
+        },
+        {
+          "prompt": "One small edit to Image 1 (1531 × 1027 landscape). Add a cropped window slice on the extreme left wall, above the landing, using Image 2 for its location and Image 3 for the oak trim, charcoal metal, barred clear glazing and view. KEEP its bottom noticeably higher than the first stair tread and the landing: a broad continuous band of original ivory plaster must visibly separate the entire bottom sill from the first stair tread and its black baluster foot. Aim to put the sill about 60 px higher than the stone landing edge. Do not join the sill to wood nosing or skirting. Match the guide's upper-left cropped rectangle, with top trim just below the top of the image, left jamb out of frame and slim right oak jamb about x=172. Preserve the source baluster in front of the right glass and all of the original rail. Leave the rest of the scene alone, exactly as cropped, lit and furnished in Image 1.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-7536733d-3e95-45a4-8ed7-5faab015e0fd.png",
+          "export": {
+            "sha256": "1022357ed1b26c49b5fdad134b89be28f661a7778879d7991c61a3462f150533",
+            "size": [
+              1532,
+              1027
+            ]
+          },
+          "review": "The sill is close to the guide, but the original rail gains an extra post and brace and the stone landing changes."
+        },
+        {
+          "prompt": "In Image 1, add the cropped window in Image 2’s exact rectangle on the far left wall: top line y=6, right line x=172, bottom line y=394 on the unaltered original 1531 × 1027 framing, with the left side out of frame. Keep the existing landing and its stone skirting at y≈447, and the oak first stair nosing starting at x≈119 y≈418. Place the sill above them. The original black post at x≈151 continues in front of the glass, ending exactly at the original oak handrail y≈115. There is bare wall or window behind and above this handrail as originally seen, without another post, brace, rail or fitting. Use the cropped right side of the clear two-sash window from Image 3, with a small apparent central mullion near the left edge, thin horizontal bars and oak lining with palms beyond. This window is the only edit. Keep the entire original photo and light everywhere else, at 1531 × 1027.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e03fee7e-ca9e-4178-b4b3-62584def90b0.png",
+          "export": {
+            "sha256": "80ae1667dc0dd4291d0dde69b89589bc20eafb22e07e5b2fc9a9534779038e83",
+            "size": [
+              1532,
+              1027
+            ]
+          },
+          "review": "The handrail start and stone top step shift."
+        },
+        {
+          "prompt": "Make one small edit to Image 1. In the far left of the original photograph, add the cropped window visible in the blue rectangle in Image 2, using Image 3's oak reveal, two-panel sash, horizontal black bars and soft palms and ivory boundary wall. Original crop 1531 × 1027. The new opening is only in the top left 175 × 395 pixels, open to the left image edge, with the end of its sill about one-fifth of a stone riser higher than the bottom of the first baluster. This sill must appear clearly separated from the stone and oak stairs. Leave the original steps, landing, skirting, railing and every other element in their exact positions, including the first original baluster overlapping the right end of the glass. This is a tiny wall-only photographic retouch. Keep the original ceiling, wall colours, stairs, TV, joinery, mirror, basin, door, vase, floor, and lights unmodified.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/04-storage-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "27c80026a05baefb4fa2059c444a55cbffee4da8c74726a7340612989aa91f0d",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ca121628-2b09-4654-90b5-786666267bb4.png",
+          "export": {
+            "sha256": "544b224ada0cd6bc0b6165180eebe2b85a475795b4e5430718286e8f8c134406",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "The narrower opening ends before the first baluster, losing the intended overlap."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/04-storage-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-95632ecf-e614-43c7-a766-c2ce59ed4905.png",
+        "native_export": {
+          "sha256": "4fff0cb62ab7465ae4cf042a3bbed47e0a92ae248dc456cb0eb4f70135059294",
+          "size": [
+            1532,
+            1027
+          ]
+        },
+        "sha256": "bde6597ba03b610cac4ebe888e623256fa5a2f16578f43c2d3a333b18891835a",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1532 × 1027 to the original 1531 × 1027 canvas with sips.",
+      "review": "The left edge crops the window and the first baluster remains in front of the glass. The sill renders about 30 px lower than the guide, close to the first oak nosing. The steps and rails retain their original configuration.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-stair-window-interiors-02-ground-floor-overview-wide",
+      "image": "02-ground-floor-overview-wide.png",
+      "date": "2026-12-16",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Edit only Image 1, preserving its exact 1671 × 941 landscape crop. On its extreme left, add a naturally cropped glimpse of the same stair window seen in reviewed Image 3. Image 2 is a model guide only for the opening coordinates and projected proportions. Most of the window is OUTSIDE the image to the left. Only the rightmost slice is visible, touching the left pixel edge with no left jamb in the image. Show the thin right jamb near x≈100–104 px, with the shape spanning from about y≈192 at the top to y≈487 at the sill by the landing. The head and sill follow the slight oblique slope of the wall as in Image 2. Keep the stone stair treads where they are and let them occlude any window portion in front of which they pass. The visible slice ends well to the left of the first black baluster and oak handrail (x≈215), with uninterrupted plaster in between. Do not shift the window inward to show the full two-sash unit or force a central divider into the slice. Match Image 3's clear glazing, horizontal charcoal safety bars, muted-oak reveal, soft palms and pale boundary wall. No dressing and only gentle reflected daylight local to the window. Preserve the exact framing, walls, treads, stair and rail, the entire right living/dining area and window with curtain, table with both benches, sofa, divider, TV, basin, bedroom doorway, lights, cabinet, lamp, vases, warm exposure and all existing soft sunlight on the floor. No additional modifications, text or watermark.",
+      "brief": {
+        "path": "interiors/STAIR_WINDOW_INTERIORS_PROMPT.md",
+        "sha256": "c967766309b95b70d57c94b8ccd604f4060325c060fc4d4854a51551e1299fd2"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+          "size": [
+            1671,
+            941
+          ],
+          "project_path": "interiors/images/02-ground-floor-overview-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+          "role": "Model projection for stair window position and proportion",
+          "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+          "size": [
+            1536,
+            865
+          ],
+          "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        },
+        {
+          "image_number": 3,
+          "path": "/tmp/hensal-stair-interiors-03-final.png",
+          "role": "Reviewed TV and stair view for the same window finish and detailing",
+          "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/03-stair-tv-wide.png"
+        }
+      ],
+      "source_target": {
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+        "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
+        "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+        "size": [
+          1671,
+          941
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
+          "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+          "size": [
+            1671,
+            941
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+          "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+          "role": "Model projection for stair window position and proportion"
+        },
+        "camera": {
+          "id": "02-ground-floor-overview-wide",
+          "planEye": [
+            5.0,
+            2.2,
+            1.55
+          ],
+          "planTarget": [
+            2.2,
+            4.9,
+            1.3
+          ],
+          "verticalFov": 58.3,
+          "viewOffsetPx": [
+            80,
+            125
+          ],
+          "crop": "1536 x 865 from the top, to match the photograph's aspect ratio"
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Edit only Image 1, preserving its exact 1671 × 941 landscape crop. On its extreme left, add a naturally cropped glimpse of the same stair window seen in reviewed Image 3. Image 2 is a model guide only for the opening coordinates and projected proportions. Most of the window is OUTSIDE the image to the left. Only the rightmost slice is visible, touching the left pixel edge with no left jamb in the image. Show the thin right jamb near x≈100–104 px, with the shape spanning from about y≈192 at the top to y≈487 at the sill by the landing. The head and sill follow the slight oblique slope of the wall as in Image 2. Keep the stone stair treads where they are and let them occlude any window portion in front of which they pass. The visible slice ends well to the left of the first black baluster and oak handrail (x≈215), with uninterrupted plaster in between. Do not shift the window inward to show the full two-sash unit or force a central divider into the slice. Match Image 3's clear glazing, horizontal charcoal safety bars, muted-oak reveal, soft palms and pale boundary wall. No dressing and only gentle reflected daylight local to the window. Preserve the exact framing, walls, treads, stair and rail, the entire right living/dining area and window with curtain, table with both benches, sofa, divider, TV, basin, bedroom doorway, lights, cabinet, lamp, vases, warm exposure and all existing soft sunlight on the floor. No additional modifications, text or watermark.\nFor the tiny patch, follow these specific projected corners for the visible trim: from (0,192) at the left image edge to (101,201) at the head's right end, then to (104,487) at the sill's right end (where the original stone tread can cover it), and (0,495) at the left image edge. Those points are approximate guides for the in-perspective shape. Its right jamb is 6.2% of the canvas width from the left edge, so the window is cut off by the edge at 104 px of visible width. Freeze Image 1's white balance, preserve its soft tan and creamy ivory and don't warm or brighten the rest of the scene.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+              "size": [
+                1671,
+                941
+              ],
+              "project_path": "interiors/images/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+              "size": [
+                1536,
+                865
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-76036e74-6c13-48ad-b42c-f97c33b78f4e.png",
+          "export": {
+            "sha256": "b442e20bd5b83710865789efb00a48f3a5fc55ad1425f2df5f2c95e09ddc06e5",
+            "size": [
+              1672,
+              941
+            ]
+          },
+          "review": "The sill gets too close to the landing skirting."
+        },
+        {
+          "prompt": "Exact 1671 × 941 local edit of photo 1 using the cropped window area in guide 2. Add the RIGHTMOST 104-pixel-wide portion of the same stair window as photo 3, cut off by the left frame. The window is wholly on the plaster ABOVE the top landing skirting. Its lower right corner is near (104,487), about 25 px higher than the horizontal skirting edge at left y=512. The top-right corner is near (102,200). Charcoal horizontal window bars, fine charcoal sash, slim oak reveal, soft palms and pale boundary wall. The first stair baluster sits far to the right of the crop just as it does in photo 1. Preserve photo 1 including all stairs and trim, its muted ivory daylight and exact original framing, contents, exposure, texture and colour. This is only a small edit on the extreme left wall.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+              "size": [
+                1671,
+                941
+              ],
+              "project_path": "interiors/images/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+              "size": [
+                1536,
+                865
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-7772971e-76a3-409f-809f-32fddb545b2f.png",
+          "export": {
+            "sha256": "f79085b45455996154a9024e8fd5c5675a64916721841186bad30c7f7e7430ce",
+            "size": [
+              1670,
+              941
+            ]
+          },
+          "review": "The view remains too narrow and warmer than the source."
+        },
+        {
+          "prompt": "Preserve this exact Image 1 photograph, 1671 by 941 pixels, and insert only the small cropped portion of the stair window at the very left border. Transfer the BLUE window footprint from Image 2, scaled to Image 1, precisely up to the slim oak trim: 6.2 percent of the full photo wide on the left, with upper right corner about 102 pixels from left and 200 pixels below the top, lower right corner approximately 104 from left and 487 from top. The left jamb is out of frame. This window footprint floats a little above the stone landing and is well left of the stair balusters. Use Image 3 to reproduce the slim oak reveal and charcoal sash, with clear softly lit tropical greenery and pale garden wall and delicate horizontal bars. Treat the remainder of photo 1 as locked. Keep its soft pale mostly neutral daylight, existing tone, stair geometry, rail, TV and storage, sofa, dining, lights and shadows. No window dressing and no other objects.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+              "size": [
+                1671,
+                941
+              ],
+              "project_path": "interiors/images/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+              "size": [
+                1536,
+                865
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2010109e-6e1e-41c6-859b-04b9136ec178.png",
+          "export": {
+            "sha256": "95b37ca1c576c58314abb1efe285cc765bdbfbff731403879cce09f0f7665e2e",
+            "size": [
+              1670,
+              941
+            ]
+          },
+          "review": "The head is too high and the sill clips the stone skirting."
+        },
+        {
+          "prompt": "Photographic retouch, match Image 1 pixel for pixel outside one very small addition on the far left stair wall. Place the cropped right slice of Image 3's window over Image 2's blue window footprint, in the perspective of Image 1. The width visible in frame, including the right oak jamb, is about 105 px on the 1671 × 941 original canvas. The right jamb runs from approximately 21.5% to 51.5% of the way down the photo, ending above the old stone skirting. From the jamb the top and bottom casing extend out of the left edge, so the window stays visibly cropped. Its visible width should be about half the distance from the left edge to the first original stair baluster. The position is behind the stair, far to the left of the handrail. Use translucent clear glass with soft greenery and pale wall, thin charcoal horizontal bars and the exact slim muted oak lining of Image 3, without curtains. Camera, original dimensions, stairs, stone skirting, furniture, texture, white balance and lighting remain those of Image 1. Add only this cropped window slice.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-ground-floor-overview-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+              "size": [
+                1671,
+                941
+              ],
+              "project_path": "interiors/images/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "role": "Model projection for stair window position and proportion",
+              "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+              "size": [
+                1536,
+                865
+              ],
+              "project_path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+              "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+            },
+            {
+              "image_number": 3,
+              "path": "/tmp/hensal-stair-interiors-03-final.png",
+              "role": "Reviewed TV and stair view for the same window finish and detailing",
+              "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/03-stair-tv-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8d6fd755-0775-4bd0-9444-7f079d683334.png",
+          "export": {
+            "sha256": "2596b4ad0e7d4cd62fd6ecd40722211ebaa34e922ec76f41b53e5bd82569c352",
+            "size": [
+              1670,
+              941
+            ]
+          },
+          "review": "The opening head is too high and the right trim aligns exactly with the skirting step."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/02-ground-floor-overview-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-8a5187bb-cefe-4505-b276-cdf7bca5559d.png",
+        "native_export": {
+          "sha256": "55762073a841032eb71e23b4cdc475bf971c44f8ba07acbb6dc227dedb4aa874",
+          "size": [
+            1672,
+            941
+          ]
+        },
+        "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
+        "size": [
+          1671,
+          941
+        ]
+      },
+      "processing": "Resampled from 1672 × 941 to the original 1671 × 941 canvas with sips.",
+      "review": "One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-stair-window-interiors-10-passage-wide",
+      "image": "10-passage-wide.png",
+      "date": "2026-12-16",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Perform one tiny local architectural retouch to this exact 1451 × 1084 landscape photo. At the TOP edge toward the right, x≈1062–1135 and y≈0–82, on the long warm ivory wall behind the upper stair, remove the little cropped window entirely, including the oak reveal, all charcoal bars, trim and glass. Fill only that small area up to the top edge with seamless warm-ivory plaster following the same plane, fine texture, and soft illumination gradient as its immediately adjacent wall. The resulting upper-right wall is continuous blank plaster. The real stair window is hidden behind the flight in this view. Keep the tall barred window and Roman shade at the end of the distant study, exactly as pictured, as well as the sunlit study floor. Freeze all other pixels visually, including camera and original canvas, stair flights, rail geometry and every baluster, warm house lighting, art, floor, shelves and doors. No new openings, decoration, text or watermark. Return the entire source photo at its original exact crop and 1451 × 1084 canvas.",
+      "brief": {
+        "path": "interiors/STAIR_WINDOW_INTERIORS_PROMPT.md",
+        "sha256": "c967766309b95b70d57c94b8ccd604f4060325c060fc4d4854a51551e1299fd2"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/10-passage-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
+          "size": [
+            1451,
+            1084
+          ],
+          "project_path": "interiors/images/10-passage-wide.png",
+          "git_commit": "65b3506eac61306e15490274774db5254803d4b2"
+        }
+      ],
+      "source_target": {
+        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+        "path_at_commit": "interiors/images/10-passage-wide.png",
+        "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
+          "path_at_commit": "interiors/images/10-passage-wide.png",
+          "sha256": "6bc031e90e6e48e7978a2cdd445c13a1da0dea383bb8ee24f4a6ae73ebc6ce88",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
+        },
+        "model_observation": "The high window shown on the south wall is not in the model. The real first-floor stair window is largely hidden behind the flight in the model view, and the photograph's stair covers that area."
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/10-passage-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-dfe9c65f-acc0-4994-8e54-10decb45c0e1.png",
+        "native_export": {
+          "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }
