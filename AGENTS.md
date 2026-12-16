@@ -1,0 +1,121 @@
+# Hensal dream home: handoff for coding agents
+
+This repo holds the plans, the 3D explorer and the presentation photographs for a compact three-bedroom house in Kerala. It is a personal project. The owner reviews everything visually and makes the design decisions; your job is to keep the drawings, the model and the photographs consistent with those decisions.
+
+Read this file first. Before touching any photograph, also read [interiors/AGENTS.md](interiors/AGENTS.md).
+
+## The house in one paragraph
+
+- **Plot:** 4 cents, about 9.70 × 16.80 m, east-facing, onto a 3.6 m private road.
+- **House footprint:** 6.07 × 9.77 m, with a ground floor, a first floor and a roof terrace with a stair room.
+- **Setbacks:**
+  - East front yard: 3.0 m.
+  - South parking strip: 2.63 m, car bay 2.50 × 5.00 m.
+  - North walkway: 1.0 m, with the well at the north-east corner and the septic tank at the north-west.
+  - West rear garden: 4.03 m.
+- **Rooms:** three bedrooms, each with a compact ensuite (1.215 × 2.100 m). The stair runs along the south wall, the kitchen is south-east, and the living and dining are north-east.
+- **Gross area:** 638.34 sq ft ground + 629.84 sq ft first = 1,268.19 sq ft, or 1,365.28 sq ft including the roof enclosure.
+
+**Coordinates everywhere:** plan x increases north, plan y increases west, in metres, with the origin at the house's east/south corner. Floor levels: ground +0.45, first +3.45, roof +6.45. The model maps plan to world as `V(x,h,y) = (x-3, h, 4.85-y)`.
+
+## Where things live
+
+| Path | What it is |
+|---|---|
+| `drawings/compact-v4/.source/make_ensuite_plans.py` | **The architecture source.** Window and door schedules (`FRONT_GF`, `REAR_GF`, `SIDE_GF` and their `FF` counterparts), room boxes, bathroom layouts, elevations, and `validate()` assertions. |
+| `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 12-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
+| `drawings/compact-v4/.source/under_stair_revision.py` | Sheet 03 text blocks and the under-stair revision. |
+| `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, windows (grills, pelmets, clear zone), window hoods, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
+| `model/src/storage-layout.json`, `under-stair-layout.json`, `stair-passage-layout.json`, `structural-frame.json` | Other shared sources: wardrobes and lofts, the under-stair TV and basin, the first-floor stair passage, and the conceptual frame. |
+| `model/src/finishes.json` | Display palette and texture scales for the 3D model only. |
+| `model/src/house.js` | Builds the Three.js house (`createHouse()`). It **must stay Node-safe**, because the tests run it in Node. |
+| `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
+| `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. |
+| `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
+| `model/scripts/*.test.mjs` | `npm test` (44 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans. |
+| `drawings/compact-v4/interactive-3d.html` | Built standalone explorer. It is generated, and it embeds the sheets and the PDF. |
+| `interiors/images/` | Canonical presentation photographs (Codex-generated). |
+| `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
+| `interiors/.source/geometry/<topic>-<date>/` | Flat model renders, with an `audit.json`, used as placement guides for photo edits. |
+| `interiors/*_PROMPT.md` | Codex prompts waiting to be run (see "Pending work"). |
+
+## Build pipeline (strict order)
+
+Each step embeds the output of the one before it, so running them out of order silently ships stale sheets inside the model.
+
+```sh
+cd drawings/compact-v4/.source && /usr/bin/python3 make_complete_plans.py   # sheets, PDF, index.html, dimensions.json; runs validate()
+cd ../../../model
+/usr/bin/python3 scripts/extract_plan.py      # plan-data.json (includes the PDF sha256)
+/usr/bin/python3 scripts/make_assets.py       # src/assets.json (sheets + PDF)
+node scripts/revision-review.mjs              # src/revision-assets.json
+npm run build                                 # writes drawings/compact-v4/interactive-3d.html
+npm test                                      # must be 44/44 (or more if you add tests)
+PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
+  node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
+```
+
+**Environment and its traps:**
+- **Python:** use `/usr/bin/python3` (3.9, which has reportlab and pymupdf). Homebrew `python3` lacks them.
+- **Chromium:** if the path above is missing, `ls ~/Library/Caches/ms-playwright/`.
+- **Playwright scripts** must sit inside `model/` to resolve `@playwright/test`. Copy a script in, run it, then delete it.
+- **Dev server:** `npm run dev` uses port 5173, which the owner often has open. Start your own on another port (`npx vite --host 127.0.0.1 --port 5174 --strictPort`) and stop only that one.
+- **Stale check:** `revision-browser-check.mjs` is stale (it asserts on old R14 dialog text). Don't treat its failure as a regression.
+
+**Sheet text overflows silently.** After editing any sheet body text, render the PNG and look at the bottom of the text column. Apostrophes inside the single-quoted Python strings break the build, so reword instead.
+
+**Geometry references for photo edits:** `model/scripts/interior-references.mjs` projects the real meshes for interior cameras. For exterior views, copy it into `model/`, collect `h.root` instead of a single level, and change the `../src/` imports to `./src/`. Convert the PPM output with `sips -s format png`.
+
+## Working rules
+
+- **Git:**
+  - Work on the `dev` branch, and commit only when the owner asks.
+  - **Never push.**
+  - Never commit `.env`, which holds the image-generation key and is git-ignored.
+  - End commit messages with a `Co-Authored-By:` line for the model you are.
+- **Single sources of truth:** change geometry in `make_ensuite_plans.py` or the shared JSON files, then run the whole pipeline. Never patch generated files or let the drawings and model drift apart.
+- **Tests:** add or adjust a test with every design change, saying why in a dated comment, for example `// 16 Dec 2026: ...`.
+- **Dated notes:** record decisions in the relevant JSON `note` fields and in `model/README.md`, both with dates.
+- **Photographs:**
+  - Follow [interiors/AGENTS.md](interiors/AGENTS.md). The kitchen wide and kitchen detail photos govern palette.
+  - Each photo is the camera authority for its own edit, and plain model renders never replace a finished photo.
+  - Assistant review is separate from user acceptance.
+  - When the model changes, list the photos that went out of date in `IMAGE_REVIEW.md` and write a Codex prompt for them.
+- **Loose decor** in the photos (rugs, lamps, cushions, art, plants, towels) is staging and is not scheduled or modelled.
+- **Verify visually:** check every change by rendering the model or the sheet and looking at it, not only by running the tests.
+
+## Decisions already made (do not re-propose)
+
+- **R20** (23 Oct 2026) is the design of record. Fit-out from the accepted images is coordinated through `fitout-layout.json`.
+- **Ensuite doors** stay surface sliders. A hinged inward door hits the WC in a 1.215 m wide room, and the owner chose sliders.
+- **Windows:**
+  - The tall windows are three-panel, 1.50 × 1.90 m, sill +0.30, with charcoal sash outside, oak lining inside, horizontal charcoal grill bars, and oak pelmets in the bedrooms and living/dining.
+  - Only the kitchen hood and the shower fittings under the ensuite vents may stand in a window's 0.25 m clear zone.
+- **Living and dining:**
+  - L sofa with chaise; the north-east prayer niche is removed.
+  - The TV is 43-inch on a full-motion mount; the owner kept it over a 55-inch.
+  - Dining seats six every day: a 1.50 × 0.80 m table between a window bench and a backless room-side bench, with no chairs.
+  - The slatted screen stays. The north sofa run was shortened by 0.30 m instead, and the chaise is 0.66 m deep, matching the main run.
+  - The 0.85 m rear route is fixed.
+- **Exterior:**
+  - The oak cladding is limited to the entrance panel, the balcony ceiling and the strip beside it, the rooftop stair room and the rear. The front roof band and the south wall are plain white render.
+  - Landscape: warm mid-grey pavers with charcoal borders, a ribbon drive on the south strip, dark pebble drip strips, irregular sand-grey stepping stones on the north path, and a rear lawn with a work pad and laterite edging.
+- **16 Dec 2026** (commit `402738d`):
+  - The south stair windows moved from y = 4.10 to y = 2.35–3.15. At 4.10 the flight crossed the glass on both floors. They are now 0.80 × 1.20 m, stacked, with 300 mm charcoal hoods.
+  - The Ensuite 1 window is now the same 0.65 × 0.50 m vent at +1.65 as the first-floor ensuites, directly under Ensuite 2's.
+  - Every ensuite has a 200 mm exhaust fan in its vent. Ensuite 3's is in its north vent.
+- **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
+
+## Known open items
+
+- **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
+- **For the specialists:** structural design (the frame is conceptual), the hood duct route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
+
+## Pending work (as of 16 Dec 2026)
+
+1. **Run [interiors/WINDOWS_VENTS_FANS_PROMPT.md](interiors/WINDOWS_VENTS_FANS_PROMPT.md)** in Codex. It updates photos 21 (south windows and north path), 20 and 22 (rear vents and fan cowls), 11 (vent and fan), and 12 and 13 (fans). Its references are in `interiors/.source/geometry/windows-vents-fans-2026-12-16/`.
+2. **Check `10-passage-wide.png` and `03-stair-tv-wide.png`.** They may show the old stair-window position and have not been compared with the model.
+3. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+
+Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`) and the exterior landscape photos (`8c09097`).
