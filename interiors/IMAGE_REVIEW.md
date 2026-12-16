@@ -1,20 +1,19 @@
 # Interior image register
 
-## Stair windows, ensuite vents and exhaust fans · 16 December 2026 (photos out of date)
+## Stair windows, ensuite vents and exhaust fans · 16 December 2026
 
-The model and drawings changed on 16 December 2026, and these photos no longer match them:
-- **Stair windows.** The two south-wall stair windows move to 2.35 m behind the front face. They are 0.80 × 1.20 m, stacked, with charcoal hoods. At 4.10 m the stair flight crossed them on both floors.
-- **Ensuite 1 vent.** The Ensuite 1 window becomes the same 0.65 × 0.50 m vent as the first-floor ensuites (sill +1.65 m), directly below Ensuite 2's vent.
-- **Exhaust fans.** Every ensuite gains a 200 mm exhaust fan in its vent. Ensuite 3's is in its north side vent.
+The 16 December model places two stacked 0.80 × 1.20 m stair windows 2.35 m behind the front face of the south wall, with two panes, horizontal bars and individual charcoal hoods. The south parking view also carries the irregular north-path stepping stones through from the front view. Ensuite 1 uses a high 0.65 × 0.50 m frosted vent matching the model, with the exterior vents for Ensuites 1 and 2 stacked over the rear counter and centred charcoal cowls in both. The three interior views show one round white fan each, with the fan in Ensuite 3 on its north side wall. Each interior photo shows its own vent geometry, as specified in the edit brief. The model and drawings govern measured sizes and positions.
 
-| View | Status |
+| View | Visual review |
 |---|---|
-| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | South-wall window size and position, and hoods, to follow the model. Its north path still shows lawn and pavers instead of the stepping stones in 19. |
-| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png), [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The ground-floor ensuite window shows as a barred window; it is now a small high vent with a fan cowl. Ensuite 2's vent gains a cowl. |
-| [11-bathroom1-wide.png](images/11-bathroom1-wide.png) | The large window over the shower is now a small high vent with a fan. |
-| [12-bathroom2-wide.png](images/12-bathroom2-wide.png), [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Exhaust fan to add (13: in the side vent). |
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | Stacked two-pane stair windows with individual charcoal hoods and irregular north-path stepping stones beside the well. |
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | High frosted ground vent below the upper-right vent, with two matching charcoal louvred cowls. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The two rear fan cowls in oblique perspective, with the counter and utility garden in view. |
+| [11-bathroom1-wide.png](images/11-bathroom1-wide.png) | Small high frosted vent and centred white exhaust fan above the sage-tiled niche. |
+| [12-bathroom2-wide.png](images/12-bathroom2-wide.png) | Round white exhaust fan in the existing rear frosted vent above the olive shower wall. |
+| [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Round white exhaust fan in the north side vent beside the mirror. The rear shower vent stays plain. |
 
-**Prompt and references.** See [WINDOWS_VENTS_FANS_PROMPT.md](WINDOWS_VENTS_FANS_PROMPT.md). Geometry references are in `.source/geometry/windows-vents-fans-2026-12-16/`.
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](WINDOWS_VENTS_FANS_PROMPT.md).
 
 **Not yet checked.** [10-passage-wide.png](images/10-passage-wide.png) and [03-stair-tv-wide.png](images/03-stair-tv-wide.png) may show the old stair-window positions. They have not been re-rendered against the model.
 

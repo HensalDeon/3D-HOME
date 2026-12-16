@@ -907,56 +907,174 @@
     },
     "11-bathroom1-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
-      "review": "Reviewed against the source and both kitchen references. Sage tile is confined to the end wall and niche. The frosted window, three bottles, slider and flush pull, glass edge and charcoal profile, fixture placement, WC, vanity, mirror and linear drain visually match the source. One sage and one oatmeal waffle towel, with the sage towel reflected in the mirror. The slatted mat follows the source mat footprint. Tile scale and colour are visual intent.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-ensuite-accent-walls",
+      "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+      "review": "The old large window is replaced by one compact frosted vent and a centered round white fan. The same-style shower head is shown to its left. Sage stack bond continues around the new aperture. Niche and three bottles, glass, towels, vanity, WC, mat and lighting visually align with the original.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/11-bathroom1-wide.png",
+          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
+          "role": "Approximate model guide, opening position and proportion only"
+        }
+      },
       "style_source": [
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/07-bedroom1-wide-v2.png"
+        "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "ensuite_accent_wall_generation_history"
+      "prompt_key": "windows_vents_fans_generation_history",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_id": "2026-12-16-windows-vents-fans-11-bathroom1-wide",
+      "superseded": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/11-bathroom1-wide.png",
+        "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "render_review": "The old large window is replaced by one compact frosted vent and a centered round white fan. The same-style shower head is shown to its left. Sage stack bond continues around the new aperture. Niche and three bottles, glass, towels, vanity, WC, mat and lighting visually align with the original.",
+      "dimension_review": {
+        "source": [
+          1451,
+          1084
+        ],
+        "output": [
+          1451,
+          1084
+        ],
+        "processing": "Native imagegen PNG copied directly."
+      }
     },
     "12-bathroom2-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
-      "review": "Reviewed against the source, both kitchens, the Bedroom 2 paint and Bathroom 1. Olive-grey is warmer than the sage reference and confined to the shower end wall and niche, including the relevant reflection. The original one towel is olive-grey. The slider and both flush pulls, frosted window, three niche bottles, hand spray, glass, drain/threshold, WC, vanity and mirror are visually retained. Tile scale and colour are visual intent.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-ensuite-accent-walls",
+      "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
+      "review": "One round fan is centered in the existing rear frost pane, with the visible mirror reflection in the reflected portion of that window. Original vent frame, tile, shower fittings and room staging visually preserved.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/12-bathroom2-wide.png",
+          "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        }
+      },
       "style_source": [
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/08-bedroom2-wide-v2.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png"
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "ensuite_accent_wall_generation_history"
+      "prompt_key": "windows_vents_fans_generation_history",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_id": "2026-12-16-windows-vents-fans-12-bathroom2-wide",
+      "superseded": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/12-bathroom2-wide.png",
+        "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "render_review": "One round fan is centered in the existing rear frost pane, with the visible mirror reflection in the reflected portion of that window. Original vent frame, tile, shower fittings and room staging visually preserved.",
+      "dimension_review": {
+        "source": [
+          1451,
+          1084
+        ],
+        "output": [
+          1451,
+          1084
+        ],
+        "processing": "Native imagegen PNG copied directly."
+      }
     },
     "13-bathroom3-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
-      "review": "Reviewed against the source, both kitchens, Bedroom 3 and Bathroom 1. Dusty clay is limited to the shower end wall and niche, with both frosted windows and the beige side wall visually retained. The original one towel is clay. Three niche bottles, glass brace and profile, oak slider and pulls, mixer and hose, WC, vanity, drain/threshold, mirror and warm lighting remain visually aligned to the source. Tile scale and colour are visual intent.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-ensuite-accent-walls",
+      "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
+      "review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Pre-edit photograph at Git 20ed9ee8b457b6627b8d30cfc4815aac699e09f6",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/13-bathroom3-wide.png",
+          "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        }
+      },
       "style_source": [
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
-        "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/09-bedroom3-wide-v2.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b81c1d0f-bd25-4a58-97c7-6fd309a48434.png"
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+        "interiors/images/06-kitchen-wide.png",
+        "interiors/images/06-kitchen-detail.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "ensuite_accent_wall_generation_history"
+      "prompt_key": "windows_vents_fans_generation_history",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_id": "2026-12-16-windows-vents-fans-13-bathroom3-wide",
+      "superseded": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/13-bathroom3-wide.png",
+        "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "render_review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
+      "dimension_review": {
+        "source": [
+          1451,
+          1084
+        ],
+        "output": [
+          1451,
+          1084
+        ],
+        "processing": "Native imagegen PNG copied directly."
+      }
     },
     "14-balcony-wide.png": {
       "status": "assistant-reviewed",
@@ -1248,41 +1366,47 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
-      "review": "A central lawn replaces the broad tile field, with the grey work pad along the back of the house. Stepping stones and shade planting on the left retain access to the inspection lid, and the south-side ribbons are visible at right. Original rear windows, laundry, door and work sink remain visually aligned. No service objects imported from the wider utility angle.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-exterior-landscape",
+      "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+      "review": "The new lower vent matches the upper-right vent in size and centerline, at the rear door-head level, with uninterrupted render above the wash counter. The upper-left vent remains plain. The rear work fittings, garden and elevation visually match the straight rear source.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-15-exterior-landscape",
-      "prompt_id": "2026-12-15-exterior-landscape-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_id": "2026-12-16-windows-vents-fans-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/images/01-entrance-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png"
+        "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+        "interiors/images/01-entrance-wide.png"
       ],
-      "render_review": "A central lawn replaces the broad tile field, with the grey work pad along the back of the house. Stepping stones and shade planting on the left retain access to the inspection lid, and the south-side ribbons are visible at right. Original rear windows, laundry, door and work sink remain visually aligned. No service objects imported from the wider utility angle.",
+      "render_review": "The new lower vent matches the upper-right vent in size and centerline, at the rear door-head level, with uninterrupted render above the wash counter. The upper-left vent remains plain. The rear work fittings, garden and elevation visually match the straight rear source.",
       "geometry_source": {
-        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
-        "size": [
-          1677,
-          938
-        ],
-        "role": "Source photo fixes camera, elevation, site and built elements",
-        "site_reference": {
-          "path": "drawings/compact-v4/01-site.png",
-          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
-          "role": "Site arrangement and nominal landscape zones"
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "role": "Approximate model guide, opening position and proportion only"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_landscape_generation_history",
+      "prompt_key": "windows_vents_fans_generation_history",
       "superseded": {
-        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
         "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "2cf83bac4cec3f86d317e366db34d0914d6092f8e6578134f3f2dc2af264ce9c",
+        "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
         "size": [
           1677,
           938
@@ -1297,52 +1421,58 @@
           1677,
           938
         ],
-        "processing": "Selected native imagegen PNG copied byte-for-byte."
+        "processing": "Native imagegen PNG copied directly."
       }
     },
     "21-exterior-south-parking-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
-      "review": "The selected correction puts both ribbons in the private bay directly under the parked car, with a herringbone entry apron. The separate lane beyond the left dividing wall follows the original pavement. The facade, existing gates, well and 23 09 post remain visually aligned with the source.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-exterior-landscape",
+      "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+      "review": "Exactly two apertures are stacked on the white south wall, with portrait charcoal sashes and grills, and no leftover large original hood. The stepping stones and pebble ground by the well follow the straight front photograph. The gate, number, car, ribbon drive, facade and dusk are visually consistent with the source.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
       "geometry_source": {
-        "path": "interiors/images/21-exterior-south-parking-wide.png",
-        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
-        "size": [
-          1678,
-          937
-        ],
-        "role": "Source photo fixes camera, elevation, site and built elements",
-        "site_reference": {
-          "path": "drawings/compact-v4/01-site.png",
-          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
-          "role": "Site arrangement and nominal landscape zones"
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
+          "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "013eb4abe6df96bbed76274c51e6bfb663fe88882fa61c5bbaf643bcae350307",
+          "role": "Approximate model guide, opening position and proportion only"
         }
       },
       "style_source": [
-        "interiors/images/01-entrance-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e8bd9e1d-14fc-41db-ae25-5c8445360fd8.png"
+        "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+        "interiors/images/19-exterior-front-wide.png",
+        "interiors/images/01-entrance-wide.png"
       ],
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_landscape_generation_history",
-      "prompt_id": "2026-12-15-exterior-landscape-21-exterior-south-parking-wide",
-      "presentation_revision": "2026-12-15-exterior-landscape",
+      "prompt_key": "windows_vents_fans_generation_history",
+      "prompt_id": "2026-12-16-windows-vents-fans-21-exterior-south-parking-wide",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
       "superseded": {
-        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
         "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
-        "sha256": "b08a6a73177ec1ac6497353139f4ec67ff68d6125b9dea2f0d5eea0fad58ad28",
+        "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
         "size": [
           1678,
           937
         ]
       },
-      "render_review": "The selected correction puts both ribbons in the private bay directly under the parked car, with a herringbone entry apron. The separate lane beyond the left dividing wall follows the original pavement. The facade, existing gates, well and 23 09 post remain visually aligned with the source.",
+      "render_review": "Exactly two apertures are stacked on the white south wall, with portrait charcoal sashes and grills, and no leftover large original hood. The stepping stones and pebble ground by the well follow the straight front photograph. The gate, number, car, ribbon drive, facade and dusk are visually consistent with the source.",
       "dimension_review": {
         "source": [
           1678,
@@ -1352,49 +1482,54 @@
           1678,
           937
         ],
-        "processing": "Selected native imagegen PNG copied byte-for-byte."
+        "processing": "Native imagegen PNG copied directly."
       },
       "cladding_revision": "exterior-upper-right-strip-restored-2026-10-25"
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
-      "review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-exterior-landscape",
+      "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+      "review": "Two small cowl-equipped frosted vents occupy the same stack as in the straight rear view, with a slight left offset to the lower vent in this projection. The upper-left vent stays plain. Car, compost bins, frame, pits, lawn and planting remain visible in their source positions; small generated lettering on the bin labels varies.",
+      "reviewed_at": "2026-12-16",
+      "revision": "2026-12-16-windows-vents-fans",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-15-exterior-landscape",
-      "prompt_id": "2026-12-15-exterior-landscape-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_id": "2026-12-16-windows-vents-fans-22-exterior-rear-utility-wide",
       "style_source": [
+        "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
         "interiors/images/01-entrance-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ce5d43c3-0518-4934-b53f-9d8346ce3c55.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cd1cc788-087a-4812-af7b-3f4b5217ab28.png"
+        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3d58b14e-ff52-4328-bd51-5f39007eb8f9.png"
       ],
-      "render_review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
+      "render_review": "Two small cowl-equipped frosted vents occupy the same stack as in the straight rear view, with a slight left offset to the lower vent in this projection. The upper-left vent stays plain. Car, compost bins, frame, pits, lawn and planting remain visible in their source positions; small generated lettering on the bin labels varies.",
       "geometry_source": {
-        "path": "interiors/images/22-exterior-rear-utility-wide.png",
-        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
-        "size": [
-          1678,
-          937
-        ],
-        "role": "Source photo fixes camera, elevation, site and built elements",
-        "site_reference": {
-          "path": "drawings/compact-v4/01-site.png",
-          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
-          "role": "Site arrangement and nominal landscape zones"
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "role": "Approximate model guide, opening position and proportion only"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_landscape_generation_history",
+      "prompt_key": "windows_vents_fans_generation_history",
       "superseded": {
-        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "ad91745206fad978f2dd80f0dfa6d0d9706cf9d1f0ab7f934bd4f37b7de74a6c",
+        "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
         "size": [
           1678,
           937
@@ -1409,7 +1544,7 @@
           1678,
           937
         ],
-        "processing": "Selected native imagegen PNG copied byte-for-byte."
+        "processing": "Native imagegen PNG copied directly."
       }
     },
     "10-study-storage.png": {
@@ -23449,6 +23584,914 @@
         }
       ],
       "review": "The oblique rear shows the same grey work pad, lawn edge and dark pebble stepping route as the straight rear. The original compost bins, their stand and screen, inspection lid and brick-clad pit remain visible in their original locations. The two vehicle ribbons continue beneath the visible parked car. The house, laundry, work-area fixtures and dusk composition visually align with the original source. Individual plant and stepping-stone positions are illustrative.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "windows_vents_fans_generation_history": [
+    {
+      "id": "2026-12-16-windows-vents-fans-21-exterior-south-parking-wide",
+      "image": "21-exterior-south-parking-wide.png",
+      "date": "2026-12-16",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 ONLY, the 1678 × 937 oblique sunset photo. Image 2 approximate current-model position/proportion guide for the stair windows only. Image 3 reference for north path treatment only. Image 4 exterior materials reference only. The edited photo is the authority for every part of the image except two very localized edits.\n1. On the long plain WHITE SOUTH side wall above the parked car, remove both old projected hoods and ALL old apertures underneath (the old hoods span little slivers in the photo). Inpaint only those old spots with matching smooth warm-white render. Add exactly TWO identical portrait-format windows, ONE per storey, stacked in the same vertical column, opening starts 2.35 m back from the front wall, y=2.35–3.15 m in plan. On this foreshortened white side plane, the new pair should sit roughly around image x=645–673, clearly separated from the front charcoal frame at x≈700, and slightly toward the FRONT of the wall compared with the old main openings. Use Image 2 to understand the pair's position on the actual wall, never the guide's image coordinates or camera. Each physical frame 0.80 × 1.20 m, tall rectangle, two equal sliding panes with ONE slim vertical central divider, horizontally barred charcoal safety grille, subtle warm interior light. Their projected horizontal edges follow the white side wall perspective. Sill ground roughly 1.45 m above nearby paving (1.00 m above floor), head align with front ground window head along the real wall perspective; the next storey repeats the exact pair geometry. For each window use its own short slim matte charcoal canopy with short side cheeks, 0.30 m projection, 0.10 m past either jamb; stop the canopy at the opening, no bridge to the front facade. NO additional south-wall apertures, side vents, steps visible across the panes or leftover hood at old location. Preserve the front-facing windows, balcony and existing white side wall with all other edges unchanged.\n2. On the FAR RIGHT of Image 1, inside the open north gate near the 23 09 post and LEFT of the well, replace the small bit of lawn/path behind the gate with dark grey river pebbles and several flat broad irregular naturally fractured sand-grey stepping slabs at walkable intervals, continuing back along the north side wall and carrying the low tropical boundary planting from Image 3. Keep all plants outside this narrow walkway edit, same well and its exact stonework/rim/tap, same gate leaves and number post. Do not change the straight public sidewalk, grey herringbone apron, ribbon drive, car, long separate left lane or front entry pavers.\nKeep the exact original frame, sky/clouds, neighbours, windows on all other walls, charcoal front curves, oak cladding and swatch, steps, gates, balcony furniture, roof rails, dusk exposure and all existing lights. Photorealistic matching retouch; do not restyle or replace the architecture, change any crop, introduce other objects or write text. Direct output should exactly match native Image 1 dimensions.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+          "role": "Approximate model guide, opening position and proportion only",
+          "sha256": "013eb4abe6df96bbed76274c51e6bfb663fe88882fa61c5bbaf643bcae350307",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Unchanged front, north path stones and pebbles",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Unchanged entrance, oak, render and charcoal palette",
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
+        "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
+          "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "013eb4abe6df96bbed76274c51e6bfb663fe88882fa61c5bbaf643bcae350307",
+          "role": "Approximate model guide, opening position and proportion only"
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-abb68797-1ddb-4696-b4f2-02682555a26e.png",
+        "native_export": {
+          "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "Exactly two apertures are stacked on the white south wall, with portrait charcoal sashes and grills, and no leftover large original hood. The stepping stones and pebble ground by the well follow the straight front photograph. The gate, number, car, ribbon drive, facade and dusk are visually consistent with the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-windows-vents-fans-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "date": "2026-12-16",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Make a surgical edit of Image 1, the 1677 by 938 straight rear photo, same exact canvas and body. Image 2 is only geometry guidance, Image 3 only palette. New small ground-floor frosted vent IN THE SAME VERTICAL LINE AS THE RIGHT UPPER FROSTED VENT: imagine a plumb line from the center of the small upper right vent above the laundry, extend it down, and set the ground vent's CENTER on that same plumb line. The windows in the left half of the rear facade: two little rectangular vents already upstairs (left of oak-clad big window), keep those exactly in place. Move the lower window opening from its old center to the one plumb line, reducing it to the SAME outline width and height as the upstairs right one. Old x681–783, new x734–786, same start height y557, bottom y≈595 instead of 645. Achieve this by filling the ENTIRE LEFT HALF and ENTIRE BOTTOM HALF of the old window with original cream plaster, keeping the small remaining top right part exactly where it is. The new bottom window MUST NOT extend to the right of the right jamb of the old ground window by more than a couple pixels. In the remaining small rectangle replace the bars with pale frosted glass and thin charcoal perimeter, and add ONE square charcoal louvred fan cowl centered in it, about 1/3 of glazed width. In the RIGHT existing small upstairs frosted vent, add one matching small centred cowl, leaving the upper left plain. No other changes whatsoever. Restore warm render with matching shadow and lightly varied plaster below the removed bars. Preserve exact top levels, rear door, every other window and vent, roof, wall light, sink/tap and pots, laundry, lower right bedroom window, canopy, landscape and all original contours, camera and dusk. Native 1677 × 938. No labels.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "role": "Approximate model guide, opening position and proportion only",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Unchanged entrance, oak, render and charcoal palette",
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "role": "Approximate model guide, opening position and proportion only"
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1 only. Image 2 is an approximate flat model render for the position and relative size of the rear vents ONLY. Image 3 is the unchanged entrance as an exterior palette reference only. Image 4 when included is the finished straight rear showing how the two matching vents look; preserve Image 1's separate camera and size. \nOnly TWO local changes to the rear wall: (a) Remove the existing large barred ground-floor window just above the rear wash counter, to the right of the dark rear door. Replace with a single SMALL high frosted vent centered exactly below the RIGHT-HAND upstairs small vent and with its head exactly level on the wall with the adjoining rear door head. Real size nominal 0.65 m wide × 0.50 m tall with 1.65 m sill and 2.15 m head; optically match upper right vent size in this camera. Thin dark charcoal border, plain gray-white frosted glass, NO grille bars on the glass. Put ONE small slim square charcoal louvred exhaust cowl (0.25 m square, with about three fine horizontal dark louvers in a compact square frame) in the exact center of its pane, leaving frosted glass surrounding it. Fill the ORIGINAL WINDOW AREA below and around the new aperture with continuous matching warm-white render, exact neighboring wall colour, light, plane and shadow, with a clearly substantial area of plain wall between new vent and wash counter. Keep the counter, tap, sink and any potted details fixed. (b) Keep the existing upstairs pair of small frosted vents exactly the same size and at their original positions, add the same tiny centered square charcoal louvred cowl to the RIGHT-HAND small frosted one only; left one stays plain. Exactly two cowls total on the rear elevation. No cowl elsewhere. The large bedroom windows, all oak cladding, tiny rooftop vent, canopy rails, lights, laundry, wall and parapet remain identical. \nThis is a very small surgical edit to the existing photographed walls. Preserve all other pixels as closely as possible, including dusk sky, lighting, trees, roofs, windows, car if visible, plants, lawn, work pad, pebble paths, inspection lid, compost bins and stand and screen, brick pit if visible. No added or moved objects, no new hoods, no title/labels, no change to framing or native canvas.\nStraight rear original EXACT 1677 × 938. Old barred ground-floor window bounding box x≈679–783, y≈556–645. New small vent centered at x≈760 with top y≈557, about 53–56 px wide and 38–41 px high, top level with door head. Leave wall plain from its bottom through original window sill to countertop. Upper vent to receive cowl is around x=734–786, y=298–330, no movement. Cowl width around 19–21 px in both openings, not a large grille. Preserve the two original potted plants by the wash counter.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Original photograph, camera, framing, retained scene and lighting",
+              "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "role": "Approximate model guide, opening position and proportion only",
+              "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Unchanged entrance, oak, render and charcoal palette",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-5cc6ae2c-c0c6-4861-8d6d-703edd78d8aa.png",
+          "export": {
+            "sha256": "fe88cde7e7238514bd41faaa76e4e0f423314f47c41272c06a123df219660752",
+            "size": [
+              1677,
+              938
+            ]
+          }
+        },
+        {
+          "prompt": "Use case: precise-object-edit. Edit Image 1 only. Image 2 is an approximate flat model render for the position and relative size of the rear vents ONLY. Image 3 is the unchanged entrance as an exterior palette reference only. Image 4 when included is the finished straight rear showing how the two matching vents look; preserve Image 1's separate camera and size. \nOnly TWO local changes to the rear wall: (a) Remove the existing large barred ground-floor window just above the rear wash counter, to the right of the dark rear door. Replace with a single SMALL high frosted vent centered exactly below the RIGHT-HAND upstairs small vent and with its head exactly level on the wall with the adjoining rear door head. Real size nominal 0.65 m wide × 0.50 m tall with 1.65 m sill and 2.15 m head; optically match upper right vent size in this camera. Thin dark charcoal border, plain gray-white frosted glass, NO grille bars on the glass. Put ONE small slim square charcoal louvred exhaust cowl (0.25 m square, with about three fine horizontal dark louvers in a compact square frame) in the exact center of its pane, leaving frosted glass surrounding it. Fill the ORIGINAL WINDOW AREA below and around the new aperture with continuous matching warm-white render, exact neighboring wall colour, light, plane and shadow, with a clearly substantial area of plain wall between new vent and wash counter. Keep the counter, tap, sink and any potted details fixed. (b) Keep the existing upstairs pair of small frosted vents exactly the same size and at their original positions, add the same tiny centered square charcoal louvred cowl to the RIGHT-HAND small frosted one only; left one stays plain. Exactly two cowls total on the rear elevation. No cowl elsewhere. The large bedroom windows, all oak cladding, tiny rooftop vent, canopy rails, lights, laundry, wall and parapet remain identical. \nThis is a very small surgical edit to the existing photographed walls. Preserve all other pixels as closely as possible, including dusk sky, lighting, trees, roofs, windows, car if visible, plants, lawn, work pad, pebble paths, inspection lid, compost bins and stand and screen, brick pit if visible. No added or moved objects, no new hoods, no title/labels, no change to framing or native canvas.\nStraight rear original EXACT 1677 × 938. Old barred ground-floor window bounding box x≈679–783, y≈556–645. New small vent centered at x≈760 with top y≈557, about 53–56 px wide and 38–41 px high, top level with door head. Leave wall plain from its bottom through original window sill to countertop. Upper vent to receive cowl is around x=734–786, y=298–330, no movement. Cowl width around 19–21 px in both openings, not a large grille. Preserve the two original potted plants by the wash counter.\nCRITICAL geometrical alignment overrides the position of the original large ground window. The centre of the UPPER right small black vent in the source is at x=760. The centre of the NEW ground vent AND its central small fan cowl MUST be at the very same x=760; that is visibly RIGHT of the chrome sink faucet at x=733 by about 27 pixels, a position between the tap and the right dark flowerpot. Do not centre the new vent over the tap or the old opening. Place the new frame left edge x=734 and right edge x=786 exactly below the upper vent's edges, y=557–593, and the miniature dark louvred cowl x=750–770. No second opening downstairs. Match the cowl's plain dark horizontal louvers with no exterior bars across glass. Fill all old barred window area completely with matching cream render around the new vent. All other details as Image 1. Direct output 1677 × 938.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Original photograph, camera, framing, retained scene and lighting",
+              "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "role": "Approximate model guide, opening position and proportion only",
+              "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Unchanged entrance, oak, render and charcoal palette",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a138841f-6a5b-4f98-a1cb-a09d053185f4.png",
+          "export": {
+            "sha256": "e53dcf6ca356a0ba0e56d55539004628f3bdfd6e24107efd588d2fe53e201a30",
+            "size": [
+              1605,
+              980
+            ]
+          }
+        },
+        {
+          "prompt": "Edit the original Image 1 photograph in place. EXACT SOURCE WIDE 1677 x 938, 16:9. Preserve the camera and crop precisely; absolutely no zooming, reframing, stretching, perspective shift, or regenerating composition. Everything in sky, house, lawn, patio, pavers, plants, laundry, windows, lighting and wash area stays visually identical except two tiny patches described below. Image 2 is a model guide only for vent proportions. Image 3 is facade palette only. \nA: Completely remove the barred ground-floor window above the wash counter to the right of the back door, replacing the old opening with matching unbroken cream render. The ONE new frosted vent on that wall belongs at the UPPER RIGHT of the old opening: keep the old right jamb x≈783 and head y≈557, bring its left jamb to x≈734, and raise the bottom edge to y≈595. That is a small 0.65 m × 0.50 m frosted window with right and left edges vertically aligned with the small upper right window exactly above it. Its centre is 26 pixels to the right of the existing wash tap's centre in the original picture. Use a slim charcoal sash and a small centered 0.25 m charcoal square cowl with dark horizontal louvers inside the frosted glass. Preserve all countertop objects and the tap. B: Put a matching small centred charcoal louvred cowl in only the right-hand small upstairs frosted vent. Left small vent and all other windows remain identical. Two dark cowls only, both tiny and well inside glass. Original canvas, preserve every unrelated contour and anchor, and only edit the promised two patches.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Original photograph, camera, framing, retained scene and lighting",
+              "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "role": "Approximate model guide, opening position and proportion only",
+              "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Unchanged entrance, oak, render and charcoal palette",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-72418fea-7e9e-450d-92a5-56de79a3f5cb.png",
+          "export": {
+            "sha256": "3c51a2ec582614a6d39604673c479673463b60d223169f90402aef2629e9692f",
+            "size": [
+              1677,
+              938
+            ]
+          }
+        }
+      ],
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3d58b14e-ff52-4328-bd51-5f39007eb8f9.png",
+        "native_export": {
+          "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The new lower vent matches the upper-right vent in size and centerline, at the rear door-head level, with uninterrupted render above the wash counter. The upper-left vent remains plain. The rear work fittings, garden and elevation visually match the straight rear source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-windows-vents-fans-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "date": "2026-12-16",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Edit Image 1 only. Image 2 is an approximate flat model render for the position and relative size of the rear vents ONLY. Image 3 is the unchanged entrance as an exterior palette reference only. Image 4 when included is the finished straight rear showing how the two matching vents look; preserve Image 1's separate camera and size. \nOnly TWO local changes to the rear wall: (a) Remove the existing large barred ground-floor window just above the rear wash counter, to the right of the dark rear door. Replace with a single SMALL high frosted vent centered exactly below the RIGHT-HAND upstairs small vent and with its head exactly level on the wall with the adjoining rear door head. Real size nominal 0.65 m wide × 0.50 m tall with 1.65 m sill and 2.15 m head; optically match upper right vent size in this camera. Thin dark charcoal border, plain gray-white frosted glass, NO grille bars on the glass. Put ONE small slim square charcoal louvred exhaust cowl (0.25 m square, with about three fine horizontal dark louvers in a compact square frame) in the exact center of its pane, leaving frosted glass surrounding it. Fill the ORIGINAL WINDOW AREA below and around the new aperture with continuous matching warm-white render, exact neighboring wall colour, light, plane and shadow, with a clearly substantial area of plain wall between new vent and wash counter. Keep the counter, tap, sink and any potted details fixed. (b) Keep the existing upstairs pair of small frosted vents exactly the same size and at their original positions, add the same tiny centered square charcoal louvred cowl to the RIGHT-HAND small frosted one only; left one stays plain. Exactly two cowls total on the rear elevation. No cowl elsewhere. The large bedroom windows, all oak cladding, tiny rooftop vent, canopy rails, lights, laundry, wall and parapet remain identical. \nThis is a very small surgical edit to the existing photographed walls. Preserve all other pixels as closely as possible, including dusk sky, lighting, trees, roofs, windows, car if visible, plants, lawn, work pad, pebble paths, inspection lid, compost bins and stand and screen, brick pit if visible. No added or moved objects, no new hoods, no title/labels, no change to framing or native canvas.\nOBLIQUE UTILITY ANGLE, exact 1678 × 937. Match Image 4's small aligned pair in this camera: in source Image 1 upper-right small vent centered at x≈877, y≈261. Lower new vent directly below it, CENTER x≈877, with top y≈478 (aligned with original dark rear door). Specifically retain only the UPPER RIGHT portion of the old large ground opening (old x≈809–897 y≈477–553) for the new vent, approximate x≈852–901 y≈477–512. The center is clearly to the right of the original chrome faucet. Replace the rest of old window's left and lower area with seamless matching plaster. Add tiny charcoal louvred square in center of new frost pane, about one-third width; exact same centered cowl in upper right existing very small vent. Preserve upper left plain. Keep Image 1's original car, bin text, stand, slat screen, concrete lid, brick pit, path, pavers, roof, laundry and every other detail fixed. No recropping/recomposing.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "role": "Approximate model guide, opening position and proportion only",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Unchanged entrance, oak, render and charcoal palette",
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3d58b14e-ff52-4328-bd51-5f39007eb8f9.png",
+          "role": "Reviewed straight rear, vent geometry and cowl appearance across angles",
+          "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+          "size": [
+            1677,
+            938
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+          "role": "Approximate model guide, opening position and proportion only"
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e46e25ab-9abd-4c13-89da-b5078c29613d.png",
+        "native_export": {
+          "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "Two small cowl-equipped frosted vents occupy the same stack as in the straight rear view, with a slight left offset to the lower vent in this projection. The upper-left vent stays plain. Car, compost bins, frame, pits, lawn and planting remain visible in their source positions; small generated lettering on the bin labels varies.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-windows-vents-fans-11-bathroom1-wide",
+      "image": "11-bathroom1-wide.png",
+      "date": "2026-12-16",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. ONLY update the high opening and the rain shower head position immediately beside it in Image 1. Image 1 is the sole camera and layout authority. Image 2 is the approximate flat model position guide: compact frosted vent and round fan in the middle of the shower back wall, shower head to its left, existing niche below. Images 3 and 4 are the unchanged kitchen photographic realism and house palette.\nPreserve the source exact 1451 × 1084 canvas, camera and depth. Remove the source large frosted back-wall window completely. Fill its former surround everywhere except the new small opening with matching vertically stacked grey-sage ceramic tile, matching joint pattern, colour and reflection. The ONE new opening is a compact about 0.65 × 0.50 m high-set frosted vent centered on the shower back wall in the IMAGE around x=560. Thin flat matte-charcoal perimeter, one translucent uniformly frosted pale pane with no bars, no clear horizon or visible outdoor foliage. Its head is at +2.15 m and its sill +1.65 m, well below the ceiling and roughly level with shower head, with visible courses of sage tile separating it from the ceiling. Aim for a slightly wide rectangular window about 153–166 px across and 106–122 px high, with edges around x=480–642 and y=216–330 adjusted for the existing perspective. Inside the pane exactly ONE small white circular 200 mm exhaust fan near x=560 y=271, about 43–49 px diameter (roughly one third glazed width), with a fine round white grille and subtle physical mounting shadow. Centered on the glass, not on the wall and not blocking the whole pane. No square switch, square framing around fan, cable, generic large visible propeller or exterior louvres inside.\nKeep the SAME slim dark round rain head and its scale, just to the LEFT of the little vent (so it never obstructs or overlaps white fan); mount it with a short dark arm projecting plausibly from the existing left shower wall, at about the original level. Keep niche and all 3 identical amber bottles untouched below, every other shower fitting/mixer, glass screen profile and its vertical transparent edge at x≈600, shower drain and floor. Maintain the matching reflected tile and no fan in the mirror unless original angle truly sees this position. Preserve exact original foreground door and pull, both towels and their hooks, WC, painted walls and tile colours, vanity and built-in mirror with warm strip, counter and objects, mat, floor, ceiling, lights and finish. No other elements altered, no added windows, no reframing or lighting change. Native 1451 × 1084 photograph.\nCanvas correction takes precedence: use the EXACT native Image 1 aspect 1451 pixels wide × 1084 pixels high (1.339:1, essentially 4:3, not 3:2 or 1494×1054). Treat this as a retouch of the existing 1451×1084 photographic pixels, never expand room, never zoom out, never reshape furniture or stretch frame. Retain the exact borders of the original door jamb, WC and underlit vanity on BOTH sides plus the exact crop through the teak mat. Preserve original proportions and perspective, keeping left shower head and centered small vent as specified. Return exactly the same native size and crop as Image 1.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/11-bathroom1-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+          "size": [
+            1451,
+            1084
+          ],
+          "project_path": "interiors/images/11-bathroom1-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+          "role": "Approximate model guide, opening position and proportion only",
+          "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, material response and realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "project_path": "interiors/images/06-kitchen-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, palette and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "project_path": "interiors/images/06-kitchen-detail.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/11-bathroom1-wide.png",
+        "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/11-bathroom1-wide.png",
+          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
+          "role": "Approximate model guide, opening position and proportion only"
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. ONLY update the high opening and the rain shower head position immediately beside it in Image 1. Image 1 is the sole camera and layout authority. Image 2 is the approximate flat model position guide: compact frosted vent and round fan in the middle of the shower back wall, shower head to its left, existing niche below. Images 3 and 4 are the unchanged kitchen photographic realism and house palette.\nPreserve the source exact 1451 × 1084 canvas, camera and depth. Remove the source large frosted back-wall window completely. Fill its former surround everywhere except the new small opening with matching vertically stacked grey-sage ceramic tile, matching joint pattern, colour and reflection. The ONE new opening is a compact about 0.65 × 0.50 m high-set frosted vent centered on the shower back wall in the IMAGE around x=560. Thin flat matte-charcoal perimeter, one translucent uniformly frosted pale pane with no bars, no clear horizon or visible outdoor foliage. Its head is at +2.15 m and its sill +1.65 m, well below the ceiling and roughly level with shower head, with visible courses of sage tile separating it from the ceiling. Aim for a slightly wide rectangular window about 153–166 px across and 106–122 px high, with edges around x=480–642 and y=216–330 adjusted for the existing perspective. Inside the pane exactly ONE small white circular 200 mm exhaust fan near x=560 y=271, about 43–49 px diameter (roughly one third glazed width), with a fine round white grille and subtle physical mounting shadow. Centered on the glass, not on the wall and not blocking the whole pane. No square switch, square framing around fan, cable, generic large visible propeller or exterior louvres inside.\nKeep the SAME slim dark round rain head and its scale, just to the LEFT of the little vent (so it never obstructs or overlaps white fan); mount it with a short dark arm projecting plausibly from the existing left shower wall, at about the original level. Keep niche and all 3 identical amber bottles untouched below, every other shower fitting/mixer, glass screen profile and its vertical transparent edge at x≈600, shower drain and floor. Maintain the matching reflected tile and no fan in the mirror unless original angle truly sees this position. Preserve exact original foreground door and pull, both towels and their hooks, WC, painted walls and tile colours, vanity and built-in mirror with warm strip, counter and objects, mat, floor, ceiling, lights and finish. No other elements altered, no added windows, no reframing or lighting change. Native 1451 × 1084 photograph.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/11-bathroom1-wide.png",
+              "role": "Original photograph, camera, framing, retained scene and lighting",
+              "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+              "size": [
+                1451,
+                1084
+              ],
+              "project_path": "interiors/images/11-bathroom1-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+              "role": "Approximate model guide, opening position and proportion only",
+              "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide, material response and realism",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ],
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail, palette and photographic realism",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ],
+              "project_path": "interiors/images/06-kitchen-detail.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-6647e6f9-7800-4889-aa29-ea99954432b9.png",
+          "export": {
+            "sha256": "3f5bc08128cbfeee06b6263eca5506a79f08af56a23d56f71fef2e86feee0787",
+            "size": [
+              1493,
+              1054
+            ]
+          }
+        }
+      ],
+      "final": {
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+        "native_export": {
+          "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The old large window is replaced by one compact frosted vent and a centered round white fan. The same-style shower head is shown to its left. Sage stack bond continues around the new aperture. Niche and three bottles, glass, towels, vanity, WC, mat and lighting visually align with the original.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-windows-vents-fans-12-bathroom2-wide",
+      "image": "12-bathroom2-wide.png",
+      "date": "2026-12-16",
+      "order": 5,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Retouch Image 1 in place. Keep its exact 1451 × 1084 pixel canvas (1.339:1) and exact crop to match existing PNG. Image 2 is reviewed Ensuite 1, use only as a reference for the compact round white window exhaust fan, casing and concentric grille. Images 3 and 4 are kitchen photographic realism references only. Make ONE tiny localized object insertion, centered IN the glass of the specified original frosted pane. One round matte white fan, nominal diameter 200 mm, soft fine white concentric grille with central cap like Image 2, matching room perspective, subtle depth, no protruding cable or external cowl, no square backplate. Window frame and frosted pane remain exactly the same outline and size as in Image 1; do not copy the smaller window geometry of Image 2. Glass still reads frosted. Fan reflects only if the correct target pane already reflects and its center is in the reflected crop. No duplicate visible objects or other vent changes. All other scene details remain identical to Image 1, including rain head and spray, shower glass screen and slender profile, shower fittings, original accent tiles and niche with three bottles, other wall and floor tiles, sliding oak door, tray, exact counter and WC, original mirror cabinet alignment, lighting, existing towel and wooden mat. Keep daylight and camera and do not adjust mood, geometry or floor. No new windows, texture or finish changes, no logos/text/labels.\nEnsuite 2: The target is the existing wide high frosted window above the shower, in the far OLIVE tiled wall. Place exactly one modest fan circle around x=667–670, y=295–298 (center of source pane), about 39–42 px diameter (under half the original displayed 80–90 px height of inner glass). Keep the ENTIRE original window frame at x≈532–804 y≈240–347, niche, glass edge at x≈675, shower head and arm fixed. The existing glass pane edge in the shower stays in front of window and fan; no extra mullions. A physically plausible glimpse of the same fan as reflected in the visible slice of the original back window in the mirror only if already on that ray. No large white mirrored duplicate anywhere else. Preserve the olive tile shade.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/12-bathroom2-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+          "size": [
+            1451,
+            1084
+          ],
+          "project_path": "interiors/images/12-bathroom2-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+          "role": "Reviewed Ensuite 1, round white exhaust fan appearance and actual scale only",
+          "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, material response and realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "project_path": "interiors/images/06-kitchen-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, palette and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "project_path": "interiors/images/06-kitchen-detail.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/12-bathroom2-wide.png",
+        "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/12-bathroom2-wide.png",
+          "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-daa8487a-eba4-41ff-bfd8-a1f0e0cb090c.png",
+        "native_export": {
+          "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "One round fan is centered in the existing rear frost pane, with the visible mirror reflection in the reflected portion of that window. Original vent frame, tile, shower fittings and room staging visually preserved.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-windows-vents-fans-13-bathroom3-wide",
+      "image": "13-bathroom3-wide.png",
+      "date": "2026-12-16",
+      "order": 6,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Use case: precise-object-edit. Retouch Image 1 in place. Keep its exact 1451 × 1084 pixel canvas (1.339:1) and exact crop to match existing PNG. Image 2 is reviewed Ensuite 1, use only as a reference for the compact round white window exhaust fan, casing and concentric grille. Images 3 and 4 are kitchen photographic realism references only. Make ONE tiny localized object insertion, centered IN the glass of the specified original frosted pane. One round matte white fan, nominal diameter 200 mm, soft fine white concentric grille with central cap like Image 2, matching room perspective, subtle depth, no protruding cable or external cowl, no square backplate. Window frame and frosted pane remain exactly the same outline and size as in Image 1; do not copy the smaller window geometry of Image 2. Glass still reads frosted. Fan reflects only if the correct target pane already reflects and its center is in the reflected crop. No duplicate visible objects or other vent changes. All other scene details remain identical to Image 1, including rain head and spray, shower glass screen and slender profile, shower fittings, original accent tiles and niche with three bottles, other wall and floor tiles, sliding oak door, tray, exact counter and WC, original mirror cabinet alignment, lighting, existing towel and wooden mat. Keep daylight and camera and do not adjust mood, geometry or floor. No new windows, texture or finish changes, no logos/text/labels.\nEnsuite 3: The target pane is the SMALL side-wall vent on the RIGHT, immediately LEFT of the mirror cabinet and above the existing towel, approximately x=941–994, y=171–350 in Image 1. Put one little white circular exhaust fan centered on the existing side-wall glass, appearing as a NARROW white foreshortened vertical ELLIPSE in this oblique view, centered around x≈970 y≈265. It sits flush in the pane on its angled right wall; its roundness is seen in the actual pane plane. Preserve its original black frame and latch. The large wide frosted window on the clay-tiled BACK wall is entirely untouched and has NO fan. The mirror cabinet currently shows a REFLECTION OF THAT REAR window only (the frosted rectangle in leftmost mirror leaf at x≈1033–1097). Leave it plain like the real rear window. Never put a fan in the rear window, its mirror reflection, on the cabinet, or on the wall. Keep clay tile, accents, all objects, exact 1451 × 1084 crop and camera.\nCRITICAL EXACT SOURCE CANVAS 1451×1084. Native shape must remain compact 1.339:1, not wider 1.417:1. Keep exact Image1 outer pixel bounds and no broader room or shifted door jamb, furniture, niche, ceiling and mat. The only edited patch is a roughly 24×53 px ellipse in the side glass window. The original pane stays the same exact size and tilt, and the foreshortened fan is visually small (around 36–40% of that pane's physical height) with a little frost visible on all sides. Rest of Image1 rendered identically. Do not imitate the shape or crop of the prior bathroom. Exact original resolution 1451 by 1084.",
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/13-bathroom3-wide.png",
+          "role": "Original photograph, camera, framing, retained scene and lighting",
+          "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+          "size": [
+            1451,
+            1084
+          ],
+          "project_path": "interiors/images/13-bathroom3-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+          "role": "Reviewed Ensuite 1, round white exhaust fan appearance and actual scale only",
+          "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "role": "Kitchen wide, material response and realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ],
+          "project_path": "interiors/images/06-kitchen-wide.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+          "role": "Kitchen detail, palette and photographic realism",
+          "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+          "size": [
+            1494,
+            1053
+          ],
+          "project_path": "interiors/images/06-kitchen-detail.png",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+        }
+      ],
+      "source_target": {
+        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "path_at_commit": "interiors/images/13-bathroom3-wide.png",
+        "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "path_at_commit": "interiors/images/13-bathroom3-wide.png",
+          "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Retouch Image 1 in place. Keep its exact 1451 × 1084 pixel canvas (1.339:1) and exact crop to match existing PNG. Image 2 is reviewed Ensuite 1, use only as a reference for the compact round white window exhaust fan, casing and concentric grille. Images 3 and 4 are kitchen photographic realism references only. Make ONE tiny localized object insertion, centered IN the glass of the specified original frosted pane. One round matte white fan, nominal diameter 200 mm, soft fine white concentric grille with central cap like Image 2, matching room perspective, subtle depth, no protruding cable or external cowl, no square backplate. Window frame and frosted pane remain exactly the same outline and size as in Image 1; do not copy the smaller window geometry of Image 2. Glass still reads frosted. Fan reflects only if the correct target pane already reflects and its center is in the reflected crop. No duplicate visible objects or other vent changes. All other scene details remain identical to Image 1, including rain head and spray, shower glass screen and slender profile, shower fittings, original accent tiles and niche with three bottles, other wall and floor tiles, sliding oak door, tray, exact counter and WC, original mirror cabinet alignment, lighting, existing towel and wooden mat. Keep daylight and camera and do not adjust mood, geometry or floor. No new windows, texture or finish changes, no logos/text/labels.\nEnsuite 3: The target pane is the SMALL side-wall vent on the RIGHT, immediately LEFT of the mirror cabinet and above the existing towel, approximately x=941–994, y=171–350 in Image 1. Put one little white circular exhaust fan centered on the existing side-wall glass, appearing as a NARROW white foreshortened vertical ELLIPSE in this oblique view, centered around x≈970 y≈265. It sits flush in the pane on its angled right wall; its roundness is seen in the actual pane plane. Preserve its original black frame and latch. The large wide frosted window on the clay-tiled BACK wall is entirely untouched and has NO fan. The mirror cabinet currently shows a REFLECTION OF THAT REAR window only (the frosted rectangle in leftmost mirror leaf at x≈1033–1097). Leave it plain like the real rear window. Never put a fan in the rear window, its mirror reflection, on the cabinet, or on the wall. Keep clay tile, accents, all objects, exact 1451 × 1084 crop and camera.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/13-bathroom3-wide.png",
+              "role": "Original photograph, camera, framing, retained scene and lighting",
+              "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+              "size": [
+                1451,
+                1084
+              ],
+              "project_path": "interiors/images/13-bathroom3-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
+              "role": "Reviewed Ensuite 1, round white exhaust fan appearance and actual scale only",
+              "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
+              "size": [
+                1451,
+                1084
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "role": "Kitchen wide, material response and realism",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ],
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-detail.png",
+              "role": "Kitchen detail, palette and photographic realism",
+              "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+              "size": [
+                1494,
+                1053
+              ],
+              "project_path": "interiors/images/06-kitchen-detail.png",
+              "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3f86c2c3-5922-4b02-bc6d-be0b1cae9097.png",
+          "export": {
+            "sha256": "6425d17819b8ff785f9242735de48bbb2cd6a0a3eb86f65e03adb7b787e31aaa",
+            "size": [
+              1493,
+              1054
+            ]
+          }
+        }
+      ],
+      "final": {
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f776ab8c-c82a-4be0-993f-7201eca50d5c.png",
+        "native_export": {
+          "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
+          "size": [
+            1451,
+            1084
+          ]
+        },
+        "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
+        "size": [
+          1451,
+          1084
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }
