@@ -118,6 +118,34 @@ export function createHouse(){
    for(let zz=h+gr.pitch;zz<h+height-.03;zz+=gr.pitch)face(lt,w-lt,g0,g1,zz-gr.bar[0]/2,zz+gr.bar[0]/2,materials.noir).name='window grill bar';
   }
  }
+ // 15 Dec 2026: charcoal hoods over the south-wall stair windows, from fitout.exterior.windowHoods.
+ function windowHoods(g,level,z){
+  const hd=fitout.exterior.windowHoods;
+  for(const o of openingsFor(level).filter(o=>o.kind==='window'&&o.axis==='v'&&o.x<1&&hd.walls.includes('south'))){
+   const out=o.x,y0=o.y-hd.overhang,y1=o.y+o.w+hd.overhang,b=z+o.sill+o.height+hd.gapAboveHead;
+   box(g,out-hd.projection,y0,out,y1,b,b+hd.thickness,materials.noir).name='window hood';
+   for(const [c0,c1] of [[y0,y0+hd.cheekThickness],[y1-hd.cheekThickness,y1]])box(g,out-hd.projection,c0,out,c1,b-hd.cheekHeight,b,materials.noir).name='window hood cheek';
+  }
+ }
+ // 15 Dec 2026: one window-mounted exhaust fan per ensuite, centred in its high obscured vent.
+ function exhaustFans(g,level,z){
+  const ef=fitout.bathrooms.exhaustFans,ops=openingsFor(level);
+  for(const u of ef.units.filter(u=>u.level===level)){
+   const o=ops.find(o=>o.kind==='obscured'&&(u.wall==='rear'?o.axis==='h'&&o.y>=8.2&&Math.abs(o.x-u.at)<1e-6:o.axis==='v'&&o.x>5&&Math.abs(o.y-u.at)<1e-6));
+   if(!o)throw new Error(`no vent for the ${u.room} exhaust fan`);
+   const dir=windowRoomSide(o)>0?1:-1,mid=(o.axis==='h'?o.y:o.x)+o.t/2,along=(o.axis==='h'?o.x:o.y)+o.w/2,zc=z+o.sill+o.height/2,r=ef.diameter/2;
+   const fan=new THREE.Group();fan.name=`${u.room} exhaust fan`;g.add(fan);
+   const disc=(n0,n1,rad,m,name)=>{const len=Math.abs(n1-n0),c=(n0+n1)/2,mesh=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,len,32),m);
+    mesh.position.copy(o.axis==='h'?V(along,zc,c):V(c,zc,along));if(o.axis==='h')mesh.rotation.x=Math.PI/2;else mesh.rotation.z=Math.PI/2;mesh.name=name;fan.add(mesh);return mesh;};
+   // Room side: white housing from the glass plane, with a pale grille face.
+   disc(mid,mid+dir*ef.depth,r+.02,materials.white,'exhaust fan housing');
+   disc(mid+dir*ef.depth,mid+dir*(ef.depth+.004),r-.015,materials.metal,'exhaust fan grille');
+   // Outside: a slim charcoal louvred back-draft cowl in the outer reveal.
+   const o0=mid,o1=mid-dir*(o.t/2+.012),s=r+.03,slab=(a0,a1,z0,z1)=>o.axis==='h'?box(fan,a0,Math.min(o0,o1),a1,Math.max(o0,o1),z0,z1,materials.noir):box(fan,Math.min(o0,o1),a0,Math.max(o0,o1),a1,z0,z1,materials.noir);
+   for(let i=0;i<4;i++){const zz=zc-s+.02+i*(2*s-.04)/3;slab(along-s,along+s,zz-.012,zz+.012).name='exhaust fan cowl louvre';}
+   for(const a of [along-s,along+s-.015])slab(a,a+.015,zc-s,zc+s).name='exhaust fan cowl side';
+  }
+ }
  function furniture(g,level,z){
   const f=new THREE.Group();g.add(f);furnitureGroups.push(f);
   function chair(x,y,w=.45,face='y0',seat=materials.fabric){const start=f.children.length;soft(f,x-w/2,y-w/2,x+w/2,y+w/2,z+.34,z+.44,seat,seat===materials.oak?.012:.03);box(f,x-w/2,y+w/2-.065,x+w/2,y+w/2,z+.40,z+.80,materials.oak);for(const a of [-1,1])for(const b of [-1,1])rod(f,[x+a*(w/2-.045),y+b*(w/2-.045),z],[x+a*(w/2-.045),y+b*(w/2-.045),z+.35],.025,materials.oak);if(face!=='y0'){const g=new THREE.Group();g.name='Tailoring chair';g.position.copy(V(x,z,y));f.add(g);for(const o of f.children.slice(start,-1))g.attach(o);g.rotation.y=face==='x0'?-Math.PI/2:Math.PI/2;}}
@@ -260,6 +288,7 @@ export function createHouse(){
   const pieces=wallPieces(level);
   for(const p of pieces)box(walls,...p.box,z+p.bottom,z+p.top,wm);
   const apertureGroup=new THREE.Group();g.add(apertureGroup);apertureGroup.name='apertures';for(const o of openingsFor(level))opening(apertureGroup,o,z);
+  if(level!=='roof'){windowHoods(apertureGroup,level,z);exhaustFans(apertureGroup,level,z);}
   // Associate every aperture material with the same horizontal cut plane as the walls.
   apertureGroup.traverse(o=>{if(o.isMesh){o.material=o.material.clone();wallMaterials.push({material:o.material,level});}});
   for(const room of rooms.filter(r=>r.level===level)){

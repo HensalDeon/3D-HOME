@@ -1,5 +1,23 @@
 # Interior image register
 
+## Stair windows, ensuite vents and exhaust fans · 16 December 2026 (photos out of date)
+
+The model and drawings changed on 16 December 2026, and these photos no longer match them:
+- **Stair windows.** The two south-wall stair windows move to 2.35 m behind the front face. They are 0.80 × 1.20 m, stacked, with charcoal hoods. At 4.10 m the stair flight crossed them on both floors.
+- **Ensuite 1 vent.** The Ensuite 1 window becomes the same 0.65 × 0.50 m vent as the first-floor ensuites (sill +1.65 m), directly below Ensuite 2's vent.
+- **Exhaust fans.** Every ensuite gains a 200 mm exhaust fan in its vent. Ensuite 3's is in its north side vent.
+
+| View | Status |
+|---|---|
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | South-wall window size and position, and hoods, to follow the model. Its north path still shows lawn and pavers instead of the stepping stones in 19. |
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png), [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The ground-floor ensuite window shows as a barred window; it is now a small high vent with a fan cowl. Ensuite 2's vent gains a cowl. |
+| [11-bathroom1-wide.png](images/11-bathroom1-wide.png) | The large window over the shower is now a small high vent with a fan. |
+| [12-bathroom2-wide.png](images/12-bathroom2-wide.png), [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Exhaust fan to add (13: in the side vent). |
+
+**Prompt and references.** See [WINDOWS_VENTS_FANS_PROMPT.md](WINDOWS_VENTS_FANS_PROMPT.md). Geometry references are in `.source/geometry/windows-vents-fans-2026-12-16/`.
+
+**Not yet checked.** [10-passage-wide.png](images/10-passage-wide.png) and [03-stair-tv-wide.png](images/03-stair-tv-wide.png) may show the old stair-window positions. They have not been re-rendered against the model.
+
 ## Exterior landscape update · 15 December 2026
 
 The five exterior views show warm mid-grey concrete paving with charcoal borders, dark pebble drip strips and repeated tropical planting. The south vehicle bay uses two wheel tracks beyond the apron, and the north walking route uses irregular sand-grey stone slabs. The rear garden uses a compact work pad, a lawn with laterite edging and a stepping-stone route. The oblique rear view shows the compost bins, their screen and the brick-clad pit. Their placement is guided by that source view. The renders show the landscape intent. Use the site plan and site measurements for installation.

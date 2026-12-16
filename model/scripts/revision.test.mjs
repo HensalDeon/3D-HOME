@@ -36,10 +36,11 @@ test('retained exterior schedules allow only the requested window changes',()=>{
  assert.deepEqual(plan.openings.FRONT_FF,[[.75,...T],baseline.plan.openings.FRONT_FF[1]]);
  assert.deepEqual(plan.openings.REAR_GF[0],[.5,...T]);
  assert.deepEqual(plan.openings.REAR_FF,[[.5,...T],...baseline.plan.openings.REAR_FF]);
- // Side walls: stair windows unchanged; bedroom side windows removed; north windows made tall.
+ // Side walls: bedroom side windows removed; north windows made tall. 15 Dec 2026: the stair
+ // windows move from y = 4.10 (behind the south flight) to a stacked 0.80 m pair at y = 2.35.
  const side=[...plan.openings.SIDE_GF,...plan.openings.SIDE_FF];
  assert.equal(side.filter(o=>o[6]==='g-bed'||o[6]==='f-master').length,0);
- for(const s of side.filter(o=>o[6].endsWith('stair'))){near(s[1],4.1);near(s[2],1);near(s[3],1);near(s[4],1.2);}
+ for(const s of side.filter(o=>o[6].endsWith('stair'))){near(s[1],2.35);near(s[2],.8);near(s[3],1);near(s[4],1.2);}
  const child=side.find(o=>o[6]==='f-child');near(child[2],1.5);near(child[3],.3);near(child[3]+child[4],2.2);
  const living=side.find(o=>o[6]==='g-living');near(living[3],fitout.dining.benchSeat);near(living[3]+living[4],2.2);
  const rear=openingsFor('ground').find(o=>o.kind==='window'&&o.x===.5&&o.y===9.55);
@@ -819,4 +820,29 @@ test('living/dining slatted screen keeps the walkway, the window and the TV view
  assert.ok(north.x-sc.box[2]>=fitout.windows.clearZone,'stops short of the window wall');
  assert.ok(sc.height<2.85-.3,'gap below the ceiling');
 });
-
+test('stair windows are clear of the flights, stacked and hooded',()=>{
+ // 15 Dec 2026: no tread or landing beside a stair window may rise above its sill.
+ const wins={};
+ for(const level of ['ground','first']){
+  const w=openingsFor(level).find(o=>o.kind==='window'&&o.axis==='v'&&o.x<0);wins[level]=w;
+  for(const t of stairTreads(level).filter(t=>t.box[0]<.2&&t.box[1]<w.y+w.w&&t.box[3]>w.y))
+   assert.ok(t.height<=w.sill+eps,`${level} tread ${t.box} at +${t.height.toFixed(2)} crosses the +${w.sill} sill`);
+  const col=frameColumns().find(c=>c.id==='A3');assert.ok(w.y>=col.box[3]+.049,'window clears column A3');
+ }
+ near(wins.ground.y,wins.first.y);near(wins.ground.w,wins.first.w);
+ const h=createHouse();
+ for(const level of ['ground','first']){let n=0;h.levels[level].traverse(o=>{if(o.name==='window hood')n++;});assert.equal(n,1,`${level} has one stair-window hood`);}
+});
+test('every ensuite has a matched high vent and an exhaust fan',()=>{
+ // 15 Dec 2026: Ensuite 1's window matches the first-floor vents and sits under Ensuite 2's.
+ const g=openingsFor('ground').find(o=>o.kind==='obscured'&&o.axis==='h'),f=openingsFor('first').find(o=>o.kind==='obscured'&&o.axis==='h'&&Math.abs(o.x-g.x)<eps);
+ assert.ok(f,'ground vent stacks under a first-floor vent');near(g.w,f.w);near(g.sill,f.sill);near(g.height,f.height);
+ const h=createHouse(),ef=fitout.bathrooms.exhaustFans;
+ assert.deepEqual(ef.units.map(u=>u.room).sort(),['f-bath2','f-bath3','g-bath']);
+ for(const u of ef.units){
+  const fan=h.levels[u.level].getObjectByName(`${u.room} exhaust fan`);assert.ok(fan,`${u.room} fan modelled`);
+  const room=rooms.find(r=>r.id===u.room).box,b=new Box3().setFromObject(fan.getObjectByName('exhaust fan housing'));
+  const fp=[b.min.x+3,4.85-b.max.z,b.max.x+3,4.85-b.min.z];
+  assert.ok(fp[0]>=room[0]-.2&&fp[2]<=room[2]+.2&&fp[1]>=room[1]-.2&&fp[3]<=room[3]+.2,`${u.room} fan is on its own room's wall`);
+ }
+});

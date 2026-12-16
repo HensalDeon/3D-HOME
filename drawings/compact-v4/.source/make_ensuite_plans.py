@@ -124,16 +124,23 @@ TALL_W,TALL_SILL,TALL_H=1.50,.30,1.90
 FRONT_FF=[(.75,TALL_W,TALL_SILL,TALL_H,'window'),(3.45,2.05,0,2.20,'slider')]
 # Bedroom 1 rear opening enlarged at the user's request (9 October 2026).
 # Keep its left edge and the bedroom furniture footprint; head aligns with the primary side window.
-REAR_GF=[(.50,TALL_W,TALL_SILL,TALL_H,'window'),(4.70,.90,0,2.15,'door'),(3.30,1.10,1.20,1.00,'obscured')]
+# 15 Dec 2026: the Ensuite 1 window becomes the same 650 x 500 mm high vent as the first-floor
+# ensuites (sill +1.65 m), directly below the Ensuite 2 vent, so the rear reads as one stack.
+REAR_GF=[(.50,TALL_W,TALL_SILL,TALL_H,'window'),(4.70,.90,0,2.15,'door'),(3.50,.65,1.65,.50,'obscured')]
 REAR_FF=[(.50,TALL_W,TALL_SILL,TALL_H,'window'),(3.50,.65,1.65,.50,'obscured'),(4.90,.65,1.65,.50,'obscured')]
 # Side-wall windows: (wall, y, width, sill above finished floor, height, kind, room).
 # 7 Nov 2026: the bedroom side windows beside the wardrobes are removed on both floors (they stood
 # partly behind the wardrobes). Bedroom 1 keeps its rear window, now tall; the master's window moves to
 # the rear wall. Bedroom 3's north window becomes tall. The living/dining north window becomes the
 # tall feature window, centred on the dining table with its sill at the 0.45 m bench seat.
-SIDE_GF=[('west',4.10,1.00,1.00,1.20,'window','g-stair'),
+# 15 Dec 2026: at y = 4.10 both stair windows sat behind the flight along the south wall (treads at
+# +1.59..+1.94 m on the ground floor, crossing a +1.00 m sill). They move to y = 2.35..3.15, over the
+# ground-floor first landing (+0.88 m) and the clear foot of the first-floor flight, stacked, 0.80 m
+# wide between column A3 and the next flight, with a charcoal hood over each.
+STAIR_WIN_Y,STAIR_WIN_W=2.35,.80
+SIDE_GF=[('west',STAIR_WIN_Y,STAIR_WIN_W,1.00,1.20,'window','g-stair'),
          ('north',3.90,TALL_W,.45,1.75,'window','g-living')]
-SIDE_FF=[('west',4.10,1.00,1.00,1.20,'window','f-stair'),
+SIDE_FF=[('west',STAIR_WIN_Y,STAIR_WIN_W,1.00,1.20,'window','f-stair'),
          ('north',3.50,TALL_W,TALL_SILL,TALL_H,'window','f-child'),('north',7.00,.55,1.65,.50,'obscured','f-bath3')]
 # Furniture and fitted storage may not stand within this distance of a window's wall face while
 # rising above its sill. Checked here for fitted joinery and in the model tests for every mesh.
@@ -203,6 +210,10 @@ def outer(p,floor):
   p.door(3.1,8.60,.85,INTERNAL,'v',+1,'hi')
  for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF):
   p.window(west(floor) if wall=='west' else n,y,w,.15+g,'v')
+  # 15 Dec 2026: charcoal hood over each south-wall window, dashed because it is overhead.
+  if wall=='west' and kind=='window':
+   hd=FITOUT['exterior']['windowHoods'];x0=west(floor)
+   p.rect(x0-hd['projection'],y-hd['overhang'],x0,y+w+hd['overhang'],DARK,.5,[2,1.5])
  if floor=='FF':
   b=STAIR_PASSAGE['opening']['box'];p.opening(b[0],b[1],b[3]-b[1],INTERNAL,'v')
  else:p.opening(2.05,2.35,.80,INTERNAL,'v')
@@ -263,6 +274,23 @@ def bathroom(p,floor):
   p.text(cx,y1-.30,'SHOWER / 900',4.4,col=MUTED)
   p.text(cx,6.67,'ENSUITE '+number,5.8,True)
   p.text(cx,6.44,clear_size(fit['box']),5.1,col=BLUE)
+ # 15 Dec 2026: one exhaust fan per ensuite, in its high vent (EF).
+ for fx,fy in fan_points(floor):
+  p.circle(fx,fy,FITOUT['bathrooms']['exhaustFans']['diameter']/2,DARK,.6);p.text(fx,fy-.05,'EF',3.6,True,col=DARK)
+
+
+def fan_points(floor):
+ """Plan centres of the exhaust fans, just inside their vents."""
+ level='ground' if floor=='GF' else 'first';out=[]
+ for u in FITOUT['bathrooms']['exhaustFans']['units']:
+  if u['level']!=level:continue
+  if u['wall']=='rear':
+   x,w=next((x,w) for x,w,sill,h,kind in (REAR_GF if floor=='GF' else REAR_FF) if kind=='obscured' and abs(x-u['at'])<1e-6)
+   out.append((x+w/2,8.35-.12))
+  else:
+   y,w=next((y,w) for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF) if wall=='north' and kind=='obscured' and abs(y-u['at'])<1e-6)
+   out.append((5.83-.12,y+w/2))
+ return out
 
 
 
@@ -599,6 +627,11 @@ def elevation(p,rear=False,labels=True):
   p.fill_rect(.15,.45,2.85,3.15,HexColor('#ddd8ce'))
   for x,w,sill,h,kind in REAR_GF:glazing(p,6-x-w,.45+sill,w,h,kind,HexColor(FITOUT['exterior']['rearDoor']))
   for x,w,sill,h,kind in REAR_FF:glazing(p,6-x-w,3.45+sill,w,h,kind)
+  # 15 Dec 2026: exhaust fans in the rear ensuite vents.
+  for u in [u for u in FITOUT['bathrooms']['exhaustFans']['units'] if u['wall']=='rear']:
+   ops,z0=(REAR_GF,.45) if u['level']=='ground' else (REAR_FF,3.45)
+   x,w,sill,h=next((x,w,sill,h) for x,w,sill,h,kind in ops if kind=='obscured' and abs(x-u['at'])<1e-6)
+   p.circle(6-x-w/2,z0+sill+h/2,FITOUT['bathrooms']['exhaustFans']['diameter']/2,DARK,.8)
   p.fill_rect(.10,3.12,3.05,3.30,DARK)
   for x in [.15,2.80]:p.fill_rect(x,.45,x+.10,3.15,DARK)
   # Recessed counter and freestanding sink; aligns with x4.25..5.85 plan counter.
@@ -682,7 +715,9 @@ def window_schedule():
     if kind=='door':continue
     out.append({'floor':floor,'wall':wall,'position_m':x,'width_m':w,'height_m':h,'sill_m':sill,'head_m':round(sill+h,3),'kind':kind})
   for wall,y,w,sill,h,kind,room in side:
-   out.append({'floor':floor,'wall':'south side' if wall=='west' else 'north side','position_m':y,'width_m':w,'height_m':h,'sill_m':sill,'head_m':round(sill+h,3),'kind':kind,'room':room})
+   row={'floor':floor,'wall':'south side' if wall=='west' else 'north side','position_m':y,'width_m':w,'height_m':h,'sill_m':sill,'head_m':round(sill+h,3),'kind':kind,'room':room}
+   if wall=='west' and kind=='window':row['hood_projection_m']=FITOUT['exterior']['windowHoods']['projection']
+   out.append(row)
  return out
 
 

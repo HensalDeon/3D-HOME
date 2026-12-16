@@ -33,23 +33,24 @@
     {
       "floor": "GF",
       "wall": "rear / west",
-      "position_m": 3.3,
-      "width_m": 1.1,
-      "height_m": 1.0,
-      "sill_m": 1.2,
-      "head_m": 2.2,
+      "position_m": 3.5,
+      "width_m": 0.65,
+      "height_m": 0.5,
+      "sill_m": 1.65,
+      "head_m": 2.15,
       "kind": "obscured"
     },
     {
       "floor": "GF",
       "wall": "south side",
-      "position_m": 4.1,
-      "width_m": 1.0,
+      "position_m": 2.35,
+      "width_m": 0.8,
       "height_m": 1.2,
       "sill_m": 1.0,
       "head_m": 2.2,
       "kind": "window",
-      "room": "g-stair"
+      "room": "g-stair",
+      "hood_projection_m": 0.3
     },
     {
       "floor": "GF",
@@ -115,13 +116,14 @@
     {
       "floor": "FF",
       "wall": "south side",
-      "position_m": 4.1,
-      "width_m": 1.0,
+      "position_m": 2.35,
+      "width_m": 0.8,
       "height_m": 1.2,
       "sill_m": 1.0,
       "head_m": 2.2,
       "kind": "window",
-      "room": "f-stair"
+      "room": "f-stair",
+      "hood_projection_m": 0.3
     },
     {
       "floor": "FF",
@@ -1222,7 +1224,7 @@
       ],
       "renderZones": [
         "front roof-level band below the rooftop stair room (warm-white render with downlights, thin charcoal cap)",
-        "long south side wall (plain warm-white, charcoal window hoods)"
+        "long south side wall (plain warm-white, two stacked stair windows near the front under charcoal window hoods)"
       ],
       "timberZonesNote": "25 Oct 2026: exterior oak is concentrated in a few deliberate places, matching the accepted 19/21 photographs; the front roof-level band and the south-wall strips are warm-white render.",
       "frontDoor": "#AB7D52",
@@ -1231,7 +1233,21 @@
       "rearDoorNote": "Rear work-area door in charcoal.",
       "paving": "#D6CBB8",
       "pavingNote": "Warm grey-beige pavers to the drive, paths and front yard, harmonising with the sandy entrance steps.",
-      "seating": "Woven-cane muted-oak armchairs with oatmeal cushions at the front sit-out and the front balcony."
+      "seating": "Woven-cane muted-oak armchairs with oatmeal cushions at the front sit-out and the front balcony.",
+      "windowHoods": {
+        "date": "2026-12-15",
+        "walls": [
+          "south"
+        ],
+        "projection": 0.3,
+        "thickness": 0.06,
+        "overhang": 0.1,
+        "gapAboveHead": 0.05,
+        "cheekHeight": 0.25,
+        "cheekThickness": 0.03,
+        "finish": "slim matte charcoal powder-coated folded-steel hood over each south-wall stair window, with short side cheeks, matching the hoods in the accepted 21 photograph",
+        "note": "15 Dec 2026: the two stacked stair windows on the long south wall each get a 300 mm charcoal hood. It throws monsoon rain clear of the glass and gives the plain white wall the hooded windows already shown in the parking photograph. Fixing and drip detail to be coordinated with the fabricator."
+      }
     },
     "rearScreen": {
       "level": "first",
@@ -1439,7 +1455,7 @@
           "g-living"
         ],
         "finish": "muted oak box pelmet concealing a ripple-fold curtain track",
-        "note": "Bedrooms and living/dining. The kitchen keeps its hood and loft bridge, the study keeps Roman blinds, and stair windows have grills only. Pelmets stop at any wardrobe beside the window."
+        "note": "Bedrooms and living/dining. The kitchen keeps its hood and loft bridge, the study keeps Roman blinds, and stair windows have grills only, with a charcoal hood outside. Pelmets stop at any wardrobe beside the window."
       },
       "curtains": "warm oatmeal linen-look ripple-fold curtains, floor length, from the pelmet",
       "clearZone": 0.25,
@@ -1532,12 +1548,39 @@
         "width": 0.6,
         "height": 0.3,
         "bottom": 0.8,
-        "note": "Top at +1.10 m, below the +1.20 m sill of the Ensuite 1 rear window; the first-floor vents sit higher."
+        "note": "Top at +1.10 m, well below the +1.65 m sill of the high ensuite vents on both floors (15 Dec 2026: the Ensuite 1 window is now the same 650 x 500 mm vent as the first-floor ensuites)."
       },
       "drain": "slim linear drain along the shower",
       "floor": "#DCD2C1",
       "floorNote": "Matte large-format pale sandy stone floor tiles replace the small mosaic.",
-      "excluded": "Waffle bath mats, towels and refillable dispensers are staging."
+      "excluded": "Waffle bath mats, towels and refillable dispensers are staging.",
+      "exhaustFans": {
+        "date": "2026-12-15",
+        "diameter": 0.2,
+        "depth": 0.06,
+        "units": [
+          {
+            "room": "g-bath",
+            "level": "ground",
+            "wall": "rear",
+            "at": 3.5
+          },
+          {
+            "room": "f-bath2",
+            "level": "first",
+            "wall": "rear",
+            "at": 3.5
+          },
+          {
+            "room": "f-bath3",
+            "level": "first",
+            "wall": "north",
+            "at": 7.0
+          }
+        ],
+        "finish": "200 mm (8 in) white window-mounted exhaust fan with a gravity back-draft shutter, set centrally in the fixed obscured glass of each high vent; a slim charcoal louvred cowl outside",
+        "note": "15 Dec 2026: one exhaust fan per ensuite, about 8-10 air changes an hour for a 2.5 m2 bathroom. Ensuite 3 extracts through its north vent to the open side path rather than into the drying balcony; Ensuites 1 and 2 have only their rear vents, which open onto the covered work area and the open-sided drying balcony. Switched with the bathroom light on a run-on timer. Glass cut-out, fan rating (IPX4 near the shower) and the switch position to be coordinated with the electrical layout."
+      }
     },
     "terrace": {
       "level": "roof",
