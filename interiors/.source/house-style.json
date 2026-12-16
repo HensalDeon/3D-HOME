@@ -287,16 +287,16 @@
     {
       "file": "images/20-exterior-rear-backyard-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
-      "role": "High frosted ground vent below the upper-right vent, with two matching charcoal louvred cowls.",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+      "role": "Raised rear overview with the short lawn, narrow north path, south wheel tracks, opposite corner fixtures and washing machine.",
+      "presentation_revision": "2026-12-16-rear-garden-depth"
     },
     {
       "file": "images/22-exterior-rear-utility-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
-      "role": "The two rear fan cowls in oblique perspective, with the counter and utility garden in view.",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+      "role": "View from the north-west corner with the rear sink and washer, the two frosted fan vents and the brick pit beyond the lawn.",
+      "presentation_revision": "2026-12-16-rear-garden-depth"
     }
   ],
   "common_floor_reference": {
@@ -431,5 +431,18 @@
       "images/12-bathroom2-wide.png",
       "images/13-bathroom3-wide.png"
     ]
+  },
+  "rear_garden_depth_reference": {
+    "date": "2026-12-16",
+    "prompt_key": "rear_garden_depth_generation_history",
+    "model_audit": {
+      "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+      "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
+    },
+    "images": [
+      "images/20-exterior-rear-backyard-wide.png",
+      "images/22-exterior-rear-utility-wide.png"
+    ],
+    "role": "Raised overview and garden-level utility view based on the planned 4.03 m rear setback."
   }
 }

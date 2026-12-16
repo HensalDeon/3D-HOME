@@ -1,5 +1,16 @@
 # Interior image register
 
+## Rear garden depth · 16 December 2026
+
+The two rear photographs depict the planned 4.03 m setback with the narrow 1.00 m north footpath and wider 2.63 m south drive. Both use the new model camera guides and carry through the dusk palette, stacked frosted fan vents and tall barred windows. A white front-loading washer sits beside the rear sink counter. Use the site plan for measured distances and positions.
+
+| View | Visual review |
+|---|---|
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](REAR_GARDEN_PROMPT.md). [Model camera audit](.source/geometry/rear-garden-depth-2026-12-16/audit.json).
+
 ## Stair windows, ensuite vents and exhaust fans · 16 December 2026
 
 The 16 December model places two stacked 0.80 × 1.20 m stair windows 2.35 m behind the front face of the south wall, with two panes, horizontal bars and individual charcoal hoods. The south parking view also carries the irregular north-path stepping stones through from the front view. Ensuite 1 uses a high 0.65 × 0.50 m frosted vent matching the model, with the exterior vents for Ensuites 1 and 2 stacked over the rear counter and centred charcoal cowls in both. The three interior views show one round white fan each, with the fan in Ensuite 3 on its north side wall. Each interior photo shows its own vent geometry, as specified in the edit brief. The model and drawings govern measured sizes and positions.

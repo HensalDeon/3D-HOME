@@ -1366,47 +1366,52 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
-      "review": "The new lower vent matches the upper-right vent in size and centerline, at the rear door-head level, with uninterrupted render above the wash counter. The upper-left vent remains plain. The rear work fittings, garden and elevation visually match the straight rear source.",
+      "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+      "review": "Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide.",
       "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
+      "revision": "2026-12-16-rear-garden-depth",
+      "method": "built-in-imagegen-sketch-to-render",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
-      "prompt_id": "2026-12-16-windows-vents-fans-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-16-rear-garden-depth",
+      "prompt_id": "2026-12-16-rear-garden-depth-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
-        "interiors/images/01-entrance-wide.png"
+        "interiors/images/20-exterior-rear-backyard-wide.png",
+        "interiors/images/01-entrance-wide.png",
+        "interiors/images/19-exterior-front-wide.png"
       ],
-      "render_review": "The new lower vent matches the upper-right vent in size and centerline, at the rear door-head level, with uninterrupted render above the wash counter. The upper-left vent remains plain. The rear work fittings, garden and elevation visually match the straight rear source.",
+      "render_review": "Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide.",
       "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-          "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
-          "size": [
-            1677,
-            938
-          ]
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+          "role": "Model projection governing the new camera and site proportions"
         },
         "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
         },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
-          "role": "Approximate model guide, opening position and proportion only"
+        "camera": {
+          "id": "20-exterior-rear-backyard-wide",
+          "planEye": [
+            2.2,
+            17.8,
+            5.5
+          ],
+          "planTarget": [
+            2.2,
+            9.77,
+            3.05
+          ],
+          "verticalFov": 72,
+          "note": "Raised about 5.5 m, 4.0 m behind the rear boundary (8.0 m from the rear wall), centred on the plot width; as from a neighbouring first floor or a drone."
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
+      "prompt_key": "rear_garden_depth_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
         "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "de733995bc622191f8dd5a22a575e1ac99e31e04216b4de78f0f31afa25d9753",
+        "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
         "size": [
           1677,
           938
@@ -1421,7 +1426,7 @@
           1677,
           938
         ],
-        "processing": "Native imagegen PNG copied directly."
+        "processing": "Resampled the 1676 × 939 generated PNG to the original 1677 × 938 canvas using sips, with a one-pixel adjustment on each axis."
       }
     },
     "21-exterior-south-parking-wide.png": {
@@ -1488,48 +1493,52 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
-      "review": "Two small cowl-equipped frosted vents occupy the same stack as in the straight rear view, with a slight left offset to the lower vent in this projection. The upper-left vent stays plain. Car, compost bins, frame, pits, lawn and planting remain visible in their source positions; small generated lettering on the bin labels varies.",
+      "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+      "review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
       "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
+      "revision": "2026-12-16-rear-garden-depth",
+      "method": "built-in-imagegen-sketch-to-render",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
-      "prompt_id": "2026-12-16-windows-vents-fans-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-16-rear-garden-depth",
+      "prompt_id": "2026-12-16-rear-garden-depth-22-exterior-rear-utility-wide",
       "style_source": [
-        "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
-        "interiors/images/01-entrance-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3d58b14e-ff52-4328-bd51-5f39007eb8f9.png"
+        "interiors/images/20-exterior-rear-backyard-wide.png",
+        "interiors/images/22-exterior-rear-utility-wide.png",
+        "interiors/images/01-entrance-wide.png"
       ],
-      "render_review": "Two small cowl-equipped frosted vents occupy the same stack as in the straight rear view, with a slight left offset to the lower vent in this projection. The upper-left vent stays plain. Car, compost bins, frame, pits, lawn and planting remain visible in their source positions; small generated lettering on the bin labels varies.",
+      "render_review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
       "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-          "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
-          "size": [
-            1678,
-            937
-          ]
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+          "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
+          "role": "Model projection governing the new camera and site proportions"
         },
         "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
         },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
-          "role": "Approximate model guide, opening position and proportion only"
+        "camera": {
+          "id": "22-exterior-rear-utility-wide",
+          "planEye": [
+            6.65,
+            13.6,
+            1.6
+          ],
+          "planTarget": [
+            1.8,
+            9.77,
+            2.35
+          ],
+          "verticalFov": 82,
+          "note": "Standing eye height just inside the rear boundary at the north-west corner, looking diagonally across the lawn to the rear work area."
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
+      "prompt_key": "rear_garden_depth_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
+        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "0c8a843fb49b812b5a712ac2f0343d3181d709c1d8e36b4a2c0dc4ce818e07f8",
+        "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
         "size": [
           1678,
           937
@@ -1544,7 +1553,7 @@
           1678,
           937
         ],
-        "processing": "Native imagegen PNG copied directly."
+        "processing": "Resampled the 1677 × 938 generated PNG to the original 1678 × 937 canvas using sips, with a one-pixel adjustment on each axis."
       }
     },
     "10-study-storage.png": {
@@ -24492,6 +24501,426 @@
       },
       "processing": "Native imagegen PNG copied directly.",
       "review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "rear_garden_depth_generation_history": [
+    {
+      "id": "2026-12-16-rear-garden-depth-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "date": "2026-12-16",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "sketch-to-render",
+      "prompt": "Create one photorealistic dusk architectural photograph, 1677 × 938 landscape, of this exact Kerala house from the NEW raised rear camera. Image 1 is the binding geometric projection and new camera. Images 2–4 are this house’s photographic references only: Image 2 rear architecture, planting, lighting and time of day; Image 3 facade palette; Image 4 landscape materials. Do not inherit any of their cameras. Transfer Image 2's finishes and rear facade detailing to Image 1's compact plot and raised perspective. Preserve straight verticals. Slightly widen the framing if needed to fit the rooftop stair room and rear boundary cap.\nCamera is about 5.5 m up, 4 m beyond the west rear boundary, looking gently down, nearly square to the rear, centered on the PLOT (house slightly left of centre). Clearly show TOP surfaces of the lawn, pad, steps and the charcoal cap of the REAL full-width rear boundary wall across the bottom foreground; viewer is outside above it. Clearly include entire rear elevation up to stair room and both unequal side strips within the side walls. The 0.40 m perimeter and green ball shrubs in Image 1 are placeholders: use about 1.8 m high warm-white render walls capped in charcoal and narrow planted beds. Neighboring houses, frangipani and palms beyond, same soft blue and warm cloud dusk and amber lights as Image 2.\nExact compact site: 4.03 m TOTAL from house's 6.07 m-wide rear face to boundary, so lawn plus work pad is roughly TWO-THIRDS as deep as the house is wide in plan. Short near-rectangular lawn about 2.8 m deep, laterite edge, bounded right away by rear wall; warm mid-grey work pad about 1.2 m deep with slim charcoal border. Plot width allocation seen from above at rear facade: left/north 1.00 m (single row irregular sand-grey stepping stones in dark pebbles), middle house 6.07 m, right/south 2.63 m (two warm-grey wheel tracks and narrow dark pebble centre). Right strip ~2.6 times wider than left at equivalent depth. No extended foreground lawn or approaching side paths. No car in the frame.\nAt far left of facade preserve identical charcoal-edged work area canopy, charcoal door and three low steps. To the right of door, pale counter and sink, then a clear WHITE FRONT-LOADING WASHING MACHINE with circular glass door directly beside the counter on its right under the canopy. Keep exactly the existing small high frosted vent over the counter, 0.65 × 0.50 m, unbarred, level with door head, centred charcoal square louvred cowl within the pane. Directly above, existing drying balcony with laundry, black railing, left oak louvre and two small frosted vents: right vent aligned over lower vent with same centred charcoal cowl; left vent plain. Only two cowls in the whole view. Preserve the matched tall three-pane charcoal horizontally barred bedroom windows stacked at right, warm ivory ground floor, honey-oak upper panel plus existing warm sconce and the curved charcoal frame, original roof stair room and terrace rail.\nPhysical garden placements visible: two dark green compost bins on a dark metal stand with a short warm oak slatted screen behind, tight to LEFT boundary at the REAR wall corner nearest the camera, away from house; low square red brick-clad pit with pale rim and metal grate at opposite near RIGHT corner beside the end of the wheel tracks, not in the drive; a small flat flush septic lid near the LEFT REAR HOUSE CORNER at start of north path, separate from bins. Short run of irregular stone steps through dark pebbles from pad toward compost corner. Narrow restrained beds (heliconia, agave, snake plant, Rhoeo and mondo), tidy natural lawn. Natural photographic material texture, realistic depth and mellow warm practicals. No new structures, text, watermark, artificial grass or excessive landscaping.\nMost important geometry refinement: use the clearly raised viewpoint and steeply visible ground planes in Image 1, with tilt-shift vertical correction. Show a broad top surface to the little lawn and pad, close to the trapezoidal lawn perspective of Image 1, so the elevated view can actually be distinguished from a ground-level photo. The back wall cap is a continuous horizontal strip across the bottom edge and connects to the side walls. The left stone passage alongside the projecting house wall is very narrow, close enough to the boundary that only one stepping slab fits wall-to-wall, with sparse low ground planting. The width of left path at adjacent house rear corner should be about ONE SIXTH of the 6.07 m rear facade, and the right side there about TWO FIFTHS, as in Image 1. Preserve this marked inequality into the foreground. The side boundary walls run away from the camera beside the house; the south side near the house corner stays open into the vehicle lane, with no dividing cross-wall. Put the flush rectangular septic lid in the middle of the left path directly beside the foot of the steps at the house, never close to the foreground wall. Keep bins tight to their own rear wall corner. Fit the entire existing roof stair room and the boundary cap into the 1677 × 938 16:9 framing; the input guide already crops the terrace pergola and it can likewise crop at the top.",
+      "brief": {
+        "path": "interiors/REAR_GARDEN_PROMPT.md",
+        "sha256": "87255da7fa4fc09e13e6b1e72ab3a7f5b596e52d2ced4dc024c856e19ddcf5be"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "role": "Model projection governing the new camera and site proportions",
+          "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Superseded photograph for the rear exterior design, planting, materials and dusk lighting",
+          "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Entrance photograph for oak, charcoal and render colours",
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Front exterior photograph for paving, pebbles and stepping slabs",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+        }
+      ],
+      "source_target": {
+        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+          "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+          "role": "Model projection governing the new camera and site proportions"
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
+        },
+        "camera": {
+          "id": "20-exterior-rear-backyard-wide",
+          "planEye": [
+            2.2,
+            17.8,
+            5.5
+          ],
+          "planTarget": [
+            2.2,
+            9.77,
+            3.05
+          ],
+          "verticalFov": 72,
+          "note": "Raised about 5.5 m, 4.0 m behind the rear boundary (8.0 m from the rear wall), centred on the plot width; as from a neighbouring first floor or a drone."
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Create one photorealistic dusk architectural photograph, 1677 × 938 landscape, of this exact Kerala house from the NEW raised rear camera. Image 1 is the binding geometric projection and new camera. Images 2–4 are this house’s photographic references only: Image 2 rear architecture, planting, lighting and time of day; Image 3 facade palette; Image 4 landscape materials. Do not inherit any of their cameras. Transfer Image 2's finishes and rear facade detailing to Image 1's compact plot and raised perspective. Preserve straight verticals. Slightly widen the framing if needed to fit the rooftop stair room and rear boundary cap.\nCamera is about 5.5 m up, 4 m beyond the west rear boundary, looking gently down, nearly square to the rear, centered on the PLOT (house slightly left of centre). Clearly show TOP surfaces of the lawn, pad, steps and the charcoal cap of the REAL full-width rear boundary wall across the bottom foreground; viewer is outside above it. Clearly include entire rear elevation up to stair room and both unequal side strips within the side walls. The 0.40 m perimeter and green ball shrubs in Image 1 are placeholders: use about 1.8 m high warm-white render walls capped in charcoal and narrow planted beds. Neighboring houses, frangipani and palms beyond, same soft blue and warm cloud dusk and amber lights as Image 2.\nExact compact site: 4.03 m TOTAL from house's 6.07 m-wide rear face to boundary, so lawn plus work pad is roughly TWO-THIRDS as deep as the house is wide in plan. Short near-rectangular lawn about 2.8 m deep, laterite edge, bounded right away by rear wall; warm mid-grey work pad about 1.2 m deep with slim charcoal border. Plot width allocation seen from above at rear facade: left/north 1.00 m (single row irregular sand-grey stepping stones in dark pebbles), middle house 6.07 m, right/south 2.63 m (two warm-grey wheel tracks and narrow dark pebble centre). Right strip ~2.6 times wider than left at equivalent depth. No extended foreground lawn or approaching side paths. No car in the frame.\nAt far left of facade preserve identical charcoal-edged work area canopy, charcoal door and three low steps. To the right of door, pale counter and sink, then a clear WHITE FRONT-LOADING WASHING MACHINE with circular glass door directly beside the counter on its right under the canopy. Keep exactly the existing small high frosted vent over the counter, 0.65 × 0.50 m, unbarred, level with door head, centred charcoal square louvred cowl within the pane. Directly above, existing drying balcony with laundry, black railing, left oak louvre and two small frosted vents: right vent aligned over lower vent with same centred charcoal cowl; left vent plain. Only two cowls in the whole view. Preserve the matched tall three-pane charcoal horizontally barred bedroom windows stacked at right, warm ivory ground floor, honey-oak upper panel plus existing warm sconce and the curved charcoal frame, original roof stair room and terrace rail.\nPhysical garden placements visible: two dark green compost bins on a dark metal stand with a short warm oak slatted screen behind, tight to LEFT boundary at the REAR wall corner nearest the camera, away from house; low square red brick-clad pit with pale rim and metal grate at opposite near RIGHT corner beside the end of the wheel tracks, not in the drive; a small flat flush septic lid near the LEFT REAR HOUSE CORNER at start of north path, separate from bins. Short run of irregular stone steps through dark pebbles from pad toward compost corner. Narrow restrained beds (heliconia, agave, snake plant, Rhoeo and mondo), tidy natural lawn. Natural photographic material texture, realistic depth and mellow warm practicals. No new structures, text, watermark, artificial grass or excessive landscaping.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection governing the new camera and site proportions",
+              "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Superseded photograph for the rear exterior design, planting, materials and dusk lighting",
+              "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Entrance photograph for oak, charcoal and render colours",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front exterior photograph for paving, pebbles and stepping slabs",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f66c63d1-fdff-4de1-80a1-bb890cae15a3.png",
+          "export": {
+            "sha256": "63dcd03efcd3aa249c25198d52c145214f5107795eb36cf5fbaeba42d283cfff",
+            "size": [
+              1605,
+              980
+            ]
+          },
+          "review": "Rejected for canvas mismatch and weak separation of the north and south side widths."
+        },
+        {
+          "prompt": "Create one photorealistic dusk architectural photograph, 1677 × 938 landscape, of this exact Kerala house from the NEW raised rear camera. Image 1 is the binding geometric projection and new camera. Images 2–4 are this house’s photographic references only: Image 2 rear architecture, planting, lighting and time of day; Image 3 facade palette; Image 4 landscape materials. Do not inherit any of their cameras. Transfer Image 2's finishes and rear facade detailing to Image 1's compact plot and raised perspective. Preserve straight verticals. Slightly widen the framing if needed to fit the rooftop stair room and rear boundary cap.\nCamera is about 5.5 m up, 4 m beyond the west rear boundary, looking gently down, nearly square to the rear, centered on the PLOT (house slightly left of centre). Clearly show TOP surfaces of the lawn, pad, steps and the charcoal cap of the REAL full-width rear boundary wall across the bottom foreground; viewer is outside above it. Clearly include entire rear elevation up to stair room and both unequal side strips within the side walls. The 0.40 m perimeter and green ball shrubs in Image 1 are placeholders: use about 1.8 m high warm-white render walls capped in charcoal and narrow planted beds. Neighboring houses, frangipani and palms beyond, same soft blue and warm cloud dusk and amber lights as Image 2.\nExact compact site: 4.03 m TOTAL from house's 6.07 m-wide rear face to boundary, so lawn plus work pad is roughly TWO-THIRDS as deep as the house is wide in plan. Short near-rectangular lawn about 2.8 m deep, laterite edge, bounded right away by rear wall; warm mid-grey work pad about 1.2 m deep with slim charcoal border. Plot width allocation seen from above at rear facade: left/north 1.00 m (single row irregular sand-grey stepping stones in dark pebbles), middle house 6.07 m, right/south 2.63 m (two warm-grey wheel tracks and narrow dark pebble centre). Right strip ~2.6 times wider than left at equivalent depth. No extended foreground lawn or approaching side paths. No car in the frame.\nAt far left of facade preserve identical charcoal-edged work area canopy, charcoal door and three low steps. To the right of door, pale counter and sink, then a clear WHITE FRONT-LOADING WASHING MACHINE with circular glass door directly beside the counter on its right under the canopy. Keep exactly the existing small high frosted vent over the counter, 0.65 × 0.50 m, unbarred, level with door head, centred charcoal square louvred cowl within the pane. Directly above, existing drying balcony with laundry, black railing, left oak louvre and two small frosted vents: right vent aligned over lower vent with same centred charcoal cowl; left vent plain. Only two cowls in the whole view. Preserve the matched tall three-pane charcoal horizontally barred bedroom windows stacked at right, warm ivory ground floor, honey-oak upper panel plus existing warm sconce and the curved charcoal frame, original roof stair room and terrace rail.\nPhysical garden placements visible: two dark green compost bins on a dark metal stand with a short warm oak slatted screen behind, tight to LEFT boundary at the REAR wall corner nearest the camera, away from house; low square red brick-clad pit with pale rim and metal grate at opposite near RIGHT corner beside the end of the wheel tracks, not in the drive; a small flat flush septic lid near the LEFT REAR HOUSE CORNER at start of north path, separate from bins. Short run of irregular stone steps through dark pebbles from pad toward compost corner. Narrow restrained beds (heliconia, agave, snake plant, Rhoeo and mondo), tidy natural lawn. Natural photographic material texture, realistic depth and mellow warm practicals. No new structures, text, watermark, artificial grass or excessive landscaping.\nOutput framing is important: return a wide 16:9 photograph on the same landscape canvas as Image 2 (1677 × 938). Fit the entire rooftop and pergola under a little dusk sky, and retain the full-width rear wall cap at the bottom, by leaving room along the left/right borders rather than cropping vertically. The foreground must visibly look down over the boundary cap into the short garden; the washer and yard fixtures should all be identifiable.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection governing the new camera and site proportions",
+              "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Superseded photograph for the rear exterior design, planting, materials and dusk lighting",
+              "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Entrance photograph for oak, charcoal and render colours",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front exterior photograph for paving, pebbles and stepping slabs",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-dff634ea-4c56-446a-9fd9-667b22c17754.png",
+          "export": {
+            "sha256": "72d37b34ca1901b0fb8174e275ebdc5429a9bf6e965ad0b75e551e2e74037e18",
+            "size": [
+              1672,
+              941
+            ]
+          },
+          "review": "Rejected because the inspection lid was too far from the house and a cross-wall blocked the south strip."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f6c1ae90-df4a-4abc-a24d-a5bb1baf2d15.png",
+        "native_export": {
+          "sha256": "912ec6e7b8ea4ccaa6b1c1925bd961cc014641662bd4167fe1594c2c837b3b4a",
+          "size": [
+            1676,
+            939
+          ]
+        },
+        "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Resampled the 1676 × 939 generated PNG to the original 1677 × 938 canvas using sips, with a one-pixel adjustment on each axis.",
+      "review": "Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-16-rear-garden-depth-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "date": "2026-12-16",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "sketch-to-render",
+      "prompt": "Create one photorealistic 1678 × 937 wide landscape dusk photograph of the EXACT same house and backyard as Image 2 from a NEW camera. Camera and scene geometry ONLY from Image 1. Image 2 is the new finished elevated photo of this exact same property, binding for the design, all positions, sizes, details and finishes across views. Image 3 is earlier style and dusk only. Image 4 is the palette reference. Re-photograph the site from Image 1, rather than reusing Images 2 or 3's camera.\nImage 1 is a perspective guide for a roughly 1.6 m standing camera inside the north-west yard corner, looking DIAGONALLY along the rear facade toward the right, with a slice of the plain north house side receding left. The near left edge of the rear canopy and steps are noticeably closer than the right bedroom window, diagonal rear wall lines strongly recede toward the right, as in Image 1. Level verticals using a wide corrected architectural lens. Tall three-pane ground bedroom window visible right, small angular lawn low in foreground and house fills height. Crop the rooftop as in Image 1 if needed. Use the geometry blocks only for shape: real warm-white 1.8 m side boundary walls with charcoal caps, palms and neighbouring houses as glimpsed beyond them, warm existing practicals at soft blue dusk, photographic detail.\nSame compact yard as Image 2: house to rear wall 4.03 m, 6.07 m house width, just 1 m north stepping-stone path LEFT along the north side with one line of sand-grey irregular slabs in dark pebbles, wider 2.63 m south twin-track strip on the RIGHT seen as angle allows. Keep short low laterite-edged lawn about 2.8 m deep, bordered by warm grey paver work pad about 1.2 m deep with charcoal edge, three low stone steps to the work bay. The two dark green compost bins on a common dark stand and their short horizontal muted-oak screen are close to camera and can be partly cropped at the extreme left, tight against the north boundary at the rear corner. The small rectangular flush septic inspection lid sits by the house corner near the steps at the start of the left path, separate from the bins. Keep brick-clad square pit with metal grate and pale stone rim in the opposite corner at the end of the south wheel tracks, far right in the frame as visible. Low repeated tropical border planting and natural grass. No car.\nUse the existing ground-floor work bay from Image 2. Charcoal edged canopy and door on left; pale counter with steel sink and faucet, white front-loading washing machine with circular glass door side by side to the right of the sink, under the canopy. The compact frosted 0.65 × 0.50 m ground vent at the door head above the sink has a centered small square charcoal louvred cowl integrated in the frosted pane, no bars. Two small frosted vents in the upper drying balcony, only the one on the right directly above the ground vent has the other matching charcoal cowl. Keep laundry behind open black rails and a left short-end oak louvre. Keep both stacked tall three-panel bedroom windows with thin charcoal horizontal bars, the oak wall panel and its warm sconce, curved charcoal frame, work canopy, and pale warm white wall finishes. Consistent floor levels and materials. The washer, steps, door and paired cowls should read clearly in the close oblique view. No lettering, new objects, new openings or invented structures.\nThe 1678 × 937 landscape framing is mandatory; use the 16:9 aspect ratio of Image 3 on the new diagonal camera, by extending the width of the camera frame while matching Image 1's subject scale. Keep the left foreground bins partly visible and the right-hand square brick pit fully visible, framing the short lawn between them. Show the flush inspection cover just to the left of the foot of the three steps where the north path meets the pad, as near as possible to the corner of the house. The north route is one stepping stone wide. Match the already reviewed Image 2's stone sink, washer, white wall and continuous side boundary.",
+      "brief": {
+        "path": "interiors/REAR_GARDEN_PROMPT.md",
+        "sha256": "87255da7fa4fc09e13e6b1e72ab3a7f5b596e52d2ced4dc024c856e19ddcf5be"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+          "role": "Model projection governing the new camera and site proportions",
+          "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png"
+        },
+        {
+          "image_number": 2,
+          "path": "/tmp/hensal-rear-20-final.png",
+          "role": "Reviewed new overview for rear facade and garden consistency",
+          "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Superseded photograph for the rear exterior design, planting, materials and dusk lighting",
+          "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+          "role": "Entrance photograph for oak, charcoal and render colours",
+          "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+          "size": [
+            1490,
+            1055
+          ],
+          "project_path": "interiors/images/01-entrance-wide.png",
+          "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+        }
+      ],
+      "source_target": {
+        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+          "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
+          "role": "Model projection governing the new camera and site proportions"
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
+        },
+        "camera": {
+          "id": "22-exterior-rear-utility-wide",
+          "planEye": [
+            6.65,
+            13.6,
+            1.6
+          ],
+          "planTarget": [
+            1.8,
+            9.77,
+            2.35
+          ],
+          "verticalFov": 82,
+          "note": "Standing eye height just inside the rear boundary at the north-west corner, looking diagonally across the lawn to the rear work area."
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Create one photorealistic 1678 × 937 wide landscape dusk photograph of the EXACT same house and backyard as Image 2 from a NEW camera. Camera and scene geometry ONLY from Image 1. Image 2 is the new finished elevated photo of this exact same property, binding for the design, all positions, sizes, details and finishes across views. Image 3 is earlier style and dusk only. Image 4 is the palette reference. Re-photograph the site from Image 1, rather than reusing Images 2 or 3's camera.\nImage 1 is a perspective guide for a roughly 1.6 m standing camera inside the north-west yard corner, looking DIAGONALLY along the rear facade toward the right, with a slice of the plain north house side receding left. The near left edge of the rear canopy and steps are noticeably closer than the right bedroom window, diagonal rear wall lines strongly recede toward the right, as in Image 1. Level verticals using a wide corrected architectural lens. Tall three-pane ground bedroom window visible right, small angular lawn low in foreground and house fills height. Crop the rooftop as in Image 1 if needed. Use the geometry blocks only for shape: real warm-white 1.8 m side boundary walls with charcoal caps, palms and neighbouring houses as glimpsed beyond them, warm existing practicals at soft blue dusk, photographic detail.\nSame compact yard as Image 2: house to rear wall 4.03 m, 6.07 m house width, just 1 m north stepping-stone path LEFT along the north side with one line of sand-grey irregular slabs in dark pebbles, wider 2.63 m south twin-track strip on the RIGHT seen as angle allows. Keep short low laterite-edged lawn about 2.8 m deep, bordered by warm grey paver work pad about 1.2 m deep with charcoal edge, three low stone steps to the work bay. The two dark green compost bins on a common dark stand and their short horizontal muted-oak screen are close to camera and can be partly cropped at the extreme left, tight against the north boundary at the rear corner. The small rectangular flush septic inspection lid sits by the house corner near the steps at the start of the left path, separate from the bins. Keep brick-clad square pit with metal grate and pale stone rim in the opposite corner at the end of the south wheel tracks, far right in the frame as visible. Low repeated tropical border planting and natural grass. No car.\nUse the existing ground-floor work bay from Image 2. Charcoal edged canopy and door on left; pale counter with steel sink and faucet, white front-loading washing machine with circular glass door side by side to the right of the sink, under the canopy. The compact frosted 0.65 × 0.50 m ground vent at the door head above the sink has a centered small square charcoal louvred cowl integrated in the frosted pane, no bars. Two small frosted vents in the upper drying balcony, only the one on the right directly above the ground vent has the other matching charcoal cowl. Keep laundry behind open black rails and a left short-end oak louvre. Keep both stacked tall three-panel bedroom windows with thin charcoal horizontal bars, the oak wall panel and its warm sconce, curved charcoal frame, work canopy, and pale warm white wall finishes. Consistent floor levels and materials. The washer, steps, door and paired cowls should read clearly in the close oblique view. No lettering, new objects, new openings or invented structures.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+              "role": "Model projection governing the new camera and site proportions",
+              "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png"
+            },
+            {
+              "image_number": 2,
+              "path": "/tmp/hensal-rear-20-final.png",
+              "role": "Reviewed new overview for rear facade and garden consistency",
+              "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+              "size": [
+                1677,
+                938
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Superseded photograph for the rear exterior design, planting, materials and dusk lighting",
+              "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/01-entrance-wide.png",
+              "role": "Entrance photograph for oak, charcoal and render colours",
+              "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+              "size": [
+                1490,
+                1055
+              ],
+              "project_path": "interiors/images/01-entrance-wide.png",
+              "git_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-312de654-6121-46df-8ae0-716e6571732c.png",
+          "export": {
+            "sha256": "d170a3652aaedf1aab6783f59bcdfa6a2d468c08b704378e0d30932752acc260",
+            "size": [
+              1605,
+              980
+            ]
+          },
+          "review": "Rejected for the narrower 1605 × 980 canvas and the pit falling against the right crop."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-e0a29318-b60d-4a9c-9954-84dd6f796930.png",
+        "native_export": {
+          "sha256": "6b0a7448d792ade3f2eb473e22993ae46fdfb6ffd64b659ce13b5e58df789ff7",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Resampled the 1677 × 938 generated PNG to the original 1678 × 937 canvas using sips, with a one-pixel adjustment on each axis.",
+      "review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }

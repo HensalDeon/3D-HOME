@@ -114,8 +114,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 16 Dec 2026)
 
-1. **Run [interiors/WINDOWS_VENTS_FANS_PROMPT.md](interiors/WINDOWS_VENTS_FANS_PROMPT.md)** in Codex. It updates photos 21 (south windows and north path), 20 and 22 (rear vents and fan cowls), 11 (vent and fan), and 12 and 13 (fans). Its references are in `interiors/.source/geometry/windows-vents-fans-2026-12-16/`.
-2. **Check `10-passage-wide.png` and `03-stair-tv-wide.png`.** They may show the old stair-window position and have not been compared with the model.
-3. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+1. **Check `10-passage-wide.png` and `03-stair-tv-wide.png`.** They may show the old stair-window position and have not been compared with the model.
+2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`) and the exterior landscape photos (`8c09097`).
+Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras ([REAR_GARDEN_PROMPT.md](interiors/REAR_GARDEN_PROMPT.md)). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
