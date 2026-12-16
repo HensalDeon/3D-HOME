@@ -26,7 +26,7 @@ The 16 December model places two stacked 0.80 × 1.20 m stair windows 2.35 m beh
 
 Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](WINDOWS_VENTS_FANS_PROMPT.md).
 
-**Not yet checked.** [10-passage-wide.png](images/10-passage-wide.png) and [03-stair-tv-wide.png](images/03-stair-tv-wide.png) may show the old stair-window positions. They have not been re-rendered against the model.
+**Out of date, checked against the model on 16 December 2026.** [03-stair-tv-wide.png](images/03-stair-tv-wide.png), [04-storage-wide.png](images/04-storage-wide.png) and [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) show a blank wall where the ground-floor stair window should be. [10-passage-wide.png](images/10-passage-wide.png) shows a high window on the stair wall that is not in the model. [Edit brief](STAIR_WINDOW_INTERIORS_PROMPT.md). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
 
 ## Exterior landscape update · 15 December 2026
 

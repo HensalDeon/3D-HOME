@@ -114,7 +114,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 16 Dec 2026)
 
-1. **Check `10-passage-wide.png` and `03-stair-tv-wide.png`.** They may show the old stair-window position and have not been compared with the model.
+1. **Stair window in the interior photos:** run [STAIR_WINDOW_INTERIORS_PROMPT.md](interiors/STAIR_WINDOW_INTERIORS_PROMPT.md) in Codex. Photos 03, 04 and 02 (overview) are missing the ground-floor stair window, and photo 10 shows a high window that is not in the model.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras ([REAR_GARDEN_PROMPT.md](interiors/REAR_GARDEN_PROMPT.md)). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
+Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
