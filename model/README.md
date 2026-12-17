@@ -1,5 +1,14 @@
 # Interactive model source
 
+**18 December 2026 facade finish against the photographs.** Reviewed against photographs 19, 20, 21 and 22:
+- **Ground frame.** The ground-floor front frame's south leg moves from the corner to x = 0.39 centreline (outer face 0.3175), straight under the first-floor frame's drop, on charcoal wall, as 19 and 21 show; its top band rises 0.0775 m so it meets the floor line. `planExtents.groundFront` starts at 0.3175. The north leg stays flush.
+- **Front finish** (`fitout.exterior.facadeFinish`). The finish panels used to start at x = 0.15 and stop at 3.05, leaving white strips at the south corner and beside the balcony and sit-out, and a 0.15 m cream band between the floors. Now charcoal runs from the corner to x = 3.25 on both floors, oak is laid over it only inside the ground frame's opening, and the first-floor charcoal starts 0.05 m below the floor, leaving a 0.10 m white line.
+- **Window reveals.** Front and rear windows get a charcoal outer reveal lining, so no white wall edge shows between the facade and the charcoal sash.
+- **Rear oak.** The oak panel around the master's rear window was placed at y = 9.70, inside the wall since R8 moved the first-floor rear face to 9.72, so the model showed white where photos 20 and 22 and the rear elevation show oak. It now sits on the real face and runs from the south corner to the drying balcony (x = 3.25).
+- **Drawings.** The front elevation follows: charcoal from the corner, the moved leg, oak inside the frame and the slim floor line.
+- **Tests.** The corner test checks the leg alignment, the finish extents and the floor line, the rear oak on the rear face, and the window reveals.
+- **Not changed.** The roof's front guard rail still runs above the white roof screen (+7.40, guard +7.55), although photo 19 shows no rail there: dropping it means raising the screen to guard height, which is the owner's call.
+
 **17 December 2026 projecting frames and the rear work canopy.**
 - **Frames.** The three curved charcoal frames (front ground, front first and rear) project `fitout.exterior.facadeFrames.projection` = 0.60 m from the wall as sunshades, matching the accepted front photographs 19 and 21; they were 80–100 mm ribbons. The rear frame, formerly three boxes and two tubes in `house.js`, is now the `rear` profile in `facade.js`, extruded the same way. The ground front frame's bottom right stub now ends at x = 5.70 instead of 5.22, so the projecting frame stays clear of the entrance steps (x 3.25–5.65).
 - **Work canopy.** `fitout.exterior.workCanopy` is a slim warm-white RCC canopy over the rear work area, x 3.10–5.95, projecting 0.80 m from y = 9.77 to 10.57 so it covers the three back steps, top 2.40 m above the work floor, 100 mm thick with a 30 mm charcoal drip edge. It is built in `house.js` `workCanopy()`. The drawings lose the charcoal posts and beam that the model never had.

@@ -16,13 +16,15 @@ export const facadeProfiles={
   ['L',3.64,3.65],['C',3.29,3.65,3.14,3.83,3.14,4.12],['L',3.14,4.48]
  ]},
  // 17 Dec 2026: the bottom right stub stops at x = 5.80, clear of the entrance steps (x 3.25-5.65);
- // it used to run to x = 5.22, which a projecting frame would carry across the top step. Both legs
- // now run flush with the house's south (x = -0.07) and north (x = 6.00) faces, so the projecting
- // frame closes the corners instead of leaving a see-through slot beside each leg.
+ // it used to run to x = 5.22, which a projecting frame would carry across the top step. The north
+ // leg runs flush with the north face (x = 6.00), so no see-through slot opens beside it.
+ // 18 Dec 2026: the south leg moves in to x = 0.39 (outer face 0.3175), straight under the first-floor
+ // frame's drop, with charcoal wall between it and the corner, as photographs 19 and 21 show. The top
+ // band rises 0.0775 m so its top edge (+3.30) meets the slim white floor line with no strip between.
  ground:{face:'front',width:.145,depth:projection,start:[3.15,.535],segments:[
-  ['L',.72,.535],['C',.30,.535,.0025,.735,.0025,1.095],
-  ['L',.0025,2.55],['C',.0025,2.96,.30,3.15,.81,3.15],
-  ['L',5.10,3.15],['C',5.62,3.15,5.9275,2.95,5.9275,2.51],
+  ['L',1.1075,.535],['C',.6875,.535,.39,.735,.39,1.095],
+  ['L',.39,2.6275],['C',.39,3.0375,.6875,3.2275,1.1975,3.2275],
+  ['L',5.10,3.2275],['C',5.62,3.2275,5.9275,3.0275,5.9275,2.5875],
   ['L',5.9275,1.10],['C',5.9275,.72,5.90,.535,5.80,.535]
  ]},
  // 17 Dec 2026: the rear frame, once three boxes and two tubes, follows the same open-ribbon rule:

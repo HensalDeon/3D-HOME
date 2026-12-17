@@ -109,6 +109,12 @@ export function createHouse(){
   frame(.04,w-.04,h+.045,h+height-.045,m);
   // 7 Nov 2026: clear windows get an oak lining on the room-side reveal and horizontal charcoal
   // safety-grill flat bars between the glass and the room. Obscured vents keep the plain frame.
+  // 18 Dec 2026: front and rear windows get a charcoal outer reveal, so no white wall edge shows
+  // between the charcoal or oak facade and the charcoal sash (fitout.exterior.facadeFinish).
+  if(kind==='window'&&axis==='h'&&(y<.5||y>9)){
+   const out=windowRoomSide(o)>0?[-.003,t*.35]:[t*.65,t+.003],rv=(a0,a1,low,high)=>box(g,x+a0,y+out[0],x+a1,y+out[1],low,high,materials.dark).name='window outer reveal';
+   const lt=.012;rv(0,lt,h,h+height);rv(w-lt,w,h,h+height);rv(0,w,h,h+lt);rv(0,w,h+height-lt,h+height);
+  }
   if(kind==='window'){
    const side=windowRoomSide(o),[d0,d1]=side>0?[t*.65,t]:[0,t*.35],lt=fitout.windows.lining.depth;
    const face=(a0,a1,n0,n1,low,high,mt)=>axis==='h'?box(g,x+a0,y+n0,x+a1,y+n1,low,high,mt):box(g,x+n0,y+a0,x+n1,y+a1,low,high,mt);
@@ -433,9 +439,16 @@ export function createHouse(){
    const facade=new THREE.Group();g.add(facade);facades.push({group:facade,level});
    // Front finishes are split around the scheduled window so they never seal its aperture.
    const o=openingsFor(level).find(o=>o.axis==='h'&&o.y===0&&o.kind==='window');
-   for(const b of [[.15,o.x,0,2.85],[o.x+o.w,3.05,0,2.85],[o.x,o.x+o.w,0,o.sill],[o.x,o.x+o.w,o.sill+o.height,2.85]]){
-    const [a,bx,low,high]=b;if(level==='ground')cladding(facade,a,-.003,bx,0,z+low,z+high);else box(facade,a,-.003,bx,0,z+low,z+high,materials.dark);
-   }
+   // 18 Dec 2026 (fitout.exterior.facadeFinish): finished to the corner and to x = 3.25, so no white
+   // strip shows at either end; ground floor charcoal outside the frame's south leg and oak inside it.
+   {const ff=fitout.exterior.facadeFinish,lo=level==='ground'?0:ff.firstBottom,top=level==='ground'?ff.groundTop:2.85;
+    // Charcoal is the base finish; on the ground floor oak is laid 3 mm proud of it inside the frame only.
+    const zones=level==='ground'?[[...ff.groundCharcoal,lo,top,'dark'],[...ff.groundOak,...ff.groundOakHeights,'oak']]:[[...ff.firstCharcoal,lo,top,'dark']];
+    for(const [x0,x1,zlo,ztop,finish] of zones){
+     const put=(a,b,low,high)=>{if(b-a<.001||high-low<.001)return;if(finish==='oak')cladding(facade,a,-.006,b,-.003,z+low,z+high);else box(facade,a,-.003,b,0,z+low,z+high,materials.dark);};
+     if(o.x+o.w<=x0||o.x>=x1)put(x0,x1,zlo,ztop);
+     else{put(x0,o.x,zlo,ztop);put(o.x+o.w,x1,zlo,ztop);put(Math.max(x0,o.x),Math.min(x1,o.x+o.w),zlo,o.sill);put(Math.max(x0,o.x),Math.min(x1,o.x+o.w),o.sill+o.height,ztop);}
+    }}
    if(level==='ground'){
     facade.add(facadeBand('ground',materials.dark));
     // 17 Dec 2026: charcoal perforated screen wall on the sit-out's north side (fitout.exterior.sitoutScreen).
@@ -461,8 +474,12 @@ export function createHouse(){
     facade.add(facadeBand('rear',materials.dark));
     // Rear oak panel, split around the master's tall rear window (7 Nov 2026).
     const r=openingsFor(level).find(o=>o.axis==='h'&&o.y>9&&o.kind==='window');
-    for(const [a,b,lo,hi] of [[.22,r.x,3.52,6.12],[r.x+r.w,3.05,3.52,6.12],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,6.12]])
-     if(hi-lo>.01)cladding(facade,a,9.70,b,9.703,lo,hi);
+    // 18 Dec 2026: on the actual rear face (ENVELOPE, 9.72 since R8 thickened the walls outward); at
+    // y = 9.70 it sat inside the wall and the master's wall showed white instead of oak (photos 20, 22).
+    // It now starts at the south corner, behind the frame's flush leg, so no white sliver shows.
+    const ry=ENVELOPE.first[3];
+    for(const [a,b,lo,hi] of [[ENVELOPE.first[0],r.x,3.52,6.12],[r.x+r.w,3.25,3.52,6.12],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,6.12]])
+     if(hi-lo>.01)cladding(facade,a,ry,b,ry+.003,lo,hi);
     cladding(facade,3.05,9.48,4.97,9.65,5.88,6.12);
     // R20: the north end of the drying balcony is a ventilated louvre screen, not a solid wall.
     addRearScreen({parent:facade,z,box,materials});

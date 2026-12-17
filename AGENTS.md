@@ -108,6 +108,11 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - The curved charcoal frames on the front and rear project 0.60 m from the wall as sunshades (`fitout.exterior.facadeFrames`), as the front frames already did in photos 19 and 21. The bottom right of the ground-floor front frame now stops at x = 5.70, clear of the entrance steps.
   - The rear work area has no charcoal posts or beam. A slim white canopy (`fitout.exterior.workCanopy`) projects 0.80 m over the work area and its three steps, with its top 2.40 m above the work floor and a fine charcoal drip edge.
   - No gaps at the frame ends: the frame legs run flush to the house corners, the balcony's north end is a 0.40 m oak-faced pier (`facadeFrames.corners.balconyPier`) that the first-floor frame's north leg meets, with a flat oak strip on its front and oak on its balcony face, as in photo 19 (the balcony is 2.35 m clear; a frame-deep oak block sticking out of the wall was tried and rejected), the sit-out has a charcoal jaali screen on its north side (`fitout.exterior.sitoutScreen`), and there is no glass side rail at the balcony's north end.
+- **18 Dec 2026** (facade finish against photos 19, 20, 21 and 22):
+  - The ground-floor front frame's south leg stands straight under the first-floor frame's drop (outer face x = 0.3175), on charcoal wall, and its top band meets the floor line. Its north leg stays flush with the north face.
+  - The front's south half is finished to the corner and to x = 3.25 (`fitout.exterior.facadeFinish`): charcoal on both floors, with oak only inside the ground frame's opening. Only a 0.10 m white line marks the slab between the floors.
+  - Front and rear windows have charcoal outer reveals, so no white wall edge shows around them.
+  - The rear oak panel around the master's window sits on the real rear face (it had been buried inside the R8 wall) and runs from the south corner to the drying balcony.
 - **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
 
 ## Known open items

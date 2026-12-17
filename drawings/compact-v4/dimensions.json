@@ -1266,7 +1266,7 @@
         "finish": "matte charcoal render on every face of the frame: front, sides and underside",
         "planExtents": {
           "groundFront": [
-            -0.07,
+            0.3175,
             6.0
           ],
           "firstFront": [
@@ -1367,6 +1367,28 @@
         "holesNote": "Square through-holes as [plan y, height above the ground floor] centres.",
         "finish": "charcoal-rendered perforated screen wall with square through-holes, matching the frames",
         "note": "17 Dec 2026: the sit-out's north side was open in the drawings and model beside a 220 mm corner pier. Photographs 19, 21 and 01 show a charcoal perforated screen wall there, and the user asked for the open sides to be closed. It runs from the corner pier (y = 0.22) to the north wall (y = 1.20), outside the sit-out clear zone, so areas are unchanged. The first-floor balcony's north end above it becomes a solid wall (drawn in make_ensuite_plans.py outer()) in place of the glass side rail, as in photograph 14."
+      },
+      "facadeFinish": {
+        "date": "2026-12-18",
+        "groundCharcoal": [
+          -0.07,
+          3.25
+        ],
+        "groundOak": [
+          0.4625,
+          3.25
+        ],
+        "firstCharcoal": [
+          -0.02,
+          3.25
+        ],
+        "groundTop": 2.85,
+        "firstBottom": -0.05,
+        "note": "18 Dec 2026, user review against photographs 19 and 21: the front's south half is finished right to the corner and to the balcony and sit-out edge (x = 3.25), with no white strips. Ground floor: charcoal from the corner to x = 3.25, with oak laid over it only inside the frame's opening (from the inner face of the south leg, between the inner faces of the bottom and top bands), so charcoal shows outside the frame's rounded corners as in photograph 19; first floor: charcoal throughout. Heights are above each floor level; the first-floor charcoal starts 0.05 m below the floor, so only a 0.10 m white line marks the slab between the floors (ground finishes stop at +2.85). The outer reveals of the front and rear windows are lined in charcoal like the sashes, so no white wall edge shows around them.",
+        "groundOakHeights": [
+          0.1575,
+          2.705
+        ]
       }
     },
     "rearScreen": {

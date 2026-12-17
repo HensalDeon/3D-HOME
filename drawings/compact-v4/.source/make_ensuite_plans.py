@@ -584,8 +584,11 @@ def elevation(p,rear=False,labels=True):
  p.fill_rect(0,.45,6,6.45,WALL)
  p.fill_rect(0,.22,6,.45,HexColor('#c9c6bf'))
  if not rear:
-  timber(p,0.05,.60,3.08,2.92)
-  p.fill_rect(0.05,3.48,3.05,6.24,DARK)
+  # 18 Dec 2026 (fitout facadeFinish): charcoal from the south corner, oak inside the ground frame,
+  # finished up to x = 3.25, with a slim white line between the floors, as in photographs 19 and 21.
+  ff=FITOUT['exterior']['facadeFinish']
+  p.fill_rect(0,.45,ff['groundCharcoal'][1],.45+ff['groundTop'],DARK)
+  p.fill_rect(0,3.45+ff['firstBottom'],ff['firstCharcoal'][1],6.30,DARK)
   ffw=FRONT_FF[0]
   if 3.45+ffw[2]-.02>3.65:p.fill_rect(.55,3.65,2.38,3.45+ffw[2]+.02,WALL)
   timber(p,5.5,3.5,5.95,6.3)
@@ -595,17 +598,18 @@ def elevation(p,rear=False,labels=True):
   for x in [.9,2.3]:p.line(x,7.13,x+.07,7.13,HexColor('#ffe2a1'),1.8)
   p.fill_rect(0,7.2,3.4,7.40,DARK);p.fill_rect(.04,7.20,3.35,7.28,WALL)
   # Full-width rounded GF frame; its opening leaves the same window/door order as photo.
-  rr(p,.02,.42,5.96,2.82,.35,DARK)
-  rr(p,.22,.60,5.53,2.38,.22,WALL)
-  timber(p,.28,.66,3.10,2.88)
+  # 18 Dec 2026: the south leg stands under the first-floor frame's drop (planExtents groundFront).
+  gx=FITOUT['exterior']['facadeFrames']['planExtents']['groundFront'][0]
+  rr(p,gx,.42,5.98-gx,2.88,.35,DARK)
+  rr(p,gx+.18,.60,5.75-gx-.18,2.46,.22,WALL)
+  timber(p,gx+.18,.66,3.25,2.96)
   p.fill_rect(3.15,.65,5.70,2.9,HexColor('#ded8ce'))
   for x,w,sill,h,kind in FRONT_GF:glazing(p,x,.45+sill,w,h,kind)
-  p.fill_rect(.2,3.14,5.95,3.33,WALL)
+  p.fill_rect(0,3.30,6,3.45+ff['firstBottom'],WALL)
   # Upper C-shaped surround continuing from left lintel into right balcony box.
   rr(p,.32,3.32,5.48,3.01,.35,DARK)
   rr(p,.50,3.50,5.10,2.64,.23,HexColor('#ddd5ca'))
-  p.fill_rect(.30,3.48,2.99,5.95,DARK)
-  p.fill_rect(.0,3.32,3.05,3.48,WALL)
+  p.fill_rect(.30,3.48,3.25,5.95,DARK)
   if 3.45+ffw[2]-.05>3.75:p.fill_rect(.55,3.75,2.39,3.45+ffw[2]-.05,WALL)
   for x,w,sill,h,kind in FRONT_FF:glazing(p,x,3.45+sill,w,h,kind)
   timber(p,3.13,5.87,5.56,6.1)

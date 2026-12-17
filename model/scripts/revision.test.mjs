@@ -895,12 +895,27 @@ test('a slim canopy covers the rear work area and its steps, with no posts',()=>
 // sit-out and balcony; the frame ends now meet the house faces and both north sides are closed.
 test('projecting frames close the corners and the front outdoor rooms have closed north sides',()=>{
  const fr=fitout.exterior.facadeFrames,xs=l=>bandOutline(l).map(v=>v.x);
- near(Math.min(...xs('ground')),ENVELOPE.ground[0]);near(Math.max(...xs('ground')),ENVELOPE.ground[2]);
+ // 18 Dec 2026: the ground frame's south leg stands straight under the first-floor frame's drop,
+ // on charcoal wall, as in photographs 19 and 21; its north leg stays flush with the north face.
+ near(Math.min(...xs('ground')),Math.min(...xs('first')));near(Math.max(...xs('ground')),ENVELOPE.ground[2]);
+ near(fr.planExtents.groundFront[0],Math.min(...xs('ground')));
+ // The front's south half is finished to the corner and to the balcony edge: no white strips.
+ const ff=fitout.exterior.facadeFinish;near(ff.groundCharcoal[0],ENVELOPE.ground[0]);near(ff.firstCharcoal[0],ENVELOPE.first[0]);
+ // Ground oak sits only inside the frame's opening, so charcoal shows outside its rounded corners.
+ near(ff.groundCharcoal[1],3.25);near(ff.groundOak[0],Math.min(...xs('ground'))+.145);near(ff.groundOak[1],3.25);
+ near(.45+ff.groundOakHeights[1],Math.max(...bandOutline('ground').map(v=>v.y))-.145);near(ff.firstCharcoal[1],3.25);assert.ok(3.45+ff.firstBottom-(.45+ff.groundTop)<=.101,'only a slim white line between the floors');
  assert.ok(Math.abs(Math.min(...xs('rear'))-ENVELOPE.first[0])<1e-6,'rear south leg flush with the first-floor south face');
  // The oak strip runs from the first-floor frame's north leg to the north face, flat on the wall:
  // the owner rejected a frame-deep oak return the same day, as photograph 19 shows a flat strip.
  const r=fr.corners.oakStrip.box;assert.ok(Math.abs(r[0]-Math.max(...xs('first')))<2e-4);near(r[2],ENVELOPE.first[2]);assert.ok(r[3]-r[1]<.01&&r[1]>-.01,'oak strip lies flat on the wall');
  const h=createHouse();h.root.updateMatrixWorld(true,true);
+ // 18 Dec 2026: the rear oak panel lies on the actual first-floor rear face (it had been buried at
+ // y = 9.70 inside the R8 wall), and front and rear windows have charcoal outer reveals, so no white
+ // wall edge shows around them (photos 19, 20, 22).
+ const rearOak=[];h.levels.first.traverse(o=>{if(o.isMesh&&o.material===h.materials.wood){const b=new Box3().setFromObject(o);if(Math.abs((4.85-b.max.z)-ENVELOPE.first[3])<.002&&b.max.y-b.min.y>.3)rearOak.push(b);}});
+ assert.ok(rearOak.length>=3,'rear oak panel on the rear face');
+ assert.ok(rearOak.some(b=>Math.abs(b.min.x+3-ENVELOPE.first[0])<.002)&&rearOak.some(b=>Math.abs(b.max.x+3-3.25)<.002),'rear oak runs from the south corner to the drying balcony');
+ for(const l of ['ground','first']){let n=0;h.levels[l].traverse(o=>{if(o.name==='window outer reveal')n++;});assert.ok(n>=8,`${l} front and rear windows have charcoal outer reveals`);}
  // Sit-out: a charcoal perforated screen from the corner pier to the north wall, with its holes.
  const s=fitout.exterior.sitoutScreen,j=h.levels.ground.getObjectByName('sit-out jaali screen');assert.ok(j,'jaali modelled');
  const b=new Box3().setFromObject(j),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-6,`${a} != ${c}`);
