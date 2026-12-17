@@ -1,0 +1,80 @@
+{
+  "created": "2026-12-17",
+  "purpose": "Placement references for the 17 December 2026 model change: the curved charcoal frames project 0.60 m as sunshades, and a slim canopy over the rear work area replaces the black posts and beam. Flat software projection of the actual Three.js meshes (temporary copy of model/scripts/interior-references.mjs collecting the whole house and site). Cameras for 20 and 22 are the ones recorded in rear-garden-depth-2026-12-16/audit.json. Use for position and proportion only; the model's boundary walls and shrubs are placeholders. Regenerated later on 17 December 2026 after the corner fixes: the frame legs now run flush to the house corners (ground front x -0.07 and 6.00, rear south leg x -0.02), the first-floor frame's north leg meets a 0.40 m oak-faced pier at the balcony's north end, the sit-out has a charcoal jaali screen on its north side.",
+  "files": {
+    "20-exterior-rear-backyard-wide.png": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+    "22-exterior-rear-utility-wide.png": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+    "south-oblique-frames.png": "8f7bd829972949ecc2c2b0cc9f6b7aef164516d8d0b03657cc410b453f65fc3c",
+    "front-balcony-oak-pier.png": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a"
+  },
+  "comparedPhotographs": {
+    "20-exterior-rear-backyard-wide.png": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+    "22-exterior-rear-utility-wide.png": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+    "18-rear-gallery-wide.png": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+    "19-exterior-front-wide.png": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+    "21-exterior-south-parking-wide.png": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+    "01-entrance-wide.png": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
+    "14-balcony-wide.png": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+    "17-front-gallery-wide.png": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a"
+  },
+  "cameras": [
+    {
+      "id": "20-exterior-rear-backyard-wide",
+      "planEye": [
+        2.2,
+        17.8,
+        5.5
+      ],
+      "planTarget": [
+        2.2,
+        9.77,
+        3.05
+      ],
+      "verticalFov": 72
+    },
+    {
+      "id": "22-exterior-rear-utility-wide",
+      "planEye": [
+        6.65,
+        13.6,
+        1.6
+      ],
+      "planTarget": [
+        1.8,
+        9.77,
+        2.35
+      ],
+      "verticalFov": 82
+    },
+    {
+      "id": "south-oblique-frames",
+      "planEye": [
+        -4.6,
+        -7.2,
+        1.65
+      ],
+      "planTarget": [
+        1.2,
+        4.5,
+        3.25
+      ],
+      "verticalFov": 55,
+      "note": "Approximate camera of 21; shows the front frames at their new 0.60 m projection for comparison with the photographs, which already show it."
+    }
+  ],
+  "coordinates": "Plan x increases north, plan y increases west, metres, house east/south corner is the origin; heights absolute (ground floor +0.45 m).",
+  "modelFacts": {
+    "frames": "Front ground, front first and rear frames all project 0.60 m from the wall, charcoal on every face. Rear frame: full-height leg at the south end (plan x 0.04-0.24) from the first-floor level, top band at +6.14 to +6.37, short down-turn at the north end of the drying balcony to +5.60.",
+    "workCanopy": "Plan x 3.10-5.95, from the rear face y = 9.77 out to y = 10.57 (0.80 m). Top 2.40 m above the work floor (+2.85 absolute), 100 mm thick, warm-white render, 30 mm charcoal drip edge along the outer edge. No posts. Covers the three back steps, whose bottom nosing is at y = 10.54.",
+    "workOpening": "The piers either side of the work-area opening and the beam over it are plain warm-white render; the model never had charcoal posts there."
+  },
+  "notAffected": {
+    "19, 21, 01, 14, 17": "Already show the front frames standing proud of the wall; no edit."
+  },
+  "cornerFixes": {
+    "groundFrontLegs": "flush at plan x -0.07 and 6.00",
+    "rearSouthLeg": "flush at plan x -0.02",
+    "sitoutScreen": "fitout.exterior.sitoutScreen, a charcoal jaali with six square openings",
+    "balconyPier": "fitout.exterior.facadeFrames.corners.balconyPier: the balcony's north end is a 0.40 m pier (x 5.60-6.00), oak on its front (corners.oakStrip, flat) and on its balcony face; the first-floor frame's north leg meets it at x = 5.60, as in photograph 19. Balcony 2.35 m clear. front-balcony-oak-pier.png is a north-east view of it."
+  }
+}

@@ -25,14 +25,14 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `drawings/compact-v4/.source/make_ensuite_plans.py` | **The architecture source.** Window and door schedules (`FRONT_GF`, `REAR_GF`, `SIDE_GF` and their `FF` counterparts), room boxes, bathroom layouts, elevations, and `validate()` assertions. |
 | `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 12-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
 | `drawings/compact-v4/.source/under_stair_revision.py` | Sheet 03 text blocks and the under-stair revision. |
-| `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, windows (grills, pelmets, clear zone), window hoods, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
+| `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, windows (grills, pelmets, clear zone), window hoods, facade frame projection, rear work canopy, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
 | `model/src/storage-layout.json`, `under-stair-layout.json`, `stair-passage-layout.json`, `structural-frame.json` | Other shared sources: wardrobes and lofts, the under-stair TV and basin, the first-floor stair passage, and the conceptual frame. |
 | `model/src/finishes.json` | Display palette and texture scales for the 3D model only. |
 | `model/src/house.js` | Builds the Three.js house (`createHouse()`). It **must stay Node-safe**, because the tests run it in Node. |
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
-| `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. |
+| `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` holds the elevation profiles of the three curved charcoal frames (front ground, front first, rear). |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (44 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans. |
+| `model/scripts/*.test.mjs` | `npm test` (47 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer. It is generated, and it embeds the sheets and the PDF. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
@@ -50,7 +50,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json (sheets + PDF)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 44/44 (or more if you add tests)
+npm test                                      # must be 47/47 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -104,17 +104,21 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - The south stair windows moved from y = 4.10 to y = 2.35–3.15. At 4.10 the flight crossed the glass on both floors. They are now 0.80 × 1.20 m, stacked, with 300 mm charcoal hoods.
   - The Ensuite 1 window is now the same 0.65 × 0.50 m vent at +1.65 as the first-floor ensuites, directly under Ensuite 2's.
   - Every ensuite has a 200 mm exhaust fan in its vent. Ensuite 3's is in its north vent.
+- **17 Dec 2026:**
+  - The curved charcoal frames on the front and rear project 0.60 m from the wall as sunshades (`fitout.exterior.facadeFrames`), as the front frames already did in photos 19 and 21. The bottom right of the ground-floor front frame now stops at x = 5.70, clear of the entrance steps.
+  - The rear work area has no charcoal posts or beam. A slim white canopy (`fitout.exterior.workCanopy`) projects 0.80 m over the work area and its three steps, with its top 2.40 m above the work floor and a fine charcoal drip edge.
+  - No gaps at the frame ends: the frame legs run flush to the house corners, the balcony's north end is a 0.40 m oak-faced pier (`facadeFrames.corners.balconyPier`) that the first-floor frame's north leg meets, with a flat oak strip on its front and oak on its balcony face, as in photo 19 (the balcony is 2.35 m clear; a frame-deep oak block sticking out of the wall was tried and rejected), the sit-out has a charcoal jaali screen on its north side (`fitout.exterior.sitoutScreen`), and there is no glass side rail at the balcony's north end.
 - **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
 
 ## Known open items
 
 - **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
-- **For the specialists:** structural design (the frame is conceptual), the hood duct route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame projections into the yards suit the permit, the hood duct route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
-## Pending work (as of 16 Dec 2026)
+## Pending work (as of 17 Dec 2026)
 
-1. **Stair window in the interior photos:** run [STAIR_WINDOW_INTERIORS_PROMPT.md](interiors/STAIR_WINDOW_INTERIORS_PROMPT.md) in Codex. Photos 03, 04 and 02 (overview) are missing the ground-floor stair window, and photo 10 shows a high window that is not in the model.
+1. **Rear frame and work canopy in the photos:** run [EXTERIOR_FRAMES_CANOPY_PROMPT.md](interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md) in Codex. Photos 20 and 22 show the rear frame flat on the wall and black posts and a beam around the work area; photo 18 needs the frame's underside past the balcony ceiling; photos 14 and 17 need the balcony's north end wall in oak.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
+Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

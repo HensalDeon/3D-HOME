@@ -127,6 +127,13 @@ export function createHouse(){
    for(const [c0,c1] of [[y0,y0+hd.cheekThickness],[y1-hd.cheekThickness,y1]])box(g,out-hd.projection,c0,out,c1,b-hd.cheekHeight,b,materials.noir).name='window hood cheek';
   }
  }
+ // 17 Dec 2026: a slim cantilevered canopy over the rear work area and its steps, from
+ // fitout.exterior.workCanopy. It replaces the black posts and beam of the drawings and photographs.
+ function workCanopy(g,z){
+  const c=fitout.exterior.workCanopy,[x0,y0,x1,y1]=c.box,top=z+c.top;
+  box(g,x0,y0-.02,x1,y1,top-c.thickness,top,materials.wall).name='rear work canopy';
+  box(g,x0,y1-c.drip.depth,x1,y1,top-c.thickness-c.drip.height,top-c.thickness,materials.dark).name='rear work canopy drip edge';
+ }
  // 15 Dec 2026: one window-mounted exhaust fan per ensuite, centred in its high obscured vent.
  function exhaustFans(g,level,z){
   const ef=fitout.bathrooms.exhaustFans,ops=openingsFor(level);
@@ -289,6 +296,7 @@ export function createHouse(){
   for(const p of pieces)box(walls,...p.box,z+p.bottom,z+p.top,wm);
   const apertureGroup=new THREE.Group();g.add(apertureGroup);apertureGroup.name='apertures';for(const o of openingsFor(level))opening(apertureGroup,o,z);
   if(level!=='roof'){windowHoods(apertureGroup,level,z);exhaustFans(apertureGroup,level,z);}
+  if(level==='ground')workCanopy(apertureGroup,z);
   // Associate every aperture material with the same horizontal cut plane as the walls.
   apertureGroup.traverse(o=>{if(o.isMesh){o.material=o.material.clone();wallMaterials.push({material:o.material,level});}});
   for(const room of rooms.filter(r=>r.level===level)){
@@ -419,7 +427,9 @@ export function createHouse(){
    }
    // Front and rear corner piers came directly from the wall commands.
    furniture(g,level,z);
-   if(level==='first'){rail(g,3.25,0,5.85,0,z,1.1,true);rail(g,5.93,0,5.93,1.2,z,1.1,true);rail(g,3.25,9.63,5.85,9.63,z,1.1);}
+   // 17 Dec 2026: the balcony's north end is a solid wall (a drawing wall command), not a glass side rail.
+   // The front rail now stops at the balcony's oak pier (fitout corners.balconyPier).
+   if(level==='first'){rail(g,3.25,0,fitout.exterior.facadeFrames.corners.balconyPier.box[0],0,z,1.1,true);rail(g,3.25,9.63,5.85,9.63,z,1.1);}
    const facade=new THREE.Group();g.add(facade);facades.push({group:facade,level});
    // Front finishes are split around the scheduled window so they never seal its aperture.
    const o=openingsFor(level).find(o=>o.axis==='h'&&o.y===0&&o.kind==='window');
@@ -428,21 +438,27 @@ export function createHouse(){
    }
    if(level==='ground'){
     facade.add(facadeBand('ground',materials.dark));
+    // 17 Dec 2026: charcoal perforated screen wall on the sit-out's north side (fitout.exterior.sitoutScreen).
+    {const s=fitout.exterior.sitoutScreen,[x0,y0,x1,y1]=s.box,hs=s.hole/2,shape=new THREE.Shape([new THREE.Vector2(y0,z),new THREE.Vector2(y1,z),new THREE.Vector2(y1,z+s.top),new THREE.Vector2(y0,z+s.top)]);
+     for(const [y,h] of s.holes)shape.holes.push(new THREE.Path([new THREE.Vector2(y-hs,z+h-hs),new THREE.Vector2(y-hs,z+h+hs),new THREE.Vector2(y+hs,z+h+hs),new THREE.Vector2(y+hs,z+h-hs)]));
+     // Shape u = plan y, v = height; rotated so its extrusion runs along plan x from x0 to x1.
+     const m=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:x1-x0,bevelEnabled:false}),materials.dark);
+     m.rotation.y=Math.PI/2;m.position.set(x0-3,0,4.85);m.name='sit-out jaali screen';m.castShadow=true;m.receiveShadow=true;facade.add(m);}
     // Entry break in frame is kept clear by placing its sill above ground only outside the entry width.
    }else{
     facade.add(facadeBand('first',materials.dark));
     cladding(facade,3.13,.13,5.56,.30,5.87,6.1);
     // Narrow oak strip right of the curved balcony frame, as in the accepted front photographs.
-    cladding(facade,5.86,-.006,6,-.003,3.5,6.3);
+    // 17 Dec 2026: flat on the wall from the frame's north leg to the north face. A 0.60 m deep oak
+    // return was tried and rejected the same day; photograph 19 shows a flat strip.
+    {const r=fitout.exterior.facadeFrames.corners.oakStrip;cladding(facade,r.box[0],r.box[1],r.box[2],r.box[3],r.bottom,r.top);}
+    // The balcony face of the oak pier is clad in the same oak, as in photograph 19.
+    {const p=fitout.exterior.facadeFrames.corners.balconyPier,b=p.innerOak;cladding(facade,b[0],b[1],b[2],b[3],p.bottom,p.top);}
     // White band under the first-floor front window, only where its sill leaves room for one.
     if(o.sill>.4)box(facade,.55,-.005,2.94,0,3.75,z+o.sill-.05,materials.wall);
-    // Rear canopy is an open-bottom return; the drying balcony remains open.
-    const pts=[[.44,6.14],[.24,5.94],[.24,3.52]];
-    box(facade,.04,9.70,.24,9.80,3.52,5.94,materials.dark);
-    box(facade,.24,9.70,4.76,9.80,6.14,6.37,materials.dark);
-    box(facade,4.87,9.70,5.06,9.80,5.60,5.94,materials.dark);
-    const arc=(cx,cz,rr,start,end)=>{const ps=[];for(let i=0;i<=16;i++){const a=start+(end-start)*i/16;ps.push(new THREE.Vector3(cx-3+rr*Math.cos(a),cz+rr*Math.sin(a),4.85-9.75));}const curve=new THREE.CatmullRomCurve3(ps);const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,16,.11,8,false),materials.dark);facade.add(mesh);};
-    arc(.44,5.94,.30,Math.PI,Math.PI/2);arc(4.76,5.94,.30,Math.PI/2,0);
+    // Rear canopy is an open-bottom return; the drying balcony remains open. 17 Dec 2026: it is one
+    // extruded band from facade.js and projects 0.60 m like the front frames, as a sunshade.
+    facade.add(facadeBand('rear',materials.dark));
     // Rear oak panel, split around the master's tall rear window (7 Nov 2026).
     const r=openingsFor(level).find(o=>o.axis==='h'&&o.y>9&&o.kind==='window');
     for(const [a,b,lo,hi] of [[.22,r.x,3.52,6.12],[r.x+r.w,3.05,3.52,6.12],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,6.12]])

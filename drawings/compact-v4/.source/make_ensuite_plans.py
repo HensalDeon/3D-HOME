@@ -90,6 +90,8 @@ def room_boxes(floor):
            service_passage=[BATH_DIVIDER[1],BATH_FRONT[0],n,BATH_REAR[0]])
  else:
   b['study'][3]=2.30  # Include the former 150 mm partition band in the open study zone.
+  # 17 Dec 2026: the front balcony ends at the oak-faced pier the first-floor frame meets.
+  b['front_outdoor'][2]=FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box'][0]
   b.update(bedroom_north=[SPINE[1],2.525,n,BATH_FRONT[0]],
            ensuite_north=[BATH_DIVIDER[1],BATH_FRONT[1],n,BATH_REAR[0]],
            passage=[2.2,2.3,SPINE[0],6.1],gallery=[SPINE[1],1.35,n,2.375])
@@ -214,6 +216,16 @@ def outer(p,floor):
   if wall=='west' and kind=='window':
    hd=FITOUT['exterior']['windowHoods'];x0=west(floor)
    p.rect(x0-hd['projection'],y-hd['overhang'],x0,y+w+hd['overhang'],DARK,.5,[2,1.5])
+ # 17 Dec 2026: the projecting charcoal frames and the rear work canopy, dashed because they are overhead.
+ fr=FITOUT['exterior']['facadeFrames'];pr=fr['projection'];ex=fr['planExtents']
+ x0,x1=ex['groundFront' if floor=='GF' else 'firstFront'];p.rect(x0,-pr,x1,0,DARK,.5,[2,1.5])
+ p.text((x0+x1)/2-.9,-pr/2-.04,'FRAME ABOVE, %.2f'%pr,4.4,col=MUTED)
+ if floor=='GF':
+  cb=FITOUT['exterior']['workCanopy']['box'];p.rect(*cb,DARK,.5,[2,1.5])
+  p.text(3.85,(cb[1]+cb[3])/2-.04,'CANOPY %.2f'%(cb[3]-cb[1]),4.4,col=MUTED)
+ else:
+  x0,x1=ex['firstRear'];r=D+grow(floor);p.rect(x0,r,x1,r+pr,DARK,.5,[2,1.5])
+  p.text((x0+x1)/2,r+pr/2-.04,'FRAME ABOVE, %.2f'%pr,4.4,col=MUTED)
  if floor=='FF':
   b=STAIR_PASSAGE['opening']['box'];p.opening(b[0],b[1],b[3]-b[1],INTERNAL,'v')
  else:p.opening(2.05,2.35,.80,INTERNAL,'v')
@@ -233,7 +245,20 @@ def outer(p,floor):
  else:p.fill_rect(n,8.50,6,D+g,DARK)
  for x,y in [(SPINE[0],0),(5.85,0),(SPINE[0],9.55),(5.85,9.55)]:p.wall(x-g if x>5 else x,y,x+.15,y+.15+g)
  if floor=='FF':
-  p.railing(3.25,0,5.85,0);p.railing(5.93,0,5.93,1.2);p.railing(3.25,9.63,5.85,9.63)
+  # 17 Dec 2026: the front balcony's north end is a solid wall, as in photograph 14, in place of
+  # the glass side rail; the front and rear railings stay. Third pass the same day: the end wall is a
+  # 0.40 m oak-faced pier (fitout corners.balconyPier) that the frame's north leg meets, as in photograph 19.
+  bp=FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box']
+  p.wall(bp[0],0,n,.15+g);p.wall(bp[0],.15+g,6,bp[3])
+  p.fill_rect(bp[0],.02,bp[0]+.03,bp[3]-.02,WOOD);p.fill_rect(bp[0]+.03,-.03,6,0,WOOD)
+  p.railing(3.25,0,bp[0],0);p.railing(3.25,9.63,5.85,9.63)
+ else:
+  # 17 Dec 2026: a charcoal perforated screen wall closes the sit-out's north side, as in photographs
+  # 19, 21 and 01. Drawn as a fill, not a wall command: the model builds it with its holes.
+  sc=FITOUT['exterior']['sitoutScreen']['box'];p.fill_rect(*sc,DARK)
+  for y,h in FITOUT['exterior']['sitoutScreen']['holes']:
+   if h<1.5:p.fill_rect(sc[0]+.06,y-.08,sc[2]-.06,y+.08,white)
+  p.text(6.17,(sc[1]+sc[3])/2,'JAALI SCREEN',4.2,rot=90,col=MUTED)
 
 
 def stair(p,floor,show_passage=True,continue_to_roof=False,show_stair_passage=True):
@@ -382,7 +407,7 @@ def ground(p):
  p.text(4.8,8.96,'WASH / PREP ONLY',5,col=TEAL)
  p.steps(4.6,5.7,9.7,3,rise_dir=1,tread=.28)
  p.polyline([(5.15,10.65),(5.15,9.90)],TEAL,.6,True)
- p.text(4.55,10.50,'BACK YARD ACCESS',5.8,col=TEAL)
+ p.text(4.55,10.63,'BACK YARD ACCESS',5.8,col=TEAL)
  # Side windows aligned to the rooms, away from parked-car doors.
  dimensions(p,'GF')
 
@@ -422,8 +447,8 @@ def first(p):
  label(p,4.5,3.62,'BED 3 / NORTH',clear_size(room_boxes('FF')['bedroom_north']))
  p.text(3.40,4.50,'HEAD SOUTH',5,rot=90,col=TEAL)
  p.text(4.95,1.9,'FRONT GALLERY',5.5,col=MUTED)
- p.chair(4.45,.62,.42);p.chair(5.25,.62,.42)
- p.text(4.5,.20,'FRONT BALCONY 2.580 x 1.200',6,True)
+ p.chair(4.30,.62,.42);p.chair(5.05,.62,.42)
+ fo=room_boxes('FF')['front_outdoor'];p.text(4.4,.20,'FRONT BALCONY %.3f x %.3f'%(fo[2]-fo[0],fo[3]-fo[1]),6,True)
  p.line(3.4,9.07,5.6,9.07,MUTED,.5,dash=[2,2])
  p.line(3.4,9.32,5.6,9.32,MUTED,.5,dash=[2,2])
  label(p,4.48,8.78,'REAR DRYING',clear_size(room_boxes('FF')['rear_outdoor']))
@@ -632,8 +657,11 @@ def elevation(p,rear=False,labels=True):
    ops,z0=(REAR_GF,.45) if u['level']=='ground' else (REAR_FF,3.45)
    x,w,sill,h=next((x,w,sill,h) for x,w,sill,h,kind in ops if kind=='obscured' and abs(x-u['at'])<1e-6)
    p.circle(6-x-w/2,z0+sill+h/2,FITOUT['bathrooms']['exhaustFans']['diameter']/2,DARK,.8)
-  p.fill_rect(.10,3.12,3.05,3.30,DARK)
-  for x in [.15,2.80]:p.fill_rect(x,.45,x+.10,3.15,DARK)
+  # 17 Dec 2026: no charcoal posts or beam around the work area; its piers and beam are plain render.
+  # A slim warm-white canopy with a fine charcoal drip edge shelters the work area and its steps.
+  wc=FITOUT['exterior']['workCanopy'];u0,u1=6-wc['box'][2],6-wc['box'][0];top=.45+wc['top'];bot=top-wc['thickness']
+  p.fill_rect(u0,bot,u1,top,HexColor('#f4f1ea'),1,.35)
+  p.fill_rect(u0,bot-wc['drip']['height'],u1,bot,DARK)
   # Recessed counter and freestanding sink; aligns with x4.25..5.85 plan counter.
   p.fill_rect(1.60,.45,2.85,1.20,HexColor('#a09d94'))
   p.fill_rect(1.87,.88,2.47,1.26,HexColor('#c4c7be'))
@@ -734,6 +762,12 @@ def validate():
  for ops in [FRONT_GF,FRONT_FF,REAR_GF,REAR_FF]:
   for x,w,sill,h,kind in ops:
    assert 0<=x<x+w<=W and sill+h<=3
+ # 17 Dec 2026: the rear work canopy covers the three back steps (nosing at y = 9.70 + 3 x 0.28),
+ # leaves at least 2.20 m under it, and stays inside the north face so the 1.00 m path stays open.
+ wc=FITOUT['exterior']['workCanopy'];assert wc['box'][3]>=9.70+3*.28 and wc['box'][0]<=4.6 and wc['box'][2]>=5.7
+ assert wc['top']-wc['thickness']-wc['drip']['height']>=2.2 and wc['box'][2]<=W
+ # Frames project as sunshades, but leave most of each yard open.
+ assert .3<=FITOUT['exterior']['facadeFrames']['projection']<=.75
  # R17 checks geometry at junctions, circulation and fixture clearances.
  g=room_boxes('GF');f=room_boxes('FF')
  area=lambda b:round((b[2]-b[0])*(b[3]-b[1]),6)
@@ -797,6 +831,8 @@ def validate():
          'ensuite_clear_sizes_m':{'GF_Ensuite1':[1.215,2.1],'FF_Ensuite2':[1.215,2.1],'FF_Ensuite3':[1.215,2.1]},
          'bedroom_bathroom_pairs':{'GF_Bed1':'GF_Ensuite1','FF_Master':'FF_Ensuite2','FF_Bed3':'FF_Ensuite3'},
          'rear_balcony_access':'private side door from master, opening outward onto the balcony','rear_work_access':'independent north passage',
+         'facade_frame_projection_m':FITOUT['exterior']['facadeFrames']['projection'],
+         'rear_work_canopy':{'box_m':FITOUT['exterior']['workCanopy']['box'],'projection_m':round(FITOUT['exterior']['workCanopy']['box'][3]-FITOUT['exterior']['workCanopy']['box'][1],3),'top_above_ground_floor_m':FITOUT['exterior']['workCanopy']['top'],'clear_under_m':round(FITOUT['exterior']['workCanopy']['top']-FITOUT['exterior']['workCanopy']['thickness'],3)},
          'room_clear_areas_m2':areas,
          'room_clear_areas_sqft':{k:round(v/.09290304,2) for k,v in areas.items()},
          'named_clear_zone_totals_m2':clear_totals,

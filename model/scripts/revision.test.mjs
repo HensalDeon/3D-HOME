@@ -5,7 +5,7 @@ import {wallPieces,openingsFor,stairTreads,stairLandingExtensions,rooms,plan,STA
 import * as baseline from '../revisions/baseline-v4/geometry.js';
 import {revision,storageWallOpenings} from '../src/revision.js';
 import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js';
-import {facadeProfiles,profilePoints,facadeBand} from '../src/facade.js';
+import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY} from '../src/facade.js';
 import {MeshBasicMaterial,Raycaster,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
 import {LEVELS} from '../src/geometry.js';
@@ -252,7 +252,9 @@ test('reference bands are open, asymmetric custom cubic ribbons inside façade w
  for(const l of ['ground','first']){
   const p=facadeProfiles[l],pts=profilePoints(l),m=facadeBand(l,new MeshBasicMaterial());
   assert.equal(p.width,.145);assert.ok(p.segments.filter(s=>s[0]==='C').length>=4);assert.ok(pts[0].distanceTo(pts.at(-1))>1);
-  m.geometry.computeBoundingBox();const b=m.geometry.boundingBox;assert.ok(b.min.x>=0&&b.max.x<=6);assert.ok(b.max.y<(l==='first'?6.45:3.30));
+  // 17 Dec 2026: the ground frame's legs run flush with the south and north faces, so the bound is
+  // the house envelope rather than x = 0..6.
+  m.geometry.computeBoundingBox();const b=m.geometry.boundingBox;assert.ok(b.min.x>=ENVELOPE[l].at(0)-1e-6&&b.max.x<=ENVELOPE[l][2]+1e-6);assert.ok(b.max.y<(l==='first'?6.45:3.30));
   for(const v of m.geometry.attributes.position.array)assert.ok(Number.isFinite(v));
  }
  near(facadeProfiles.first.start[1],4.98);assert.equal(facadeProfiles.first.segments.at(-1)[1],3.14);
@@ -432,7 +434,10 @@ test('R8 thickens the external walls per floor without moving a single inner fac
   assert.ok(has([.15,0,3.25,t]),`${level} front wall`);
   // Internal walls retain the stair faces and keep the new 150 mm finished allowance.
   for(const b of [[3.1,0,3.25,2.3],[.15,6.1,3.25,6.25],[2.05,2.3,2.2,6.1],...(level==='ground'?[[.15,2.15,3.25,2.3]]:[])])assert.ok(has(b),`${level} partition ${b}`);
-  const thick=walls.map(w=>Math.min(w[2]-w[0],w[3]-w[1]));
+  // 17 Dec 2026: the balcony's 0.40 m oak-faced end pier (fitout corners.balconyPier) is the one
+  // deliberate exception, so the first-floor frame's north leg meets solid wall as in photograph 19.
+  const bp=fitout.exterior.facadeFrames.corners.balconyPier.box;
+  const thick=walls.filter(w=>!(level==='first'&&Math.abs(w[0]-bp[0])<eps)).map(w=>Math.min(w[2]-w[0],w[3]-w[1]));
   assert.ok(thick.every(v=>[.15,t].some(k=>Math.abs(v-k)<eps)),`${level} has an unexpected wall thickness`);
  }
  // The stair and everything built under it depend on the west and rear inner faces, which is
@@ -845,4 +850,71 @@ test('every ensuite has a matched high vent and an exhaust fan',()=>{
   const fp=[b.min.x+3,4.85-b.max.z,b.max.x+3,4.85-b.min.z];
   assert.ok(fp[0]>=room[0]-.2&&fp[2]<=room[2]+.2&&fp[1]>=room[1]-.2&&fp[3]<=room[3]+.2,`${u.room} fan is on its own room's wall`);
  }
+});
+
+// 17 Dec 2026: the user asked for the curved charcoal frames to project as sunshades, the rear one
+// like the front, and for a small canopy over the rear work area in place of black posts and beam.
+test('charcoal frames project 0.60 m as sunshades and stay clear of the entrance steps',()=>{
+ const fr=fitout.exterior.facadeFrames,ext={ground:'groundFront',first:'firstFront',rear:'firstRear'};
+ // Mesh positions are float32, and the extents are published to 0.1 mm.
+ const close=(a,b,t)=>assert.ok(Math.abs(a-b)<t,`${a} != ${b}`);
+ for(const l of ['ground','first','rear']){
+  const p=facadeProfiles[l],m=facadeBand(l,new MeshBasicMaterial()),{wall,outer}=bandPlanY(l);
+  near(p.depth,fr.projection);near(Math.abs(outer-wall),fr.projection);
+  m.updateMatrixWorld(true);const b=new Box3().setFromObject(m);
+  // World z = 4.85 - plan y: front frames run from the front face outward, the rear one into the garden.
+  if(p.face==='front'){close(4.85-b.max.z,-fr.projection,1e-6);close(4.85-b.min.z,0,1e-6);}
+  else{close(4.85-b.min.z,ENVELOPE.first[3]+fr.projection,1e-6);assert.ok(4.85-b.max.z<ENVELOPE.first[3],'built into the rear wall');}
+  // The drawings read these x extents for their dashed outlines.
+  const xs=bandOutline(l).map(v=>v.x);close(Math.min(...xs),fr.planExtents[ext[l]][0],2e-4);close(Math.max(...xs),fr.planExtents[ext[l]][1],2e-4);
+ }
+ // Nothing of the ground frame below head height may stand over the entrance steps (x 3.25-5.65).
+ for(const v of bandOutline('ground'))if(v.y<2.5)assert.ok(v.x<3.25||v.x>5.65,`frame at x ${v.x.toFixed(3)}, +${v.y.toFixed(2)} m over the steps`);
+ // One rear frame mesh, no leftover boxes or tubes from the flat version.
+ const h=createHouse(),rear=[];h.root.traverse(o=>{if(o.name==='rear-reference-charcoal-band')rear.push(o);});assert.equal(rear.length,1);
+});
+
+test('a slim canopy covers the rear work area and its steps, with no posts',()=>{
+ const c=fitout.exterior.workCanopy,[x0,y0,x1,y1]=c.box,h=createHouse();h.root.updateMatrixWorld(true,true);
+ const canopy=h.levels.ground.getObjectByName('rear work canopy');assert.ok(canopy,'canopy is modelled');
+ const b=new Box3().setFromObject(canopy),z=LEVELS.ground;
+ assert.ok(Math.abs(b.max.y-(z+c.top))<1e-6&&Math.abs(b.min.y-(z+c.top-c.thickness))<1e-6,'canopy height');
+ // Covers the three back steps (x 4.60-5.70, nosing at y = 9.70 + 3 x 0.28) and stays inside the north face.
+ assert.ok(x0<=4.6&&x1>=5.7&&y1>=9.70+3*.28,'covers the steps');assert.ok(x1<=ENVELOPE.ground[2],'clear of the north path');
+ near(y0,ENVELOPE.ground[3]);near(y1-y0,.8);
+ // Head height under the drip edge, above the work floor and the top step.
+ assert.ok(c.top-c.thickness-c.drip.height>=2.2);
+ // Nothing stands under it between the rear face and its edge: it is a cantilever.
+ const under=[];h.root.traverse(o=>{if(!o.isMesh||o===canopy||/canopy/.test(o.name))return;const m=new Box3().setFromObject(o);
+  const fp=[m.min.x+3,4.85-m.max.z,m.max.x+3,4.85-m.min.z];
+  if(fp[0]<x1&&fp[2]>x0&&fp[1]>y0+.03&&fp[1]<y1&&m.max.y>z+.5&&m.min.y<b.min.y-.01)under.push(o.name||o.parent?.name||'mesh');});
+ assert.deepEqual(under,[],'no posts under the canopy');
+});
+
+// 17 Dec 2026: the user found see-through slots beside the projecting frames and open sides at the
+// sit-out and balcony; the frame ends now meet the house faces and both north sides are closed.
+test('projecting frames close the corners and the front outdoor rooms have closed north sides',()=>{
+ const fr=fitout.exterior.facadeFrames,xs=l=>bandOutline(l).map(v=>v.x);
+ near(Math.min(...xs('ground')),ENVELOPE.ground[0]);near(Math.max(...xs('ground')),ENVELOPE.ground[2]);
+ assert.ok(Math.abs(Math.min(...xs('rear'))-ENVELOPE.first[0])<1e-6,'rear south leg flush with the first-floor south face');
+ // The oak strip runs from the first-floor frame's north leg to the north face, flat on the wall:
+ // the owner rejected a frame-deep oak return the same day, as photograph 19 shows a flat strip.
+ const r=fr.corners.oakStrip.box;assert.ok(Math.abs(r[0]-Math.max(...xs('first')))<2e-4);near(r[2],ENVELOPE.first[2]);assert.ok(r[3]-r[1]<.01&&r[1]>-.01,'oak strip lies flat on the wall');
+ const h=createHouse();h.root.updateMatrixWorld(true,true);
+ // Sit-out: a charcoal perforated screen from the corner pier to the north wall, with its holes.
+ const s=fitout.exterior.sitoutScreen,j=h.levels.ground.getObjectByName('sit-out jaali screen');assert.ok(j,'jaali modelled');
+ const b=new Box3().setFromObject(j),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-6,`${a} != ${c}`);
+ close(b.min.x+3,s.box[0]);close(b.max.x+3,s.box[2]);close(4.85-b.max.z,s.box[1]);close(4.85-b.min.z,s.box[3]);
+ assert.equal(j.geometry.parameters.shapes.holes.length,s.holes.length);
+ const pier=wallPieces('ground').some(w=>w.box[0]<=s.box[0]+1e-6&&w.box[2]>=s.box[2]-1e-6&&w.box[1]<=1e-6&&w.box[3]>=s.box[1]-1e-6);assert.ok(pier,'corner pier meets the screen');
+ const north=wallPieces('ground').some(w=>Math.abs(w.box[1]-s.box[3])<1e-6&&w.box[0]<=s.box[0]+1e-6);assert.ok(north,'north wall meets the screen');
+ // Balcony: a full-height wall closes its north end; no glass side rail is left there.
+ // 17 Dec 2026, third pass: that end is a 0.40 m oak-faced pier, as in photograph 19, and the frame's
+ // north leg, the flat oak strip and the front rail all meet its south face, so no slot is left.
+ const bp=fr.corners.balconyPier.box;assert.ok(Math.abs(Math.max(...xs('first'))-bp[0])<2e-4,'frame leg meets the pier');near(r[0],bp[0]);near(bp[2],ENVELOPE.first[2]);
+ const end=wallPieces('first').filter(w=>Math.abs(w.box[0]-bp[0])<1e-6&&w.box[3]>=bp[3]-1e-6);assert.ok(end.some(w=>w.bottom===0&&w.top>=2.85-1e-6),'solid balcony end pier');
+ assert.ok(wallPieces('first').some(w=>Math.abs(w.box[0]-bp[0])<1e-6&&w.box[1]<=1e-6),'pier reaches the front face');
+ near(plan.dimensions.room_boxes_m['f-balcony'][2],bp[0]);
+ const glass=[];h.levels.first.traverse(o=>{if(!o.isMesh||!o.material?.transparent)return;const m=new Box3().setFromObject(o);if(m.min.x+3>bp[0]-.05&&4.85-m.min.z>.5&&4.85-m.max.z<1.2)glass.push(o.name||'glass');});
+ assert.deepEqual(glass,[],'no glass side rail at the balcony north end');
 });

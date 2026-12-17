@@ -1,5 +1,9 @@
 # Interior image register
 
+## Out of date · 17 December 2026
+
+The model now projects the curved charcoal frames 0.60 m from the wall as sunshades and replaces the black posts and beam around the rear work area with a slim 0.80 m white canopy. [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) and [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) show the rear frame flat on the wall and the posts and beam. [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) needs the frame's underside past the balcony ceiling. The front views (19, 21, 01, 14 and 17) already show projecting frames and are unchanged. The later corner fixes (frame legs flush to the corners, the sit-out jaali and the solid balcony end wall) match what 19, 21, 01 and 14 already show; on the rear they only affect the south leg in 20 and 22. The front balcony's north end is now a 0.40 m oak-faced pier that the first-floor frame meets, as photograph 19 shows; [14-balcony-wide.png](images/14-balcony-wide.png) and [17-front-gallery-wide.png](images/17-front-gallery-wide.png) show that end wall in white render, so it becomes oak. [Edit brief](EXTERIOR_FRAMES_CANOPY_PROMPT.md). [Model camera audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
+
 ## Stair window in the interior photos · 16 December 2026
 
 The ground-floor stair landing has one 0.80 × 1.20 m two-panel window with a slim oak lining, charcoal sash and horizontal safety bars. The TV view shows the full opening, while the storage and overview cameras show the portion inside their left edges. The first-floor passage now shows continuous ivory plaster above the stair and retains the distant study window and Roman blind.

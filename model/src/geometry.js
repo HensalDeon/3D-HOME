@@ -24,7 +24,7 @@ export const rooms=[
  ['f-child','first','Bedroom 3 / north',plan.dimensions.room_boxes_m['f-child'],'','North bedroom retained. R18: the 550 mm deep L wardrobe has muted oak main doors with ivory lofts and sides (R20), narrow paired corner-access doors and a 400 mm loft above the 2100 mm main unit. The lift-up storage bed keeps its footprint; bedroom door and north window remain clear.',4],
  ['f-bath2','first','Ensuite 2',plan.dimensions.room_boxes_m['f-bath2'],'','Master ensuite, stacked directly above Ensuite 1. Rear-facing high-level vent.',4],
  ['f-bath3','first','Ensuite 3',plan.dimensions.room_boxes_m['f-bath3'],'','Private to Bedroom 3; above the ground service passage. Rear vent and north-side window.',4],
- ['f-balcony','first','Front balcony',plan.dimensions.room_boxes_m['f-balcony'],'','Glass railing and recessed sliding door, reached from the common front gallery.',4],
+ ['f-balcony','first','Front balcony',plan.dimensions.room_boxes_m['f-balcony'],'','Glass railing, an oak-faced pier at its north end and a recessed sliding door, reached from the common front gallery.',4],
  ['f-drying','first','Rear drying balcony',plan.dimensions.room_boxes_m['f-drying'],'','Covered and ventilated. Entry is from the master side wall, never through either bathroom.',4],
  ['f-gallery','first','Front gallery',plan.dimensions.room_boxes_m['f-gallery'],'','Common access between study, bedroom and front balcony.',4],
  ['f-passage','first','Common passage',plan.dimensions.room_boxes_m['f-passage'],'','900 mm design clear between the stair guard reserve and aligned central partition; R19 opens the stair side below the retained overhead beam band.',4],
