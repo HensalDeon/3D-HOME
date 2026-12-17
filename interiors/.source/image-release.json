@@ -1164,19 +1164,61 @@
     },
     "14-balcony-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
-      "review": "Woven chairs angled toward palm view with charcoal side table between them, on an oatmeal outdoor rug. Assistant visual review only; no pixel-exact geometry or measured placement certification.",
-      "reviewed_at": "2026-10-23",
-      "revision": "2026-10-23-house-finish-edit",
+      "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
+      "review": "Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent.",
+      "reviewed_at": "2026-12-17",
+      "revision": "2026-12-17-frames-canopy",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "pre-edit photograph at Git 7f2136ec45715d62b453b395612474c332264c2d",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/14-balcony-wide.png",
+          "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+          "sha256": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a",
+          "role": "Model geometry consulted during visual review"
+        },
+        "model_observation": "fitout.exterior.facadeFrames.corners.balconyPier: the balcony's north end is a 0.40 m pier (x 5.60-6.00), oak on its front (corners.oakStrip, flat) and on its balcony face; the first-floor frame's north leg meets it at x = 5.60, as in photograph 19. Balcony 2.35 m clear. front-balcony-oak-pier.png is a north-east view of it."
+      },
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "interiors/images/19-exterior-front-wide.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "house_finish_generation_history"
+      "prompt_key": "exterior_frames_canopy_generation_history",
+      "presentation_revision": "2026-12-17-frames-canopy",
+      "prompt_id": "2026-12-17-frames-canopy-14-balcony-wide",
+      "superseded": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/14-balcony-wide.png",
+        "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "render_review": "Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent.",
+      "dimension_review": {
+        "source": [
+          1536,
+          1024
+        ],
+        "output": [
+          1536,
+          1024
+        ],
+        "processing": "Native imagegen PNG copied directly."
+      }
     },
     "15-terrace-wide.png": {
       "status": "assistant-reviewed",
@@ -1257,21 +1299,40 @@
     },
     "17-front-gallery-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
-      "review": "Two framed bench prints replaced by one softly asymmetric thin dark-bronze-framed pebble mirror reflecting the gallery slider/light/greenery. Clay-brown earthenware vase with sparse tall branches added beside existing brass lamp. Bench/textiles, desk, oak door, runner, curtain, slider, balcony chair and source camera visually retained. Assistant visual review only; generated presentations do not establish pixel-identical preservation or measured furniture dimensions.",
-      "reviewed_at": "2026-10-25",
-      "revision": "2026-10-25-video-inspired-styling",
-      "method": "built-in-imagegen-object-styling-edit",
-      "geometry_source": "Pre-edit canonical photograph at 98eb109a5ea257fd7843f212dd3cc9cd8b2e5593, SHA-256 964b1aa7eea9dc94a9e30ad887d90ae5a48fa4bebbf0d37340752cc8ece53310",
+      "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18",
+      "review": "The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source.",
+      "reviewed_at": "2026-12-17",
+      "revision": "2026-12-17-frames-canopy",
+      "method": "built-in-imagegen-precise-object-edit",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/17-front-gallery-wide.png",
+          "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+          "sha256": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a",
+          "role": "Model geometry consulted during visual review"
+        },
+        "model_observation": "fitout.exterior.facadeFrames.corners.balconyPier: the balcony's north end is a 0.40 m pier (x 5.60-6.00), oak on its front (corners.oakStrip, flat) and on its balcony face; the first-floor frame's north leg meets it at x = 5.60, as in photograph 19. Balcony 2.35 m clear. front-balcony-oak-pier.png is a north-east view of it."
+      },
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "interiors/images/14-balcony-wide.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "video_inspired_styling_generation_history",
-      "prompt_id": "video-inspired-styling-2026-10-25-17-front-gallery-wide",
-      "presentation_revision": "video-inspired-styling-2026-10-25",
+      "prompt_key": "exterior_frames_canopy_generation_history",
+      "prompt_id": "2026-12-17-frames-canopy-17-front-gallery-wide",
+      "presentation_revision": "2026-12-17-frames-canopy",
       "dimension_review": {
         "source": [
           1678,
@@ -1281,13 +1342,13 @@
           1678,
           937
         ],
-        "processing": "Native selected built-in imagegen PNG copied byte-for-byte; no local compositing, pixel edits, crop or resize."
+        "processing": "Native imagegen PNG copied directly."
       },
-      "render_review": "Compared with original target, frozen kitchen wide/detail palette and the supplied object/mood video frame. Dining reference reviewed before both living runs. Selected generated PNG saved without further raster editing.",
+      "render_review": "The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source.",
       "superseded": {
-        "source_commit": "98eb109a5ea257fd7843f212dd3cc9cd8b2e5593",
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
         "path_at_commit": "interiors/images/17-front-gallery-wide.png",
-        "sha256": "964b1aa7eea9dc94a9e30ad887d90ae5a48fa4bebbf0d37340752cc8ece53310",
+        "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
         "size": [
           1678,
           937
@@ -1383,28 +1444,44 @@
     },
     "18-rear-gallery-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
-      "review": "Cropped outward-open oak door leaf and charcoal lever/low door-stop appear at far left, parallel to railing. Both frosted right-wall vents remain unbarred; original rail, short-end screen, drying rack/clothes, soffit/lights, floor/drains, palms and camera visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6",
+      "review": "The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source.",
+      "reviewed_at": "2026-12-17",
+      "revision": "2026-12-17-frames-canopy",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 d13bf311fe30bc4dbd02ce15d5cb3c2dce428103d8e9043a90538d58ad14fab5; only named user window/door changes supersede it.",
+      "geometry_source": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
+          "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+          "role": "Model geometry consulted during visual review"
+        }
+      },
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-18-rear-gallery-wide",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "prompt_key": "exterior_frames_canopy_generation_history",
+      "presentation_revision": "2026-12-17-frames-canopy",
+      "prompt_id": "2026-12-17-frames-canopy-18-rear-gallery-wide",
+      "render_review": "The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source.",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
         "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
-        "sha256": "d13bf311fe30bc4dbd02ce15d5cb3c2dce428103d8e9043a90538d58ad14fab5",
+        "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
         "size": [
           1678,
           937
@@ -1419,7 +1496,7 @@
           1678,
           937
         ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+        "processing": "Native imagegen PNG copied directly."
       }
     },
     "19-exterior-front-wide.png": {
@@ -1478,29 +1555,38 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
-      "review": "Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-rear-garden-depth",
-      "method": "built-in-imagegen-sketch-to-render",
+      "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+      "review": "The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view.",
+      "reviewed_at": "2026-12-17",
+      "revision": "2026-12-17-frames-canopy",
+      "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-16-rear-garden-depth",
-      "prompt_id": "2026-12-16-rear-garden-depth-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-17-frames-canopy",
+      "prompt_id": "2026-12-17-frames-canopy-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/images/20-exterior-rear-backyard-wide.png",
-        "interiors/images/01-entrance-wide.png",
+        "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+        "interiors/images/21-exterior-south-parking-wide.png",
         "interiors/images/19-exterior-front-wide.png"
       ],
-      "render_review": "Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide.",
+      "render_review": "The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view.",
       "geometry_source": {
-        "placement_guide": {
-          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
-          "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
-          "role": "Model projection governing the new camera and site proportions"
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+          "size": [
+            1677,
+            938
+          ]
         },
         "model_audit": {
-          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
-          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+          "role": "Model projection for position and proportion of the rear frame and work canopy"
         },
         "camera": {
           "id": "20-exterior-rear-backyard-wide",
@@ -1514,16 +1600,15 @@
             9.77,
             3.05
           ],
-          "verticalFov": 72,
-          "note": "Raised about 5.5 m, 4.0 m behind the rear boundary (8.0 m from the rear wall), centred on the plot width; as from a neighbouring first floor or a drone."
+          "verticalFov": 72
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "rear_garden_depth_generation_history",
+      "prompt_key": "exterior_frames_canopy_generation_history",
       "superseded": {
-        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
         "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "140fca86c78550531b88e41d758f3bd80bbe6306a2173eb2c77ef4634704a310",
+        "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
         "size": [
           1677,
           938
@@ -1538,7 +1623,7 @@
           1677,
           938
         ],
-        "processing": "Resampled the 1676 × 939 generated PNG to the original 1677 × 938 canvas using sips, with a one-pixel adjustment on each axis."
+        "processing": "Native imagegen PNG copied directly."
       }
     },
     "21-exterior-south-parking-wide.png": {
@@ -1605,29 +1690,37 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
-      "review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-rear-garden-depth",
-      "method": "built-in-imagegen-sketch-to-render",
+      "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+      "review": "The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view.",
+      "reviewed_at": "2026-12-17",
+      "revision": "2026-12-17-frames-canopy",
+      "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-16-rear-garden-depth",
-      "prompt_id": "2026-12-16-rear-garden-depth-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-17-frames-canopy",
+      "prompt_id": "2026-12-17-frames-canopy-22-exterior-rear-utility-wide",
       "style_source": [
-        "interiors/images/20-exterior-rear-backyard-wide.png",
-        "interiors/images/22-exterior-rear-utility-wide.png",
-        "interiors/images/01-entrance-wide.png"
+        "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+        "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
-      "render_review": "Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview.",
+      "render_review": "The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view.",
       "geometry_source": {
-        "placement_guide": {
-          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
-          "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
-          "role": "Model projection governing the new camera and site proportions"
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+          "size": [
+            1678,
+            937
+          ]
         },
         "model_audit": {
-          "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
-          "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5"
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+          "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+          "role": "Model projection for position and proportion of the rear frame and work canopy"
         },
         "camera": {
           "id": "22-exterior-rear-utility-wide",
@@ -1641,16 +1734,15 @@
             9.77,
             2.35
           ],
-          "verticalFov": 82,
-          "note": "Standing eye height just inside the rear boundary at the north-west corner, looking diagonally across the lawn to the rear work area."
+          "verticalFov": 82
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "rear_garden_depth_generation_history",
+      "prompt_key": "exterior_frames_canopy_generation_history",
       "superseded": {
-        "source_commit": "59fc293654ca5f8571ef97da8d6076464f3ccc03",
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "3067341e2ea1b70790e6460241beae22cf571395c4c2e03b98d63572c3c31c27",
+        "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
         "size": [
           1678,
           937
@@ -1665,7 +1757,7 @@
           1678,
           937
         ],
-        "processing": "Resampled the 1677 × 938 generated PNG to the original 1678 × 937 canvas using sips, with a one-pixel adjustment on each axis."
+        "processing": "Native imagegen PNG copied directly."
       }
     },
     "10-study-storage.png": {
@@ -26080,6 +26172,802 @@
       },
       "processing": "Native imagegen PNG copied directly.",
       "review": "Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "exterior_frames_canopy_generation_history": [
+    {
+      "id": "2026-12-17-frames-canopy-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "date": "2026-12-17",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Edit ONLY the two architectural features in Image 1, the original exact 1677 × 938 elevated rear dusk photograph. Keep its view, exposure, planting and framing. Image 2 guides rear facade geometry and placement only. Images 3 and 4 show the same house's front frame finish and the way deep curved frames project in front of their wall.\nWORK AREA, LOWER LEFT: Remove both skinny charcoal vertical posts and the entire old dark horizontal beam right beneath the drying balcony, including its right overhang. Under the balcony leave a continuous plain warm-white render band above the NEW canopy. Finish the existing left and right narrow wall reveals in warm-white render, matching the adjacent walls, with the original open width and no freestanding supports. A single flat, slim warm-white concrete canopy is wall-mounted, spanning the bay from the house's left corner to the short wall at its right, just over the door and vent heads. It is below the balcony floor band, leaving a visible stretch of warm-white wall between balcony and canopy. It is ONLY 100 mm thick (white fascia about 9–11 px tall at this scale) and projects forward 0.80 m (as far as the bottom tread), with a truly fine dark drip line on the outer edge, about 30 mm. From the elevated camera show its pale TOP plane in shallow perspective and a clean free outer edge. Two tiny warm recessed downlights below cast soft pools of light in the work bay, keep gentle dusk. No charcoal beams, posts, brackets or other supports. Keep door, vent with cowl, sink, washer, floor and exactly the original three steps in place. It can partially occlude the door/vent heads only as natural from this raised camera.\nFIRST FLOOR: Preserve the outline of the existing single rounded charcoal overhang at the terrace line around the drying balcony and oak-clad bedroom bay. Push this shaped trim out from the wall by 0.60 m to become a deep solid sunshade. The visible dark soffit and side returns join back to the rendered wall. It has the same thin horizontal face, both smooth upper curves, the same short left down-turn over the drying balcony and the long straight right leg tight to the house's right/south corner, with charcoal face covering that exterior corner flush, no white sliver or gap. Retain the warm downlights on the original oak balcony ceiling behind the shade. Give soft plausible shadows on the oak and warm-white render. No extra framing on the ground or roof and no rail changes.\nKeep all other objects, heights, crop and positions visually identical to Image 1. This includes timber tone and board orientation, existing sconce, all windows with exactly three panes, unbarred frosted vents and cowls, drying rails/laundry, louvre, terrace and pergola, shrubs, lawn, the entire boundary wall foreground, steps, paths, bins, brick pit, inspection lid, sky and neighbouring buildings. No text, no watermark.\nPay particular attention to the original rear charcoal door and three frosted vents. Preserve every opening at its original height and location, including the small downstairs frosted vent at x≈631–695, y≈517–556, on the exact same alignment as before. Don't move it down to clear the canopy. The canopy attaches immediately above the rear door head (y≈510) and its far, wall-side edge can be around y≈503–509. The projecting front edge can obscure only a small amount of the original door head / top of the vent naturally, as the model guide shows; preserve the visible glass and its central charcoal cowl. The oak ceiling within the drying balcony remains visibly oak behind the front edge of the charcoal sunshade, with its downlights in their original places. Keep the face of the thick frame at nearly its original width in this straight-on photograph, with visible shade depth.",
+      "brief": {
+        "path": "interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md",
+        "sha256": "1cc1975c0d764571f2ee3e19124d3b22940aa9e1ee8af8e5f60d85e5ebe8f258"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "role": "Model projection for position and proportion of the rear frame and work canopy",
+          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+          "role": "South parking photo for the charcoal frame depth and finish",
+          "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Front elevation photo for the charcoal frame profile and soft shadow",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        }
+      ],
+      "source_target": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+          "role": "Model projection for position and proportion of the rear frame and work canopy"
+        },
+        "camera": {
+          "id": "20-exterior-rear-backyard-wide",
+          "planEye": [
+            2.2,
+            17.8,
+            5.5
+          ],
+          "planTarget": [
+            2.2,
+            9.77,
+            3.05
+          ],
+          "verticalFov": 72
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Edit ONLY the two architectural features in Image 1, the original exact 1677 × 938 elevated rear dusk photograph. Keep its view, exposure, planting and framing. Image 2 guides chimney-free rear facade geometry and placement only. Images 3 and 4 show the same house's front frame finish and the way deep curved frames project in front of their wall.\nWORK AREA, LOWER LEFT: Remove both skinny charcoal vertical posts and the entire old dark horizontal beam right beneath the drying balcony, including its right overhang. Under the balcony leave a continuous plain warm-white render band above the NEW canopy. Finish the existing left and right narrow wall reveals in warm-white render, matching the adjacent walls, with the original open width and no freestanding supports. A single flat, slim warm-white concrete canopy is wall-mounted, spanning the bay from the house's left corner to the short wall at its right, just over the door and vent heads. It is below the balcony floor band, leaving a visible stretch of warm-white wall between balcony and canopy. It is ONLY 100 mm thick (white fascia about 9–11 px tall at this scale) and projects forward 0.80 m (as far as the bottom tread), with a truly fine dark drip line on the outer edge, about 30 mm. From the elevated camera show its pale TOP plane in shallow perspective and a clean free outer edge. Two tiny warm recessed downlights below cast soft pools of light in the work bay, keep gentle dusk. No charcoal beams, posts, brackets or other supports. Keep door, vent with cowl, sink, washer, floor and exactly the original three steps in place. It can partially occlude the door/vent heads only as natural from this raised camera.\nFIRST FLOOR: Preserve the outline of the existing single rounded charcoal overhang at the terrace line around the drying balcony and oak-clad bedroom bay. Push this shaped trim out from the wall by 0.60 m to become a deep solid sunshade. The visible dark soffit and side returns join back to the rendered wall. It has the same thin horizontal face, both smooth upper curves, the same short left down-turn over the drying balcony and the long straight right leg tight to the house's right/south corner, with charcoal face covering that exterior corner flush, no white sliver or gap. Retain the warm downlights on the original oak balcony ceiling behind the shade. Give soft plausible shadows on the oak and warm-white render. No extra framing on the ground or roof and no rail changes.\nKeep all other objects, heights, crop and positions visually identical to Image 1. This includes timber tone and board orientation, existing sconce, all windows with exactly three panes, unbarred frosted vents and cowls, drying rails/laundry, louvre, terrace and pergola, shrubs, lawn, the entire boundary wall foreground, steps, paths, bins, brick pit, inspection lid, sky and neighbouring buildings. No text, no watermark.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection for position and proportion of the rear frame and work canopy",
+              "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+              "role": "South parking photo for the charcoal frame depth and finish",
+              "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front elevation photo for the charcoal frame profile and soft shadow",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-ef6a0d73-ff4a-4ba8-80b8-29bb1cd6c542.png",
+          "export": {
+            "sha256": "ab3854020c8a56b31db69762fd34c37c5ab5218885bf26ad7733057b20175999",
+            "size": [
+              1677,
+              938
+            ]
+          },
+          "review": "The lower vent moved farther down and the frame's right face read wider than the source."
+        },
+        {
+          "prompt": "Retouch Image 1, 1677 × 938. In this exact elevated rear photo preserve both tall windows, TWO upper frosted vents, ground frosted fan vent and rear door in their EXACT original positions, heights, dimensions and appearance. Change ONLY the following:\nA. Erase the black posts and dark beam around the lower left work area, matching neighboring warm-white plaster in place. Add the slim 100 mm rendered white canopy from Image 2. It is mounted lower than the balcony and slightly above the ORIGINAL charcoal door head and original downstairs frosted vent. Its roof projects 0.80 m over the three steps, its fine charcoal drip edge runs along the narrow front, and there are two small warm underside downlights. No support posts, brackets, extra structures or dark fascia. Keep a white band of wall above it. From the raised camera its top surface is visible. Keep the original door and vent where they are, with original alignment. A little perspective overlap at their heads is fine.\nB. Extrude the existing curved charcoal first-floor frame out from the wall at the same elevation and with the same narrow face width and exact outline. Show the sunshade's 0.60 m charcoal underside and side returns and its soft shadow using Image 2 for depth, Images 3 and 4 for material. The existing oak ceiling and its lit recessed downlights show behind. The frame's lower right end is snug to the house's outer right corner at the first-floor band. Keep the short left turn-down and full height right projecting leg. \nOriginal image framing, sky, dusk, exact crops, materials, exterior lights, oak cladding, frosted vents with two existing cowls, washer, counter, plant pots, laundry, windows, walls, railing, original steps, landscaping, lawn, paths, bins and pit and every other detail stay identical. Return original 1677 × 938 canvas.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection for position and proportion of the rear frame and work canopy",
+              "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+              "role": "South parking photo for the charcoal frame depth and finish",
+              "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front elevation photo for the charcoal frame profile and soft shadow",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9952b29c-24b7-47f2-a39a-a5dfd7dfb974.png",
+          "export": {
+            "sha256": "f3c53154f4648e6bc1489e14a60043ead1ebff8b5dd24dea7432a5e43abf4fe0",
+            "size": [
+              1677,
+              938
+            ]
+          },
+          "review": "The lower vent and door moved farther down and the left canopy projection was prominent."
+        },
+        {
+          "prompt": "Retouch Image 1, 1677 × 938. In this exact elevated rear photo preserve both tall windows, TWO upper frosted vents, ground frosted fan vent and rear door in their EXACT original positions, heights, dimensions and appearance. Change ONLY the following:\nA. Erase the black posts and dark beam around the lower left work area, matching neighboring warm-white plaster in place. Add the slim 100 mm rendered white canopy from Image 2. It is mounted lower than the balcony and slightly above the ORIGINAL charcoal door head and original downstairs frosted vent. Its roof projects 0.80 m over the three steps, its fine charcoal drip edge runs along the narrow front, and there are two small warm underside downlights. No support posts, brackets, extra structures or dark fascia. Keep a white band of wall above it. From the raised camera its top surface is visible. Keep the original door and vent where they are, with original alignment. A little perspective overlap at their heads is fine.\nB. Extrude the existing curved charcoal first-floor frame out from the wall at the same elevation and with the same narrow face width and exact outline. Show the sunshade's 0.60 m charcoal underside and side returns and its soft shadow using Image 2 for depth, Images 3 and 4 for material. The existing oak ceiling and its lit recessed downlights show behind. The frame's lower right end is snug to the house's outer right corner at the first-floor band. Keep the short left turn-down and full height right projecting leg. \nOriginal image framing, sky, dusk, exact crops, materials, exterior lights, oak cladding, frosted vents with two existing cowls, washer, counter, plant pots, laundry, windows, walls, railing, original steps, landscaping, lawn, paths, bins and pit and every other detail stay identical. Return original 1677 × 938 canvas.\nIn the finished photograph keep the door header and vent visibly high, close to y=517 where they are already. Put the warm-white canopy slightly higher than that, midway between y=480 (the balcony's floor line) and y=517 (the door and vent headers), leaving a 12–18 pixel gap of plaster above it. Under the newly projected frame, just behind its charcoal outer lip over the drying balcony, retain the narrow warm honey-oak ceiling surface under the lamps, clearly contrasting with the charcoal band. Keep the original sconce and precisely the original two cowls in the original vents.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection for position and proportion of the rear frame and work canopy",
+              "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/21-exterior-south-parking-wide.png",
+              "role": "South parking photo for the charcoal frame depth and finish",
+              "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/21-exterior-south-parking-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front elevation photo for the charcoal frame profile and soft shadow",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b9b187de-d062-46ba-beb1-1e54cade0c2b.png",
+          "export": {
+            "sha256": "228760ccb7f078b7b097099a7731932ca4fd20cb4c2b6f382990ebef6ef11865",
+            "size": [
+              1605,
+              980
+            ]
+          },
+          "review": "The altered crop and canvas brought much more of the rear boundary wall into frame."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63b9bb00-282f-4e39-9dde-504fe0f598c4.png",
+        "native_export": {
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-17-frames-canopy-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "date": "2026-12-17",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Localized retouch of Image 1 only, 1678 × 937. Image 2 placement guide, Image 3 same house's elevated rear. (1) In the work area, restore warm-white render in place of the entire black beam and both thin black posts. Then put the thin horizontal white canopy at the position of Image 2, low enough to leave a clear wall band under the drying balcony but high enough for the REAR DOOR AND VENT HEADS TO STAY IN THE SAME POSITIONS in Image 1. It projects visibly 0.80 m over the original steps, has a 100 mm warm white front and side fascia, a fine 30 mm dark drip edge, and exactly TWO small electric warm spots recessed in the PALE underside. No brackets and no additional spot or support. (2) Show the rear upper charcoal frame projected outward 0.60 m in the same profile and with the same short left and full-height right returns as Image 3. Keep the rear frame's right leg tight to the house corner. Visibly show charcoal under the new projecting front edge, with original honey-oak soffit clearly remaining behind it above the drying balcony and original balcony ceiling spots. Do not recolor or move the oak surfaces, windows or vents, cabinet or washer, front-loading washer, all other architecture, yard, pavers, steps, plants, bins, lid, sky or lights. Match the original dusk camera and exact crop.",
+      "brief": {
+        "path": "interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md",
+        "sha256": "1cc1975c0d764571f2ee3e19124d3b22940aa9e1ee8af8e5f60d85e5ebe8f258"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+          "role": "Model projection for position and proportion of the rear frame and work canopy",
+          "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63b9bb00-282f-4e39-9dde-504fe0f598c4.png",
+          "role": "Reviewed elevated rear photo for the matching frame projection, corner and canopy",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+        }
+      ],
+      "source_target": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+          "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+          "role": "Model projection for position and proportion of the rear frame and work canopy"
+        },
+        "camera": {
+          "id": "22-exterior-rear-utility-wide",
+          "planEye": [
+            6.65,
+            13.6,
+            1.6
+          ],
+          "planTarget": [
+            1.8,
+            9.77,
+            2.35
+          ],
+          "verticalFov": 82
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Only edit the two rear sunshades in Image 1, preserving its exact 1678 × 937 oblique dusk photograph framing. Image 2 is solely for position and projection. Image 3 shows the finished elevated angle of THIS SAME house, binding for the appearance of the frame and canopy. The rear door, frosted vents, cowls, counter and washing machine stay in their source locations and retain their dimensions.\n1) Remove the two vertical charcoal members at the sides of the work alcove and the entire existing horizontal charcoal beam directly below the drying balcony. Restore the original left and right wall returns and the band below the balcony as plain matching warm-white plaster. Keep the original size of the open bay. Add the SAME slab as Image 3 just over the original door and vent heads, with a visible strip of plain wall above the slab under the balcony. A truly flat 100 mm warm white concrete cantilever with a fine 30 mm charcoal drip edge and two small warm recessed downlights in its pale underside. Full width of the work bay only, 0.80 m forward to cover the steps. Its near/left end and underside are distinctly visible in perspective, but its front fascia stays thin. No supports, charcoal posts, beams, brackets, ties or changed opening sizes. Keep original door and ground vent and cowl visible below.\n2) Existing curved charcoal frame around the first-floor balcony and bedroom bay gets the same 0.60 m outward projection as Image 3. Follow Image 2: show the solid charcoal soffit and the deep side face of the long right leg. The leg runs flush to the south corner and ends at the first-floor datum, with charcoal all the way to the corner. No ivory strip outside or air gap inside. Retain the original curve and short left down-turn where visible at top. The oak balcony ceiling and original downlights still show behind it.\nAll other details are exactly as in Image 1: camera, crop, house walls, oak cladding and sconce, glazing, vents and cowls, balcony and wash hardware, lawn, beds, compost, pit, lid, stairs, paving, boundary walls, lights, sky, neighbors and shadows beyond the edit. Photorealistic. Preserve exact size.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+              "role": "Model projection for position and proportion of the rear frame and work canopy",
+              "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63b9bb00-282f-4e39-9dde-504fe0f598c4.png",
+              "role": "Reviewed elevated rear photo for the matching frame projection, corner and canopy",
+              "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3ca2dcad-1ec9-4e6d-86bb-a51e77490176.png",
+          "export": {
+            "sha256": "f269aee4ad2edce1f8ebf27cdb88f749785bfe178dc12848cd781e84d5953903",
+            "size": [
+              1678,
+              937
+            ]
+          },
+          "review": "The oak ceiling read as charcoal and the additional crop exposed more of the frame's left end than needed."
+        },
+        {
+          "prompt": "Only edit the two rear sunshades in Image 1, preserving its exact 1678 × 937 oblique dusk photograph framing. Image 2 is solely for position and projection. Image 3 shows the finished elevated angle of THIS SAME house, binding for the appearance of the frame and canopy. The rear door, frosted vents, cowls, counter and washing machine stay in their source locations and retain their dimensions.\n1) Remove the two vertical charcoal members at the sides of the work alcove and the entire existing horizontal charcoal beam directly below the drying balcony. Restore the original left and right wall returns and the band below the balcony as plain matching warm-white plaster. Keep the original size of the open bay. Add the SAME slab as Image 3 just over the original door and vent heads, with a visible strip of plain wall above the slab under the balcony. A truly flat 100 mm warm white concrete cantilever with a fine 30 mm charcoal drip edge and two small warm recessed downlights in its pale underside. Full width of the work bay only, 0.80 m forward to cover the steps. Its near/left end and underside are distinctly visible in perspective, but its front fascia stays thin. No supports, charcoal posts, beams, brackets, ties or changed opening sizes. Keep original door and ground vent and cowl visible below.\n2) Existing curved charcoal frame around the first-floor balcony and bedroom bay gets the same 0.60 m outward projection as Image 3. Follow Image 2: show the solid charcoal soffit and the deep side face of the long right leg. The leg runs flush to the south corner and ends at the first-floor datum, with charcoal all the way to the corner. No ivory strip outside or air gap inside. Retain the original curve and short left down-turn where visible at top. The oak balcony ceiling and original downlights still show behind it.\nAll other details are exactly as in Image 1: camera, crop, house walls, oak cladding and sconce, glazing, vents and cowls, balcony and wash hardware, lawn, beds, compost, pit, lid, stairs, paving, boundary walls, lights, sky, neighbors and shadows beyond the edit. Photorealistic. Preserve exact size.\nMaintain the existing HONEY-OAK overhead ceiling in the drying balcony with its lights, visible as a clear separate layer behind the upper CHARCOAL lip and underside. Think of the full shade as the original narrow charcoal face extended outward from that oak ceiling edge, not a solid black repaint of the balcony soffit. Keep the work canopy nearly the same white thickness and depth as Image 3. Keep each original opening in place.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+              "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+              "role": "Model projection for position and proportion of the rear frame and work canopy",
+              "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+              "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63b9bb00-282f-4e39-9dde-504fe0f598c4.png",
+              "role": "Reviewed elevated rear photo for the matching frame projection, corner and canopy",
+              "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-5e6bbd6f-e92a-48d6-8c9e-feaa0cdc5355.png",
+          "export": {
+            "sha256": "6c005c34ed3af000fd4b0bcfef641a3b757a77e824f7a0ec8d3e2160aa532405",
+            "size": [
+              1678,
+              937
+            ]
+          },
+          "review": "The canopy acquired an extra apparent light and the oak soffit read too dark."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-430106a2-1fff-4425-a04c-aab7acd6da5d.png",
+        "native_export": {
+          "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-17-frames-canopy-18-rear-gallery-wide",
+      "image": "18-rear-gallery-wide.png",
+      "date": "2026-12-17",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "One local architectural edit to Image 1, the 1678 × 937 daylight photo looking along the drying balcony. Keep Image 1 exact camera and framing. Image 2 is the same rear exterior and shows the same charcoal projecting sunshade seen from outside. At the top left of Image 1, extend the EXISTING matte charcoal frame beyond the existing outer edge of the oak ceiling, outward to the garden side of the rail, for a believable 0.60 m horizontal projective depth. Extend it into the strip of sky just outside that top-left ceiling edge, converging with the original perspective. Show a visible charcoal underside, all above and outboard of the railing. Near the far end just before the oak louvre screen, form a single short integrated charcoal down-turn, hanging outboard of the railing and ending high, roughly level with the upper head of the entry door. It is a short cantilevered return from the curved band with its bottom visible, no connection to the railing or floor and no new post. Maintain all oak ceiling surface, lamps, rods and lines, existing laundry, short end louvres, oak door and its hardware, two frosted vents, wall and floor finish and drains, all railing geometry, palms, daylight and shadows outside this small local change. Do not add a second rail, alter the entire oak soffit or add a charcoal side wall. Photo realism and exact source crop, no text or watermark.",
+      "brief": {
+        "path": "interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md",
+        "sha256": "1cc1975c0d764571f2ee3e19124d3b22940aa9e1ee8af8e5f60d85e5ebe8f258"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/18-rear-gallery-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/18-rear-gallery-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-63b9bb00-282f-4e39-9dde-504fe0f598c4.png",
+          "role": "Reviewed elevated rear photo for the matching frame projection, corner and canopy",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+        }
+      ],
+      "source_target": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
+        "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
+          "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+          "role": "Model geometry consulted during visual review"
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/18-rear-gallery-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f044f2c3-3ae5-4bf7-b1de-35c0403ba260.png",
+        "native_export": {
+          "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-17-frames-canopy-14-balcony-wide",
+      "image": "14-balcony-wide.png",
+      "date": "2026-12-17",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Retouch Image 1 only, exact original 1536 × 1024 crop and daylight lighting. Make one material change to the front balcony’s far end wall. The flat warm-white wall perpendicular to the glass sliding doors, behind the two cane chairs and tall plant, is the north end of the balcony. Replace its existing visible ivory plaster only with fine HORIZONTAL boards of satin-matte natural honey oak, matching the exterior oak panel to the right of the balcony in Image 2. Show fine quiet wood grain and subtle seams, still softly daylit with the original warm sconce spill. Clad its full width between the black sliding door/frame at the left side and the inner face of the curved charcoal frame on the right, and from the floor/skirting to the original ceiling seam. Preserve the small charcoal wall light and its shape and height. Preserve the perpendicular door-side return or trim if visible, and stop exactly at the ceiling line. Do not clad or widen the dark frame, add a new oak pier or change any geometry. Keep ceiling, downlights, sliding door and reflections, railing and oak handrail, glass and canopy, chairs, cushions, side table, both plants and pots, rug, floor, shadows, palms and sky as in Image 1. No additions, no orange or glossy wood, no text or watermark.",
+      "brief": {
+        "path": "interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md",
+        "sha256": "1cc1975c0d764571f2ee3e19124d3b22940aa9e1ee8af8e5f60d85e5ebe8f258"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/14-balcony-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/images/14-balcony-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Front elevation photo for the honey-oak cladding of the balcony pier",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        }
+      ],
+      "source_target": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/14-balcony-wide.png",
+        "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/14-balcony-wide.png",
+          "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+          "sha256": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a",
+          "role": "Model geometry consulted during visual review"
+        },
+        "model_observation": "fitout.exterior.facadeFrames.corners.balconyPier: the balcony's north end is a 0.40 m pier (x 5.60-6.00), oak on its front (corners.oakStrip, flat) and on its balcony face; the first-floor frame's north leg meets it at x = 5.60, as in photograph 19. Balcony 2.35 m clear. front-balcony-oak-pier.png is a north-east view of it."
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/14-balcony-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0b77a4bf-2d9f-4110-b91a-abcd9849fe7e.png",
+        "native_export": {
+          "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-17-frames-canopy-17-front-gallery-wide",
+      "image": "17-front-gallery-wide.png",
+      "date": "2026-12-17",
+      "order": 5,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Exact local edit of Image 1, a 1678 × 937 photograph. Change only the material on the balcony’s far end wall, visible OUTSIDE through the sliding glass doorway at the RIGHT. This is the narrow ivory exterior wall strip to the right of the slider jamb, to the left of the curved charcoal frame and immediately behind the balcony plant and woven chair. Clad its entire visible white face from ceiling to floor in the SAME muted honey oak horizontal boards from the finished balcony in Image 2. Fine matte grain and subtle, evenly spaced horizontal joints matching Image 2 in perspective. Project the joints only onto the far end wall, behind the chair, plant and table. Follow the original light and shadows in Image 1. Keep the existing charcoal frame, cream exterior ceiling, glass and oak handrail, sliding door, palms and all balcony furniture and plant in exact position. The whole interior gallery must remain visually identical, including plaster, oak door, runner, floor, curtains, green cushion, bench and textiles, vase, artwork and mirror/reflection. Keep camera, exact crop, original canvas and photographic exposure. No wood added indoors or on any other exterior surface. No new fixtures, decor, text or watermark.",
+      "brief": {
+        "path": "interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md",
+        "sha256": "1cc1975c0d764571f2ee3e19124d3b22940aa9e1ee8af8e5f60d85e5ebe8f258"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/17-front-gallery-wide.png",
+          "role": "Pre-edit photograph governing camera, lighting, crop and retained content",
+          "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/17-front-gallery-wide.png",
+          "git_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0b77a4bf-2d9f-4110-b91a-abcd9849fe7e.png",
+          "role": "Reviewed balcony view for the same oak-clad end wall seen at an angle",
+          "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/images/14-balcony-wide.png"
+        }
+      ],
+      "source_target": {
+        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "path_at_commit": "interiors/images/17-front-gallery-wide.png",
+        "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+          "path_at_commit": "interiors/images/17-front-gallery-wide.png",
+          "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+          "sha256": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a",
+          "role": "Model geometry consulted during visual review"
+        },
+        "model_observation": "fitout.exterior.facadeFrames.corners.balconyPier: the balcony's north end is a 0.40 m pier (x 5.60-6.00), oak on its front (corners.oakStrip, flat) and on its balcony face; the first-floor frame's north leg meets it at x = 5.60, as in photograph 19. Balcony 2.35 m clear. front-balcony-oak-pier.png is a north-east view of it."
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/17-front-gallery-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-adc3015c-59c9-4c30-ba45-218b96be79f0.png",
+        "native_export": {
+          "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source.",
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }

@@ -205,7 +205,7 @@
       1536,
       1024
     ],
-    "sha256": "bab45f545970db7ced250131c3d831fc686f94098e459f104d04ba2125dcd1ea"
+    "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948"
   },
   {
     "file": "15-terrace-wide.png",
@@ -229,7 +229,7 @@
       1678,
       937
     ],
-    "sha256": "66dbe15e7e48b7215b403d95141c23ee1aecec4d93ce748df684b9a0ac8ee92a"
+    "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18"
   },
   {
     "file": "18-rear-gallery-wide.png",
@@ -237,7 +237,7 @@
       1678,
       937
     ],
-    "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63"
+    "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6"
   },
   {
     "file": "19-exterior-front-wide.png",
@@ -253,7 +253,7 @@
       1677,
       938
     ],
-    "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600"
+    "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4"
   },
   {
     "file": "21-exterior-south-parking-wide.png",
@@ -269,6 +269,6 @@
       1678,
       937
     ],
-    "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0"
+    "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65"
   }
 ]

@@ -1,8 +1,18 @@
 # Interior image register
 
-## Out of date · 17 December 2026
+## Projecting frames, rear canopy and balcony cladding · 17 December 2026
 
-The model now projects the curved charcoal frames 0.60 m from the wall as sunshades and replaces the black posts and beam around the rear work area with a slim 0.80 m white canopy. [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) and [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) show the rear frame flat on the wall and the posts and beam. [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) needs the frame's underside past the balcony ceiling. The front views (19, 21, 01, 14 and 17) already show projecting frames and are unchanged. The later corner fixes (frame legs flush to the corners, the sit-out jaali and the solid balcony end wall) match what 19, 21, 01 and 14 already show; on the rear they only affect the south leg in 20 and 22. The front balcony's north end is now a 0.40 m oak-faced pier that the first-floor frame meets, as photograph 19 shows; [14-balcony-wide.png](images/14-balcony-wide.png) and [17-front-gallery-wide.png](images/17-front-gallery-wide.png) show that end wall in white render, so it becomes oak. [Edit brief](EXTERIOR_FRAMES_CANOPY_PROMPT.md). [Model camera audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
+The rear curved charcoal frame projects 0.60 m in the model and meets the south corner. The rear work area has a separate white cantilevered canopy with a fine charcoal drip edge, a nominal 0.80 m projection and two warm lights. The front balcony’s north end uses horizontal honey-oak cladding on the face inside the balcony. The drawings and model govern the measured geometry.
+
+| View | Visual review |
+|---|---|
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view. |
+| [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) | The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source. |
+| [14-balcony-wide.png](images/14-balcony-wide.png) | Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent. |
+| [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](EXTERIOR_FRAMES_CANOPY_PROMPT.md). [Model geometry audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
 
 ## Stair window in the interior photos · 16 December 2026
 
