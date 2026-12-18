@@ -30,7 +30,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/finishes.json` | Display palette and texture scales for the 3D model only. |
 | `model/src/house.js` | Builds the Three.js house (`createHouse()`). It **must stay Node-safe**, because the tests run it in Node. |
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
-| `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` holds the elevation profiles of the three curved charcoal frames (front ground, front first, rear). |
+| `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
 | `model/scripts/*.test.mjs` | `npm test` (49 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer. It is generated, and it embeds the sheets and the PDF. |
@@ -107,12 +107,17 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **17 Dec 2026:**
   - The curved charcoal frames on the front and rear project 0.60 m from the wall as sunshades (`fitout.exterior.facadeFrames`), as the front frames already did in photos 19 and 21. The bottom right of the ground-floor front frame now stops at x = 5.70, clear of the entrance steps.
   - The rear work area has no charcoal posts or beam. A slim white canopy (`fitout.exterior.workCanopy`) projects 0.80 m over the work area and its three steps, with its top 2.40 m above the work floor and a fine charcoal drip edge.
-  - No gaps at the frame ends: the frame legs run flush to the house corners, the balcony's north end is a 0.40 m oak-faced pier (`facadeFrames.corners.balconyPier`) that the first-floor frame's north leg meets, with a flat oak strip on its front and oak on its balcony face, as in photo 19 (the balcony is 2.35 m clear; a frame-deep oak block sticking out of the wall was tried and rejected), the sit-out has a charcoal jaali screen on its north side (`fitout.exterior.sitoutScreen`), and there is no glass side rail at the balcony's north end.
+  - No gaps at the frame ends: the ground front frame's north leg runs flush to the house corner, the balcony's north end is a 0.40 m oak-faced pier (`facadeFrames.corners.balconyPier`) that the first-floor frame's north leg meets, with a flat oak strip on its front and oak on its balcony face, as in photo 19 (the balcony is 2.35 m clear; a frame-deep oak block sticking out of the wall was tried and rejected), the sit-out has a charcoal jaali screen on its north side (`fitout.exterior.sitoutScreen`), and there is no glass side rail at the balcony's north end.
 - **18 Dec 2026** (facade finish against photos 19, 20, 21 and 22):
   - The ground-floor front frame's south leg stands straight under the first-floor frame's drop (outer face x = 0.3175), on charcoal wall, and its top band meets the floor line. Its north leg stays flush with the north face.
   - The front's south half is finished to the corner and to x = 3.25 (`fitout.exterior.facadeFinish`): charcoal on both floors, with oak only inside the ground frame's opening. Only a 0.10 m white line marks the slab between the floors.
   - Front and rear windows have charcoal outer reveals, so no white wall edge shows around them.
   - The rear oak panel around the master's window sits on the real rear face (it had been buried inside the R8 wall) and runs from the south corner to the drying balcony.
+- **18 Dec 2026, slim rear frame** (owner review of photos 20 and 22):
+  - All three charcoal frames are 0.145 m thick. The rear one had been 0.21 m. Its south leg stands 0.15 m in from the corner, with the oak panel running past it to the corner and up to the frame's top edge.
+  - Its shape follows the October picture (`exterior-concept.png`): a wide soft right corner, a short curl at the north end with no hanging block, and oak running under the frame over the drying balcony.
+  - Both first-floor balconies have full oak ceilings that meet the frame undersides, and the rear louvre screen rises to the ceiling.
+  - The cover and sheet 12 show photos 19 and 20 directly, so run the pipeline again whenever either photo changes.
 - **18 Dec 2026, roof terrace** (`fitout.terrace`), following the dusk photo `15-terrace-evening.png`:
   - The south-west corner is the water-tank yard: one 1,000 litre tank (six people at 150 litres is 900 litres a day), space for a second, a 0.80 m gate, and a screen 1.65 m high (0.90 m ivory wall with oak-tone slats above). The tank must stay hidden from the terrace and from the rear view in photo 20.
   - The bench is an L along the screen and the rear parapet; there is a low planter box on the north side. The guard is 1.55 m beside the bench, corner planter and planter box, and 1.10 m elsewhere.
@@ -127,7 +132,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 18 Dec 2026)
 
-1. **Terrace photos with the water-tank yard:** run [TERRACE_WATER_TANK_PROMPT.md](interiors/TERRACE_WATER_TANK_PROMPT.md) in Codex. It corrects `15-terrace-evening.png`, adds `15-terrace-evening-opposite.png`, and updates 15 (daylight), 20 and 22.
+1. **Slim rear frame in photos 20 and 22:** run [REAR_FRAME_PROMPT.md](interiors/REAR_FRAME_PROMPT.md) in Codex, then run the build pipeline so the cover and sheet 12 pick up the new photo 20.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
+Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

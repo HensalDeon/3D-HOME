@@ -91,7 +91,7 @@ def elevation_sheet(c):
     integrated_elevation(Plan(c, 28, 60, 1000/55))
     integrated_elevation(Plan(c, 231, 60, 1000/55), True)
     v4.para(c, 28, 40, 'The narrow timber-clad enclosure rises behind the existing front-left screen. R20: honey-oak timber, oak front door, woven oak seating and horizontal charcoal grill bars behind clear glazing; retain the front balcony, windows and entrance below.', 170, 8, 4.4)
-    v4.para(c, 231, 40, 'At the rear the enclosure sits behind the right timber screen. The open left drying balcony gains an oak-tone louvre screen at its north end; the canopy return, toilet vents, charcoal rear door and master side entry remain. 17 Dec 2026: the charcoal frames project 0.60 m as sunshades, and a slim 0.80 m canopy shelters the work area and its steps. 18 Dec 2026: the water tank stands behind the right screen, and the guard rises beside the terrace bench.', 172, 8, 4.4)
+    v4.para(c, 231, 40, 'At the rear the enclosure sits behind the right timber screen. The open left drying balcony gains an oak-tone louvre screen at its north end; toilet vents, charcoal rear door and master side entry remain. The slim charcoal frames project 0.60 m as sunshades; the rear one stands 0.15 m in from the corner, and a slim 0.80 m canopy shelters the work area and its steps. 18 Dec 2026: the water tank stands behind the right screen, and the guard rises beside the terrace bench.', 172, 8, 4.4)
 
 
 def profile_sheet(c):

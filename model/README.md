@@ -1,5 +1,13 @@
 # Interactive model source
 
+**18 December 2026 slim rear frame and balcony ceilings.**
+- **One source for the frames.** The three frame shapes moved from `facade.js` to `fitout.exterior.facadeFrames.profiles`. The elevations draw the same outlines; they were hand-drawn before, thicker than the model and with a slanted rear down-turn.
+- **Rear frame.** The band is 0.145 m thick like the front frames (it was 0.21 m), and its south leg stands 0.15 m in from the corner (outer face x = 0.13). The front's 0.34 m inset would crowd the master's window. The oak panel runs past the leg to the corner and up to +6.36, the frame's top edge. Projection stays 0.60 m. Its north end is a short soft curl, 0.32 m deep, as in the October picture; it used to hang straight down to +5.60.
+- **Balcony ceilings.** Both first-floor balconies have full oak ceilings (`frontBalconySoffit`, `rearBalconySoffit`) in place of thin strips, as the photographs show. The louvre screen rises to 2.75 m to meet the rear one, closing a see-through gap above it. Over the drying balcony the oak carries on under the frame (`rearBalconySoffit.underFrame`).
+- **Ground front frame.** Charcoal fills the wall outside its rounded south corners, where oak corners showed (`cornerOutside`).
+- **Sheets.** The cover and sheet 12 show photographs 19 and 20 at every build instead of the October composite.
+- **Tests.** The corner test now checks the shared thickness, the inset, the window clearance, the oak height and both ceilings.
+
 **18 December 2026 roof terrace and water-tank yard.** The dusk terrace photograph showed no space for water storage and no way into the corner kept for it.
 - **Sizing.** Six people at 150 litres a day need 900 litres, so one 1,000 litre tank holds about a day. A typical tank is 1.11 m across and 1.24 m high. The corner behind the stair room is 1.93 × 3.28 m, which fits the tank, space for a second and 0.70 m to walk beside them.
 - **Yard** (`fitout.terrace.waterYard`). The tank stands on a 0.15 m base. A 0.90 m ivory wall with slats to 1.65 m hides its +1.39 m top from the terrace, and the rear oak band hides it from the raised rear view. The 0.80 m gate leaves a 50 mm gap so the yard drains.

@@ -1,6 +1,6 @@
 import {addTvJoineryPreview} from './tv-joinery-preview.js';
 import * as THREE from 'three';
-import {facadeBand} from './facade.js';
+import {facadeBand,bandOutline,cornerOutside} from './facade.js';
 import {revision} from './revision.js';
 import storage from './storage-layout.json' with {type:'json'};
 import fitout from './fitout-layout.json' with {type:'json'};
@@ -451,6 +451,8 @@ export function createHouse(){
     }}
    if(level==='ground'){
     facade.add(facadeBand('ground',materials.dark));
+    for(const segment of [1,3]){const m=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(cornerOutside('ground',segment)),{depth:.002,bevelEnabled:false}),materials.dark);
+     m.position.set(-3,0,4.85+.0075);m.name='charcoal outside frame corner';facade.add(m);}
     // 17 Dec 2026: charcoal perforated screen wall on the sit-out's north side (fitout.exterior.sitoutScreen).
     {const s=fitout.exterior.sitoutScreen,[x0,y0,x1,y1]=s.box,hs=s.hole/2,shape=new THREE.Shape([new THREE.Vector2(y0,z),new THREE.Vector2(y1,z),new THREE.Vector2(y1,z+s.top),new THREE.Vector2(y0,z+s.top)]);
      for(const [y,h] of s.holes)shape.holes.push(new THREE.Path([new THREE.Vector2(y-hs,z+h-hs),new THREE.Vector2(y-hs,z+h+hs),new THREE.Vector2(y+hs,z+h+hs),new THREE.Vector2(y+hs,z+h-hs)]));
@@ -460,7 +462,8 @@ export function createHouse(){
     // Entry break in frame is kept clear by placing its sill above ground only outside the entry width.
    }else{
     facade.add(facadeBand('first',materials.dark));
-    cladding(facade,3.13,.13,5.56,.30,5.87,6.1);
+    // 18 Dec 2026: a full oak ceiling over the front balcony, as in photographs 14 and 19.
+    {const c=fitout.exterior.frontBalconySoffit;box(facade,...c.box,z+c.bottom,z+c.top,materials.wood).name='front balcony oak ceiling';}
     // Narrow oak strip right of the curved balcony frame, as in the accepted front photographs.
     // 17 Dec 2026: flat on the wall from the frame's north leg to the north face. A 0.60 m deep oak
     // return was tried and rejected the same day; photograph 19 shows a flat strip.
@@ -476,11 +479,15 @@ export function createHouse(){
     const r=openingsFor(level).find(o=>o.axis==='h'&&o.y>9&&o.kind==='window');
     // 18 Dec 2026: on the actual rear face (ENVELOPE, 9.72 since R8 thickened the walls outward); at
     // y = 9.70 it sat inside the wall and the master's wall showed white instead of oak (photos 20, 22).
-    // It now starts at the south corner, behind the frame's flush leg, so no white sliver shows.
-    const ry=ENVELOPE.first[3];
-    for(const [a,b,lo,hi] of [[ENVELOPE.first[0],r.x,3.52,6.12],[r.x+r.w,3.25,3.52,6.12],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,6.12]])
+    // It starts at the south corner and passes behind the frame's leg, 0.15 m in, and rises to the
+    // frame's top edge, so no white strip shows under the band or outside its curve.
+    const ry=ENVELOPE.first[3],oakTop=Math.max(...bandOutline('rear').map(v=>v.y));
+    for(const [a,b,lo,hi] of [[ENVELOPE.first[0],r.x,3.52,oakTop],[r.x+r.w,3.25,3.52,oakTop],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,oakTop]])
      if(hi-lo>.01)cladding(facade,a,ry,b,ry+.003,lo,hi);
-    cladding(facade,3.05,9.48,4.97,9.65,5.88,6.12);
+    // 18 Dec 2026: a full oak ceiling over the drying balcony, as in photographs 18, 20 and 22.
+    {const c=fitout.exterior.rearBalconySoffit;box(facade,...c.box,z+c.bottom,z+c.top,materials.wood).name='rear balcony oak ceiling';
+     // The oak carries on under the projecting frame, so only its slim front edge reads charcoal.
+     const u=c.underFrame;box(facade,...u.box,z+c.bottom,z+c.bottom+u.thickness,materials.wood).name='oak under rear frame';}
     // R20: the north end of the drying balcony is a ventilated louvre screen, not a solid wall.
     addRearScreen({parent:facade,z,box,materials});
    }

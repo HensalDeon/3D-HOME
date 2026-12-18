@@ -2,8 +2,10 @@
 """Build the single coordinated house/roof review package from retained sources."""
 from pathlib import Path
 import base64
+import tempfile
 import json
 import pymupdf
+from PIL import Image
 from reportlab.pdfgen import canvas
 from reportlab.lib.units import mm
 from reportlab.lib.colors import white
@@ -34,9 +36,26 @@ def base(c, ignored_number, title, subtitle):
     house.tx(c, 272, 12, f'ARCHITECT / BUILDER REVIEW - NOT FOR CONSTRUCTION   {PAGE_NUMBER:02d} / {TOTAL:02d}', 6.3, house.MUTED)
 
 
+# 18 Dec 2026: the cover and sheet 12 show photographs 19 and 20 themselves, cropped square to the house,
+# so "current exterior" follows the photographs at every build. They used the October composite
+# (exterior-concept.png), which still had the black work-area posts and no master rear window.
+EXTERIOR_PHOTOS = [('FRONT', '19-exterior-front-wide.png', 392), ('REAR', '20-exterior-rear-backyard-wide.png', 270)]
+
+
+def exterior_pair(c, x, y, size, gap=2):
+    for i, (label, name, left) in enumerate(EXTERIOR_PHOTOS):
+        photo = Image.open(OUT.parents[1]/'interiors/images'/name).convert('RGB')
+        square = photo.crop((left, 0, left+photo.height, photo.height))
+        # A JPEG on disk is embedded as it is, and once for both sheets; a PNG would double the PDF.
+        jpeg = Path(tempfile.gettempdir())/f'hensal-{Path(name).stem}.jpg'
+        square.save(jpeg, quality=90)
+        c.drawImage(str(jpeg), (x+i*(size+gap))*mm, y*mm, width=size*mm, height=size*mm)
+        house.tx(c, x+i*(size+gap), y-5, label, 8, house.MUTED)
+
+
 def cover(c):
     base(c, 1, 'Complete house plans / full roof access', 'A3 COORDINATED DESIGN REVIEW SET / THREE BEDROOMS, THREE ENSUITES / R8 EXTERNAL WALLS 220 / 170 MM / R20 FIT-OUT / R19 OPEN STAIR SIDE / R18 STORAGE / INTERNAL WALLS 150 MM INCLUDING PLASTER')
-    c.drawImage(str(OUT/'exterior-concept.png'), 20*mm, 92*mm, width=226*mm, height=150*mm, preserveAspectRatio=True, anchor='c')
+    exterior_pair(c, 20, 112, 112)
     house.tx(c, 262, 235, 'DRAWING INDEX', 11, house.TEAL, True)
     entries = [
         ('01', 'Cover, index and design basis'),
@@ -73,8 +92,8 @@ def references(c):
 
 def exterior(c):
     base(c, 12, 'Current exterior / full roof access', 'PHOTOREALISTIC APPEARANCE STUDY / NOT TO SCALE / DIMENSIONED PLANS AND ELEVATIONS GOVERN')
-    c.drawImage(str(OUT/'exterior-concept.png'), 32*mm, 43*mm, width=356*mm, height=198*mm, preserveAspectRatio=True, anchor='c')
-    house.para(c, 25, 32, 'R20 front and rear: one honey-oak timber tone, oak front door, charcoal rear door, woven oak seating and an oak-tone louvre screen at the north end of the drying balcony. The stair enclosure rises 1.60 m above the existing screen; the master balcony entrance remains on the side.', 370, 8, 4.4)
+    exterior_pair(c, 25, 50, 184)
+    house.para(c, 25, 36, 'Presentation photographs 19 and 20. One honey-oak timber tone, oak front door, charcoal rear door and slim charcoal frames, 145 mm thick and projecting 0.60 m, on the front and rear. The rear frame stands 0.15 m in from the south corner. The photographs are generated pictures: where they differ from sheet 06 in thickness or position, sheet 06 governs.', 370, 8, 4.4)
 
 
 def main():

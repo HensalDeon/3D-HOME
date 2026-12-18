@@ -579,6 +579,31 @@ def glazing(p,x,z,w,h,kind,door=None):
   if kind=='obscured':
    for i in range(int(w/.08)):p.line(x+.04+i*.08,z,x+.04+i*.08,z+h,white,.2)
 
+def band_outline(level):
+ # The frame shapes come from the shared fit-out, as in model/src/facade.js: the centreline offset by
+ # half the width on each side.
+ f=FITOUT['exterior']['facadeFrames']['profiles'][level];last=f['start'];pts=[tuple(last)]
+ for kind,*v in f['segments']:
+  if kind=='L':pts.append(tuple(v))
+  else:
+   a,b,c,d=last,v[0:2],v[2:4],v[4:6]
+   for i in range(1,25):
+    t=i/24;u=1-t
+    pts.append(tuple(u**3*a[k]+3*u*u*t*b[k]+3*u*t*t*c[k]+t**3*d[k] for k in (0,1)))
+  last=v[-2:]
+ left=[];right=[]
+ for i,(x,y) in enumerate(pts):
+  a,b=pts[max(i-1,0)],pts[min(i+1,len(pts)-1)];n=math.hypot(b[0]-a[0],b[1]-a[1])
+  nx,ny=-(b[1]-a[1])/n*f['width']/2,(b[0]-a[0])/n*f['width']/2
+  left.append((x+nx,y+ny));right.append((x-nx,y-ny))
+ return left+right[::-1]
+
+def frame_band(p,level,rear=False):
+ c=p.c;c.saveState();c.setFillColor(DARK);q=c.beginPath()
+ for i,(x,z) in enumerate(band_outline(level)):
+  (q.lineTo if i else q.moveTo)(p.X(6-x if rear else x),p.Y(z))
+ q.close();c.drawPath(q,fill=1,stroke=0);c.restoreState()
+
 def elevation(p,rear=False,labels=True):
  # Height datum: ground 0, GF FFL .45, FF FFL 3.45, roof top 6.45, screen 7.40.
  p.fill_rect(0,.45,6,6.45,WALL)
@@ -590,67 +615,53 @@ def elevation(p,rear=False,labels=True):
   p.fill_rect(0,.45,ff['groundCharcoal'][1],.45+ff['groundTop'],DARK)
   p.fill_rect(0,3.45+ff['firstBottom'],ff['firstCharcoal'][1],6.30,DARK)
   ffw=FRONT_FF[0]
-  if 3.45+ffw[2]-.02>3.65:p.fill_rect(.55,3.65,2.38,3.45+ffw[2]+.02,WALL)
-  timber(p,5.5,3.5,5.95,6.3)
+  timber(p,5.6,3.5,6,6.3)
   # Elevated screen sits along the south wing, visible left at front and right at rear. At the front
   # it is warm-white render with downlights (25 Oct 2026); the rear screen stays oak.
   p.fill_rect(.05,6.35,3.25,7.20,WALL)
   for x in [.9,2.3]:p.line(x,7.13,x+.07,7.13,HexColor('#ffe2a1'),1.8)
   p.fill_rect(0,7.2,3.4,7.40,DARK);p.fill_rect(.04,7.20,3.35,7.28,WALL)
-  # Full-width rounded GF frame; its opening leaves the same window/door order as photo.
-  # 18 Dec 2026: the south leg stands under the first-floor frame's drop (planExtents groundFront).
-  gx=FITOUT['exterior']['facadeFrames']['planExtents']['groundFront'][0]
-  rr(p,gx,.42,5.98-gx,2.88,.35,DARK)
-  rr(p,gx+.18,.60,5.75-gx-.18,2.46,.22,WALL)
-  timber(p,gx+.18,.66,3.25,2.96)
-  p.fill_rect(3.15,.65,5.70,2.9,HexColor('#ded8ce'))
+  # 18 Dec 2026: the frames are drawn last from the shared profiles, over the finishes they stand on.
+  go,gh=ff['groundOak'],ff['groundOakHeights']
+  p.fill_rect(3.25,.45,5.85,3.16,HexColor('#ded8ce'))
+  timber(p,go[0],.45+gh[0],go[1],.45+gh[1])
+  # Charcoal outside the frame's two rounded south corners, as in the model (cornerOutside).
+  g=FITOUT['exterior']['facadeFrames']['profiles']['ground'];c=p.c
+  for i,cz in ((1,g['start'][1]),(3,g['segments'][4][2])):
+   a,v=g['segments'][i-1][-2:],g['segments'][i][1:];c.saveState();c.setFillColor(DARK);q=c.beginPath()
+   q.moveTo(p.X(g['segments'][2][1]),p.Y(cz));q.lineTo(p.X(a[0]),p.Y(a[1]))
+   q.curveTo(*[f(t) for t,f in zip(v,(p.X,p.Y)*3)]);q.close();c.drawPath(q,fill=1,stroke=0);c.restoreState()
   for x,w,sill,h,kind in FRONT_GF:glazing(p,x,.45+sill,w,h,kind)
-  p.fill_rect(0,3.30,6,3.45+ff['firstBottom'],WALL)
-  # Upper C-shaped surround continuing from left lintel into right balcony box.
-  rr(p,.32,3.32,5.48,3.01,.35,DARK)
-  rr(p,.50,3.50,5.10,2.64,.23,HexColor('#ddd5ca'))
-  p.fill_rect(.30,3.48,3.25,5.95,DARK)
+  # First floor: the open balcony with its oak ceiling edge, and the bedroom window on charcoal.
+  p.fill_rect(3.25,3.45,5.6,3.45+FITOUT['exterior']['frontBalconySoffit']['bottom'],HexColor('#ddd5ca'))
+  fs=FITOUT['exterior']['frontBalconySoffit'];timber(p,3.25,3.45+fs['bottom'],5.6,3.45+fs['top'])
   if 3.45+ffw[2]-.05>3.75:p.fill_rect(.55,3.75,2.39,3.45+ffw[2]-.05,WALL)
   for x,w,sill,h,kind in FRONT_FF:glazing(p,x,3.45+sill,w,h,kind)
-  timber(p,3.13,5.87,5.56,6.1)
-  # Balcony opaque low frame and transparent rail, all within footprint in plan.
-  rr(p,3.07,3.32,2.73,.40,.20,DARK)
-  p.fill_rect(3.2,3.72,5.59,4.54,Color(.67,.78,.78,alpha=.40))
-  p.line(3.18,4.55,5.59,4.55,WOOD,1.4)
-  for x in [3.2,4.4,5.58]:p.line(x,3.72,x,4.55,MUTED,.6)
+  # Transparent rail, all within footprint in plan.
+  p.fill_rect(3.2,3.72,5.46,4.54,Color(.67,.78,.78,alpha=.40))
+  p.line(3.18,4.55,5.46,4.55,WOOD,1.4)
+  p.line(4.35,3.72,4.35,4.55,MUTED,.6)
   # Entry steps and seat silhouettes.
   for i in range(3):p.fill_rect(3.23-i*.08,.15*i,5.68+i*.08,.15*(i+1),HexColor('#c8c5bd'))
   # R20 woven-cane oak armchairs at the sit-out and on the front balcony.
   for x in [4.67,5.28]:rr(p,x-.16,.62,.32,.40,.05,HexColor('#9c7a55'))
   for x in [3.8,5.0]:rr(p,x,3.72,.35,.45,.06,HexColor('#9c7a55'))
-  p.line(.5,5.97,5.45,5.97,HexColor('#ead1a1'),1)
+  p.line(.75,6.11,5.2,6.11,HexColor('#ead1a1'),1)
+  frame_band(p,'ground');frame_band(p,'first')
  else:
   # Rear reference: open left balcony, short canopy downturn and tall right jamb.
   # The source image does NOT have a full-height charcoal frame at the left.
-  p.fill_rect(0,3.45,6,6.45,white)
   p.fill_rect(.68,5.55,2.68,6.65,WALL)
   p.fill_rect(.64,6.60,2.68,6.68,HexColor('#c9c6bf'))
   timber(p,2.48,6.35,5.95,7.2,True)
   p.fill_rect(2.40,7.20,6,7.40,DARK)
   p.fill_rect(2.44,7.18,5.96,7.28,WALL)
-  p.fill_rect(.22,3.52,2.95,5.95,HexColor('#ddd5ca'))
-  timber(p,2.95,3.52,5.78,6.12)
-  timber(p,1.03,5.88,2.95,6.12)
-  # A single open-bottom canopy profile, with rounded upper corners.
-  c=p.c;c.saveState();c.setFillColor(DARK)
-  q=c.beginPath();q.moveTo(p.X(.94),p.Y(5.60))
-  q.lineTo(p.X(.80),p.Y(5.92))
-  q.curveTo(p.X(.80),p.Y(6.18),p.X(.98),p.Y(6.37),p.X(1.24),p.Y(6.37))
-  q.lineTo(p.X(5.56),p.Y(6.37))
-  q.curveTo(p.X(5.82),p.Y(6.37),p.X(5.96),p.Y(6.18),p.X(5.96),p.Y(5.94))
-  q.lineTo(p.X(5.96),p.Y(3.52));q.lineTo(p.X(5.76),p.Y(3.52))
-  q.lineTo(p.X(5.76),p.Y(5.94))
-  q.curveTo(p.X(5.76),p.Y(6.08),p.X(5.69),p.Y(6.14),p.X(5.55),p.Y(6.14))
-  q.lineTo(p.X(1.24),p.Y(6.14))
-  q.curveTo(p.X(1.09),p.Y(6.14),p.X(1.01),p.Y(6.06),p.X(1.01),p.Y(5.93))
-  q.lineTo(p.X(1.13),p.Y(5.60));q.close()
-  c.drawPath(q,fill=1,stroke=0);c.restoreState()
-  for x in [1.45,2.35]:p.line(x,6.00,x+.07,6.00,HexColor('#ffe2a1'),1.8)
+  # 18 Dec 2026: the oak panel runs to the south corner and up to the frame's top edge, and the drying
+  # balcony has a full oak ceiling, seen here as its edge (fitout rearBalconySoffit).
+  so=FITOUT['exterior']['rearBalconySoffit'];oak=max(z for x,z in band_outline('rear'))
+  p.fill_rect(6-so['box'][2],3.52,2.75,3.45+so['bottom'],HexColor('#ddd5ca'))
+  timber(p,2.75,3.52,6,oak)
+  timber(p,6-so['box'][2],3.45+so['bottom'],2.75,3.45+so['top'])
   for x in [3.15,5.20]:p.line(x,7.10,x+.07,7.10,HexColor('#ffe2a1'),1.8)
   # Work canopy below, north screen left.
   p.fill_rect(.15,.45,2.85,3.15,HexColor('#ddd8ce'))
@@ -678,6 +689,8 @@ def elevation(p,rear=False,labels=True):
   p.line(.16,4.55,2.83,4.55,DARK,1)
   for i in range(18):p.line(.17+i*.15,3.6,.17+i*.15,4.55,DARK,.5)
   for z in [4.85,5.0]:p.line(.27,z,2.4,z,MUTED,.4)
+  for x in [1.45,2.35]:p.line(x,6.19,x+.07,6.19,HexColor('#ffe2a1'),1.8)
+  frame_band(p,'rear',True)
   for i in range(4):p.fill_rect(.35+i*.43,4.44,.63+i*.43,4.93,HexColor(['#d8e2e1','#8faeba','#e5d7ce','#d3d9d1'][i]))
   p.fill_rect(2.84,3.24,6,3.44,WALL)
   for i in range(3):p.fill_rect(.3-i*.05,.15*i,1.4+i*.05,.15*(i+1),HexColor('#c8c5bd'))

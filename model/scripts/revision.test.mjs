@@ -904,7 +904,11 @@ test('projecting frames close the corners and the front outdoor rooms have close
  // Ground oak sits only inside the frame's opening, so charcoal shows outside its rounded corners.
  near(ff.groundCharcoal[1],3.25);near(ff.groundOak[0],Math.min(...xs('ground'))+.145);near(ff.groundOak[1],3.25);
  near(.45+ff.groundOakHeights[1],Math.max(...bandOutline('ground').map(v=>v.y))-.145);near(ff.firstCharcoal[1],3.25);assert.ok(3.45+ff.firstBottom-(.45+ff.groundTop)<=.101,'only a slim white line between the floors');
- assert.ok(Math.abs(Math.min(...xs('rear'))-ENVELOPE.first[0])<1e-6,'rear south leg flush with the first-floor south face');
+ // 18 Dec 2026, owner review of photographs 20 and 22: the rear frame is as slim as the front ones
+ // (it was 0.21 m thick) and its south leg is set in from the corner, with oak running past it.
+ assert.equal(facadeProfiles.rear.width,facadeProfiles.first.width);
+ const inset=Math.min(...xs('rear'))-ENVELOPE.first[0];assert.ok(Math.abs(inset-.15)<1e-6,'rear south leg 0.15 m in from the corner');
+ const tallRear=openingsFor('first').find(o=>o.kind==='window'&&o.axis==='h'&&o.y>9);assert.ok(tallRear.x-(Math.min(...xs('rear'))+facadeProfiles.rear.width)>=.2,"leg clear of the master's window");
  // The oak strip runs from the first-floor frame's north leg to the north face, flat on the wall:
  // the owner rejected a frame-deep oak return the same day, as photograph 19 shows a flat strip.
  const r=fr.corners.oakStrip.box;assert.ok(Math.abs(r[0]-Math.max(...xs('first')))<2e-4);near(r[2],ENVELOPE.first[2]);assert.ok(r[3]-r[1]<.01&&r[1]>-.01,'oak strip lies flat on the wall');
@@ -915,6 +919,20 @@ test('projecting frames close the corners and the front outdoor rooms have close
  const rearOak=[];h.levels.first.traverse(o=>{if(o.isMesh&&o.material===h.materials.wood){const b=new Box3().setFromObject(o);if(Math.abs((4.85-b.max.z)-ENVELOPE.first[3])<.002&&b.max.y-b.min.y>.3)rearOak.push(b);}});
  assert.ok(rearOak.length>=3,'rear oak panel on the rear face');
  assert.ok(rearOak.some(b=>Math.abs(b.min.x+3-ENVELOPE.first[0])<.002)&&rearOak.some(b=>Math.abs(b.max.x+3-3.25)<.002),'rear oak runs from the south corner to the drying balcony');
+ const bandTop=Math.max(...bandOutline('rear').map(v=>v.y));assert.ok(rearOak.some(b=>Math.abs(b.max.y-bandTop)<1e-3&&Math.abs(b.min.x+3-ENVELOPE.first[0])<.002),'oak reaches the frame top, so no white strip shows under the band');
+ // The drying balcony has a full oak ceiling that the louvre screen meets: no gap above the screen.
+ const so=fitout.exterior.rearBalconySoffit,ceil=new Box3().setFromObject(h.levels.first.getObjectByName('rear balcony oak ceiling'));
+ near(fitout.rearScreen.top,so.bottom);assert.ok(Math.abs(ceil.min.y-(3.45+so.bottom))<1e-6&&Math.abs(ceil.max.y-6.30)<1e-6);assert.ok(so.box[2]>=fitout.rearScreen.box[0]-1e-6);
+ assert.ok(3.45+so.bottom<=bandTop-facadeProfiles.rear.width,'ceiling no higher than the frame underside');
+ // Owner comparison with the October picture: the north end is a short curl, not a hanging block, and
+ // the oak runs on under the frame to just behind its front face.
+ const tip=facadeProfiles.rear;assert.equal(tip.segments[0][0],'C','no straight drop at the north end');
+ assert.ok(bandTop-tip.start[1]<=.33,'curl is at most 0.33 m deep');
+ const u=so.underFrame,lining=h.levels.first.getObjectByName('oak under rear frame');assert.ok(lining,'oak under the frame');
+ assert.ok(Math.abs(3.45+so.bottom+u.thickness-(bandTop-tip.width))<1e-6,'lining touches the frame underside');
+ assert.ok(u.box[2]<=tip.segments[0][5]&&bandPlanY('rear').outer-u.box[3]>=.02,'lining stays on the flat part, behind the front face');
+ const fs=fitout.exterior.frontBalconySoffit,fc=new Box3().setFromObject(h.levels.first.getObjectByName('front balcony oak ceiling'));
+ near(fs.box[2],fr.corners.balconyPier.box[0]);assert.ok(Math.abs(fc.min.y-(3.45+fs.bottom))<1e-6&&3.45+fs.bottom<=Math.max(...bandOutline('first').map(v=>v.y))-.145,'front ceiling meets the frame underside');
  for(const l of ['ground','first']){let n=0;h.levels[l].traverse(o=>{if(o.name==='window outer reveal')n++;});assert.ok(n>=8,`${l} front and rear windows have charcoal outer reveals`);}
  // Sit-out: a charcoal perforated screen from the corner pier to the north wall, with its holes.
  const s=fitout.exterior.sitoutScreen,j=h.levels.ground.getObjectByName('sit-out jaali screen');assert.ok(j,'jaali modelled');

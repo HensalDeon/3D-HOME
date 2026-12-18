@@ -1,5 +1,9 @@
 # Interior image register
 
+## Out of date: rear charcoal frame · 18 December 2026
+
+The owner found the rear frame too thick beside the front ones. The model and drawings now use 145 mm for all three frames and set the rear leg 0.15 m in from the south corner, with oak running past it. [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) and [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) still show the thick frame on the corner, with a hanging block at its left end, a tight right corner and a dark underside. The owner prefers the curves and light oak underside of the October picture, which the model now follows. Run the [edit brief](REAR_FRAME_PROMPT.md). [Model geometry audit](.source/geometry/rear-frame-slim-2026-12-18/audit.json).
+
 ## Terrace water-tank yard · 18 December 2026
 
 The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase.
