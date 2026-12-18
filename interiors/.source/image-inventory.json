@@ -216,6 +216,16 @@
     "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b"
   },
   {
+    "file": "15-terrace-evening.png",
+    "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+    "size": [
+      1531,
+      1027
+    ],
+    "variant_of": "15-terrace-wide.png",
+    "is_default": false
+  },
+  {
     "file": "16-dining-wide.png",
     "size": [
       1532,

@@ -408,6 +408,17 @@
         "description": "Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible.",
         "prompt_key": "floor_mattress_finishing_generation_history"
       }
+    },
+    "terrace-evening-2026-12-18": {
+      "date": "2026-12-18",
+      "is_default": false,
+      "design": "The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design.",
+      "image": "images/15-terrace-evening.png",
+      "variant_of": "images/15-terrace-wide.png",
+      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+      "prompt_key": "terrace_evening_generation_history",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
     }
   },
   "exterior_landscape_reference": {

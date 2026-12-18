@@ -1865,6 +1865,47 @@
         "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
         "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
       }
+    },
+    "15-terrace-evening.png": {
+      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+      "status": "assistant-reviewed",
+      "user_approval": "pending",
+      "reviewed_at": "2026-12-18",
+      "revision": "2026-12-18-terrace-evening",
+      "presentation_revision": "2026-12-18-terrace-evening",
+      "method": "built-in-imagegen-lighting-weather",
+      "variant_of": "15-terrace-wide.png",
+      "default_view": false,
+      "geometry_source": {
+        "source_photo": {
+          "path": "interiors/images/15-terrace-wide.png",
+          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ]
+        }
+      },
+      "style_source": [
+        "interiors/images/02-living-evening.png",
+        "interiors/images/06-kitchen-wide.png"
+      ],
+      "review": "The pergola, festoon lights and direct sun shadows are gone. Two matching wall lights, concealed bench lighting, two downward lights on the right planter and one beside the left planter frame the open floor. The original charcoal railing, stair room, seating and planting read consistently. Fine grout lines and the planter edge vary slightly from the daylight source.",
+      "prompt_file": ".source/image-release.json",
+      "prompt_key": "terrace_evening_generation_history",
+      "prompt_id": "2026-12-18-terrace-evening",
+      "dimension_review": {
+        "source": [
+          1531,
+          1027
+        ],
+        "output": [
+          1531,
+          1027
+        ],
+        "processing": "Resampled from 1532 × 1027 to the original 1531 × 1027 canvas with sips."
+      }
     }
   },
   "approval": "Latest7November front upper-left window-height correction: assistant comparison complete; user acceptance pending. Earlier scoped approvals retained in history.",
@@ -20130,6 +20171,17 @@
         "description": "Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible.",
         "prompt_key": "floor_mattress_finishing_generation_history"
       }
+    },
+    "terrace-evening-2026-12-18": {
+      "date": "2026-12-18",
+      "is_default": false,
+      "design": "The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design.",
+      "image": "images/15-terrace-evening.png",
+      "variant_of": "images/15-terrace-wide.png",
+      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+      "prompt_key": "terrace_evening_generation_history",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
     }
   },
   "floor_mattress_refinement_generation_history": [
@@ -26968,6 +27020,193 @@
       },
       "processing": "Native imagegen PNG copied directly.",
       "review": "The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    }
+  ],
+  "terrace_evening_generation_history": [
+    {
+      "id": "2026-12-18-terrace-evening",
+      "image": "15-terrace-evening.png",
+      "date": "2026-12-18",
+      "mode": "built-in-imagegen",
+      "use_case": "lighting-weather",
+      "prompt": "Create a photorealistic evening variant of Image 1 on the original exact 1531 × 1027 landscape canvas. Image 1 strictly governs camera, crop, perspective, architecture, furnishings, floor joint grid and layout. Image 2 only for soft warm practical light at dusk, Image 3 only for the natural material palette and grain. Make only these changes:\n1. Completely remove the charcoal pergola on the right: all four posts, all beams, the bamboo shade, all festoon wires and bulbs and any traces, plates, holes or cast shadows. Where it was, show continuous open sky and the same tropical palms and trees, reconstruct any small rail portions it occluded with identical matte charcoal upright spacing and heights. Preserve the entire existing solid ivory low parapet and slim vertical charcoal railing including side railing. No replacement overhead covering.\n2. Early blue dusk about 20 minutes after sunset, clear deep soft-blue sky with a subtle warm band near the horizon, visible leafy silhouettes in blue ambient light. Remove all direct sunlight and sharp linear shadows from the door, pergola, foliage and railing. Keep the floor and plants readable. The scene feels like the same home's calm terrace, with enough soft blue-hour ambient light and restrained warm edge light.\n3. Add ONLY the following lights. On the large unbroken ivory stair-room wall immediately to the right of the open leaf, exactly TWO identical slim matte-charcoal rectangular exterior up/down sconces. Both at the same real height of about 1.9 m, evenly spaced on the exposed blank wall with perspective, no fixtures elsewhere on that wall. Show soft narrow washes upward and downward on its textured render, no exposed bulbs. Under the front lip of the EXISTING L-shaped ivory built-in bench seat, a restrained hidden warm wash down the bench face and softly onto the tile, with a small shadow below the seat lip and gradual falloff; the light source itself is invisible from this angle, without any bright line across the seat edge. On the existing ivory rectangular planting box cropped by the BOTTOM RIGHT frame edge, TWO small dark recessed rectangular hooded step lights on its inward-facing vertical side at about 0.3 m above the floor, each casting soft light downwards only onto the floor. Keep the nearer fitting inside the existing crop. Both recessed fittings stay within the original planter side wall. On the short low wall beside the left pot add EXACTLY ONE downlight, at floor-lighting height. There are exactly THREE low-level fittings in this entire view, two right and one left. Do not place a step light on the stair-room wall or in a ceramic pot. The existing soft warm stairwell light stays on through the open door. All practical light 2700–3000 K warm white, low glare, naturally fading between pools. The open central floor stays dimmer.\nKeep exact image landmarks: left vertical honey-oak cladding including the partial window and roof edge; the open oak door leaf, jamb, handle, stair and handrail; same blank ivory wall shape; same L-shaped cushioned bench, same small pedestal table and exactly two woven chairs on the same rug, same foliage and pots and cropped rectangular planter. Keep the large pale sand outdoor-tile joints and their positions. Surface is dry, matte, subtly textured and anti-skid, lit diffusely with no reflections. Oak remains natural muted honey, not orange. Keep exact framing and coordinates. No further lights, glare streaks, string lights, lanterns, lamps, coloured light, uplights from floor, new rail, extra furniture, people or text.\nAlign all unchanged elements as a careful day-to-dusk photo edit from Image 1. Freeze the positions and angles of the stair room, roofline, door, two seating chairs, rug, three round potted plants, foreground right rectangular planter, charcoal railing and the floor grout grid. Do not widen the foreground planter toward the camera or pull it inward. Use modest falloff on light close to ivory walls. In the doorway show the existing stairwell glow softly, without a strong orange cast.",
+      "brief": {
+        "path": "interiors/TERRACE_EVENING_PROMPT.md",
+        "sha256": "9b1836a174d18f133d21e2aa02b71013d56a0da3e9f98bf01e7bcdff5916a052"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/15-terrace-wide.png",
+          "project_path": "interiors/images/15-terrace-wide.png",
+          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+          "role": "Daylight terrace photo governing camera, crop, architecture and furniture",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-evening.png",
+          "project_path": "interiors/images/02-living-evening.png",
+          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+          "role": "Living evening photo for practical light warmth and softness",
+          "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+          "size": [
+            1536,
+            1024
+          ]
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+          "project_path": "interiors/images/06-kitchen-wide.png",
+          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+          "role": "Kitchen wide for palette and photographic material realism",
+          "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+          "size": [
+            1495,
+            1052
+          ]
+        }
+      ],
+      "geometry_reference": {
+        "source_photo": {
+          "path": "interiors/images/15-terrace-wide.png",
+          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ]
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Create a photorealistic evening variant of Image 1 on the original exact 1531 × 1027 landscape canvas. Image 1 strictly governs camera, crop, perspective, architecture, furnishings, floor joint grid and layout. Image 2 only for soft warm practical light at dusk, Image 3 only for the natural material palette and grain. Make only these changes:\n1. Completely remove the charcoal pergola on the right: all four posts, all beams, the bamboo shade, all festoon wires and bulbs and any traces, plates, holes or cast shadows. Where it was, show continuous open sky and the same tropical palms and trees, reconstruct any small rail portions it occluded with identical matte charcoal upright spacing and heights. Preserve the entire existing solid ivory low parapet and slim vertical charcoal railing including side railing. No replacement overhead covering.\n2. Early blue dusk about 20 minutes after sunset, clear deep soft-blue sky with a subtle warm band near the horizon, visible leafy silhouettes in blue ambient light. Remove all direct sunlight and sharp linear shadows from the door, pergola, foliage and railing. Keep the floor and plants readable. The scene feels like the same home's calm terrace, with enough soft blue-hour ambient light and restrained warm edge light.\n3. Add ONLY the following lights. On the large unbroken ivory stair-room wall immediately to the right of the open leaf, exactly TWO identical slim matte-charcoal rectangular exterior up/down sconces. Both at the same real height of about 1.9 m, evenly spaced on the exposed blank wall with perspective, no fixtures elsewhere on that wall. Show soft narrow washes upward and downward on its textured render, no exposed bulbs. Under the front lip of the EXISTING L-shaped ivory built-in bench seat, a concealed continuous warm wash down the bench face and softly onto the tile, with the actual emitter entirely concealed. On the existing ivory rectangular planting box cropped by the BOTTOM RIGHT frame edge, TWO small dark recessed rectangular hooded step lights on its inward-facing vertical side at about 0.3 m above the floor, each casting soft light downwards only onto the floor. Perspective may partially crop the nearer fitting. No change to the box size or its crop. At left, add one same small light only on a visible stretch of a LOW wall beside the left planter, if in frame. Do not place a step light on the stair-room wall or in a ceramic pot. The existing soft warm stairwell light stays on through the open door. All practical light 2700–3000 K warm white, low glare, naturally fading between pools. The open central floor stays dimmer.\nKeep exact image landmarks: left vertical honey-oak cladding including the partial window and roof edge; the open oak door leaf, jamb, handle, stair and handrail; same blank ivory wall shape; same L-shaped cushioned bench, same small pedestal table and exactly two woven chairs on the same rug, same foliage and pots and cropped rectangular planter. Keep the large pale sand outdoor-tile joints and their positions. Surface is dry, matte, subtly textured and anti-skid, lit diffusely with no reflections. Oak remains natural muted honey, not orange. Keep exact framing and coordinates. No further lights, glare streaks, string lights, lanterns, lamps, coloured light, uplights from floor, new rail, extra furniture, people or text.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/15-terrace-wide.png",
+              "project_path": "interiors/images/15-terrace-wide.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Daylight terrace photo governing camera, crop, architecture and furniture",
+              "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+              "size": [
+                1531,
+                1027
+              ]
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-evening.png",
+              "project_path": "interiors/images/02-living-evening.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Living evening photo for practical light warmth and softness",
+              "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+              "size": [
+                1536,
+                1024
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Kitchen wide for palette and photographic material realism",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ]
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-175f6381-e094-46aa-ac42-4fb0f636448c.png",
+          "export": {
+            "sha256": "553e1dfa9c187b869fc5d395fb3f9c604470c1dad36f97fdf4ce64644ce5ea47",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "The right-hand planter moved upward in frame, the stairwell light read stronger and the low fixtures showed their apertures."
+        },
+        {
+          "prompt": "Create a photorealistic evening variant of Image 1 on the original exact 1531 × 1027 landscape canvas. Image 1 strictly governs camera, crop, perspective, architecture, furnishings, floor joint grid and layout. Image 2 only for soft warm practical light at dusk, Image 3 only for the natural material palette and grain. Make only these changes:\n1. Completely remove the charcoal pergola on the right: all four posts, all beams, the bamboo shade, all festoon wires and bulbs and any traces, plates, holes or cast shadows. Where it was, show continuous open sky and the same tropical palms and trees, reconstruct any small rail portions it occluded with identical matte charcoal upright spacing and heights. Preserve the entire existing solid ivory low parapet and slim vertical charcoal railing including side railing. No replacement overhead covering.\n2. Early blue dusk about 20 minutes after sunset, clear deep soft-blue sky with a subtle warm band near the horizon, visible leafy silhouettes in blue ambient light. Remove all direct sunlight and sharp linear shadows from the door, pergola, foliage and railing. Keep the floor and plants readable. The scene feels like the same home's calm terrace, with enough soft blue-hour ambient light and restrained warm edge light.\n3. Add ONLY the following lights. On the large unbroken ivory stair-room wall immediately to the right of the open leaf, exactly TWO identical slim matte-charcoal rectangular exterior up/down sconces. Both at the same real height of about 1.9 m, evenly spaced on the exposed blank wall with perspective, no fixtures elsewhere on that wall. Show soft narrow washes upward and downward on its textured render, no exposed bulbs. Under the front lip of the EXISTING L-shaped ivory built-in bench seat, a concealed continuous warm wash down the bench face and softly onto the tile, with the actual emitter entirely concealed. On the existing ivory rectangular planting box cropped by the BOTTOM RIGHT frame edge, TWO small dark recessed rectangular hooded step lights on its inward-facing vertical side at about 0.3 m above the floor, each casting soft light downwards only onto the floor. Perspective may partially crop the nearer fitting. No change to the box size or its crop. At left, add one same small light only on a visible stretch of a LOW wall beside the left planter, if in frame. Do not place a step light on the stair-room wall or in a ceramic pot. The existing soft warm stairwell light stays on through the open door. All practical light 2700–3000 K warm white, low glare, naturally fading between pools. The open central floor stays dimmer.\nKeep exact image landmarks: left vertical honey-oak cladding including the partial window and roof edge; the open oak door leaf, jamb, handle, stair and handrail; same blank ivory wall shape; same L-shaped cushioned bench, same small pedestal table and exactly two woven chairs on the same rug, same foliage and pots and cropped rectangular planter. Keep the large pale sand outdoor-tile joints and their positions. Surface is dry, matte, subtly textured and anti-skid, lit diffusely with no reflections. Oak remains natural muted honey, not orange. Keep exact framing and coordinates. No further lights, glare streaks, string lights, lanterns, lamps, coloured light, uplights from floor, new rail, extra furniture, people or text.\nPrioritize an exact geometry match to Image 1. Leave the near corner of the existing rectangular planter clipped at the original lower-right position (its top near x=1410, y=763 on the original canvas), and keep its three-dimensional shape and dimensions in the source. Keep the long diagonal foreground grout lines and the grid intersections at their source pixel positions. Preserve the stair-room corner's edges, original door leaf/threshold and opening angle, and the planter and chair silhouettes. Light the ivory floor with diffuse broad pools falling straight down from shielded louvers. Low fixtures should have matte-dark hood faces and a shaded opening, without a bright exposed aperture facing the camera. Soften the intensity of the stairwell light. Keep the hidden bench lighting low and delicate with no sharp luminous strip.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/15-terrace-wide.png",
+              "project_path": "interiors/images/15-terrace-wide.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Daylight terrace photo governing camera, crop, architecture and furniture",
+              "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+              "size": [
+                1531,
+                1027
+              ]
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/02-living-evening.png",
+              "project_path": "interiors/images/02-living-evening.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Living evening photo for practical light warmth and softness",
+              "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+              "size": [
+                1536,
+                1024
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/06-kitchen-wide.png",
+              "project_path": "interiors/images/06-kitchen-wide.png",
+              "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
+              "role": "Kitchen wide for palette and photographic material realism",
+              "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+              "size": [
+                1495,
+                1052
+              ]
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d3d8c675-e0cc-463c-a1be-dfe05210f921.png",
+          "export": {
+            "sha256": "21b255eef3b389cabb4a2859dbebf695a7878a5b8b96cad2e8cde90089cce557",
+            "size": [
+              1532,
+              1027
+            ]
+          },
+          "review": "Two low fixtures appeared by the left planter, exceeding the brief."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/15-terrace-evening.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cf05e55f-acd5-4e46-ab87-4a585dfa7808.png",
+        "native_export": {
+          "sha256": "c095fbacef8d0b4b3179909635dd352169753fc68fa2d9c0e00a2d99724743f3",
+          "size": [
+            1532,
+            1027
+          ]
+        },
+        "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1532 × 1027 to the original 1531 × 1027 canvas with sips.",
+      "review": "The pergola, festoon lights and direct sun shadows are gone. Two matching wall lights, concealed bench lighting, two downward lights on the right planter and one beside the left planter frame the open floor. The original charcoal railing, stair room, seating and planting read consistently. Fine grout lines and the planter edge vary slightly from the daylight source.",
+      "variant_of": "15-terrace-wide.png",
+      "default_view": false,
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
     }
