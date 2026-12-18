@@ -37,17 +37,13 @@ def roof_plan(p):
  p.window(.55,2.15,.90,.15,'h');p.window(.55,6.1,.90,.15,'h')
  p.rect(2.2,2.3,3.3,3.45,T,.6,dash=[2,2])
  p.text(3.42,2.80,'EXIT LANDING',5.5,col=T,align='l')
- p.text(1.1,6.57,'STAIR HEADHOUSE',7,True)
- p.text(1.1,6.88,'2.20 x 4.10 m OUTSIDE',5.8,col=B)
+ p.text(1.1,.92,'STAIR HEADHOUSE',7,True)
+ p.text(1.1,.58,'2.20 x 4.10 m OUTSIDE',5.8,col=B)
  p.text(4.12,5.75,'OPEN ROOF TERRACE',8,True,col=T)
  p.text(4.12,5.38,'ROOF FFL +6.45 m',6,col=M)
  terrace(p)
- # Proposed south-west reserve only, not an installed tank.
- p.rect(.35,7.5,1.8,9.05,M,.5,dash=[2,2])
- p.text(1.05,8.3,'SERVICES',5.5,col=M)
- p.text(1.05,7.94,'RESERVE*',5.5,col=M)
  # Indicative SW -> NE drainage, outlets on north edge, away from entrance.
- for pts in [[(1.0,7.2),(2.8,6.55)],[(3.45,8.9),(4.9,4.5)],[(3.5,4.7),(5.65,.55)],[(.8,1.7),(4.7,.55)]]:p.polyline(pts,B,.7,True)
+ for pts in [[(1.75,6.95),(2.95,6.5)],[(3.45,8.9),(4.9,4.5)],[(3.5,4.7),(5.65,.55)],[(.8,1.7),(4.7,.55)]]:p.polyline(pts,B,.7,True)
  p.circle(5.62,.45,.10,B,.8);p.text(5.45,.8,'RWO',5.5,col=B)
  p.line(5.75,1.05,6.12,1.05,B,1);p.text(6.2,1.05,'OVERFLOW',5,col=B,align='l')
  p.text(3.8,1.45,'FALLS / OUTLETS INDICATIVE',5.4,col=B)
@@ -60,20 +56,36 @@ def roof_plan(p):
 
 def terrace(p):
  # R20 terrace: an open steel pergola with bamboo shade on posts over the B4/B5/C4/C5 column
- # zones, a masonry bench against the north parapet with its guard raised 1.10 m above the seat,
- # the table and chairs beneath, and three planters. Not an enclosed room or added floor area.
+ # zones (a later phase), a bench, table, chairs and planters. Not an enclosed room or added area.
  t=v4.FITOUT['terrace'];pg=t['pergola'];x0,y0,x1,y1=pg['box'];s=pg['post']
  p.rect(x0,y0,x1,y1,I,.45,dash=[3,2])
  for x in [x0,x1-s]:
   for y in [y0,y1-s]:p.fill_rect(x,y,x+s,y+s,v4.DARK)
- b=t['bench']['box'];p.fill_rect(*b,v4.SAND);p.rect(*b,I,.5)
- p.line(5.93,b[1]-.1,5.93,b[3]+.1,v4.DARK,1.6)
- p.circle(*t['table']['centre'],t['table']['radius'],M,.5)
+ # 18 Dec 2026: L bench, planter box, raised guards, wall lights and the water-tank yard.
+ for b in t['bench']['boxes']:p.fill_rect(*b,v4.SAND);p.rect(*b,I,.5)
+ for run in t['guards']['raisedRuns']:
+  a,z=run['from'],run['to'];p.line(*((a,9.7,z,9.7) if run['side']=='rear' else (6,a,6,z)),v4.DARK,1.8)
+ (cx,cy),h=t['table']['centre'],t['table']['size']/2;p.rect(cx-h,cy-h,cx+h,cy+h,M,.5)
  for seat in t['chairs']:p.chair(*seat)
  for x,y,r in t['planters']:p.circle(x,y,r,v4.TEAL,.5)
- p.text(4.5,y1-.22,'OPEN PERGOLA / BAMBOO SHADE',5.2,True,col=T)
- p.text(4.5,y0+.13,'POSTS OVER B4 B5 C4 C5',4.2,col=M)
- p.text(5.62,(b[1]+b[3])/2,'BENCH / GUARD +1.55',3.8,rot=90,col=M)
+ b=t['planterBox']['box'];p.fill_rect(*b,v4.PALE);p.rect(*b,v4.TEAL,.5)
+ L=t['lights'];low=L['low']
+ for y in L['upDown']['y']:p.fill_rect(2.2,y-.05,2.31,y+.05,v4.DARK)
+ for y in low['stairWall']:p.fill_rect(2.2,y-.09,2.25,y+.09,B)
+ for y in low['planterBox']:p.fill_rect(b[0]-.05,y-.09,b[0],y+.09,B)
+ w=t['waterYard'];s=w['screen'];g=w['gate']
+ p.fill_rect(s['x'][0],s['wallY'][0],s['x'][1],s['wallY'][1],v4.WALL);p.rect(s['x'][0],s['wallY'][0],s['x'][1],s['wallY'][1],I,.5)
+ p.line(2.14,g['y'][0],2.14,g['y'][1],v4.DARK,1);p.rect(*w['gateClear'],T,.45,dash=[2,2])
+ k=w['tank'];p.rect(*k['base'],M,.4);p.circle(*k['centre'],k['diameter']/2,B,.8)
+ k2=w['reserve'];p.circle(*k2['centre'],k2['diameter']/2,M,.4)
+ p.text(k['centre'][0],7.2,'WATER TANK',5,True,col=B);p.text(k['centre'][0],6.9,'1,000 L',5,col=B)
+ p.text(k2['centre'][0],8.72,'SPACE FOR',4.4,col=M);p.text(k2['centre'][0],8.46,'2ND TANK',4.4,col=M)
+ p.text(2.62,6.78,'GATE .80',4.2,col=T)
+ p.text(4.0,9.3,'L BENCH / REAR GUARD +1.55',4.2,col=M)
+ p.text(5.66,3.0,'PLANTER / GUARD +1.55',3.6,rot=90,col=M)
+ p.text(2.42,4.6,'WALL LIGHTS',4.2,rot=90,col=B)
+ p.text(4.6,8.36,'OPEN PERGOLA, LATER PHASE',4.8,True,col=T)
+ p.text(4.2,y0+.16,'POSTS OVER B4 B5 C4 C5',4.2,col=M)
 
 
 def sheet1(c):
@@ -84,7 +96,7 @@ def sheet1(c):
  y=v4.block(c,227,y,'THE ROOF ENCLOSURE IS ADDITIONAL AREA',f'Ground and first floors remain {FOOTPRINT:.2f} m2 / {FOOTPRINT/.09290304:.1f} sq ft each. The roof stair enclosure adds {HEAD_AREA:.2f} m2 / {HEAD_AREA/.09290304:.1f} sq ft. Counted conservatively, the three levels total {(2*FOOTPRINT+HEAD_AREA)/.09290304:.1f} sq ft. It is not included in the earlier two-floor total.',170)
  y=v4.block(c,227,y,'GUARDING AND ROOF HEIGHT','Provide continuous 1.10 m concept-height guarding at exposed roof edges, subject to final local detailing. The stair enclosure has 2.40 m clear space above roof landing level; its roof top is +9.00 m. These are additions to the previous exterior.',170)
  y=v4.block(c,227,y,'DRAINAGE IS NOW SHOWN AT CONCEPT LEVEL','Arrows indicate falls toward a northeast outlet, with a separate visible overflow. Confirm actual falls, waterproofing build-up, outlet sizes and concealed downpipe routes. Drain the stair-cover roof separately toward its north edge, away from the exit. This is not a finished drainage installation.',170)
- y=v4.block(c,227,y,'OPEN TERRACE / SERVICES RESERVE','The terrace is open to the sky; no extra covered room or pergola is included. The southwest dashed box is only a services reserve. Tank loads, solar equipment, furniture loads and plumbing positions require structural/site coordination.',170)
+ y=v4.block(c,227,y,'OPEN TERRACE / SERVICES RESERVE','The terrace is open to the sky; no extra covered room or pergola is included. The southwest corner holds the water-tank yard. Tank loads, furniture loads and plumbing positions require structural/site coordination.',170)
 
 
 def level(p,z,label):

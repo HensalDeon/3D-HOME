@@ -722,9 +722,9 @@ test('R20 dining, living and terrace layouts keep their routes and supports',()=
   assert.ok(frameColumns().some(c=>overlaps([x,y,x+s,y+s],c.box)),'pergola post stands over a column zone');
  assert.ok(t.planters.every(([x,y,r])=>![[p[0],p[1]],[p[0],p[3]-s],[p[2]-s,p[1]],[p[2]-s,p[3]-s]].some(([a,b])=>overlaps([x-r,y-r,x+r,y+r],[a,b,a+s,b+s]))),'planters clear the posts');
  const h=createHouse();h.root.updateMatrixWorld(true,true);
- const terrace=h.levels.roof.getObjectByName('R20 terrace pergola, bench and planters');assert.ok(terrace);
- const top=new Box3().setFromObject(terrace).max.y;
- assert.ok(top>=LEVELS.roof+t.bench.seat+t.bench.guardAboveSeat-1e-6,'guard rises 1.10 m above the bench seat');
+ assert.ok(h.levels.roof.getObjectByName('R20 terrace pergola, bench and planters'));
+ assert.equal(t.pergola.phase,'later');
+ // 18 Dec 2026: the bench is an L on the tank screen and the rear parapet; its guard has its own test.
 });
 
 test('R20 drying-balcony screen, under-stair basin and joinery lighting',()=>{
@@ -932,4 +932,45 @@ test('projecting frames close the corners and the front outdoor rooms have close
  near(plan.dimensions.room_boxes_m['f-balcony'][2],bp[0]);
  const glass=[];h.levels.first.traverse(o=>{if(!o.isMesh||!o.material?.transparent)return;const m=new Box3().setFromObject(o);if(m.min.x+3>bp[0]-.05&&4.85-m.min.z>.5&&4.85-m.max.z<1.2)glass.push(o.name||'glass');});
  assert.deepEqual(glass,[],'no glass side rail at the balcony north end');
+});
+
+// 18 Dec 2026: the south-west roof corner, so far only a "services reserve", holds the water tank,
+// because the dusk terrace photograph left no visible place for it or any way in.
+test('roof water-tank yard holds a day of water, is reachable and stays out of sight',()=>{
+ const t=fitout.terrace,w=t.waterYard,[x0,y0,x1,y1]=w.box,k=w.tank,d=k.diameter/2,D=w.demand;
+ near(D.people*D.litresPerPersonDay,D.litresPerDay);assert.ok(k.litres>=D.litresPerDay,'one tank holds a day');
+ const circle=([cx,cy])=>[cx-d,cy-d,cx+d,cy+d],tank=circle(k.centre),spare=circle(w.reserve.centre);
+ for(const b of [tank,spare,k.base])assert.ok(b[0]>=x0&&b[1]>=y0&&b[2]<=x1&&b[3]<=y1,'tank and spare space fit in the yard');
+ assert.ok(!overlaps(tank,spare)&&!overlaps(k.base,spare));
+ assert.ok(x1-k.base[2]>=.7-eps,'0.70 m to walk beside the tank');
+ assert.ok(w.gate.y[1]-w.gate.y[0]>=.8-eps,'gate 0.80 m');assert.ok(w.gate.floorGap>=.05-eps,'yard drains under the gate');
+ const vent=openingsFor('roof').find(o=>o.kind==='obscured'&&o.y>6),top=k.baseHeight+k.height;
+ assert.ok(top<=vent.sill,'tank stays below the stair-room vent');
+ for(const b of [...t.bench.boxes,...t.planters.map(([x,y,r])=>[x-r,y-r,x+r,y+r]),...t.chairs.map(([x,y,s])=>[x-s/2,y-s/2,x+s/2,y+s/2])])assert.ok(!overlaps(b,w.gateClear),'gate swing is clear');
+ // Seen over the screen from anywhere on the terrace, by someone 1.75 m tall (eyes at 1.65 m).
+ const eye=1.65,sx=w.screen.x[1];for(let x=2.3;x<5.9;x+=.1)assert.ok(eye+(w.screen.top-eye)*(x-tank[0])/(x-sx)>=top,'tank hidden from the terrace');
+ // Raised rear view of photograph 20: the rear band hides the tank.
+ const cam={y:17.8,h:5.5},band={y:9.6,h:7.4},behind=cam.h+(band.h-cam.h)*(cam.y-tank[3])/(cam.y-band.y);
+ assert.ok(LEVELS.roof+top<=behind+.02,'tank hidden behind the rear band');
+ const h=createHouse();h.root.updateMatrixWorld(true,true);const g=h.levels.roof.getObjectByName('Water tank yard');assert.ok(g);
+ const b=new Box3().setFromObject(g.getObjectByName('water tank'));assert.ok(Math.abs(b.min.x+3-tank[0])<.01&&Math.abs(4.85-b.max.z-tank[1])<.01);
+ for(const n of ['tank yard screen slat','tank yard gate slat']){const s=[];g.traverse(o=>{if(o.name===n)s.push(new Box3().setFromObject(o));});s.sort((a,b)=>a.min.z-b.min.z);
+  assert.ok(s.length>8,n);for(let i=1;i<s.length;i++)assert.ok(s[i].min.z-s[i-1].max.z<.04,'slats close enough to screen the tank');}
+});
+
+test('terrace guard is 1.10 m above every fixed foothold and the wall lights are modelled',()=>{
+ const t=fitout.terrace,G=t.guards,edge={rear:9.675,north:5.975};
+ near(G.raised,t.bench.seat+t.bench.guardAboveSeat);
+ const raisedAt=(side,a)=>G.raisedRuns.some(r=>r.side===side&&a>=r.from-eps&&a<=r.to+eps);
+ const fixed=[...t.bench.boxes.map(b=>[b,t.bench.seat]),[t.planterBox.box,t.planterBox.height]];
+ for(const [b,height] of fixed)for(const [side,dist,a0,a1] of [['rear',edge.rear-b[3],b[0],b[2]],['north',edge.north-b[2],b[1],b[3]]])
+  if(dist<.5)for(let a=a0;a<=a1;a+=.05){assert.ok(raisedAt(side,a),`${side} guard raised at ${a}`);assert.ok(G.raised-height>=1.1-eps);}
+ for(const [x,y,r] of t.planters){
+  if(edge.north-(x+r)<.5)assert.ok(raisedAt('north',y-r)&&raisedAt('north',y+r),'pot beside a raised north guard');
+  if(edge.rear-(y+r)<.5)assert.ok(raisedAt('rear',x-r)&&raisedAt('rear',x+r),'pot beside a raised rear guard');
+ }
+ const h=createHouse();h.root.updateMatrixWorld(true,true);const roof=h.levels.roof,count=n=>{let c=0;roof.traverse(o=>{if(o.name===n)c++;});return c;};
+ assert.ok(Math.abs(new Box3().setFromObject(roof.getObjectByName('roof guards')).max.y-LEVELS.roof-G.raised)<.03,'raised guard modelled');
+ assert.equal(count('terrace up-and-down light'),2);assert.equal(count('terrace bench light'),2);assert.equal(count('terrace low light'),3);
+ const door=openingsFor('roof').find(o=>o.kind==='door');for(const y of [...t.lights.upDown.y,...t.lights.low.stairWall])assert.ok(y>door.y+door.w&&y<6.25,'stair-wall lights clear the door');
 });

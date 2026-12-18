@@ -187,7 +187,7 @@ export function createHouse(){
     // Terrace chairs face their table across +x; tailoring chairs have oak seats. Since 15 Dec 2026 the
     // dining seats are two benches (fitout-joinery.js), so no ground-floor chair belongs to the dining set.
     const facesX=level==='roof'&&fitout.terrace.chairs.some(at);
-    chair(...a.slice(0,3),workSeat?(a[0]<1.5?'x0':'x1'):facesX?'x1':'y0',workSeat?materials.oak:materials.fabric);
+    chair(...a.slice(0,3),workSeat?(a[0]<1.5?'x0':'x1'):facesX?(a[0]<fitout.terrace.table.centre[0]?'x1':'x0'):'y0',workSeat?materials.oak:materials.fabric);
    }
    if(c.op==='shower'){const[x0,y0,x1,y1]=a;box(f,x0,y0,x1,y1,z+.006,z+.04,materials.tile);
     // R20 recessed tiled niche on the back wall and a slim linear drain along the entry edge.
@@ -282,8 +282,8 @@ export function createHouse(){
    }
    for(const y of [9.07,9.32])rod(f,[3.4,y,z+1.65],[5.6,y,z+1.65],.006,materials.metal);
   }else{
-   // R20 terrace: pergola over B4/B5/C4/C5, masonry bench with its raised guard, table and planters.
-   addTerrace({parent:g,z,box,soft,cylinder,rail,materials});
+   // R20 terrace: pergola over B4/B5/C4/C5 (a later phase), L bench, table, planters, lights and tank yard.
+   addTerrace({parent:g,z,box,soft,cylinder,materials});
   }
  }
  function cladding(g,x0,y0,x1,y1,z0,z1,vertical=false){box(g,x0,y0,x1,y1,z0,z1,materials.wood);if(vertical){for(let x=x0+.12;x<x1;x+=.12)box(g,x,y0-.001,x+.005,y1+.001,z0,z1,materials.grain);}else{for(let h=z0+.13;h<z1;h+=.13)box(g,x0,y0-.001,x1,y1+.001,h,h+.004,materials.grain);}}
@@ -488,15 +488,23 @@ export function createHouse(){
    if(level==='ground')for(let i=0;i<3;i++){box(g,3.25,-.84+i*.28,5.65,0,i*.15,(i+1)*.15,materials.stone);box(g,4.6,9.7,5.7,10.54-i*.28,i*.15,(i+1)*.15,materials.stone);}
   }else{
    furniture(g,level,z);
-   for(const [x0,y0,x1,y1] of [[.025,.025,5.975,.025],[5.975,.025,5.975,9.675],[5.975,9.675,.025,9.675],[.025,9.675,.025,.025]])rail(g,x0,y0,x1,y1,z,1.1);
+   // 18 Dec 2026: the guard steps up beside the rear bench, the corner planter and the planter box.
+   const guards=fitout.terrace.guards,roofGuards=new THREE.Group();roofGuards.name='roof guards';g.add(roofGuards);
+   for(const [side,at] of [['front',.025],['rear',9.675],['south',.025],['north',5.975]]){
+    const along=side==='front'||side==='rear',end=along?5.975:9.675,runs=guards.raisedRuns.filter(r=>r.side===side).sort((a,b)=>a.from-b.from);
+    let from=.025;const run=(a,b,height)=>{if(b-a>1e-6)rail(roofGuards,...(along?[a,at,b,at]:[at,a,at,b]),z,height);};
+    for(const r of runs){run(from,r.from,guards.height);run(r.from,r.to,guards.raised);from=r.to;}
+    run(from,end,guards.height);
+   }
    rail(g,.15,3.2,1.05,3.2,z,1.1);
    const cover=new THREE.Group();g.add(cover);cover.name='cover';box(cover,0,2.15,2.2,6.25,8.85,9,materials.wall);box(cover,0,2.15,2.2,6.25,8.955,9,materials.dark);
    const roofFinish=new THREE.Group();g.add(roofFinish);facades.push({group:roofFinish,level});
    for(const y of [2.147,6.25])for(const b of [[0,.55,6.45,8.85],[1.45,2.2,6.45,8.85],[.55,1.45,6.45,7.95],[.55,1.45,8.4,8.85]])cladding(roofFinish,b[0],y,b[1],y+.003,b[2],b[3],true);
    // 25 Oct 2026: the front roof-level band is warm-white render; the rear band stays oak.
    for(const [y,x1] of [[.025,3.4],[9.525,3.6]]){if(y<1)box(g,.05,y,x1-.05,y+.15,6.45,7.2,materials.wall).name='front roof-level render band';else cladding(g,.05,y,x1-.05,y+.15,6.45,7.2,true);box(g,0,y,x1,y+.15,7.2,7.4,materials.dark);box(g,.04,y-.003,x1-.04,y+.154,7.2,7.28,materials.wall);}
-   for(const pts of [[[1,7.2,6.47],[2.8,6.55,6.47]],[[3.45,8.9,6.47],[4.9,4.5,6.47]],[[3.5,4.7,6.47],[5.65,.55,6.47]],[[.8,1.7,6.47],[4.7,.55,6.47]]]){line(roofDimensions,pts,'#6799a0');const a=V(pts[0][0],pts[0][2],pts[0][1]),b=V(pts[1][0],pts[1][2],pts[1][1]);roofDimensions.add(new THREE.ArrowHelper(b.clone().sub(a).normalize(),a,a.distanceTo(b),'#6799a0',.17,.1));}
-   line(g,[[.35,7.5,z+.02],[1.8,7.5,z+.02],[1.8,9.05,z+.02],[.35,9.05,z+.02],[.35,7.5,z+.02]],'#8e9d80',true);
+   for(const pts of [[[1.75,6.95,6.47],[2.95,6.5,6.47]],[[3.45,8.9,6.47],[4.9,4.5,6.47]],[[3.5,4.7,6.47],[5.65,.55,6.47]],[[.8,1.7,6.47],[4.7,.55,6.47]]]){line(roofDimensions,pts,'#6799a0');const a=V(pts[0][0],pts[0][2],pts[0][1]),b=V(pts[1][0],pts[1][2],pts[1][1]);roofDimensions.add(new THREE.ArrowHelper(b.clone().sub(a).normalize(),a,a.distanceTo(b),'#6799a0',.17,.1));}
+   // Space kept clear for a second tank.
+   {const {centre:[cx,cy],diameter}=fitout.terrace.waterYard.reserve,r=diameter/2;line(g,[[cx-r,cy-r,z+.02],[cx+r,cy-r,z+.02],[cx+r,cy+r,z+.02],[cx-r,cy+r,z+.02],[cx-r,cy-r,z+.02]],'#8e9d80',true);}
    line(g,[[2.2,2.3,z+.02],[3.3,2.3,z+.02],[3.3,3.45,z+.02],[2.2,3.45,z+.02]],'#819e7c',true);
    cylinder(g,5.62,.45,z,z+.025,.10,materials.dark);rod(g,[5.75,1.05,z+.10],[6.12,1.05,z+.10],.035,materials.metal);
    label('Roof outlet','Indicative',5.55,.5,z+.25,'roof','dimension');label('Overflow','Route to coordinate',5.9,1.05,z+.5,'roof','dimension');

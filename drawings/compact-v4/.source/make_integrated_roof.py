@@ -39,13 +39,28 @@ def integrated_elevation(p, rear=False):
     p.fill_rect(left, UNDER, left+2.20, TOP, v4.WALL)
     p.fill_rect(left, TOP-.045, left+2.20, TOP, v4.DARK)
     v4.glazing(p, left+.55, 7.95, .90, .45, 'obscured')
+    # 18 Dec 2026: the water tank stands on the rear-left roof corner, in front of the enclosure.
+    terrace = v4.FITOUT['terrace']
+    if rear:
+        tank = terrace['waterYard']['tank']
+        x, r, foot = 6-tank['centre'][0], tank['diameter']/2, RF+tank['baseHeight']
+        p.fill_rect(x-r, foot, x+r, foot+tank['height'], white)
+        p.rect(x-r, foot, x+r, foot+tank['height'], v4.BLUE, .5)
+        p.text(x, 7.62, 'WATER TANK', 5, col=v4.BLUE)
     # Perimeter guard projects behind the retained foreground decorative screens.
     p.line(0, GUARD, 6, GUARD, v4.DARK, .65)
     for k in range(51):
         x = k*.12
         p.line(x, RF, x, GUARD, v4.DARK, .28)
+    # The guard is raised beside the rear bench and the corner planter.
+    run = next(q for q in terrace['guards']['raisedRuns'] if q['side'] == 'rear')
+    x0, x1 = (6-run['to'], 6-run['from']) if rear else (run['from'], run['to'])
+    raised = RF+terrace['guards']['raised']
+    p.line(x0, raised, x1, raised, v4.DARK, .65)
+    for k in range(int((x1-x0)/.12)+1):
+        p.line(x0+k*.12, RF, x0+k*.12, raised, v4.DARK, .28)
     v4.elevation(p, rear, False)
-    for z, name in [(RF, 'ROOF +6.45'), (SCREEN, 'SCREEN +7.40'), (GUARD, 'GUARD +7.55'), (TOP, 'CAP +9.00')]:
+    for z, name in [(RF, 'ROOF +6.45'), (SCREEN, 'SCREEN +7.40'), (GUARD, 'GUARD +7.55'), (RF+v4.FITOUT['terrace']['guards']['raised'], 'RAISED GUARD +8.00'), (TOP, 'CAP +9.00')]:
         # Separate close screen/guard labels with leaders.
         label_z = 7.23 if z == SCREEN else 7.67 if z == GUARD else z
         p.polyline([(6.06, z), (6.25, z), (6.48, label_z)], v4.BLUE, .45)
@@ -59,11 +74,12 @@ def plan_sheet(c):
     y = 230
     for title, body in [
         ('MATERIALS CONNECT THE TWO ROOF LEVELS', 'R20: every exterior timber surface uses one warm honey-oak tone. Oak is kept to the entrance panel, balcony ceiling and adjacent strip, the enclosure end walls and the rear; the front roof-level screen is warm-white render with downlights. A white fascia with a thin charcoal edge keeps it light.'),
-        ('R20 TERRACE PERGOLA AND BENCH', 'An open charcoal steel pergola with bamboo shade stands on four posts over the B4, B5, C4 and C5 column zones; it is not a roof or added floor area. A masonry bench lines the north parapet, where the guard rises to 1.10 m above the seat (+1.55 m). Post anchors, uplift and waterproofing to be designed; confirm local covered-area rules.'),
+        ('TERRACE / WATER TANK YARD', '18 Dec 2026: one 1,000 litre tank, about a day for six people at 150 litres each, stands behind a 1.65 m slatted screen with a 0.80 m gate. The grey circle keeps space for a second. A full tank weighs about 1,030 kg: the engineer must design the slab and base for it. Allow a pressure pump.'),
+        ('TERRACE / BENCH, LIGHTS AND PERGOLA', 'An L-shaped bench lines the screen and the rear parapet. The guard rises to +1.55 m beside the bench, corner planter and planter box. Wall, bench and low lights need conduits before plastering. The charcoal pergola over B4, B5, C4 and C5 is a later phase; plan its post anchors with the slab.'),
         ('SAME STAIR, SAME FOOTPRINT', 'The roof enclosure remains 2.20 x 4.10 m outside, adding 9.02 m2 / 97.1 sq ft. Its front face is set back 2.15 m; the rear face is set back 3.45 m. Ground remains 638.34 sq ft; first remains 629.84 sq ft. Internal alignment changes do not enlarge either footprint.'),
-        ('KEEP THE OPEN ROOF USABLE', 'The 900 mm exit door opens onto the north-side roof landing. Keep its swing and approach clear. The perimeter guard is shown continuously at 1.10 m concept height; final infill and fixings need detailed design.'),
+        ('KEEP THE OPEN ROOF USABLE', 'The 900 mm exit door opens onto the north-side roof landing. Keep its swing and approach clear. The perimeter guard is at least 1.10 m high throughout; final infill and fixings need detailed design.'),
         ('THE SILHOUETTE IS TALLER', 'The cap is +9.00 m, 1.60 m above the existing +7.40 m roof screen. The enclosure is narrower and set back, but remains visible. This option retains the approved first-floor rear canopy and toilet-vent arrangement.'),
-        ('DETAILING STILL TO COORDINATE', 'Cladding build-up must fit the stated envelope. Coordinate weathering, cap flashings, waterproofing, guard anchors, stair structure and clear headroom. Drainage arrows and the services reserve are inherited concept indications, not installation details.'),
+        ('DETAILING STILL TO COORDINATE', 'Cladding build-up must fit the stated envelope. Coordinate weathering, cap flashings, waterproofing, guard anchors, stair structure and clear headroom. Drainage arrows are concept indications; the tank yard drains under its gate.'),
     ]:
         y = v4.block(c, 225, y, title, body, 173)
 
@@ -75,7 +91,7 @@ def elevation_sheet(c):
     integrated_elevation(Plan(c, 28, 60, 1000/55))
     integrated_elevation(Plan(c, 231, 60, 1000/55), True)
     v4.para(c, 28, 40, 'The narrow timber-clad enclosure rises behind the existing front-left screen. R20: honey-oak timber, oak front door, woven oak seating and horizontal charcoal grill bars behind clear glazing; retain the front balcony, windows and entrance below.', 170, 8, 4.4)
-    v4.para(c, 231, 40, 'At the rear the enclosure sits behind the right timber screen. The open left drying balcony gains an oak-tone louvre screen at its north end; the canopy return, toilet vents, charcoal rear door and master side entry remain. 17 Dec 2026: the charcoal frames project 0.60 m as sunshades, and a slim 0.80 m canopy shelters the work area and its steps.', 172, 8, 4.4)
+    v4.para(c, 231, 40, 'At the rear the enclosure sits behind the right timber screen. The open left drying balcony gains an oak-tone louvre screen at its north end; the canopy return, toilet vents, charcoal rear door and master side entry remain. 17 Dec 2026: the charcoal frames project 0.60 m as sunshades, and a slim 0.80 m canopy shelters the work area and its steps. 18 Dec 2026: the water tank stands behind the right screen, and the guard rises beside the terrace bench.', 172, 8, 4.4)
 
 
 def profile_sheet(c):

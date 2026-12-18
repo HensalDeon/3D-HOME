@@ -1,5 +1,9 @@
 # Interior image register
 
+## Out of date after the water-tank yard · 18 December 2026
+
+The south-west roof corner is now a screened water-tank yard with a gate, and the terrace guard is higher beside the bench. The wall lights are now in the model and drawings. These photographs do not show it yet: `15-terrace-evening.png`, `15-terrace-wide.png`, `20-exterior-rear-backyard-wide.png` and `22-exterior-rear-utility-wide.png` (roof railing only). A new opposite view of the dusk terrace is planned. [Edit brief](TERRACE_WATER_TANK_PROMPT.md). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
+
 ## Terrace evening lighting proposal · 18 December 2026
 
 The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design. The [daylight terrace](images/15-terrace-wide.png) shows the pergola design.

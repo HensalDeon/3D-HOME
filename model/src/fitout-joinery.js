@@ -68,7 +68,7 @@ export function addRearScreen({parent,z,box,materials}){
  return g;
 }
 
-export function addTerrace({parent,z,box,soft=box,cylinder,rail,materials}){
+export function addTerrace({parent,z,box,soft=box,cylinder,materials}){
  const t=layout.terrace,g=group(parent,'R20 terrace pergola, bench and planters');
  const p=t.pergola,[x0,y0,x1,y1]=p.box,s=p.post,[bd,bw]=p.beam,top=z+p.height;
  for(const x of [x0,x1-s])for(const y of [y0,y1-s])box(g,x,y,x+s,y+s,z,top,materials.noir).name='pergola post';
@@ -76,18 +76,50 @@ export function addTerrace({parent,z,box,soft=box,cylinder,rail,materials}){
  for(const y of [y0,y1-bw])box(g,x0,y,x1,y+bw,top-bd,top,materials.noir).name='pergola beam';
  for(let y=y0+p.purlinPitch;y<y1-.1;y+=p.purlinPitch)box(g,x0,y,x1,y+.04,top,top+.05,materials.noir);
  box(g,x0,y0,x1,y1,top+.05,top+.065,materials.bamboo).name='bamboo chick-blind shade';
+ // 18 Dec 2026: the L bench, square table, planter box, wall lights and water-tank yard.
  const b=t.bench;
- box(g,...b.box,z,z+b.seat,materials.ivory).name='masonry bench';
- soft(g,b.box[0]+.02,b.box[1]+.02,b.box[2]-.04,b.box[3]-.02,z+b.seat,z+b.seat+.07,materials.linen,.03);
- // A seat is a foothold: the guard is raised to 1.10 m above it along the bench.
- rail(g,5.975,b.box[1]-.1,5.975,b.box[3]+.1,z,b.seat+b.guardAboveSeat);
- const tc=t.table;cylinder(g,...tc.centre,z+.7,z+.74,tc.radius,materials.oak,24);cylinder(g,...tc.centre,z,z+.7,.06,materials.noir);
+ for(const q of b.boxes){
+  box(g,...q,z,z+b.seat,materials.ivory).name='masonry bench';
+  soft(g,q[0]+.02,q[1]+.02,q[2]-.02,q[3]-.02,z+b.seat,z+b.seat+.07,materials.linen,.03);
+ }
+ const [side,rear]=b.boxes,L=t.lights;
+ if(L.benchStrip){box(g,side[2],side[1]+.05,side[2]+.012,rear[1],z+b.seat-.05,z+b.seat-.02,materials.glow).name='terrace bench light';
+  box(g,rear[0],rear[1]-.012,rear[2]-.05,rear[1],z+b.seat-.05,z+b.seat-.02,materials.glow).name='terrace bench light';}
+ const tc=t.table.centre,h=t.table.size/2;
+ box(g,tc[0]-h,tc[1]-h,tc[0]+h,tc[1]+h,z+.7,z+.74,materials.oak).name='terrace table';cylinder(g,...tc,z,z+.7,.045,materials.noir);
  for(const [x,y,r] of t.planters){
   cylinder(g,x,y,z,z+.6,r,materials.ivory,20).name='large planter';
   const leaves=new THREE.Mesh(new THREE.IcosahedronGeometry(r*1.1,1),materials.plant);
   leaves.position.copy(cylinder(g,x,y,z+.6,z+.62,r*.9,materials.soil,20).position);leaves.position.y=z+.95;leaves.scale.y=1.2;g.add(leaves);
  }
+ const pb=t.planterBox,q=pb.box;box(g,...q,z,z+pb.height,materials.ivory).name='planter box';
+ box(g,q[0]+.05,q[1]+.05,q[2]-.05,q[3]-.05,z+pb.height,z+pb.height+.14,materials.plant);
+ const [ud,uw,uh]=L.upDown.size,ux=L.upDown.x,uz=z+L.upDown.height;
+ for(const y of L.upDown.y){box(g,ux,y-uw/2,ux+ud,y+uw/2,uz-uh/2,uz+uh/2,materials.noir).name='terrace up-and-down light';
+  for(const s of [-1,1])box(g,ux+.01,y-uw/2+.01,ux+ud-.01,y+uw/2-.01,uz+s*uh/2-.004,uz+s*uh/2+.004,materials.glow);}
+ const low=(x,y,d)=>{const x0=Math.min(x,x+d*.035),x1=Math.max(x,x+d*.035),c=z+L.low.height;box(g,x0,y-.09,x1,y+.09,c,c+.05,materials.noir).name='terrace low light';box(g,x0+.005,y-.08,x1-.005,y+.08,c-.006,c,materials.glow);};
+ for(const y of L.low.stairWall)low(ux,y,1);
+ for(const y of L.low.planterBox)low(q[0],y,-1);
+ addWaterYard({parent:g,z,box,cylinder,materials});
  return g;
+}
+
+// 18 Dec 2026: the south-west corner holds the water tank behind a slatted screen with a gate.
+function addWaterYard({parent,z,box,cylinder,materials}){
+ const w=layout.terrace.waterYard,g=group(parent,'Water tank yard'),t=w.tank,s=w.screen,[x0,x1]=s.x,mid=(x0+x1)/2,f=.05;
+ box(g,...t.base,z,z+t.baseHeight,materials.concrete).name='tank base';
+ const foot=z+t.baseHeight;cylinder(g,...t.centre,foot,foot+t.height-.08,t.diameter/2,materials.white,36).name='water tank';
+ cylinder(g,...t.centre,foot+t.height-.08,foot+t.height,.21,materials.white,24).name='water tank lid';
+ box(g,x0,s.wallY[0],x1,s.wallY[1],z,z+s.wallHeight,materials.wall).name='tank yard wall';
+ const slats=(y0,y1,lo,hi,name)=>{
+  for(const [a,b] of [[y0,y0+f],[y1-f,y1]])box(g,mid-.025,a,mid+.025,b,lo,hi,materials.noir);
+  for(const [a,b] of [[lo,lo+f],[hi-f,hi]])box(g,mid-.025,y0,mid+.025,y1,a,b,materials.noir);
+  const n=Math.floor((y1-y0-2*f-s.gap)/(s.slat+s.gap)),pitch=(y1-y0-2*f+s.slat)/(n+1);
+  for(let i=1;i<=n;i++){const y=y0+f-s.slat+i*pitch;box(g,mid-.012,y,mid+.012,y+s.slat,lo+f,hi-f,materials.wood).name=name;}
+ };
+ slats(...s.wallY,z+s.wallHeight,z+s.top,'tank yard screen slat');
+ slats(...w.gate.y,z+w.gate.floorGap,z+w.gate.top,'tank yard gate slat');
+ for(const [a,b] of [[w.box[1],w.gate.y[0]],[w.gate.y[1],s.wallY[0]]])box(g,mid-.03,a,mid+.03,b,z,z+s.top,materials.noir).name='tank yard gate post';
 }
 
 // Which side of a wall a window's room is on: +1 toward larger plan x/y, -1 toward smaller.

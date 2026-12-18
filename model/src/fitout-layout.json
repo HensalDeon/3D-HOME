@@ -505,6 +505,7 @@
   },
   "terrace": {
     "level": "roof",
+    "note": "18 Dec 2026: the terrace follows the owner's dusk photograph (15-terrace-evening.png): an L-shaped bench, a planter box, wall lights and a screened water-tank yard in the south-west corner. It replaces the straight bench on the north parapet. The pergola is a later phase and stays drawn so that its post anchors can be planned now.",
     "pergola": {
       "box": [
         3.1,
@@ -526,57 +527,196 @@
       ],
       "purlinPitch": 0.4,
       "finish": "matte charcoal steel frame with rolled natural bamboo chick blinds over the purlins",
-      "note": "Open shade structure on four posts set over the B4, B5, C4 and C5 column zones. It is not a roof or an enclosed room, and is not added to the floor area; confirm whether local rules count it as covered area. Post bases, wind uplift anchorage and waterproofing at the slab fixings TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
+      "note": "Open shade structure on four posts set over the B4, B5, C4 and C5 column zones. It is not a roof or an enclosed room, and is not added to the floor area; confirm whether local rules count it as covered area. Post bases, wind uplift anchorage and waterproofing at the slab fixings TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. 18 Dec 2026: a later phase. Set out and waterproof the post anchors with the roof slab, so the finished terrace is not drilled afterwards.",
+      "phase": "later"
+    },
+    "waterYard": {
+      "box": [
+        0.15,
+        6.25,
+        2.08,
+        9.525
+      ],
+      "demand": {
+        "people": 6,
+        "litresPerPersonDay": 150,
+        "litresPerDay": 900
+      },
+      "tank": {
+        "litres": 1000,
+        "centre": [
+          0.8,
+          7.12
+        ],
+        "diameter": 1.11,
+        "height": 1.24,
+        "base": [
+          0.225,
+          6.545,
+          1.375,
+          7.695
+        ],
+        "baseHeight": 0.15,
+        "finish": "white triple-layer tank, 1,000 litres"
+      },
+      "reserve": {
+        "centre": [
+          0.8,
+          8.6
+        ],
+        "diameter": 1.11,
+        "use": "space for a second 1,000 litre tank, if the engineer allows for it"
+      },
+      "filledMassKg": 1030,
+      "screen": {
+        "x": [
+          2.08,
+          2.2
+        ],
+        "wallY": [
+          7.2,
+          9.525
+        ],
+        "wallHeight": 0.9,
+        "top": 1.65,
+        "slat": 0.04,
+        "gap": 0.025,
+        "finish": "0.90 m ivory wall with vertical honey-oak-tone slats in a charcoal frame above it"
+      },
+      "gate": {
+        "y": [
+          6.35,
+          7.15
+        ],
+        "floorGap": 0.05,
+        "top": 1.65,
+        "finish": "honey-oak-tone slats in a charcoal frame, opening onto the terrace"
+      },
+      "gateClear": [
+        2.2,
+        6.35,
+        3.0,
+        7.15
+      ],
+      "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard."
     },
     "bench": {
-      "box": [
-        5.4,
-        6.35,
-        5.85,
-        8.35
+      "boxes": [
+        [
+          2.2,
+          7.85,
+          2.8,
+          9.525
+        ],
+        [
+          2.8,
+          8.95,
+          5.1,
+          9.525
+        ]
       ],
       "seat": 0.45,
       "finish": "rendered masonry bench in ivory with outdoor seat cushions",
       "guardAboveSeat": 1.1,
-      "note": "Built against the north parapet. A seat is a foothold, so the guard is raised to 1.10 m above the seat (+1.55 m above the roof finish) for the bench length plus 0.10 m each end. Bench load on the roof slab beside the C-line edge beam to be verified."
+      "note": "18 Dec 2026: L-shaped, against the tank-yard screen and the rear parapet, as in the dusk photograph. A seat is a foothold, so the rear guard is raised to 1.10 m above it (+1.55 m). The bench sits beside the rear edge beam; its load is to be verified."
+    },
+    "planterBox": {
+      "box": [
+        5.47,
+        2.2,
+        5.85,
+        3.8
+      ],
+      "height": 0.45,
+      "finish": "low ivory planter box with agaves"
+    },
+    "guards": {
+      "height": 1.1,
+      "raised": 1.55,
+      "raisedRuns": [
+        {
+          "side": "rear",
+          "from": 2.2,
+          "to": 5.975
+        },
+        {
+          "side": "north",
+          "from": 8.2,
+          "to": 9.675
+        },
+        {
+          "side": "north",
+          "from": 2.1,
+          "to": 3.9
+        }
+      ],
+      "note": "18 Dec 2026: the guard is 1.10 m above the floor, and 1.10 m above anything fixed beside it that a child could climb: the rear bench, the corner planter and the planter box. Loose pots stand at least 0.50 m from a 1.10 m guard."
     },
     "table": {
       "centre": [
-        4.6,
-        7.35
+        4.45,
+        7.7
       ],
-      "radius": 0.38
+      "size": 0.8
     },
     "chairs": [
       [
-        3.95,
-        7.05,
-        0.4
+        3.75,
+        7.7,
+        0.45
       ],
       [
-        3.95,
-        7.65,
-        0.4
+        5.15,
+        7.7,
+        0.45
       ]
     ],
     "planters": [
       [
-        3.45,
-        6.55,
-        0.25
+        2.55,
+        7.5,
+        0.28
       ],
       [
-        3.45,
-        8.15,
-        0.25
+        5.15,
+        6.1,
+        0.28
       ],
       [
-        5.55,
-        8.85,
-        0.25
+        5.42,
+        8.72,
+        0.28
       ]
     ],
-    "floor": "matte warm pale sand tiles",
+    "lights": {
+      "upDown": {
+        "x": 2.2,
+        "y": [
+          3.97,
+          5.23
+        ],
+        "height": 1.75,
+        "size": [
+          0.09,
+          0.1,
+          0.28
+        ]
+      },
+      "benchStrip": true,
+      "low": {
+        "height": 0.3,
+        "stairWall": [
+          5.95
+        ],
+        "planterBox": [
+          2.65,
+          3.35
+        ]
+      },
+      "finish": "small matte charcoal outdoor fittings, warm white 2700-3000 K, IP65",
+      "note": "18 Dec 2026: two up-and-down lights on the stair-room wall, a hidden strip under the bench seat, and low hooded lights on the stair-room wall and the planter box. Conduits go in before plastering and waterproofing. They work with or without the pergola."
+    },
+    "floor": "matte warm pale sand outdoor tiles, R11 anti-skid, 600 x 600 mm or smaller",
     "excluded": "The outdoor rug and festoon lights are staging; any lighting is an outdoor-rated electrical installation."
   }
 }

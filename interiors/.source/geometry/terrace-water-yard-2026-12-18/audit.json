@@ -1,0 +1,283 @@
+{
+  "created": "2026-12-18",
+  "purpose": "Placement guides for the 18 December 2026 terrace change: water-tank yard behind a slatted screen and gate, L bench, raised guards, planter box and wall lights. Flat software projection of the actual Three.js meshes. The pergola is hidden in every guide except 15-terrace-wide.png. The open door leaf is replaced by a closed one in 15-terrace-evening-opposite.png. Use for position and proportion only, never for colour or style. Eye heights are above the level's floor (roof +6.45 m, ground +0.45 m).",
+  "files": {
+    "15-terrace-evening-opposite.png": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+    "15-terrace-evening.png": "0d97a488d0b2672fe42c78601f9f2ac9aa1535fa0d9783acbd9a696d05bc4f22",
+    "15-terrace-wide.png": "a6d6b3452a784f59d4d1195cb8e687a395339a4566fb18e6910a67b52aeda4b7",
+    "20-exterior-rear-backyard-wide.png": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
+    "22-exterior-rear-utility-wide.png": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690"
+  },
+  "comparedPhotographs": {
+    "15-terrace-evening.png": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+    "15-terrace-wide.png": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+    "20-exterior-rear-backyard-wide.png": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+    "22-exterior-rear-utility-wide.png": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65"
+  },
+  "cameras": [
+    {
+      "id": "15-terrace-evening",
+      "note": "Fitted to the photograph, about 5 px average error on the stair room.",
+      "level": "roof",
+      "planEye": [
+        4.682,
+        0.349,
+        1.351
+      ],
+      "planTarget": [
+        1.022,
+        9.619,
+        0.802
+      ],
+      "verticalFov": 57.97
+    },
+    {
+      "id": "15-terrace-wide",
+      "level": "roof",
+      "planEye": [
+        4.682,
+        0.349,
+        1.351
+      ],
+      "planTarget": [
+        1.022,
+        9.619,
+        0.802
+      ],
+      "verticalFov": 57.97
+    },
+    {
+      "id": "15-terrace-evening-opposite",
+      "level": "roof",
+      "planEye": [
+        5.0,
+        9.3,
+        1.95
+      ],
+      "planTarget": [
+        2.2,
+        3.6,
+        0.75
+      ],
+      "verticalFov": 68
+    },
+    {
+      "id": "20-exterior-rear-backyard-wide",
+      "level": "ground",
+      "planEye": [
+        2.2,
+        17.8,
+        5.5
+      ],
+      "planTarget": [
+        2.2,
+        9.77,
+        3.05
+      ],
+      "verticalFov": 72
+    },
+    {
+      "id": "22-exterior-rear-utility-wide",
+      "level": "ground",
+      "planEye": [
+        6.65,
+        13.6,
+        1.15
+      ],
+      "planTarget": [
+        1.8,
+        9.77,
+        1.9
+      ],
+      "verticalFov": 82
+    }
+  ],
+  "terrace": {
+    "waterYard": {
+      "box": [
+        0.15,
+        6.25,
+        2.08,
+        9.525
+      ],
+      "demand": {
+        "people": 6,
+        "litresPerPersonDay": 150,
+        "litresPerDay": 900
+      },
+      "tank": {
+        "litres": 1000,
+        "centre": [
+          0.8,
+          7.12
+        ],
+        "diameter": 1.11,
+        "height": 1.24,
+        "base": [
+          0.225,
+          6.545,
+          1.375,
+          7.695
+        ],
+        "baseHeight": 0.15,
+        "finish": "white triple-layer tank, 1,000 litres"
+      },
+      "reserve": {
+        "centre": [
+          0.8,
+          8.6
+        ],
+        "diameter": 1.11,
+        "use": "space for a second 1,000 litre tank, if the engineer allows for it"
+      },
+      "filledMassKg": 1030,
+      "screen": {
+        "x": [
+          2.08,
+          2.2
+        ],
+        "wallY": [
+          7.2,
+          9.525
+        ],
+        "wallHeight": 0.9,
+        "top": 1.65,
+        "slat": 0.04,
+        "gap": 0.025,
+        "finish": "0.90 m ivory wall with vertical honey-oak-tone slats in a charcoal frame above it"
+      },
+      "gate": {
+        "y": [
+          6.35,
+          7.15
+        ],
+        "floorGap": 0.05,
+        "top": 1.65,
+        "finish": "honey-oak-tone slats in a charcoal frame, opening onto the terrace"
+      },
+      "gateClear": [
+        2.2,
+        6.35,
+        3.0,
+        7.15
+      ],
+      "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard."
+    },
+    "bench": {
+      "boxes": [
+        [
+          2.2,
+          7.85,
+          2.8,
+          9.525
+        ],
+        [
+          2.8,
+          8.95,
+          5.1,
+          9.525
+        ]
+      ],
+      "seat": 0.45,
+      "finish": "rendered masonry bench in ivory with outdoor seat cushions",
+      "guardAboveSeat": 1.1,
+      "note": "18 Dec 2026: L-shaped, against the tank-yard screen and the rear parapet, as in the dusk photograph. A seat is a foothold, so the rear guard is raised to 1.10 m above it (+1.55 m). The bench sits beside the rear edge beam; its load is to be verified."
+    },
+    "guards": {
+      "height": 1.1,
+      "raised": 1.55,
+      "raisedRuns": [
+        {
+          "side": "rear",
+          "from": 2.2,
+          "to": 5.975
+        },
+        {
+          "side": "north",
+          "from": 8.2,
+          "to": 9.675
+        },
+        {
+          "side": "north",
+          "from": 2.1,
+          "to": 3.9
+        }
+      ],
+      "note": "18 Dec 2026: the guard is 1.10 m above the floor, and 1.10 m above anything fixed beside it that a child could climb: the rear bench, the corner planter and the planter box. Loose pots stand at least 0.50 m from a 1.10 m guard."
+    },
+    "planterBox": {
+      "box": [
+        5.47,
+        2.2,
+        5.85,
+        3.8
+      ],
+      "height": 0.45,
+      "finish": "low ivory planter box with agaves"
+    },
+    "table": {
+      "centre": [
+        4.45,
+        7.7
+      ],
+      "size": 0.8
+    },
+    "chairs": [
+      [
+        3.75,
+        7.7,
+        0.45
+      ],
+      [
+        5.15,
+        7.7,
+        0.45
+      ]
+    ],
+    "planters": [
+      [
+        2.55,
+        7.5,
+        0.28
+      ],
+      [
+        5.15,
+        6.1,
+        0.28
+      ],
+      [
+        5.42,
+        8.72,
+        0.28
+      ]
+    ],
+    "lights": {
+      "upDown": {
+        "x": 2.2,
+        "y": [
+          3.97,
+          5.23
+        ],
+        "height": 1.75,
+        "size": [
+          0.09,
+          0.1,
+          0.28
+        ]
+      },
+      "benchStrip": true,
+      "low": {
+        "height": 0.3,
+        "stairWall": [
+          5.95
+        ],
+        "planterBox": [
+          2.65,
+          3.35
+        ]
+      },
+      "finish": "small matte charcoal outdoor fittings, warm white 2700-3000 K, IP65",
+      "note": "18 Dec 2026: two up-and-down lights on the stair-room wall, a hidden strip under the bench seat, and low hooded lights on the stair-room wall and the planter box. Conduits go in before plastering and waterproofing. They work with or without the pergola."
+    }
+  }
+}

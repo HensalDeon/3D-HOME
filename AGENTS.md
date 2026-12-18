@@ -32,7 +32,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` holds the elevation profiles of the three curved charcoal frames (front ground, front first, rear). |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (47 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (49 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer. It is generated, and it embeds the sheets and the PDF. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
@@ -50,7 +50,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json (sheets + PDF)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 47/47 (or more if you add tests)
+npm test                                      # must be 49/49 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -113,17 +113,21 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - The front's south half is finished to the corner and to x = 3.25 (`fitout.exterior.facadeFinish`): charcoal on both floors, with oak only inside the ground frame's opening. Only a 0.10 m white line marks the slab between the floors.
   - Front and rear windows have charcoal outer reveals, so no white wall edge shows around them.
   - The rear oak panel around the master's window sits on the real rear face (it had been buried inside the R8 wall) and runs from the south corner to the drying balcony.
+- **18 Dec 2026, roof terrace** (`fitout.terrace`), following the dusk photo `15-terrace-evening.png`:
+  - The south-west corner is the water-tank yard: one 1,000 litre tank (six people at 150 litres is 900 litres a day), space for a second, a 0.80 m gate, and a screen 1.65 m high (0.90 m ivory wall with oak-tone slats above). The tank must stay hidden from the terrace and from the rear view in photo 20.
+  - The bench is an L along the screen and the rear parapet; there is a low planter box on the north side. The guard is 1.55 m beside the bench, corner planter and planter box, and 1.10 m elsewhere.
+  - Two up-and-down wall lights, a hidden bench light and three low hooded lights. The pergola is a later phase, kept in the model and drawings.
 - **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
 
 ## Known open items
 
 - **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
-- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame projections into the yards suit the permit, the hood duct route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame projections into the yards suit the permit, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
-## Pending work (as of 17 Dec 2026)
+## Pending work (as of 18 Dec 2026)
 
-1. **Rear frame and work canopy in the photos:** run [EXTERIOR_FRAMES_CANOPY_PROMPT.md](interiors/EXTERIOR_FRAMES_CANOPY_PROMPT.md) in Codex. Photos 20 and 22 show the rear frame flat on the wall and black posts and a beam around the work area; photo 18 needs the frame's underside past the balcony ceiling; photos 14 and 17 need the balcony's north end wall in oak.
+1. **Terrace photos with the water-tank yard:** run [TERRACE_WATER_TANK_PROMPT.md](interiors/TERRACE_WATER_TANK_PROMPT.md) in Codex. It corrects `15-terrace-evening.png`, adds `15-terrace-evening-opposite.png`, and updates 15 (daylight), 20 and 22.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
+Already done by the owner: the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

@@ -1,5 +1,14 @@
 # Interactive model source
 
+**18 December 2026 roof terrace and water-tank yard.** The dusk terrace photograph showed no space for water storage and no way into the corner kept for it.
+- **Sizing.** Six people at 150 litres a day need 900 litres, so one 1,000 litre tank holds about a day. A typical tank is 1.11 m across and 1.24 m high. The corner behind the stair room is 1.93 × 3.28 m, which fits the tank, space for a second and 0.70 m to walk beside them.
+- **Yard** (`fitout.terrace.waterYard`). The tank stands on a 0.15 m base. A 0.90 m ivory wall with slats to 1.65 m hides its +1.39 m top from the terrace, and the rear oak band hides it from the raised rear view. The 0.80 m gate leaves a 50 mm gap so the yard drains.
+- **Terrace.** The straight north bench becomes an L on the screen and the rear parapet. The table is square, and a planter box and the wall, bench and low lights are added (`fitout.terrace.lights`). The pergola is marked as a later phase.
+- **Guards** (`fitout.terrace.guards`). 1.10 m above the floor, and 1.10 m above anything fixed beside the edge that a child could climb, so +1.55 m at the bench, corner planter and planter box.
+- **Drawings.** The roof plan shows all of this; the elevations show the raised guard and the tank.
+- **Tests.** Two new tests cover the tank's size, access and concealment, and the guards and lights (49 in total).
+- **To verify.** The slab and base under a full tank (about 1,030 kg), the tank supplier's sizes, the pump and pipe route. The tank can be seen through the railing from the south-west neighbour's side.
+
 **18 December 2026 facade finish against the photographs.** Reviewed against photographs 19, 20, 21 and 22:
 - **Ground frame.** The ground-floor front frame's south leg moves from the corner to x = 0.39 centreline (outer face 0.3175), straight under the first-floor frame's drop, on charcoal wall, as 19 and 21 show; its top band rises 0.0775 m so it meets the floor line. `planExtents.groundFront` starts at 0.3175. The north leg stays flush.
 - **Front finish** (`fitout.exterior.facadeFinish`). The finish panels used to start at x = 0.15 and stop at 3.05, leaving white strips at the south corner and beside the balcony and sit-out, and a 0.15 m cream band between the floors. Now charcoal runs from the corner to x = 3.25 on both floors, oak is laid over it only inside the ground frame's opening, and the first-floor charcoal starts 0.05 m below the floor, leaving a 0.10 m white line.

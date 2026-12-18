@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "bc66556d4d3cb7913489db66b651968e45b01545ef0e033eeb3a7cc614e185c4",
+  "source_sha256": "cb7c9cac1869a85918ead97a553346e4e2360a5447a139a285136066dd29ae64",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -4598,7 +4598,7 @@
         "op": "text",
         "args": [
           1.1,
-          6.57,
+          0.92,
           "STAIR HEADHOUSE",
           7,
           true
@@ -4609,7 +4609,7 @@
         "op": "text",
         "args": [
           1.1,
-          6.88,
+          0.58,
           "2.20 x 4.10 m OUTSIDE",
           5.8
         ],
@@ -4706,10 +4706,10 @@
       {
         "op": "fill_rect",
         "args": [
-          5.4,
-          6.35,
-          5.85,
-          8.35,
+          2.2,
+          7.85,
+          2.8,
+          9.525,
           "#f0e7d9"
         ],
         "kwargs": {}
@@ -4717,10 +4717,33 @@
       {
         "op": "rect",
         "args": [
-          5.4,
-          6.35,
-          5.85,
-          8.35,
+          2.2,
+          7.85,
+          2.8,
+          9.525,
+          "#25343b",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          2.8,
+          8.95,
+          5.1,
+          9.525,
+          "#f0e7d9"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          2.8,
+          8.95,
+          5.1,
+          9.525,
           "#25343b",
           0.5
         ],
@@ -4729,124 +4752,224 @@
       {
         "op": "line",
         "args": [
-          5.93,
-          6.25,
-          5.93,
-          8.45,
+          2.2,
+          9.7,
+          5.975,
+          9.7,
           "#42494d",
-          1.6
+          1.8
         ],
         "kwargs": {}
       },
       {
-        "op": "circle",
+        "op": "line",
         "args": [
-          4.6,
-          7.35,
-          0.38,
-          "#60747c",
-          0.5
+          6,
+          8.2,
+          6,
+          9.675,
+          "#42494d",
+          1.8
         ],
         "kwargs": {}
       },
       {
-        "op": "chair",
+        "op": "line",
         "args": [
-          3.95,
-          7.05,
-          0.4
+          6,
+          2.1,
+          6,
+          3.9,
+          "#42494d",
+          1.8
         ],
         "kwargs": {}
-      },
-      {
-        "op": "chair",
-        "args": [
-          3.95,
-          7.65,
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "circle",
-        "args": [
-          3.45,
-          6.55,
-          0.25,
-          "#197a77",
-          0.5
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "circle",
-        "args": [
-          3.45,
-          8.15,
-          0.25,
-          "#197a77",
-          0.5
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "circle",
-        "args": [
-          5.55,
-          8.85,
-          0.25,
-          "#197a77",
-          0.5
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "text",
-        "args": [
-          4.5,
-          8.33,
-          "OPEN PERGOLA / BAMBOO SHADE",
-          5.2,
-          true
-        ],
-        "kwargs": {
-          "col": "#197a77"
-        }
-      },
-      {
-        "op": "text",
-        "args": [
-          4.5,
-          6.28,
-          "POSTS OVER B4 B5 C4 C5",
-          4.2
-        ],
-        "kwargs": {
-          "col": "#60747c"
-        }
-      },
-      {
-        "op": "text",
-        "args": [
-          5.62,
-          7.35,
-          "BENCH / GUARD +1.55",
-          3.8
-        ],
-        "kwargs": {
-          "rot": 90,
-          "col": "#60747c"
-        }
       },
       {
         "op": "rect",
         "args": [
-          0.35,
-          7.5,
-          1.8,
-          9.05,
+          4.05,
+          7.3,
+          4.8500000000000005,
+          8.1,
           "#60747c",
           0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "chair",
+        "args": [
+          3.75,
+          7.7,
+          0.45
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "chair",
+        "args": [
+          5.15,
+          7.7,
+          0.45
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          2.55,
+          7.5,
+          0.28,
+          "#197a77",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          5.15,
+          6.1,
+          0.28,
+          "#197a77",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          5.42,
+          8.72,
+          0.28,
+          "#197a77",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          5.47,
+          2.2,
+          5.85,
+          3.8,
+          "#eaf3ef"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          5.47,
+          2.2,
+          5.85,
+          3.8,
+          "#197a77",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          2.2,
+          3.9200000000000004,
+          2.31,
+          4.0200000000000005,
+          "#42494d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          2.2,
+          5.180000000000001,
+          2.31,
+          5.28,
+          "#42494d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          2.2,
+          5.86,
+          2.25,
+          6.04,
+          "#457b9d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          5.42,
+          2.56,
+          5.47,
+          2.7399999999999998,
+          "#457b9d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          5.42,
+          3.2600000000000002,
+          5.47,
+          3.44,
+          "#457b9d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          2.08,
+          7.2,
+          2.2,
+          9.525,
+          "#f1eee8"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          2.08,
+          7.2,
+          2.2,
+          9.525,
+          "#25343b",
+          0.5
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          2.14,
+          6.35,
+          2.14,
+          7.15,
+          "#42494d",
+          1
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          2.2,
+          6.35,
+          3.0,
+          7.15,
+          "#197a77",
+          0.45
         ],
         "kwargs": {
           "dash": [
@@ -4856,12 +4979,71 @@
         }
       },
       {
+        "op": "rect",
+        "args": [
+          0.225,
+          6.545,
+          1.375,
+          7.695,
+          "#60747c",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          0.8,
+          7.12,
+          0.555,
+          "#457b9d",
+          0.8
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          0.8,
+          8.6,
+          0.555,
+          "#60747c",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
         "op": "text",
         "args": [
-          1.05,
-          8.3,
-          "SERVICES",
-          5.5
+          0.8,
+          7.2,
+          "WATER TANK",
+          5,
+          true
+        ],
+        "kwargs": {
+          "col": "#457b9d"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          0.8,
+          6.9,
+          "1,000 L",
+          5
+        ],
+        "kwargs": {
+          "col": "#457b9d"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          0.8,
+          8.72,
+          "SPACE FOR",
+          4.4
         ],
         "kwargs": {
           "col": "#60747c"
@@ -4870,10 +5052,85 @@
       {
         "op": "text",
         "args": [
-          1.05,
-          7.94,
-          "RESERVE*",
-          5.5
+          0.8,
+          8.46,
+          "2ND TANK",
+          4.4
+        ],
+        "kwargs": {
+          "col": "#60747c"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          2.62,
+          6.78,
+          "GATE .80",
+          4.2
+        ],
+        "kwargs": {
+          "col": "#197a77"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          4.0,
+          9.3,
+          "L BENCH / REAR GUARD +1.55",
+          4.2
+        ],
+        "kwargs": {
+          "col": "#60747c"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          5.66,
+          3.0,
+          "PLANTER / GUARD +1.55",
+          3.6
+        ],
+        "kwargs": {
+          "rot": 90,
+          "col": "#60747c"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          2.42,
+          4.6,
+          "WALL LIGHTS",
+          4.2
+        ],
+        "kwargs": {
+          "rot": 90,
+          "col": "#457b9d"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          4.6,
+          8.36,
+          "OPEN PERGOLA, LATER PHASE",
+          4.8,
+          true
+        ],
+        "kwargs": {
+          "col": "#197a77"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          4.2,
+          6.3100000000000005,
+          "POSTS OVER B4 B5 C4 C5",
+          4.2
         ],
         "kwargs": {
           "col": "#60747c"
@@ -4884,12 +5141,12 @@
         "args": [
           [
             [
-              1.0,
-              7.2
+              1.75,
+              6.95
             ],
             [
-              2.8,
-              6.55
+              2.95,
+              6.5
             ]
           ],
           "#457b9d",
@@ -7031,6 +7288,7 @@
       },
       "terrace": {
         "level": "roof",
+        "note": "18 Dec 2026: the terrace follows the owner's dusk photograph (15-terrace-evening.png): an L-shaped bench, a planter box, wall lights and a screened water-tank yard in the south-west corner. It replaces the straight bench on the north parapet. The pergola is a later phase and stays drawn so that its post anchors can be planned now.",
         "pergola": {
           "box": [
             3.1,
@@ -7052,57 +7310,196 @@
           ],
           "purlinPitch": 0.4,
           "finish": "matte charcoal steel frame with rolled natural bamboo chick blinds over the purlins",
-          "note": "Open shade structure on four posts set over the B4, B5, C4 and C5 column zones. It is not a roof or an enclosed room, and is not added to the floor area; confirm whether local rules count it as covered area. Post bases, wind uplift anchorage and waterproofing at the slab fixings TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
+          "note": "Open shade structure on four posts set over the B4, B5, C4 and C5 column zones. It is not a roof or an enclosed room, and is not added to the floor area; confirm whether local rules count it as covered area. Post bases, wind uplift anchorage and waterproofing at the slab fixings TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. 18 Dec 2026: a later phase. Set out and waterproof the post anchors with the roof slab, so the finished terrace is not drilled afterwards.",
+          "phase": "later"
+        },
+        "waterYard": {
+          "box": [
+            0.15,
+            6.25,
+            2.08,
+            9.525
+          ],
+          "demand": {
+            "people": 6,
+            "litresPerPersonDay": 150,
+            "litresPerDay": 900
+          },
+          "tank": {
+            "litres": 1000,
+            "centre": [
+              0.8,
+              7.12
+            ],
+            "diameter": 1.11,
+            "height": 1.24,
+            "base": [
+              0.225,
+              6.545,
+              1.375,
+              7.695
+            ],
+            "baseHeight": 0.15,
+            "finish": "white triple-layer tank, 1,000 litres"
+          },
+          "reserve": {
+            "centre": [
+              0.8,
+              8.6
+            ],
+            "diameter": 1.11,
+            "use": "space for a second 1,000 litre tank, if the engineer allows for it"
+          },
+          "filledMassKg": 1030,
+          "screen": {
+            "x": [
+              2.08,
+              2.2
+            ],
+            "wallY": [
+              7.2,
+              9.525
+            ],
+            "wallHeight": 0.9,
+            "top": 1.65,
+            "slat": 0.04,
+            "gap": 0.025,
+            "finish": "0.90 m ivory wall with vertical honey-oak-tone slats in a charcoal frame above it"
+          },
+          "gate": {
+            "y": [
+              6.35,
+              7.15
+            ],
+            "floorGap": 0.05,
+            "top": 1.65,
+            "finish": "honey-oak-tone slats in a charcoal frame, opening onto the terrace"
+          },
+          "gateClear": [
+            2.2,
+            6.35,
+            3.0,
+            7.15
+          ],
+          "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard."
         },
         "bench": {
-          "box": [
-            5.4,
-            6.35,
-            5.85,
-            8.35
+          "boxes": [
+            [
+              2.2,
+              7.85,
+              2.8,
+              9.525
+            ],
+            [
+              2.8,
+              8.95,
+              5.1,
+              9.525
+            ]
           ],
           "seat": 0.45,
           "finish": "rendered masonry bench in ivory with outdoor seat cushions",
           "guardAboveSeat": 1.1,
-          "note": "Built against the north parapet. A seat is a foothold, so the guard is raised to 1.10 m above the seat (+1.55 m above the roof finish) for the bench length plus 0.10 m each end. Bench load on the roof slab beside the C-line edge beam to be verified."
+          "note": "18 Dec 2026: L-shaped, against the tank-yard screen and the rear parapet, as in the dusk photograph. A seat is a foothold, so the rear guard is raised to 1.10 m above it (+1.55 m). The bench sits beside the rear edge beam; its load is to be verified."
+        },
+        "planterBox": {
+          "box": [
+            5.47,
+            2.2,
+            5.85,
+            3.8
+          ],
+          "height": 0.45,
+          "finish": "low ivory planter box with agaves"
+        },
+        "guards": {
+          "height": 1.1,
+          "raised": 1.55,
+          "raisedRuns": [
+            {
+              "side": "rear",
+              "from": 2.2,
+              "to": 5.975
+            },
+            {
+              "side": "north",
+              "from": 8.2,
+              "to": 9.675
+            },
+            {
+              "side": "north",
+              "from": 2.1,
+              "to": 3.9
+            }
+          ],
+          "note": "18 Dec 2026: the guard is 1.10 m above the floor, and 1.10 m above anything fixed beside it that a child could climb: the rear bench, the corner planter and the planter box. Loose pots stand at least 0.50 m from a 1.10 m guard."
         },
         "table": {
           "centre": [
-            4.6,
-            7.35
+            4.45,
+            7.7
           ],
-          "radius": 0.38
+          "size": 0.8
         },
         "chairs": [
           [
-            3.95,
-            7.05,
-            0.4
+            3.75,
+            7.7,
+            0.45
           ],
           [
-            3.95,
-            7.65,
-            0.4
+            5.15,
+            7.7,
+            0.45
           ]
         ],
         "planters": [
           [
-            3.45,
-            6.55,
-            0.25
+            2.55,
+            7.5,
+            0.28
           ],
           [
-            3.45,
-            8.15,
-            0.25
+            5.15,
+            6.1,
+            0.28
           ],
           [
-            5.55,
-            8.85,
-            0.25
+            5.42,
+            8.72,
+            0.28
           ]
         ],
-        "floor": "matte warm pale sand tiles",
+        "lights": {
+          "upDown": {
+            "x": 2.2,
+            "y": [
+              3.97,
+              5.23
+            ],
+            "height": 1.75,
+            "size": [
+              0.09,
+              0.1,
+              0.28
+            ]
+          },
+          "benchStrip": true,
+          "low": {
+            "height": 0.3,
+            "stairWall": [
+              5.95
+            ],
+            "planterBox": [
+              2.65,
+              3.35
+            ]
+          },
+          "finish": "small matte charcoal outdoor fittings, warm white 2700-3000 K, IP65",
+          "note": "18 Dec 2026: two up-and-down lights on the stair-room wall, a hidden strip under the bench seat, and low hooded lights on the stair-room wall and the planter box. Conduits go in before plastering and waterproofing. They work with or without the pergola."
+        },
+        "floor": "matte warm pale sand outdoor tiles, R11 anti-skid, 600 x 600 mm or smaller",
         "excluded": "The outdoor rug and festoon lights are staging; any lighting is an outdoor-rated electrical installation."
       }
     }
