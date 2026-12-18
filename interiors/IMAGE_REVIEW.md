@@ -1,8 +1,32 @@
 # Interior image register
 
-## Out of date: rear charcoal frame · 18 December 2026
+## Rear charcoal frame, second pass · 19 December 2026
 
-The owner found the rear frame too thick beside the front ones. The model and drawings now use 145 mm for all three frames and set the rear leg 0.15 m in from the south corner, with oak running past it. [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) and [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) still show the thick frame on the corner, with a hanging block at its left end, a tight right corner and a dark underside. The owner prefers the curves and light oak underside of the October picture, which the model now follows. Run the [edit brief](REAR_FRAME_PROMPT.md). [Model geometry audit](.source/geometry/rear-frame-slim-2026-12-18/audit.json).
+The photographic design uses a 0.20 m charcoal front face across the right 70% of the balcony opening. The remaining opening has a white slab edge, a continuous honey-oak ceiling and oak louvres up to the ceiling. The front face curves into the inset leg beside the oak-clad bedroom. The model and drawings retain the previous design dimensions.
+
+| Check | Photo 20 | Photo 22 |
+|---|---|---|
+| Top fascia checkpoints | 23 / 23 / 22 / 23 px at x = 600 / 700 / 800 / 950 | 26 / 25 / 22 / 23 px at x = 600 / 700 / 800 / 900 |
+| Top edge at those checkpoints | y = 188 / 188 / 188 / 188 | y = 51 / 80 / 111 / 143 |
+| Right leg at y = 300 and 430 | 23 / 23 px. Outer edge x = 1058 | 17 / 17 px |
+| Curl left edge and front-face bottom | x = 496, y = 227 | x = 500, y = 71 |
+| Maximum fascia outline difference in the 50% overlay | 4 px | 5 px |
+| Open left end | No charcoal at x = 430–490. Oak soffit, white slab edge and louvres to the soffit. Stray light removed at (473, 217). | No charcoal at x = 350–490. The balcony runs from x = 349 to 735, with white slab edge and oak ceiling above the louvres. |
+| Fixtures and work canopy | Two balcony downlights at their source positions. | Both sets of two downlights at their source positions. Lower drip edge visible from the left return to the front tip. |
+| Original pixels outside the edit bounds | Identical | Identical |
+
+Both photographs have completed assistant visual review. User acceptance pending. [Exact prompts, input roles, measured values and hashes](.source/image-release.json). [Second-pass brief](REAR_FRAME_PROMPT.md). [Targets and geometry audit](.source/geometry/rear-frame-corrected-2026-12-19/audit.json).
+
+## Superseded first rear-frame pass · 19 December 2026
+
+The first-floor rear frame follows the October profile, with a slim charcoal face, a short left curl, a wider curve over the bedroom and a honey-oak soffit over the drying balcony. The model sets the fascia at 145 mm with a 0.60 m projection and places the leg 0.15 m in from the south corner. Honey-oak cladding continues to the corner.
+
+| View | Visual review |
+|---|---|
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The projected frame has a short left curl, a broader right curve and a separate darker return. Oak wraps to the south corner behind the leg and lines the balcony ceiling with both lights visible. The approximately 15–16 px face is slightly slimmer than the brief’s 20 px estimate. The top edge is about y = 187–188 and the short left curl ends around y = 233 with clear wall above the vent. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The low angle shows the lit oak balcony ceiling up to the fascia and a distinct charcoal return over the bedroom. The slim face reads about 8–11 px across the three checkpoints. Oak is visible beyond the inset leg, and the short curl clears the left vent. The sloped top edge follows the source closely over the bedroom and sits a few pixels lower toward the balcony. |
+
+Assistant visual review complete. Rejected by the owner on 19 December 2026. [Exact prompts, references and image hashes](.source/image-release.json). [Model geometry audit](.source/geometry/rear-frame-slim-2026-12-18/audit.json).
 
 ## Terrace water-tank yard · 18 December 2026
 
@@ -20,12 +44,12 @@ Assistant visual review complete. User acceptance pending. [Exact prompts, refer
 
 ## Projecting frames, rear canopy and balcony cladding · 17 December 2026
 
-The rear curved charcoal frame projects 0.60 m in the model and meets the south corner. The rear work area has a separate white cantilevered canopy with a fine charcoal drip edge, a nominal 0.80 m projection and two warm lights. The front balcony’s north end uses horizontal honey-oak cladding on the face inside the balcony. The drawings and model govern the measured geometry.
+This pass added the 0.60 m projection. The slim rear frame revision sets the current profile and places the leg 0.15 m in from the south corner. The rear work area has a separate white cantilevered canopy with a fine charcoal drip edge, a nominal 0.80 m projection and two warm lights. The front balcony’s north end uses horizontal honey-oak cladding on the face inside the balcony. The drawings and model govern the measured geometry.
 
 | View | Visual review |
 |---|---|
-| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view. |
-| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view. |
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The December 17 render introduced the projecting frame. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The December 17 render introduced the projecting sunshade, with the lit oak soffit behind it. The rear door head and lower vent are slightly lower in the generated view. |
 | [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) | The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source. |
 | [14-balcony-wide.png](images/14-balcony-wide.png) | Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent. |
 | [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source. |

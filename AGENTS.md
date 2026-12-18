@@ -130,9 +130,9 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame projections into the yards suit the permit, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
-## Pending work (as of 18 Dec 2026)
+## Pending work (as of 19 Dec 2026)
 
-1. **Slim rear frame in photos 20 and 22:** run [REAR_FRAME_PROMPT.md](interiors/REAR_FRAME_PROMPT.md) in Codex, then run the build pipeline so the cover and sheet 12 pick up the new photo 20.
+1. **Rear frame in photos 20 and 22, second pass:** the owner rejected the first pass on 19 Dec 2026 (band too thin; in 22 the frame ran the full balcony width instead of 70 %). Run [REAR_FRAME_PROMPT.md](interiors/REAR_FRAME_PROMPT.md) in Codex, then run the build pipeline so the cover and sheet 12 pick up the new photo 20. The prompt asks for a 0.20 m band; the model and drawings still have 0.145 m, and changing them waits for the owner.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
 Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

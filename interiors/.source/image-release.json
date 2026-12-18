@@ -1612,74 +1612,87 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
-      "review": "The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition.",
-      "reviewed_at": "2026-12-18",
-      "revision": "2026-12-18-terrace-water-yard",
+      "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8",
+      "review": "The measured 22–23 px fascia follows the target within 4 px. The left curl starts at x = 496, ends at y = 227 and leaves the open end clear of charcoal. The screen reaches the oak ceiling, and the two existing downlight highlights stay at their source coordinates.",
+      "reviewed_at": "2026-12-19",
+      "revision": "2026-12-19-rear-frame-second-pass",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-18-terrace-water-yard",
-      "prompt_id": "2026-12-18-terrace-water-yard-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-19-rear-frame-second-pass",
+      "prompt_id": "2026-12-19-rear-frame-second-pass-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/images/20-exterior-rear-backyard-wide.png"
+        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png"
       ],
-      "render_review": "The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition.",
+      "render_review": "The measured 22–23 px fascia follows the target within 4 px. The left curl starts at x = 496, ends at y = 227 and leaves the open end clear of charcoal. The screen reaches the oak ceiling, and the two existing downlight highlights stay at their source coordinates.",
       "geometry_source": {
-        "placement_guide": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
-          "sha256": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
-          "role": "Model projection for placement and proportion"
-        },
-        "audit": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
-          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
-        },
-        "camera": {
-          "id": "20-exterior-rear-backyard-wide",
-          "level": "ground",
-          "planEye": [
-            2.2,
-            17.8,
-            5.5
-          ],
-          "planTarget": [
-            2.2,
-            9.77,
-            3.05
-          ],
-          "verticalFov": 72
-        },
         "source_photo": {
-          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
-          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
           "size": [
             1677,
             938
           ]
+        },
+        "target": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+          "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+          "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+          "sha256": "e56d6c683c32498a389a2bdc4ac2d29e8cf08804905cf857b59fa26eefb23ed8"
+        },
+        "frame": {
+          "width": 0.2,
+          "widthNote": "Target for the photographs and drawn in these guides by a temporary override. The shared source model/src/fitout-layout.json still has 0.145 m; updating it waits for the owner.",
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "curlBottom": 6.04,
+          "balconyOpeningX": [
+            3.25,
+            5.83
+          ],
+          "shareOfBalconyOpeningCovered": 0.705
+        },
+        "camera": {
+          "planEye": [
+            2.314,
+            19.581,
+            3.784
+          ],
+          "residual": "about 2-25 px"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "terrace_water_yard_generation_history",
+      "prompt_key": "rear_frame_second_pass_generation_history",
       "superseded": {
-        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
-        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "source_record": "slim_rear_frame_generation_history",
+        "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
         "size": [
           1677,
           938
         ]
       },
       "dimension_review": {
+        "source": [
+          1677,
+          938
+        ],
         "output": [
           1677,
           938
         ],
-        "processing": "Native imagegen PNG copied directly.",
-        "source": [
-          1677,
-          938
-        ]
+        "processing": "Locally registered ImageGen edit composited on the original photograph."
       }
     },
     "21-exterior-south-parking-wide.png": {
@@ -1746,75 +1759,88 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
-      "review": "The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight.",
-      "reviewed_at": "2026-12-18",
-      "revision": "2026-12-18-terrace-water-yard",
+      "sha256": "e215b0aa29d418bc2ad2b24f379a96651a2d15aaf77b42ddfec26ead6c5433e0",
+      "review": "The measured fascia follows the target within 5 px. The curl starts at x = 500 above the right end of the left vent, with a white slab edge and full-width oak ceiling visible to its left. Oak reaches the ceiling at the screen and remains visible beyond the inset leg. The work canopy has charcoal at its lower edge. All four downlight highlights keep their source coordinates.",
+      "reviewed_at": "2026-12-19",
+      "revision": "2026-12-19-rear-frame-second-pass",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-18-terrace-water-yard",
-      "prompt_id": "2026-12-18-terrace-water-yard-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-19-rear-frame-second-pass",
+      "prompt_id": "2026-12-19-rear-frame-second-pass-22-exterior-rear-utility-wide",
       "style_source": [
-        "interiors/images/22-exterior-rear-utility-wide.png",
+        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
         "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
-      "render_review": "The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight.",
+      "render_review": "The measured fascia follows the target within 5 px. The curl starts at x = 500 above the right end of the left vent, with a white slab edge and full-width oak ceiling visible to its left. Oak reaches the ceiling at the screen and remains visible beyond the inset leg. The work canopy has charcoal at its lower edge. All four downlight highlights keep their source coordinates.",
       "geometry_source": {
-        "placement_guide": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
-          "sha256": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690",
-          "role": "Model projection for placement and proportion"
-        },
-        "audit": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
-          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
-        },
-        "camera": {
-          "id": "22-exterior-rear-utility-wide",
-          "level": "ground",
-          "planEye": [
-            6.65,
-            13.6,
-            1.15
-          ],
-          "planTarget": [
-            1.8,
-            9.77,
-            1.9
-          ],
-          "verticalFov": 82
-        },
         "source_photo": {
-          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
-          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-          "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+          "path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
           "size": [
             1678,
             937
           ]
+        },
+        "target": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+          "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+          "sha256": "4a07d33d6384981598830865ab89fc589d78e22eda123e0ecdb55a2d859020d9"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+          "sha256": "e56d6c683c32498a389a2bdc4ac2d29e8cf08804905cf857b59fa26eefb23ed8"
+        },
+        "frame": {
+          "width": 0.2,
+          "widthNote": "Target for the photographs and drawn in these guides by a temporary override. The shared source model/src/fitout-layout.json still has 0.145 m; updating it waits for the owner.",
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "curlBottom": 6.04,
+          "balconyOpeningX": [
+            3.25,
+            5.83
+          ],
+          "shareOfBalconyOpeningCovered": 0.705
+        },
+        "camera": {
+          "planEye": [
+            6.294,
+            18.504,
+            1.851
+          ],
+          "residual": "about 5-30 px, larger at the roof"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "terrace_water_yard_generation_history",
+      "prompt_key": "rear_frame_second_pass_generation_history",
       "superseded": {
-        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
-        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "source_record": "slim_rear_frame_generation_history",
+        "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
         "size": [
           1678,
           937
         ]
       },
       "dimension_review": {
+        "source": [
+          1678,
+          937
+        ],
         "output": [
           1678,
           937
         ],
-        "processing": "Native imagegen PNG copied directly.",
-        "source": [
-          1678,
-          937
-        ]
+        "processing": "Locally registered ImageGen edit composited on the original photograph."
       }
     },
     "10-study-storage.png": {
@@ -27979,6 +28005,2355 @@
         "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
         "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+        "size": [
+          1678,
+          937
+        ]
+      }
+    }
+  ],
+  "slim_rear_frame_generation_history": [
+    {
+      "id": "2026-12-19-slim-rear-frame-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "date": "2026-12-19",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Image 1 is the original photo for geometry and context, Image 5 is a nearly correct previous draft in the same camera. Apply Image 5's slim uniform-width curved sunshade fit and light oak soffit to photo 1, with ONE correction: its straight top edge needs to be 9 pixels higher than in Image 5, at its original height y=186, against the original roof line. Remove the pale band above the dark frame as part of moving this upper edge. Leave the outer curves broad and the short left tip near x=475 with no downstand. Keep the width like the previous candidate (a consistent 18–20 px front face around the full curve and down the leg, apart from the darker separate return) and the oak strip beyond the leg to the corner. Preserve the whole balcony ceiling in honey oak with its two existing lights. Nothing else changes from the original Image 1. Same exact 1677 × 938 framing and appearance. Images 2–4 guide frame shape and position. The draft gives the charcoal finish.",
+      "brief": {
+        "path": "interiors/REAR_FRAME_PROMPT.md",
+        "sha256": "5895b0cb91b0862216c275cf7f071128e241ffe3e62c63f27924d801ab4d44af"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Pre-edit photograph governing framing, light, materials and retained details",
+          "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+          "role": "October photograph for frame profile and oak soffit only",
+          "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+          "size": [
+            1230,
+            560
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+          "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+          "role": "Straight-on model frame with the bedroom window",
+          "sha256": "54c22ec9c4e2286491d1071bc847a88e77a6e5098cc0ff629ede3788519c93b3",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+          "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "role": "Model projection for rear-frame position and proportions",
+          "sha256": "d2127f1fc42364771d2735de80ebddd9d7f3b068beb544b1d75d95997c0c9f09",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+        },
+        {
+          "image_number": 5,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cf78f7e5-6ebf-4ab0-9e76-134f3131ed65.png",
+          "role": "Elevated-view draft for the selected charcoal fascia profile and finish",
+          "sha256": "a0b422197b86f88f7c25c6ee2c5369b7662463be96bb3f11f73710dc84f9701b",
+          "size": [
+            1677,
+            938
+          ]
+        }
+      ],
+      "source_target": {
+        "source_commit": "6cfad427925e279e47ea929db3653bfd48221c4b",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "6cfad427925e279e47ea929db3653bfd48221c4b",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/audit.json",
+          "sha256": "32f7a775c7941f28e7c8eb7caea47f1613e329e86aa4d3d8ef8751bccbcb1fc1"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "sha256": "d2127f1fc42364771d2735de80ebddd9d7f3b068beb544b1d75d95997c0c9f09",
+          "role": "Model projection for rear-frame position and proportions"
+        },
+        "camera": {
+          "id": "20-exterior-rear-backyard-wide",
+          "level": "ground",
+          "planEye": [
+            2.2,
+            17.8,
+            5.5
+          ],
+          "planTarget": [
+            2.2,
+            9.77,
+            3.05
+          ],
+          "verticalFov": 72
+        },
+        "frame": {
+          "width": 0.145,
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "southFaceX": -0.02,
+          "insetFromCorner": 0.15,
+          "northCurlBottom": 6.04,
+          "northCurlDepth": 0.32,
+          "oakUnderFrameX": [
+            3.25,
+            4.6
+          ]
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "One architectural retouch of photograph 1 in exactly its native 1677 by 938 framing. Fit the thin softly curved October charcoal sunshade from Image 2 to the SAME location in Image 1. The initial building remains exactly the same. Image 3 has the approved model version with bedroom window. Image 4 is for geometry only, and Image 5 is for fascia colour only.\nIMPORTANT: In the current photo the top charcoal band is roughly 25 px. This is a moderate reduction to 20 pixels, not a pencil-thin outline. Hold the top EXACTLY at the white terrace slab edge, approximately y=185, and set the boundary from the front face to its shadowed underside approximately y=205. Do not add a horizontal white or wood strip above the shade. The straight front face is around 20 px deep, excluding shadows. The outer right quarter curve of radius ~45 px and the concentric inner curve of radius ~25 px give precisely the same ~20 px front face along the whole turn. The straight right leg has a medium matte charcoal 20 px wide front face and a separate narrow deep charcoal return inside. Let the OUTER right face sit at x=1053, with roughly 11 px of existing amber honey-oak wall showing between this leg and the house corner above the white first floor, as in the model. End flush to the first floor slab.\nStart the left tip at x≈476 with a broad, soft short curl, then cut it off cleanly at the bottom of the curve itself, approximately y=224, instead of keeping the giant hanging black block. The darkest part of the underside from x=480 to 720 becomes the same mellow honey-oak boarding as this house with the original two warm lights. Warm-white wall shows between the shorter curl and the frosted window below it. The darker underside to the right of that remains visibly separate and reaches the existing horizontal oak on the bedroom’s wall with no gap. Preserve the scene’s exact lighting, house crop, sky, raised roof railing, pergola, louvre, both bedroom windows, clothing and vents, all other house fixtures, the white canopy and entire garden.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Pre-edit photograph governing framing, light, materials and retained details",
+              "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+              "role": "October photograph for frame profile and oak soffit only",
+              "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+              "size": [
+                1230,
+                560
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+              "role": "Straight-on model frame with the bedroom window",
+              "sha256": "54c22ec9c4e2286491d1071bc847a88e77a6e5098cc0ff629ede3788519c93b3",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+              "role": "Model projection for rear-frame position and proportions",
+              "sha256": "d2127f1fc42364771d2735de80ebddd9d7f3b068beb544b1d75d95997c0c9f09",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 5,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Unchanged front elevation for fascia thickness and charcoal finish",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-cf78f7e5-6ebf-4ab0-9e76-134f3131ed65.png",
+          "export": {
+            "sha256": "a0b422197b86f88f7c25c6ee2c5369b7662463be96bb3f11f73710dc84f9701b",
+            "size": [
+              1677,
+              938
+            ]
+          },
+          "review": "The three fascia widths were close, but the top edge rendered below the source roofline."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-80e6466e-50ce-4b95-b0c3-67b3457190f3.png",
+        "native_export": {
+          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Native built-in imagegen PNG copied directly.",
+      "measurements": {
+        "method": "Native pixels, estimated perpendicular to the painted front face from the outer outline to the distinct shaded return. Coordinates originate at upper left.",
+        "top_centre": {
+          "from": [
+            800,
+            187.5
+          ],
+          "to": [
+            800,
+            202.5
+          ],
+          "width_px": 15.0
+        },
+        "right_curve": {
+          "from": [
+            1045,
+            199
+          ],
+          "to": [
+            1034,
+            210
+          ],
+          "width_px": 15.6
+        },
+        "right_leg_midpoint": {
+          "from": [
+            1059,
+            335
+          ],
+          "to": [
+            1043,
+            335
+          ],
+          "width_px": 16.0
+        },
+        "spread_px": 1.0,
+        "outside_corner_radius_px_approx": 45,
+        "left_tip_bottom_y_px_approx": 233,
+        "comparison": "The October profile and elevated photo have the same short-curl, broad-corner and honey-oak soffit design. The new fascia is slimmer after normalizing for house width."
+      },
+      "review": "The projected frame has a short left curl, a broader right curve and a separate darker return. Oak wraps to the south corner behind the leg and lines the balcony ceiling with both lights visible. The approximately 15–16 px face is slightly slimmer than the brief’s 20 px estimate. The top edge is about y = 187–188 and the short left curl ends around y = 233 with clear wall above the vent.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "rejected",
+      "user_review": "The owner rejected the first pass on 19 December 2026. The band was too thin and the utility view covered the full balcony opening."
+    },
+    {
+      "id": "2026-12-19-slim-rear-frame-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "date": "2026-12-19",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Small photo repair. In image 1 fix only the tall vertical right leg of the first-floor curved charcoal fascia. The top sloping charcoal band, both curves, balcony ceiling and the reflected light in image 1 are already set and must be pixel-identical. The leg is about 15 pixels too far to the right: pull it inboard a little and reveal a slender piece of the existing honey-oak wall behind and to its right, just like the same tapered oak corner in image 2. Reveal the oak only on the UPPER FLOOR. Preserve the original unobstructed lower floor, including the lower-right bedroom window and the area beside it. The charcoal leg ends at the white floor band below the upper oak wall, level with its existing bottom in image 1. Match the thickness of the charcoal front of the leg to the angled front face of the existing upper band. Keep the slightly darker inner face of the leg thin and distinct. Blend the transition around the wide upper corner smoothly with the angled band. Preserve all of image 1 except the specific narrow strip next to the vertical leg. Image 3 is the original photograph for retaining other details. 1678 × 937, use exact canvas and photorealistic quality.",
+      "brief": {
+        "path": "interiors/REAR_FRAME_PROMPT.md",
+        "sha256": "5895b0cb91b0862216c275cf7f071128e241ffe3e62c63f27924d801ab4d44af"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0ebb6c8c-26bf-4b2d-a1f7-8d423bfe0d57.png",
+          "role": "Utility draft for the sloped fascia, oak soffit and source framing",
+          "sha256": "f1c8f8e610f27f711b847d60d8dc1009ad94c0ea825ede45790eb8a91ec26511",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-80e6466e-50ce-4b95-b0c3-67b3457190f3.png",
+          "role": "Reviewed elevated photograph for the corresponding revised frame",
+          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Original utility photograph for retaining architectural and scene detail",
+          "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+        }
+      ],
+      "source_target": {
+        "source_commit": "6cfad427925e279e47ea929db3653bfd48221c4b",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "photo": {
+          "source_commit": "6cfad427925e279e47ea929db3653bfd48221c4b",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "model_audit": {
+          "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/audit.json",
+          "sha256": "32f7a775c7941f28e7c8eb7caea47f1613e329e86aa4d3d8ef8751bccbcb1fc1"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/22-exterior-rear-utility-wide.png",
+          "sha256": "75b3df7a86fd73f475c40eb1b573160293742fe02a1adb911a3610bba33f9602",
+          "role": "Model projection for rear-frame position and proportions"
+        },
+        "camera": {
+          "id": "22-exterior-rear-utility-wide",
+          "level": "ground",
+          "planEye": [
+            6.65,
+            13.6,
+            1.15
+          ],
+          "planTarget": [
+            1.8,
+            9.77,
+            2.7
+          ],
+          "verticalFov": 88
+        },
+        "frame": {
+          "width": 0.145,
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "southFaceX": -0.02,
+          "insetFromCorner": 0.15,
+          "northCurlBottom": 6.04,
+          "northCurlDepth": 0.32,
+          "oakUnderFrameX": [
+            3.25,
+            4.6
+          ]
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Retouch the existing sunshade in Image 1 at 1678 × 937. Preserve the original boundary between the top of the charcoal band and the warm-white roof-edge strip EXACTLY, including the part clipped by the TOP edge. That boundary goes through about (465,0), (650,59), (800,109), and (965,164). The section right below the narrow ivory line stays charcoal with a 15 px fascia. Under this existing lip, replace the lower part over the laundry balcony with the same light honey-oak boards as its existing ceiling so the oak meets the lip. Over the bedroom bay retain a slightly darker, distinct charcoal underside for the depth. The right leg face is about 15 pixels wide, with a separately shaded inward return. Soften the right bend using parallel concentric curves so the face is also 15 pixels across the bend. Behind the inset leg, a thin strip of horizontal oak runs to the actual house corner as in the separate model view. Remove the square protruding cap at the left edge; the short soft tip is naturally partly cropped by the top of the photograph. Refer to Image 2 for the new slimmer width, tipped curl and oak finish, Image 3 for shape only, and Images 4 and 5 for inset and placement. Keep the white strip overhead EXACTLY the same width and position in Image 1, and retain every existing item including white canopy, cowl vents, clothes, oak colour and two downlights, bedroom windows, roof railing, patio, garden, sky and the camera.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Original utility photograph for framing, light and retained details",
+              "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 2,
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f7c1c8dc-ea0a-42d2-9172-12be15a0da00.png",
+              "role": "Earlier elevated-view draft for consistent frame design",
+              "sha256": "3ccaa50e8354984d1ddaa77dd6a776a1591917543e3509844c5b28fa6cca057a",
+              "size": [
+                1677,
+                938
+              ]
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+              "role": "October photograph for frame profile and oak soffit only",
+              "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+              "size": [
+                1230,
+                560
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/22-exterior-rear-utility-wide.png",
+              "role": "Model projection for rear-frame position and proportions",
+              "sha256": "75b3df7a86fd73f475c40eb1b573160293742fe02a1adb911a3610bba33f9602",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/22-exterior-rear-utility-wide.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            },
+            {
+              "image_number": 5,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-from-south-west.png",
+              "role": "South-west model view for the leg inset",
+              "sha256": "fd98b949d332c59b9e68e3374f440841c012553c29c4c96ebe0090c51c3384e0",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-from-south-west.png",
+              "git_commit": "6cfad427925e279e47ea929db3653bfd48221c4b"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-0ebb6c8c-26bf-4b2d-a1f7-8d423bfe0d57.png",
+          "export": {
+            "sha256": "f1c8f8e610f27f711b847d60d8dc1009ad94c0ea825ede45790eb8a91ec26511",
+            "size": [
+              1678,
+              937
+            ]
+          },
+          "review": "The angled top edge was close to the source roofline and the oak soffit reached the fascia. The right leg needed to come inward to expose the oak at the corner."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-53a01147-6694-4f85-a893-7fde49343f89.png",
+        "native_export": {
+          "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native built-in imagegen PNG copied directly.",
+      "measurements": {
+        "method": "Approximate widths to the nearest pixel measured across the front face, excluding the shaded return. Coordinates originate at upper left.",
+        "top_centre": {
+          "from": [
+            688,
+            76
+          ],
+          "to": [
+            684.5,
+            86.5
+          ],
+          "width_px": 11
+        },
+        "right_curve": {
+          "from": [
+            1028.5,
+            200.8
+          ],
+          "to": [
+            1020.7,
+            205.0
+          ],
+          "width_px": 9
+        },
+        "right_leg_midpoint": {
+          "from": [
+            1027.7,
+            335
+          ],
+          "to": [
+            1019.5,
+            335
+          ],
+          "width_px": 8
+        },
+        "spread_px": 3,
+        "original_and_revised_top_y_px": {
+          "x650": [
+            59,
+            65
+          ],
+          "x800": [
+            109,
+            110
+          ],
+          "x950": [
+            159,
+            159
+          ]
+        },
+        "comparison": "Checked at equivalent facade scale against the October shape and alongside the source utility view. All four design changes read in the finished photo."
+      },
+      "review": "The low angle shows the lit oak balcony ceiling up to the fascia and a distinct charcoal return over the bedroom. The slim face reads about 8–11 px across the three checkpoints. Oak is visible beyond the inset leg, and the short curl clears the left vent. The sloped top edge follows the source closely over the bedroom and sits a few pixels lower toward the balcony.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "rejected",
+      "user_review": "The owner rejected the first pass on 19 December 2026. The band was too thin and the utility view covered the full balcony opening."
+    }
+  ],
+  "rear_frame_second_pass_generation_history": [
+    {
+      "id": "2026-12-19-rear-frame-second-pass-20-exterior-rear-backyard-wide",
+      "date": "2026-12-19",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "brief": {
+        "path": "interiors/REAR_FRAME_PROMPT.md",
+        "sha256": "f2984f242a885c94b9bf249687fdb1c6291abde414e25ebedf5b7315de5bc57f"
+      },
+      "source_target": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "source_record": "slim_rear_frame_generation_history",
+        "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "geometry_reference": {
+        "source_photo": {
+          "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "target": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+          "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+          "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+          "sha256": "e56d6c683c32498a389a2bdc4ac2d29e8cf08804905cf857b59fa26eefb23ed8"
+        },
+        "frame": {
+          "width": 0.2,
+          "widthNote": "Target for the photographs and drawn in these guides by a temporary override. The shared source model/src/fitout-layout.json still has 0.145 m; updating it waits for the owner.",
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "curlBottom": 6.04,
+          "balconyOpeningX": [
+            3.25,
+            5.83
+          ],
+          "shareOfBalconyOpeningCovered": 0.705
+        },
+        "camera": {
+          "planEye": [
+            2.314,
+            19.581,
+            3.784
+          ],
+          "residual": "about 2-25 px"
+        }
+      },
+      "prompt": "Image 1 is the exact camera and base. Image 2 is a PIXEL TEMPLATE for the local edit. Image 5 is a photorealistic test of Image 2 with the correct louvres and soffit, but its charcoal face is too thin. Correct only the width of the grey charcoal front face on Image 5 to fill the COMPLETE silhouette of the grey mask in Image 2. In the final PNG the entire straight band should run from y=188 through y=210 inclusive at x=600,700,800,950. The right leg's lighter charcoal front face must run from x=1035 through x=1057 inclusive at y=300 and 430. The even 23 px width of the medium charcoal face must continue at the corner and the curl. Regard the light grey plane and black return as two distinct surfaces, and copy the exact lightly rounded contour of the grey plane from Image 2, including short left curve x=497 and its bottom y=227, and remove the older differently shaped outlines. Slight natural charcoal shading and a very light textured finish. Preserve the oak strip to the right. Image 5 has the correct realism, open ceiling to the left of the curl, full-height louvres, and two warm lights, which should remain. Use Image 3 to clarify projected depth, Image 4 for style of the broad curve only. Keep Image 1's 1677 × 938 size, camera, exact position of plants, windows, curtain, railing, clothes and lighting; what changes is the upper fascia, soffit and louvre as described and shown in Image 2. Same dusk photograph.",
+      "inputs": [
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Starting photograph for framing, fixtures, dusk palette and unchanged pixels",
+          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+          "size": [
+            1677,
+            938
+          ],
+          "source_project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "image_number": 1
+        },
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+          "role": "Pixel-registered painted target for the exact frame and soffit outlines",
+          "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+          "image_number": 2
+        },
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+          "role": "Model placement guide for joins, projection and shaded return",
+          "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+          "image_number": 3
+        },
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+          "role": "October reference for character of the curve only",
+          "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+          "size": [
+            1230,
+            560
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+          "image_number": 4
+        },
+        {
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-442de099-661d-4e7d-a3c6-80479bd2bbee.png",
+          "role": "First draft for the open balcony, oak ceiling and material realism",
+          "sha256": "b047e08889ea6cf5a4241e6d7c91bbab99c7dbaa478d4a0b4180fabc3bc8f2ff",
+          "size": [
+            1677,
+            938
+          ],
+          "image_number": 5
+        }
+      ],
+      "native_export": {
+        "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-3c7e03ae-9e6f-4a4b-b2f1-3d2835588931.png",
+        "sha256": "1a984fe48d94c00381293f4e2e572f21933a2b93177455b29b1a59e13e578696",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Photorealistic local retouch of Image 1, the 1677 × 938 dusk photograph. Image 2 is the exact same pixel-registered photograph with corrected architecture painted in flat colors. Image 2 is the authority for contours. Reproduce every edited contour from Image 2 at its exact pixel location, within 5 px, shading and texturing its painted surfaces to match Image 1. This is precise finish rendering of the painted correction, not a shape redesign. Image 3 illustrates the depth and joins only; do not move anything to match its slightly different camera. Image 4 governs the character of the curves only. Preserve Image 1 exactly outside x=405…1075 and y=180…485. Preserve the balcony vents, railing, plant, clothes, oak bedroom wall and two tall windows and their grill bars, wall light, terraces and the entire rest of the scene at their exact original positions and scale.\nAt the left: leave clear open air in front of the first 30 percent of the balcony, with the existing white pier, plain warm-white slab edge and a continuous honey-oak ceiling visible. Take the vertical oak louvres to the ceiling; no white wall above the louvres. Remove the stray light at (473,217). Leave exactly the two existing warm downlights in the honey-oak ceiling at (575,233) and (680,233). The ceiling covers the full width of the balcony.\nPrecisely trace the new matte charcoal fascia from Image 2. It begins part of the way across the balcony with one very short softened quarter curl starting at leftmost x=497 and ending around y=227; only a small darker depth return under the curl, no hanging block or straight drop. The charcoal face is 23 px thick, physically 0.20 m, at x=600,700,800,950. Straight upper edge stays y=188, lower edge near y=211. Outer line of right leg stays at x=1058, inner edge near x=1035; right leg is 23 px wide at y=300 and 430. The outer corner is wide and soft with a concentric inside curve. Match the fixed base of the right leg, with a slender strip of honey oak visible to its right all the way to the house corner. Use the target's lighter charcoal face and darker separate inward return and soffit above the bedroom window, suggesting the real 0.60 m projection. Above the drying balcony the underside stays honey oak directly behind the fascia. Keep the real honey oak and ivory colors of Image 1, subtle paint and wood grain, coherent warm illumination, and softened photographic edges. Match the original camera, scale and cropping; no text.",
+          "inputs": [
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Starting photograph for framing, fixtures, dusk palette and unchanged pixels",
+              "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+              "size": [
+                1677,
+                938
+              ],
+              "source_project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "source_record": "slim_rear_frame_generation_history",
+              "image_number": 1
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+              "role": "Pixel-registered painted target for the exact frame and soffit outlines",
+              "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+              "image_number": 2
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+              "role": "Model placement guide for joins, projection and shaded return",
+              "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+              "image_number": 3
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+              "role": "October reference for character of the curve only",
+              "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+              "size": [
+                1230,
+                560
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+              "image_number": 4
+            }
+          ],
+          "native_export": {
+            "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-442de099-661d-4e7d-a3c6-80479bd2bbee.png",
+            "sha256": "b047e08889ea6cf5a4241e6d7c91bbab99c7dbaa478d4a0b4180fabc3bc8f2ff",
+            "size": [
+              1677,
+              938
+            ]
+          }
+        }
+      ],
+      "composite": {
+        "method": "Built-in imagegen for the photographic appearance; locally registered the generated edit onto the original RGB photograph with feathered polygons and restored the original fixture highlights. Pixels outside the polygons come from the starting photo.",
+        "allowed_bounds": [
+          405,
+          180,
+          1075,
+          485
+        ],
+        "fixed_light_highlights": true,
+        "patches": [
+          {
+            "polygon": [
+              [
+                411,
+                182
+              ],
+              [
+                490,
+                182
+              ],
+              [
+                530,
+                181
+              ],
+              [
+                1029,
+                181
+              ],
+              [
+                1067,
+                182
+              ],
+              [
+                1068,
+                236
+              ],
+              [
+                1022,
+                250
+              ],
+              [
+                1012,
+                245
+              ],
+              [
+                720,
+                253
+              ],
+              [
+                510,
+                255
+              ],
+              [
+                487,
+                247
+              ],
+              [
+                481,
+                272
+              ],
+              [
+                425,
+                271
+              ],
+              [
+                421,
+                253
+              ],
+              [
+                421,
+                212
+              ],
+              [
+                406,
+                206
+              ]
+            ],
+            "feather": 5,
+            "yProfile": [
+              [
+                181,
+                0
+              ],
+              [
+                184,
+                0
+              ],
+              [
+                185,
+                -1
+              ],
+              [
+                188,
+                -2
+              ],
+              [
+                207,
+                -0.4
+              ],
+              [
+                211,
+                0
+              ],
+              [
+                228,
+                0
+              ],
+              [
+                239,
+                4
+              ],
+              [
+                249,
+                0
+              ]
+            ],
+            "xProfile": [
+              [
+                1017,
+                0
+              ],
+              [
+                1034,
+                2
+              ],
+              [
+                1057,
+                5
+              ],
+              [
+                1067,
+                1
+              ]
+            ],
+            "xWeightByY": [
+              [
+                183,
+                0
+              ],
+              [
+                191,
+                0.15
+              ],
+              [
+                208,
+                0.65
+              ],
+              [
+                229,
+                1
+              ],
+              [
+                500,
+                1
+              ]
+            ],
+            "yWeightByX": [
+              [
+                405,
+                0
+              ],
+              [
+                489,
+                0.25
+              ],
+              [
+                496,
+                0.4
+              ],
+              [
+                515,
+                0.85
+              ],
+              [
+                540,
+                1
+              ],
+              [
+                1023,
+                1
+              ],
+              [
+                1058,
+                0.2
+              ],
+              [
+                1075,
+                0
+              ]
+            ]
+          },
+          {
+            "polygon": [
+              [
+                423,
+                241
+              ],
+              [
+                481,
+                241
+              ],
+              [
+                482,
+                267
+              ],
+              [
+                477,
+                289
+              ],
+              [
+                470,
+                285
+              ],
+              [
+                425,
+                278
+              ]
+            ],
+            "feather": 5
+          },
+          {
+            "polygon": [
+              [
+                1020,
+                220
+              ],
+              [
+                1067,
+                220
+              ],
+              [
+                1068,
+                460
+              ],
+              [
+                1067,
+                483
+              ],
+              [
+                1019,
+                483
+              ],
+              [
+                1019,
+                467
+              ]
+            ],
+            "feather": 4,
+            "xProfile": [
+              [
+                1023,
+                0
+              ],
+              [
+                1034,
+                2
+              ],
+              [
+                1057,
+                4.4
+              ],
+              [
+                1066,
+                1
+              ]
+            ],
+            "xWeightByY": [
+              [
+                215,
+                0.83
+              ],
+              [
+                234,
+                1
+              ],
+              [
+                310,
+                1.1
+              ],
+              [
+                400,
+                1
+              ],
+              [
+                500,
+                1
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                566.5,
+                231
+              ],
+              [
+                570.1,
+                228.5
+              ],
+              [
+                578.9,
+                228.5
+              ],
+              [
+                582.5,
+                231
+              ],
+              [
+                582.5,
+                236
+              ],
+              [
+                578.9,
+                238.5
+              ],
+              [
+                570.1,
+                238.5
+              ],
+              [
+                566.5,
+                236
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                671,
+                231
+              ],
+              [
+                674.6,
+                228.5
+              ],
+              [
+                683.4,
+                228.5
+              ],
+              [
+                687,
+                231
+              ],
+              [
+                687,
+                236
+              ],
+              [
+                683.4,
+                238.5
+              ],
+              [
+                674.6,
+                238.5
+              ],
+              [
+                671,
+                236
+              ]
+            ]
+          }
+        ]
+      },
+      "measurements": {
+        "top": [
+          23,
+          23,
+          22,
+          23
+        ],
+        "top_y": [
+          188,
+          188,
+          188,
+          188
+        ],
+        "top_x": [
+          600,
+          700,
+          800,
+          950
+        ],
+        "leg": [
+          23,
+          23
+        ],
+        "leg_y": [
+          300,
+          430
+        ],
+        "curl_left_x": 496,
+        "curl_front_bottom_y": 227,
+        "leg_outer_x": 1058,
+        "outline_max_distance_px": 4,
+        "opening_without_fascia_x": [
+          430,
+          490
+        ],
+        "fixture_highlight_boxes": [
+          [
+            571,
+            232,
+            578,
+            235
+          ],
+          [
+            675,
+            232,
+            682,
+            235
+          ]
+        ],
+        "stray_light_original_rgb": [
+          252,
+          253,
+          248
+        ],
+        "stray_light_final_rgb": [
+          212,
+          109,
+          7
+        ],
+        "changed_bounds": [
+          407,
+          182,
+          1068,
+          483
+        ]
+      },
+      "review": "The measured 22–23 px fascia follows the target within 4 px. The left curl starts at x = 496, ends at y = 227 and leaves the open end clear of charcoal. The screen reaches the oak ceiling, and the two existing downlight highlights stay at their source coordinates.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8",
+        "size": [
+          1677,
+          938
+        ]
+      }
+    },
+    {
+      "id": "2026-12-19-rear-frame-second-pass-22-exterior-rear-utility-wide",
+      "date": "2026-12-19",
+      "image": "22-exterior-rear-utility-wide.png",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "brief": {
+        "path": "interiors/REAR_FRAME_PROMPT.md",
+        "sha256": "f2984f242a885c94b9bf249687fdb1c6291abde414e25ebedf5b7315de5bc57f"
+      },
+      "source_target": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "source_record": "slim_rear_frame_generation_history",
+        "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "geometry_reference": {
+        "source_photo": {
+          "path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "target": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+          "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581"
+        },
+        "placement_guide": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+          "sha256": "4a07d33d6384981598830865ab89fc589d78e22eda123e0ecdb55a2d859020d9"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+          "sha256": "e56d6c683c32498a389a2bdc4ac2d29e8cf08804905cf857b59fa26eefb23ed8"
+        },
+        "frame": {
+          "width": 0.2,
+          "widthNote": "Target for the photographs and drawn in these guides by a temporary override. The shared source model/src/fitout-layout.json still has 0.145 m; updating it waits for the owner.",
+          "projection": 0.6,
+          "planExtentX": [
+            0.13,
+            5.07
+          ],
+          "top": 6.36,
+          "curlBottom": 6.04,
+          "balconyOpeningX": [
+            3.25,
+            5.83
+          ],
+          "shareOfBalconyOpeningCovered": 0.705
+        },
+        "camera": {
+          "planEye": [
+            6.294,
+            18.504,
+            1.851
+          ],
+          "residual": "about 5-30 px, larger at the roof"
+        }
+      },
+      "prompt": "Image 1 is the exact original. Copy the architectural correction from Image 2 onto it. Be especially precise about the two features at left. The existing WARM WHITE PIER AND WALL are untouched; x=349 is the top left inner corner of the recessed balcony and is certainly not x=310 or x=320. The visible oak louvres are the same screen as before, carried up to the ceiling inside the balcony; do not cover any of the front face of that pier in oak. The white roof-edge cap remains an open diagonal from (351,0) at the top canvas edge to about (500,65) where the short grey curl ends. The charcoal band is a bit like an awning that STARTS near the right edge of the frosted vent, whose right jamb is x=500. Its leftmost pixel is at (500,65), not 470; from there it bends mildly back up and into the descending band in a short curve. Trace Image 2's exact charcoal upper edge, gap at left, underside, and length. The edge of the end curl should read as a downturned rounded face like Image 3, with no thick block. Match all widths and outlines of the painted charcoal in Image 2, including 25/24/23/21px along the band and 18px down the leg. Copy the painted ceiling shape of Image 2 exactly, but with true softly lit warm oak grain, and keep both original downlights. Match the darker underside of the posted charcoal by the bedroom window, lighter matte front and dark leg return, showing the slim oak strip right of the leg. Copy the fine charcoal line on the under edge of the white work canopy from Image 2, preserving the canopy size and lighting. Stay at exact 1678 × 937 framing and preserve every pixel outside the localized frame, ceiling and canopy edge areas. Match source depth, tone, warm lighting and realism.",
+      "inputs": [
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Starting photograph for framing, fixtures, dusk palette and unchanged pixels",
+          "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+          "size": [
+            1678,
+            937
+          ],
+          "source_project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "source_record": "slim_rear_frame_generation_history",
+          "image_number": 1
+        },
+        {
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+          "role": "Pixel-registered painted target for the exact frame and soffit outlines",
+          "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+          "image_number": 2
+        },
+        {
+          "path": "/tmp/hensal-frame-20-input-to-22.png",
+          "role": "Reviewed photo 20 for the matching charcoal and honey-oak finish",
+          "sha256": "33af2dd2f56492f6badfc35c17bfa22f6e2d688d7a28efeb9a27ce52b30d1de9",
+          "size": [
+            1677,
+            938
+          ],
+          "derived_from_view": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "relationship": "Reviewed frame and finish reference before restoring the original two lamp cores in the final composite.",
+          "image_number": 3,
+          "generation_input_path": "/tmp/hensal-frame-20-candidate.png"
+        }
+      ],
+      "native_export": {
+        "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-c9cb26a2-8a95-42e9-ad99-8dd6d938aed9.png",
+        "sha256": "5f0698ae73343c7814246ee32d4d2017e958ac283da70d454c36d7f99bc4fe14",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Perform a sharply localized, photorealistic architecture retouch on Image 1, using the pixel-registered corrected geometry painted on Image 2 as the STRICT outline authority. It shows the exact same photograph with the actual fascia and ceiling outlines drawn where they need to be. Copy these outlines in place within a few pixels, as if painting a realistic finish into those exact shapes. Image 3 explains the joins and depth only; Image 4 shows the same renovated trim from the elevated view for material and dusk color; Image 5 informs the curve character. Output the full fixed 1678 × 937 photo. Preserve the scene and keep every vent, louvre, clothes rail and garment, potted plant, window and rail at its exact source location and proportions.\nThe first-floor matte charcoal sunshade CANNOT extend to the left wall. Shift its start 160 px inboard to x=500 and start it above the right end of the left vent. Follow the left curl silhouette of Image 2, a very short soft quarter turn, front face ends at y=68, with a small separate shadowed underside, no block or hanging straight leg. From x=350 to x=490, absolutely no charcoal above the balcony: plain warm-white projecting slab edge with the same enclosing line as Image 2, full existing oak ceiling visible behind it, open balcony underneath. Exact angled lower edge of white from about (352,2) toward (735,157), interrupted by the curl. Retain the back of the ceiling from about (380,97) to (704,187). Extend the left vertical honey-oak louvre screen to meet the soffit with no white gap above. Behind the nose the whole ceiling runs seamlessly with realistic warm honey-oak panels from screen to bedroom wall. Exactly two small recessed downlights stay at (535,121) and (668,158).\nMatch the fascia top and bottom precisely to the painted template: at x=600 top y=51 and bottom y=76, at x=700 y=80 and 104, at x=800 y=111 and 134, at x=900 y=143 and 164. That grey face is about 25/24/23/21 px thick there. The wide curved right corner and vertical leg must track Image 2, where the lighter front of the leg is 18 px thick, with a visibly darker and separate inner return, ending on the white ledge at y≈458. Oak hugs its right edge and continues around the corner. Set the shaded underside above the bedroom and inner leg side visibly darker than the front, as shown in Images 2 and 3. Bring the oak wall right up to this darker return.\nGround-floor utility canopy stays exactly in place and both existing lights stay. Move the charcoal hairline from the top edge to along the LOWER edge of its white front and left faces, as painted in Image 2. Same camera, framing, oak tone, warm dusk light and unchanged scene. No flat painted guide shapes or artificial plank lines in the result. Only changes within x=315 to 1040, y=0 to 470.",
+          "inputs": [
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Starting photograph for framing, fixtures, dusk palette and unchanged pixels",
+              "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+              "size": [
+                1678,
+                937
+              ],
+              "source_project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "source_record": "slim_rear_frame_generation_history",
+              "image_number": 1
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+              "role": "Pixel-registered painted target for the exact frame and soffit outlines",
+              "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+              "image_number": 2
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+              "role": "Model placement guide for joins, projection and shaded return",
+              "sha256": "4a07d33d6384981598830865ab89fc589d78e22eda123e0ecdb55a2d859020d9",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+              "image_number": 3
+            },
+            {
+              "path": "/tmp/hensal-frame-20-input-to-22.png",
+              "role": "Reviewed photo 20 for the matching charcoal and honey-oak finish",
+              "sha256": "33af2dd2f56492f6badfc35c17bfa22f6e2d688d7a28efeb9a27ce52b30d1de9",
+              "size": [
+                1677,
+                938
+              ],
+              "derived_from_view": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "relationship": "Reviewed frame and finish reference before restoring the original two lamp cores in the final composite.",
+              "image_number": 4,
+              "generation_input_path": "/tmp/hensal-frame-20-candidate.png"
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+              "role": "October reference for character of the curve only",
+              "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+              "size": [
+                1230,
+                560
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+              "image_number": 5
+            }
+          ],
+          "native_export": {
+            "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-870d9958-9de8-4a85-9be0-fa5cf579c6b3.png",
+            "sha256": "c98ade62438cc45ed3da59680f5df960299a2864fb9569d61afb72699e357459",
+            "size": [
+              1678,
+              937
+            ]
+          }
+        },
+        {
+          "prompt": "Precise photo retouch using Image 1 as the LOCKED PIXEL GEOMETRY, these are the exact contours to fill. Make Image 1's new upper balcony sunshade, white slab and oak ceiling into realistic materials with softly shaded edges and lifelike honey-oak grain, keeping exactly the painted shapes, and all other architecture as it already is. Image 2 is the original photo for materials and the objects that are held fixed. Image 3 shows the matching edited design in the elevated view. Image 4 is a test image which already has much of the correct light and textures, but the left edge of the retouch was placed too far left. Image 5 explains the geometry in depth. On Image 1, the inner edge of the warm-white corner pier is fixed at x=349, and the start of the short charcoal curl is fixed at x=500, above the right jamb of the left vent. The downturned front of the curl stops at y=68 and the short dark underside ends before y=82. Do not touch the pier's location or install any charcoal left of x=495. There is oak ceiling below the plain white slab edge and continuous oak louvres to the ceiling for x=349–380. Keep the two recessed warm lights precisely where they already are. The grey fascia in Image 1 is the exact required thickness along the diagonal, around the wide right curve, and all down the leg. Grey face at x=600, 700, 800, 900 runs y=51–76, 80–104, 111–134 and 143–164 respectively. Grey right leg is 18 px horizontally, and ends at the white ledge. Distinguish the darker underside and right return from this lighter matte charcoal front. Preserve oak flush to the shade and around the corner. Keep the work canopy entirely white with the very fine charcoal strip at its lower edges as in Image 1. Everything else stays as in Image 1, including canvas 1678 × 937, framing and colors of untouched areas. No paintover edges or flat CG appearance.",
+          "inputs": [
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+              "role": "Pixel-registered painted target for the exact frame and soffit outlines",
+              "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+              "image_number": 1
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+              "role": "Starting photograph for framing, fixtures, dusk palette and unchanged pixels",
+              "sha256": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484",
+              "size": [
+                1678,
+                937
+              ],
+              "source_project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+              "source_record": "slim_rear_frame_generation_history",
+              "image_number": 2
+            },
+            {
+              "path": "/tmp/hensal-frame-20-input-to-22.png",
+              "role": "Reviewed photo 20 for the matching charcoal and honey-oak finish",
+              "sha256": "33af2dd2f56492f6badfc35c17bfa22f6e2d688d7a28efeb9a27ce52b30d1de9",
+              "size": [
+                1677,
+                938
+              ],
+              "derived_from_view": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "relationship": "Reviewed frame and finish reference before restoring the original two lamp cores in the final composite.",
+              "image_number": 3,
+              "generation_input_path": "/tmp/hensal-frame-20-candidate.png"
+            },
+            {
+              "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-870d9958-9de8-4a85-9be0-fa5cf579c6b3.png",
+              "role": "Preliminary utility view for realistic soffit, lights and lower work-canopy edge",
+              "sha256": "c98ade62438cc45ed3da59680f5df960299a2864fb9569d61afb72699e357459",
+              "size": [
+                1678,
+                937
+              ],
+              "image_number": 4
+            },
+            {
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+              "role": "Model placement guide for joins, projection and shaded return",
+              "sha256": "4a07d33d6384981598830865ab89fc589d78e22eda123e0ecdb55a2d859020d9",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+              "image_number": 5
+            }
+          ],
+          "native_export": {
+            "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b8ca86a0-e0d8-4da1-b1d1-885ee857fe6b.png",
+            "sha256": "f04a120fe0a4abe0bf2949f0e449ca8c04d80a948e973e7e0afacf2022f180e0",
+            "size": [
+              1678,
+              937
+            ]
+          }
+        }
+      ],
+      "composite": {
+        "method": "Built-in imagegen for the photographic appearance; locally registered the generated edit onto the original RGB photograph with feathered polygons and restored the original fixture highlights. Pixels outside the polygons come from the starting photo.",
+        "allowed_bounds": [
+          315,
+          0,
+          1040,
+          470
+        ],
+        "fixed_light_highlights": true,
+        "patches": [
+          {
+            "polygon": [
+              [
+                327,
+                -1
+              ],
+              [
+                570,
+                -1
+              ],
+              [
+                640,
+                30
+              ],
+              [
+                750,
+                61
+              ],
+              [
+                865,
+                102
+              ],
+              [
+                955,
+                138
+              ],
+              [
+                1009,
+                155
+              ],
+              [
+                1040,
+                178
+              ],
+              [
+                1040,
+                253
+              ],
+              [
+                981,
+                262
+              ],
+              [
+                985,
+                251
+              ],
+              [
+                978,
+                244
+              ],
+              [
+                836,
+                208
+              ],
+              [
+                740,
+                180
+              ],
+              [
+                705,
+                193
+              ],
+              [
+                690,
+                185
+              ],
+              [
+                601,
+                167
+              ],
+              [
+                517,
+                137
+              ],
+              [
+                406,
+                113
+              ],
+              [
+                388,
+                116
+              ],
+              [
+                379,
+                106
+              ],
+              [
+                379,
+                144
+              ],
+              [
+                375,
+                170
+              ],
+              [
+                342,
+                170
+              ],
+              [
+                335,
+                130
+              ],
+              [
+                330,
+                100
+              ]
+            ],
+            "feather": 8,
+            "edgeByX": [
+              [
+                497,
+                67
+              ],
+              [
+                502,
+                64
+              ],
+              [
+                510,
+                49
+              ],
+              [
+                522,
+                40
+              ],
+              [
+                534,
+                37
+              ],
+              [
+                550,
+                38
+              ],
+              [
+                575,
+                45
+              ],
+              [
+                600,
+                52
+              ],
+              [
+                700,
+                80
+              ],
+              [
+                800,
+                111
+              ],
+              [
+                900,
+                143
+              ],
+              [
+                950,
+                159
+              ],
+              [
+                980,
+                168
+              ],
+              [
+                996,
+                173
+              ],
+              [
+                1004,
+                176
+              ],
+              [
+                1015,
+                182
+              ],
+              [
+                1025,
+                193
+              ],
+              [
+                1028,
+                209
+              ],
+              [
+                1042,
+                221
+              ]
+            ],
+            "edgeProfile": [
+              [
+                -15,
+                0
+              ],
+              [
+                -5,
+                0.8
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                12,
+                -0.8
+              ],
+              [
+                22,
+                -3.5
+              ],
+              [
+                26,
+                -3.7
+              ],
+              [
+                35,
+                -1.7
+              ],
+              [
+                47,
+                0
+              ]
+            ],
+            "yWeightByX": [
+              [
+                0,
+                0
+              ],
+              [
+                490,
+                0
+              ],
+              [
+                1050,
+                0
+              ]
+            ],
+            "xProfile": [
+              [
+                475,
+                0
+              ],
+              [
+                495,
+                0
+              ],
+              [
+                501,
+                2
+              ],
+              [
+                512,
+                2
+              ],
+              [
+                530,
+                1
+              ],
+              [
+                557,
+                0
+              ]
+            ],
+            "xWeightByY": [
+              [
+                25,
+                0
+              ],
+              [
+                33,
+                0.55
+              ],
+              [
+                50,
+                1
+              ],
+              [
+                82,
+                1
+              ],
+              [
+                99,
+                0
+              ]
+            ],
+            "yDisplacementByX": [
+              [
+                510,
+                0
+              ],
+              [
+                540,
+                0
+              ],
+              [
+                600,
+                1
+              ],
+              [
+                650,
+                0
+              ],
+              [
+                900,
+                0
+              ],
+              [
+                983,
+                0
+              ]
+            ],
+            "yDisplacementWeightByY": [
+              [
+                29,
+                0
+              ],
+              [
+                40,
+                0.5
+              ],
+              [
+                50,
+                1
+              ],
+              [
+                84,
+                1
+              ],
+              [
+                100,
+                0
+              ]
+            ]
+          },
+          {
+            "polygon": [
+              [
+                977,
+                174
+              ],
+              [
+                1017,
+                171
+              ],
+              [
+                1040,
+                198
+              ],
+              [
+                1040,
+                466
+              ],
+              [
+                980,
+                466
+              ],
+              [
+                984,
+                431
+              ],
+              [
+                985,
+                245
+              ],
+              [
+                976,
+                223
+              ]
+            ],
+            "feather": 5,
+            "xProfile": [
+              [
+                985,
+                0
+              ],
+              [
+                1001,
+                0
+              ],
+              [
+                1007,
+                3.5
+              ],
+              [
+                1010,
+                4.2
+              ],
+              [
+                1020,
+                2.4
+              ],
+              [
+                1028,
+                0
+              ],
+              [
+                1035,
+                0
+              ]
+            ],
+            "xReferenceByY": [
+              [
+                195,
+                3
+              ],
+              [
+                225,
+                1
+              ],
+              [
+                300,
+                0
+              ],
+              [
+                390,
+                -1
+              ],
+              [
+                452,
+                -2
+              ]
+            ],
+            "xWeightByY": [
+              [
+                174,
+                0
+              ],
+              [
+                199,
+                0.3
+              ],
+              [
+                219,
+                0.6
+              ],
+              [
+                251,
+                1
+              ],
+              [
+                460,
+                1
+              ]
+            ],
+            "edgeByX": [
+              [
+                975,
+                166
+              ],
+              [
+                996,
+                173
+              ],
+              [
+                1004,
+                176
+              ],
+              [
+                1015,
+                182
+              ],
+              [
+                1025,
+                193
+              ],
+              [
+                1028,
+                209
+              ],
+              [
+                1042,
+                221
+              ]
+            ],
+            "edgeProfile": [
+              [
+                -12,
+                0
+              ],
+              [
+                -5,
+                0.8
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                12,
+                -0.9
+              ],
+              [
+                22,
+                -3.7
+              ],
+              [
+                27,
+                -2.8
+              ],
+              [
+                45,
+                0
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-b8ca86a0-e0d8-4da1-b1d1-885ee857fe6b.png",
+            "polygon": [
+              [
+                315,
+                412
+              ],
+              [
+                337,
+                393
+              ],
+              [
+                411,
+                399
+              ],
+              [
+                740,
+                435
+              ],
+              [
+                807,
+                442
+              ],
+              [
+                816,
+                449
+              ],
+              [
+                814,
+                468
+              ],
+              [
+                710,
+                468
+              ],
+              [
+                661,
+                466
+              ],
+              [
+                554,
+                455
+              ],
+              [
+                470,
+                450
+              ],
+              [
+                369,
+                446
+              ],
+              [
+                326,
+                444
+              ],
+              [
+                315,
+                447
+              ]
+            ],
+            "feather": 1.5,
+            "xProfile": [
+              [
+                311,
+                0
+              ],
+              [
+                317,
+                0
+              ],
+              [
+                320,
+                -1
+              ],
+              [
+                773,
+                -1
+              ],
+              [
+                803,
+                -4
+              ],
+              [
+                813,
+                -3
+              ],
+              [
+                816,
+                0
+              ]
+            ],
+            "yDisplacementByX": [
+              [
+                315,
+                0
+              ],
+              [
+                339,
+                0
+              ],
+              [
+                430,
+                0.7
+              ],
+              [
+                580,
+                1
+              ],
+              [
+                705,
+                1.5
+              ],
+              [
+                802,
+                1
+              ],
+              [
+                817,
+                0
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                524,
+                118
+              ],
+              [
+                528.5,
+                115
+              ],
+              [
+                539.5,
+                115
+              ],
+              [
+                544,
+                118
+              ],
+              [
+                544,
+                124
+              ],
+              [
+                539.5,
+                127
+              ],
+              [
+                528.5,
+                127
+              ],
+              [
+                524,
+                124
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                659.5,
+                155.5
+              ],
+              [
+                663.1,
+                153
+              ],
+              [
+                671.9,
+                153
+              ],
+              [
+                675.5,
+                155.5
+              ],
+              [
+                675.5,
+                160.5
+              ],
+              [
+                671.9,
+                163
+              ],
+              [
+                663.1,
+                163
+              ],
+              [
+                659.5,
+                160.5
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                452,
+                448.5
+              ],
+              [
+                456.5,
+                446.5
+              ],
+              [
+                467.5,
+                446.5
+              ],
+              [
+                472,
+                448.5
+              ],
+              [
+                472,
+                452.5
+              ],
+              [
+                467.5,
+                454.5
+              ],
+              [
+                456.5,
+                454.5
+              ],
+              [
+                452,
+                452.5
+              ]
+            ]
+          },
+          {
+            "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+            "feather": 2,
+            "polygon": [
+              [
+                632.5,
+                460.5
+              ],
+              [
+                636.55,
+                458.5
+              ],
+              [
+                646.45,
+                458.5
+              ],
+              [
+                650.5,
+                460.5
+              ],
+              [
+                650.5,
+                464.5
+              ],
+              [
+                646.45,
+                466.5
+              ],
+              [
+                636.55,
+                466.5
+              ],
+              [
+                632.5,
+                464.5
+              ]
+            ]
+          }
+        ]
+      },
+      "measurements": {
+        "top": [
+          26,
+          25,
+          22,
+          23
+        ],
+        "top_y": [
+          51,
+          80,
+          111,
+          143
+        ],
+        "top_x": [
+          600,
+          700,
+          800,
+          900
+        ],
+        "leg": [
+          17,
+          17
+        ],
+        "leg_y": [
+          300,
+          430
+        ],
+        "curl_left_x": 500,
+        "curl_front_bottom_y": 71,
+        "outline_max_distance_px": 5,
+        "opening_without_fascia_x": [
+          350,
+          490
+        ],
+        "opening_bounds_x": [
+          349,
+          735
+        ],
+        "ceiling_front_edge_xy": [
+          [
+            352,
+            6
+          ],
+          [
+            380,
+            16
+          ],
+          [
+            430,
+            36
+          ],
+          [
+            470,
+            52
+          ],
+          [
+            490,
+            60
+          ]
+        ],
+        "fixture_highlight_boxes": [
+          [
+            527,
+            118,
+            541,
+            124
+          ],
+          [
+            662,
+            156,
+            673,
+            160
+          ],
+          [
+            455,
+            449,
+            469,
+            452
+          ],
+          [
+            636,
+            461,
+            647,
+            464
+          ]
+        ],
+        "work_canopy_drip_edge_xy": [
+          [
+            319,
+            438
+          ],
+          [
+            341,
+            428
+          ],
+          [
+            426,
+            435
+          ],
+          [
+            575,
+            446
+          ],
+          [
+            705,
+            456
+          ],
+          [
+            795,
+            463
+          ],
+          [
+            805,
+            464
+          ]
+        ],
+        "changed_bounds": [
+          316,
+          0,
+          1040,
+          468
+        ]
+      },
+      "review": "The measured fascia follows the target within 5 px. The curl starts at x = 500 above the right end of the left vent, with a white slab edge and full-width oak ceiling visible to its left. Oak reaches the ceiling at the screen and remains visible beyond the inset leg. The work canopy has charcoal at its lower edge. All four downlight highlights keep their source coordinates.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "e215b0aa29d418bc2ad2b24f379a96651a2d15aaf77b42ddfec26ead6c5433e0",
         "size": [
           1678,
           937
