@@ -1,16 +1,18 @@
 # Interior image register
 
-## Out of date after the water-tank yard · 18 December 2026
+## Terrace water-tank yard · 18 December 2026
 
-The south-west roof corner is now a screened water-tank yard with a gate, and the terrace guard is higher beside the bench. The wall lights are now in the model and drawings. These photographs do not show it yet: `15-terrace-evening.png`, `15-terrace-wide.png`, `20-exterior-rear-backyard-wide.png` and `22-exterior-rear-utility-wide.png` (roof railing only). A new opposite view of the dusk terrace is planned. [Edit brief](TERRACE_WATER_TANK_PROMPT.md). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
+The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase.
 
-## Terrace evening lighting proposal · 18 December 2026
+| View | Visual review |
+|---|---|
+| [15-terrace-evening.png](images/15-terrace-evening.png) | The gate is closed and the floor in front is clear. The oak slats continue above the ivory bench back. The potted palm sits beyond the gate, and the low light has moved onto the stair-room wall. The higher guard follows the rear edge and corner. The right pot moves inward, with its clearance partly obscured by perspective. |
+| [15-terrace-evening-opposite.png](images/15-terrace-evening-opposite.png) | The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide. |
+| [15-terrace-wide.png](images/15-terrace-wide.png) | The daylight view includes the matched gate and screen, relocated planters, rear guard and unlit wall and low-level fittings. The original pergola, bamboo shade, festoon lights and directional daylight remain visible. |
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight. |
 
-The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design. The [daylight terrace](images/15-terrace-wide.png) shows the pergola design.
-
-[Terrace at dusk](images/15-terrace-evening.png). The pergola, festoon lights and direct sun shadows are gone. Two matching wall lights, concealed bench lighting, two downward lights on the right planter and one beside the left planter frame the open floor. The original charcoal railing, stair room, seating and planting read consistently. Fine grout lines and the planter edge vary slightly from the daylight source.
-
-Assistant visual review complete. User acceptance pending. [Exact prompt and image hashes](.source/image-release.json). [Edit brief](TERRACE_EVENING_PROMPT.md).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Edit brief](TERRACE_WATER_TANK_PROMPT.md). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
 
 ## Projecting frames, rear canopy and balcony cladding · 17 December 2026
 

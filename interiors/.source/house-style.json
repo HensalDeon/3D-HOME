@@ -241,8 +241,9 @@
     {
       "file": "images/15-terrace-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Timber, woven seating, pale stone and tropical context; natural daylight variations.",
-      "sha256": "1b6235b2876556aa33006abf8dfdc7f3400848bc9f61ad450957877495a768c8"
+      "role": "Daylight terrace with the screened tank yard, taller rear guard and the later-phase pergola.",
+      "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af",
+      "presentation_revision": "2026-12-18-terrace-water-yard"
     },
     {
       "file": "images/02-living-wide.png",
@@ -289,16 +290,16 @@
     {
       "file": "images/20-exterior-rear-backyard-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
-      "role": "Elevated rear view with the projecting charcoal frame and a separate white cantilever over the work area.",
-      "presentation_revision": "2026-12-17-frames-canopy"
+      "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+      "role": "Elevated rear overview showing the higher left roof guard and the step down in front of the stair room.",
+      "presentation_revision": "2026-12-18-terrace-water-yard"
     },
     {
       "file": "images/22-exterior-rear-utility-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
-      "role": "Angled rear view showing the canopy underside and the charcoal return beside the upper bedroom window.",
-      "presentation_revision": "2026-12-17-frames-canopy"
+      "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+      "role": "Oblique rear view with a step between the taller and lower sections of the roof guard.",
+      "presentation_revision": "2026-12-18-terrace-water-yard"
     }
   ],
   "common_floor_reference": {
@@ -412,13 +413,16 @@
     "terrace-evening-2026-12-18": {
       "date": "2026-12-18",
       "is_default": false,
-      "design": "The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design.",
+      "design": "The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase.",
       "image": "images/15-terrace-evening.png",
       "variant_of": "images/15-terrace-wide.png",
-      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
-      "prompt_key": "terrace_evening_generation_history",
+      "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+      "prompt_key": "terrace_water_yard_generation_history",
       "status": "assistant-reviewed",
-      "user_acceptance": "pending"
+      "user_acceptance": "pending",
+      "opposite_image": "images/15-terrace-evening-opposite.png",
+      "opposite_sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+      "initial_prompt_key": "terrace_evening_generation_history"
     }
   },
   "exterior_landscape_reference": {
@@ -488,5 +492,20 @@
       "images/17-front-gallery-wide.png"
     ],
     "role": "Projecting rear charcoal frame, white work-area canopy and honey-oak front balcony pier."
+  },
+  "terrace_water_yard_reference": {
+    "date": "2026-12-18",
+    "prompt_key": "terrace_water_yard_generation_history",
+    "audit": {
+      "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+      "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+    },
+    "images": [
+      "images/15-terrace-evening.png",
+      "images/15-terrace-evening-opposite.png",
+      "images/15-terrace-wide.png",
+      "images/20-exterior-rear-backyard-wide.png",
+      "images/22-exterior-rear-utility-wide.png"
+    ]
   }
 }

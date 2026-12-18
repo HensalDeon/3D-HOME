@@ -213,11 +213,21 @@
       1531,
       1027
     ],
-    "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b"
+    "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af"
   },
   {
     "file": "15-terrace-evening.png",
-    "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+    "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+    "size": [
+      1531,
+      1027
+    ],
+    "variant_of": "15-terrace-wide.png",
+    "is_default": false
+  },
+  {
+    "file": "15-terrace-evening-opposite.png",
+    "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
     "size": [
       1531,
       1027
@@ -263,7 +273,7 @@
       1677,
       938
     ],
-    "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4"
+    "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51"
   },
   {
     "file": "21-exterior-south-parking-wide.png",
@@ -279,6 +289,6 @@
       1678,
       937
     ],
-    "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65"
+    "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd"
   }
 ]

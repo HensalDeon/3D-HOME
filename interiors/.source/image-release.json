@@ -1222,19 +1222,76 @@
     },
     "15-terrace-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
-      "review": "Charcoal pergola with bamboo shade, ivory masonry bench with seat cushions, outdoor rug, three textured planters, festoon lights, paler oak stair timber and sandy terrace floor. Assistant visual review only; no pixel-exact geometry or measured placement certification.",
-      "reviewed_at": "2026-10-23",
-      "revision": "2026-10-23-house-finish-edit",
+      "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af",
+      "review": "The daylight view includes the matched gate and screen, relocated planters, rear guard and unlit wall and low-level fittings. The original pergola, bamboo shade, festoon lights and directional daylight remain visible.",
+      "reviewed_at": "2026-12-18",
+      "revision": "2026-12-18-terrace-water-yard",
       "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "pre-edit photograph at Git 7f2136ec45715d62b453b395612474c332264c2d",
+      "geometry_source": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+          "sha256": "a6d6b3452a784f59d4d1195cb8e687a395339a4566fb18e6910a67b52aeda4b7",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-wide",
+          "level": "roof",
+          "planEye": [
+            4.682,
+            0.349,
+            1.351
+          ],
+          "planTarget": [
+            1.022,
+            9.619,
+            0.802
+          ],
+          "verticalFov": 57.97
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/15-terrace-wide.png",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ]
+        }
+      },
       "style_source": [
-        "06-kitchen-wide.png at pre-edit Git 7f2136ec45715d62b453b395612474c332264c2d",
-        "06-kitchen-detail.png (unchanged)"
+        "interiors/images/15-terrace-wide.png",
+        "interiors/images/15-terrace-evening.png"
       ],
       "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "house_finish_generation_history"
+      "prompt_key": "terrace_water_yard_generation_history",
+      "presentation_revision": "2026-12-18-terrace-water-yard",
+      "render_review": "The daylight view includes the matched gate and screen, relocated planters, rear guard and unlit wall and low-level fittings. The original pergola, bamboo shade, festoon lights and directional daylight remain visible.",
+      "prompt_id": "2026-12-18-terrace-water-yard-15-terrace-wide",
+      "dimension_review": {
+        "output": [
+          1531,
+          1027
+        ],
+        "processing": "Resampled from 1532 × 1027 to 1531 × 1027 using sips.",
+        "source": [
+          1531,
+          1027
+        ]
+      },
+      "superseded": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/15-terrace-wide.png",
+        "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+        "size": [
+          1531,
+          1027
+        ]
+      }
     },
     "16-dining-wide.png": {
       "status": "assistant-reviewed",
@@ -1555,41 +1612,31 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
-      "review": "The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view.",
-      "reviewed_at": "2026-12-17",
-      "revision": "2026-12-17-frames-canopy",
+      "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+      "review": "The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition.",
+      "reviewed_at": "2026-12-18",
+      "revision": "2026-12-18-terrace-water-yard",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-17-frames-canopy",
-      "prompt_id": "2026-12-17-frames-canopy-20-exterior-rear-backyard-wide",
+      "presentation_revision": "2026-12-18-terrace-water-yard",
+      "prompt_id": "2026-12-18-terrace-water-yard-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
-        "interiors/images/21-exterior-south-parking-wide.png",
-        "interiors/images/19-exterior-front-wide.png"
+        "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
-      "render_review": "The curved frame projects forward and its right leg meets the south corner. The work bay has warm-white wall returns and a thin white canopy with a fine dark edge and two warm lights. The ground-floor door head and fan vent render slightly lower than in the source, and the upper soffit reads darker in this angle. The washer, counter and compact dusk garden remain in view.",
+      "render_review": "The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition.",
       "geometry_source": {
-        "photo": {
-          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
-          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-          "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
-          "size": [
-            1677,
-            938
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
-          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
-        },
         "placement_guide": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
-          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
-          "role": "Model projection for position and proportion of the rear frame and work canopy"
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "sha256": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
         },
         "camera": {
           "id": "20-exterior-rear-backyard-wide",
+          "level": "ground",
           "planEye": [
             2.2,
             17.8,
@@ -1601,29 +1648,38 @@
             3.05
           ],
           "verticalFov": 72
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ]
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_frames_canopy_generation_history",
+      "prompt_key": "terrace_water_yard_generation_history",
       "superseded": {
-        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
         "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "sha256": "fea2f3dc48b5184d4fa193e14c91113d05af9b1d86286c6f71554eb8c8fd3600",
+        "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
         "size": [
           1677,
           938
         ]
       },
       "dimension_review": {
-        "source": [
-          1677,
-          938
-        ],
         "output": [
           1677,
           938
         ],
-        "processing": "Native imagegen PNG copied directly."
+        "processing": "Native imagegen PNG copied directly.",
+        "source": [
+          1677,
+          938
+        ]
       }
     },
     "21-exterior-south-parking-wide.png": {
@@ -1690,74 +1746,75 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
-      "review": "The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view.",
-      "reviewed_at": "2026-12-17",
-      "revision": "2026-12-17-frames-canopy",
+      "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+      "review": "The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight.",
+      "reviewed_at": "2026-12-18",
+      "revision": "2026-12-18-terrace-water-yard",
       "method": "built-in-imagegen-precise-object-edit",
       "user_approval": "pending",
-      "presentation_revision": "2026-12-17-frames-canopy",
-      "prompt_id": "2026-12-17-frames-canopy-22-exterior-rear-utility-wide",
+      "presentation_revision": "2026-12-18-terrace-water-yard",
+      "prompt_id": "2026-12-18-terrace-water-yard-22-exterior-rear-utility-wide",
       "style_source": [
-        "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+        "interiors/images/22-exterior-rear-utility-wide.png",
         "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
-      "render_review": "The angled view shows the canopy underside and near end, two warm lights, and plain rendered wall returns. The charcoal sunshade has a visible side face and meets the south corner, with the lit oak soffit visible behind it. The rear door head and lower vent are slightly lower in the generated view.",
+      "render_review": "The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight.",
       "geometry_source": {
-        "photo": {
-          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
-          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-          "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
-          "size": [
-            1678,
-            937
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
-          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
-        },
         "placement_guide": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
-          "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
-          "role": "Model projection for position and proportion of the rear frame and work canopy"
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+          "sha256": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
         },
         "camera": {
           "id": "22-exterior-rear-utility-wide",
+          "level": "ground",
           "planEye": [
             6.65,
             13.6,
-            1.6
+            1.15
           ],
           "planTarget": [
             1.8,
             9.77,
-            2.35
+            1.9
           ],
           "verticalFov": 82
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+          "size": [
+            1678,
+            937
+          ]
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_frames_canopy_generation_history",
+      "prompt_key": "terrace_water_yard_generation_history",
       "superseded": {
-        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
         "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "2388439f97c6ba1b8ec57826322b858bc6ea0080b9396f01a5cc03e448f19ad0",
+        "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
         "size": [
           1678,
           937
         ]
       },
       "dimension_review": {
-        "source": [
-          1678,
-          937
-        ],
         "output": [
           1678,
           937
         ],
-        "processing": "Native imagegen PNG copied directly."
+        "processing": "Native imagegen PNG copied directly.",
+        "source": [
+          1678,
+          937
+        ]
       }
     },
     "10-study-storage.png": {
@@ -1867,20 +1924,45 @@
       }
     },
     "15-terrace-evening.png": {
-      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+      "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
       "status": "assistant-reviewed",
       "user_approval": "pending",
       "reviewed_at": "2026-12-18",
-      "revision": "2026-12-18-terrace-evening",
-      "presentation_revision": "2026-12-18-terrace-evening",
-      "method": "built-in-imagegen-lighting-weather",
+      "revision": "2026-12-18-terrace-water-yard",
+      "presentation_revision": "2026-12-18-terrace-water-yard",
+      "method": "built-in-imagegen-precise-object-edit",
       "variant_of": "15-terrace-wide.png",
       "default_view": false,
       "geometry_source": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+          "sha256": "0d97a488d0b2672fe42c78601f9f2ac9aa1535fa0d9783acbd9a696d05bc4f22",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-evening",
+          "note": "Fitted to the photograph, about 5 px average error on the stair room.",
+          "level": "roof",
+          "planEye": [
+            4.682,
+            0.349,
+            1.351
+          ],
+          "planTarget": [
+            1.022,
+            9.619,
+            0.802
+          ],
+          "verticalFov": 57.97
+        },
         "source_photo": {
-          "path": "interiors/images/15-terrace-wide.png",
-          "git_commit": "5e88ccde0f47000f5083abeeb9461b56be3e5d71",
-          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/15-terrace-evening.png",
+          "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
           "size": [
             1531,
             1027
@@ -1888,24 +1970,90 @@
         }
       },
       "style_source": [
-        "interiors/images/02-living-evening.png",
-        "interiors/images/06-kitchen-wide.png"
+        "interiors/images/15-terrace-evening.png",
+        "interiors/images/20-exterior-rear-backyard-wide.png"
       ],
-      "review": "The pergola, festoon lights and direct sun shadows are gone. Two matching wall lights, concealed bench lighting, two downward lights on the right planter and one beside the left planter frame the open floor. The original charcoal railing, stair room, seating and planting read consistently. Fine grout lines and the planter edge vary slightly from the daylight source.",
+      "review": "The gate is closed and the floor in front is clear. The oak slats continue above the ivory bench back. The potted palm sits beyond the gate, and the low light has moved onto the stair-room wall. The higher guard follows the rear edge and corner. The right pot moves inward, with its clearance partly obscured by perspective.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "terrace_evening_generation_history",
-      "prompt_id": "2026-12-18-terrace-evening",
+      "prompt_key": "terrace_water_yard_generation_history",
+      "prompt_id": "2026-12-18-terrace-water-yard-15-terrace-evening",
       "dimension_review": {
-        "source": [
-          1531,
-          1027
-        ],
         "output": [
           1531,
           1027
         ],
-        "processing": "Resampled from 1532 × 1027 to the original 1531 × 1027 canvas with sips."
+        "processing": "Resampled from 1533 × 1026 to 1531 × 1027 using sips.",
+        "source": [
+          1531,
+          1027
+        ]
+      },
+      "render_review": "The gate is closed and the floor in front is clear. The oak slats continue above the ivory bench back. The potted palm sits beyond the gate, and the low light has moved onto the stair-room wall. The higher guard follows the rear edge and corner. The right pot moves inward, with its clearance partly obscured by perspective.",
+      "superseded": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/15-terrace-evening.png",
+        "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+        "size": [
+          1531,
+          1027
+        ]
       }
+    },
+    "15-terrace-evening-opposite.png": {
+      "status": "assistant-reviewed",
+      "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+      "review": "The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide.",
+      "reviewed_at": "2026-12-18",
+      "method": "built-in-imagegen-sketch-to-render",
+      "revision": "2026-12-18-terrace-water-yard",
+      "presentation_revision": "2026-12-18-terrace-water-yard",
+      "user_approval": "pending",
+      "render_review": "The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide.",
+      "geometry_source": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+          "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-evening-opposite",
+          "level": "roof",
+          "planEye": [
+            5.0,
+            9.3,
+            1.95
+          ],
+          "planTarget": [
+            2.2,
+            3.6,
+            0.75
+          ],
+          "verticalFov": 68
+        }
+      },
+      "style_source": [
+        "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+        "interiors/images/15-terrace-evening.png",
+        "interiors/images/20-exterior-rear-backyard-wide.png",
+        "interiors/images/19-exterior-front-wide.png"
+      ],
+      "prompt_key": "terrace_water_yard_generation_history",
+      "prompt_file": ".source/image-release.json",
+      "prompt_id": "2026-12-18-terrace-water-yard-15-terrace-evening-opposite",
+      "dimension_review": {
+        "output": [
+          1531,
+          1027
+        ],
+        "processing": "Resampled from 1532 × 1027 to 1531 × 1027 using sips."
+      },
+      "default_view": false,
+      "variant_of": "15-terrace-wide.png",
+      "related_view": "15-terrace-evening.png"
     }
   },
   "approval": "Latest7November front upper-left window-height correction: assistant comparison complete; user acceptance pending. Earlier scoped approvals retained in history.",
@@ -20175,13 +20323,16 @@
     "terrace-evening-2026-12-18": {
       "date": "2026-12-18",
       "is_default": false,
-      "design": "The terrace lighting proposal shows early blue dusk and an open sky. Two warm up-and-down wall lights illuminate the ivory stair-room wall. Concealed lighting under the bench and low recessed lights wash the matte sand-coloured tiles. The proposed lights are not yet included in the 3D model or drawings, where the pergola remains part of the design.",
+      "design": "The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase.",
       "image": "images/15-terrace-evening.png",
       "variant_of": "images/15-terrace-wide.png",
-      "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
-      "prompt_key": "terrace_evening_generation_history",
+      "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+      "prompt_key": "terrace_water_yard_generation_history",
       "status": "assistant-reviewed",
-      "user_acceptance": "pending"
+      "user_acceptance": "pending",
+      "opposite_image": "images/15-terrace-evening-opposite.png",
+      "opposite_sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+      "initial_prompt_key": "terrace_evening_generation_history"
     }
   },
   "floor_mattress_refinement_generation_history": [
@@ -27209,6 +27360,630 @@
       "default_view": false,
       "status": "assistant-reviewed",
       "user_acceptance": "pending"
+    }
+  ],
+  "terrace_water_yard_generation_history": [
+    {
+      "id": "2026-12-18-terrace-water-yard-15-terrace-evening",
+      "image": "15-terrace-evening.png",
+      "date": "2026-12-18",
+      "order": 1,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Retouch Image 1 at its original camera, lighting and 1531 × 1027 canvas. Image 2 sets placement and proportions only. Image 3 gives the natural honey-oak tone of its drying-balcony slats only. Match Image 1 precisely outside these changes:\nAt the far corner of the large ivory stair-room wall (about x=746 in photo) install one CLOSED narrow 0.80 m wide gate, flush in the same vertical plane extending the wall toward the rear. The gate is 1.65 m high, slim vertical honey-oak slats with narrow visible gaps in a thin matte charcoal frame, slats full height down to near the floor, one small charcoal latch. As in Image 2 its perspective makes it appear narrow. Immediately PAST the gate along the same straight line add the screen, from gate to rear parapet, with ivory solid lower wall 0.90 m high (also the side bench back) and the SAME close vertical slats above, to the same continuous 1.65 m top line. Gate and screen are a low continuation of the wall, around two thirds storey height. No horizontal slats or opaque wood panels. A single white tank is fully screened, a trace through gaps at most, nothing above. No equipment or lights in yard.\nMove the large left potted palm just past the gate, against the screen, shortening the front end of the side bench to fit it. Keep the door to the yard visibly distinct and unobstructed, with open floor in front of gate. Keep the long cushioned rear bench and warm under-seat glow. Move the right large rounded planter nearest camera slightly inward, leaving about 0.5 m visible floor between it and railing, keep same pot and plant. Tall thin black vertical-bar railing BEHIND the rear bench and its far right return is now 1.55 m high, raising the top rail about 35 px. A vertical step back down to the original 1.10 m long right railing, with only a short higher portion behind the low foreground agave box. Keep bar design and spacing.\nMove the ONE low hooded light beside the left pot onto the STAIR-ROOM wall just before its far corner, at 0.30 m from floor, wash down onto gate approach. Erase its previous location and spill. Preserve BOTH existing up-and-down sconces, under-bench glow, two agave-box lights, lit open stair door, table and two woven chairs with rug, all other plants, original matte dry pale sand floor joints, palms and blue dusk sky. No new furniture or structures beyond the gate and screen. No pergola, textile shade, string lights, people or text.",
+      "brief": {
+        "path": "interiors/TERRACE_WATER_TANK_PROMPT.md",
+        "sha256": "fb659b4327010e1ac43751f6eb2bee12a61174c7cb3688531da2cee411e67046"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/15-terrace-evening.png",
+          "role": "Pre-edit photograph governing camera, crop, light and retained details",
+          "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/15-terrace-evening.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+          "role": "Model projection for placement and proportion",
+          "sha256": "0d97a488d0b2672fe42c78601f9f2ac9aa1535fa0d9783acbd9a696d05bc4f22",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Original rear overview for the honey-oak slats",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        }
+      ],
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+          "sha256": "0d97a488d0b2672fe42c78601f9f2ac9aa1535fa0d9783acbd9a696d05bc4f22",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-evening",
+          "note": "Fitted to the photograph, about 5 px average error on the stair room.",
+          "level": "roof",
+          "planEye": [
+            4.682,
+            0.349,
+            1.351
+          ],
+          "planTarget": [
+            1.022,
+            9.619,
+            0.802
+          ],
+          "verticalFov": 57.97
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/15-terrace-evening.png",
+          "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+          "size": [
+            1531,
+            1027
+          ]
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/15-terrace-evening.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-157c31cd-7eea-48b9-b1ed-db067069c96b.png",
+        "native_export": {
+          "sha256": "1f8b7355fab4d12e263724fb5919cbcfee8b25d8b3c836f7a90910505459075c",
+          "size": [
+            1533,
+            1026
+          ]
+        },
+        "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1533 × 1026 to 1531 × 1027 using sips.",
+      "review": "The gate is closed and the floor in front is clear. The oak slats continue above the ivory bench back. The potted palm sits beyond the gate, and the low light has moved onto the stair-room wall. The higher guard follows the rear edge and corner. The right pot moves inward, with its clearance partly obscured by perspective.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "source_target": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/15-terrace-evening.png",
+        "sha256": "dab3b275c83dfcf9c8d8be0e59948e907a600595be34bf083fb58a26a1b2d5b1",
+        "size": [
+          1531,
+          1027
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-terrace-water-yard-15-terrace-evening-opposite",
+      "image": "15-terrace-evening-opposite.png",
+      "date": "2026-12-18",
+      "order": 2,
+      "mode": "built-in-imagegen",
+      "use_case": "sketch-to-render",
+      "prompt": "Create a new photorealistic architectural photograph, landscape 1531 × 1027, of exactly the terrace in Image 2 from its OPPOSITE side at the same early blue dusk. Image 1 dictates new camera composition, layout and proportions: standing at the rear bench, eye level, looking towards the road, upright verticals. Faithfully transfer Image 2's materials, furniture, planters, fixtures, matte dry pale sand tile, warm practical lights and ambient exposure. Image 3 provides the stair-room rear face materials only, Image 4 neighborhood and roof edge materials only. \nRIGHT CLOSE foreground: cropped ivory side bench with the same warm concealed light washing its face under the pale cushions, backed by a 0.90 m high solid ivory wall and vertical honey-oak slats in a THIN charcoal frame rising from the wall to 1.65 m. The SAME left potted palm from Image 2 sits between bench and gate, retaining clear gate approach. Then one closed 0.80 m gate with matching close vertical slats all the way down to near floor with thin charcoal perimeter and small latch. Its top aligns with fixed screen; it meets the long ivory stair-room wall continuously. Tank hidden below the slats, no equipment showing. The rear stair-room face ABOVE the screen uses VERTICAL honey-oak boards and one small high rectangular charcoal-framed frosted window, ivory roof edge. The long ivory wall extending away on right has the small low hooded light by gate, two same small charcoal up-down sconces in line at same real height, and at far end the CLOSED plain honey-oak door with charcoal lever. Separate closed door and gate, no other openings.\nLEFT: long 1.10 m matte charcoal railing, with open vertical bars in the same spacing. Large round ivory palm planter about 0.5 m clear of the railing, and further ahead another LOW rectangular ivory planter box with agaves, TWO small warm hooded lights in its inward side, and the short taller 1.55 m railing run behind it. Front roof edge at far end has charcoal upright railing left and low ivory wall with charcoal cap right. Center is clear open pale sand floor with matching fine grout lines and lightly textured matte finish, no gloss. In the foreground crop the same light square tabletop, two woven chairs and neutral woven rug as indicated by Image 1. The terrace is open overhead.\nLook EAST away from sunset into deep soft blue with faint dusty pink low down. Dark, readable dense tropical trees and palms over the rail, one or two low neighboring roofs and a few subtle warm windows. No road surface, bright clouds, visible sun or golden horizon. Use only the same lights in Image 2, near areas gently warmed. Remove all placeholder floor marks in Image 1. No pergola, posts, string lights, added fixtures, people, water tank above screen, text or watermark.\nMatch Image 1’s camera more closely: the near vertical corner of the stair room is at around 65% of canvas width (x≈1000), its top around 25% of canvas height; the room stays on the right with ample sky above and to its left. The gate and screen are co-planar with the LONG ivory wall, receding to the right from its corner, forming one straight surface and matching its perspective, not a screen behind the wall or a gate on the rear oak face. Make the short tall guard behind the left agave box visibly step up and down with slim vertical charcoal bars. Exactly three low hooded lights across the whole picture: two in the agave box and one at the near end of the stair-room wall by gate. In particular there is no low light by the far closed oak door. The low ivory wall at the far end has a charcoal cap and ends at the railing; no additional bars above that wall.",
+      "brief": {
+        "path": "interiors/TERRACE_WATER_TANK_PROMPT.md",
+        "sha256": "fb659b4327010e1ac43751f6eb2bee12a61174c7cb3688531da2cee411e67046"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+          "role": "Model projection governing the new opposite camera and terrace layout",
+          "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 2,
+          "path": "/tmp/hensal-tank-1.png",
+          "role": "Reviewed forward dusk image governing the matching terrace design, lighting and finishes",
+          "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/15-terrace-evening.png"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Original rear overview for the stair-room cladding, roof edge and window",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 4,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+          "role": "Front exterior for the front roof edge and neighborhood context",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        }
+      ],
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+          "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-evening-opposite",
+          "level": "roof",
+          "planEye": [
+            5.0,
+            9.3,
+            1.95
+          ],
+          "planTarget": [
+            2.2,
+            3.6,
+            0.75
+          ],
+          "verticalFov": 68
+        }
+      },
+      "prior_attempts": [
+        {
+          "prompt": "Create a new photorealistic architectural photograph, landscape 1531 × 1027, of exactly the terrace in Image 2 from its OPPOSITE side at the same early blue dusk. Image 1 dictates new camera composition, layout and proportions: standing at the rear bench, eye level, looking towards the road, upright verticals. Faithfully transfer Image 2's materials, furniture, planters, fixtures, matte dry pale sand tile, warm practical lights and ambient exposure. Image 3 provides the stair-room rear face materials only, Image 4 neighborhood and roof edge materials only. \nRIGHT CLOSE foreground: cropped ivory side bench with the same warm concealed light washing its face under the pale cushions, backed by a 0.90 m high solid ivory wall and vertical honey-oak slats in a THIN charcoal frame rising from the wall to 1.65 m. The SAME left potted palm from Image 2 sits between bench and gate, retaining clear gate approach. Then one closed 0.80 m gate with matching close vertical slats all the way down to near floor with thin charcoal perimeter and small latch. Its top aligns with fixed screen; it meets the long ivory stair-room wall continuously. Tank hidden below the slats, no equipment showing. The rear stair-room face ABOVE the screen uses VERTICAL honey-oak boards and one small high rectangular charcoal-framed frosted window, ivory roof edge. The long ivory wall extending away on right has the small low hooded light by gate, two same small charcoal up-down sconces in line at same real height, and at far end the CLOSED plain honey-oak door with charcoal lever. Separate closed door and gate, no other openings.\nLEFT: long 1.10 m matte charcoal railing, with open vertical bars in the same spacing. Large round ivory palm planter about 0.5 m clear of the railing, and further ahead another LOW rectangular ivory planter box with agaves, TWO small warm hooded lights in its inward side, and the short taller 1.55 m railing run behind it. Front roof edge at far end has charcoal upright railing left and low ivory wall with charcoal cap right. Center is clear open pale sand floor with matching fine grout lines and lightly textured matte finish, no gloss. In the foreground crop the same light square tabletop, two woven chairs and neutral woven rug as indicated by Image 1. The terrace is open overhead.\nLook EAST away from sunset into deep soft blue with faint dusty pink low down. Dark, readable dense tropical trees and palms over the rail, one or two low neighboring roofs and a few subtle warm windows. No road surface, bright clouds, visible sun or golden horizon. Use only the same lights in Image 2, near areas gently warmed. Remove all placeholder floor marks in Image 1. No pergola, posts, string lights, added fixtures, people, water tank above screen, text or watermark.",
+          "inputs": [
+            {
+              "image_number": 1,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+              "role": "Model projection governing the new opposite camera and terrace layout",
+              "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+              "size": [
+                1536,
+                1024
+              ],
+              "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+              "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+            },
+            {
+              "image_number": 2,
+              "path": "/tmp/hensal-tank-1.png",
+              "role": "Reviewed forward dusk image governing the matching terrace design, lighting and finishes",
+              "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+              "size": [
+                1531,
+                1027
+              ],
+              "project_path": "interiors/images/15-terrace-evening.png"
+            },
+            {
+              "image_number": 3,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+              "role": "Original rear overview for the stair-room cladding, roof edge and window",
+              "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+              "size": [
+                1677,
+                938
+              ],
+              "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+              "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+            },
+            {
+              "image_number": 4,
+              "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/19-exterior-front-wide.png",
+              "role": "Front exterior for the front roof edge and neighborhood context",
+              "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+              "size": [
+                1678,
+                937
+              ],
+              "project_path": "interiors/images/19-exterior-front-wide.png",
+              "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+            }
+          ],
+          "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-05b65e8a-3b79-4dee-b31b-3926f3d2e59b.png",
+          "export": {
+            "sha256": "165ea794efa0949b6a7f4e1fef964a4797724b7dec2ad5eef7d46fa36cb9d3ce",
+            "size": [
+              1533,
+              1026
+            ]
+          },
+          "review": "The room filled more of the frame and the render introduced another low light near the far door."
+        }
+      ],
+      "final": {
+        "path": "interiors/images/15-terrace-evening-opposite.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-d04c1dab-a43d-4246-9f0c-02db70ebedae.png",
+        "native_export": {
+          "sha256": "bdbc930ce731288955039b25702146f7f7639d577a3bad89d2d548b8366a6502",
+          "size": [
+            1532,
+            1027
+          ]
+        },
+        "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1532 × 1027 to 1531 × 1027 using sips.",
+      "review": "The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending"
+    },
+    {
+      "id": "2026-12-18-terrace-water-yard-15-terrace-wide",
+      "image": "15-terrace-wide.png",
+      "date": "2026-12-18",
+      "order": 3,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Edit Image 1 in place at its exact 1531 × 1027 source crop and unchanged sunny daylight. Only update the screen, gate, planter locations, side bench, guard heights and lighting fittings. Image 2 gives geometry; Image 3 gives the finished look of this SAME terrace in dusk, including the gate and trim. KEEP Image 1's entire charcoal pergola, all posts, bamboo shade, festoon lights and their daylight shadows, its original framing and tile joint grid, stair room with open door and all other scene content. \nImmediately past the far corner of the long ivory stair-room wall, continuing exactly in its plane and perspective, add the 0.80 m wide CLOSED gate, 1.65 m tall, its closely spaced thin vertical honey-oak slats full height inside a thin charcoal surround, small latch. Then adjoining beyond it in the same line to the rear parapet, 0.90 m solid ivory wall behind the slightly shortened side bench, topped by matching vertical closely spaced honey-oak slats with narrow gaps in a thin charcoal frame, sharing gate's 1.65 m top. White tank stays entirely screened, nothing projects above. Move original left pot past the gate against screen before shortened side bench, with clear access to gate. Keep long rear bench, original cushions and furniture. Move near-right round pot slightly inboard so about 0.5 m of floor is visible behind it. Keep existing plants, pots, agave box. Raise matte charcoal thin vertical bar guard behind rear bench and around its far right return 0.45 m above current, same spacing, create a distinct step down to original height farther forward. A short high stretch behind agave box only. Preserve planter heights and pale sand matte outdoor tile with original joints.\nAdd exactly two slim matte charcoal up/down sconces on the exposed stair-room wall in positions from Image 3. On THAT wall near its far corner put exactly one small hooded low light at 0.3 m above floor. Put both small low fittings in the inward-facing face of the EXISTING foreground right agave box. All these fixtures and the concealed under-bench lighting are SWITCHED OFF, no added light pools, keep natural source lighting. No changes to camera, sky, sun, door, plants or other architecture and no new accessories.",
+      "brief": {
+        "path": "interiors/TERRACE_WATER_TANK_PROMPT.md",
+        "sha256": "fb659b4327010e1ac43751f6eb2bee12a61174c7cb3688531da2cee411e67046"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/15-terrace-wide.png",
+          "role": "Pre-edit photograph governing camera, crop, light and retained details",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/15-terrace-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+          "role": "Model projection for placement and proportion",
+          "sha256": "a6d6b3452a784f59d4d1195cb8e687a395339a4566fb18e6910a67b52aeda4b7",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 3,
+          "path": "/tmp/hensal-tank-1.png",
+          "role": "Reviewed forward dusk image governing the matching terrace design, lighting and finishes",
+          "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+          "size": [
+            1531,
+            1027
+          ],
+          "project_path": "interiors/images/15-terrace-evening.png"
+        }
+      ],
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+          "sha256": "a6d6b3452a784f59d4d1195cb8e687a395339a4566fb18e6910a67b52aeda4b7",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "15-terrace-wide",
+          "level": "roof",
+          "planEye": [
+            4.682,
+            0.349,
+            1.351
+          ],
+          "planTarget": [
+            1.022,
+            9.619,
+            0.802
+          ],
+          "verticalFov": 57.97
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/15-terrace-wide.png",
+          "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+          "size": [
+            1531,
+            1027
+          ]
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/15-terrace-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-5142d5fe-a23b-44b1-8728-d73930f0b546.png",
+        "native_export": {
+          "sha256": "6d5b6c4a53344ca65908f27632d17d43ca54cb4778cae211abdee78b4c97aa89",
+          "size": [
+            1532,
+            1027
+          ]
+        },
+        "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af",
+        "size": [
+          1531,
+          1027
+        ]
+      },
+      "processing": "Resampled from 1532 × 1027 to 1531 × 1027 using sips.",
+      "review": "The daylight view includes the matched gate and screen, relocated planters, rear guard and unlit wall and low-level fittings. The original pergola, bamboo shade, festoon lights and directional daylight remain visible.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "source_target": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/15-terrace-wide.png",
+        "sha256": "30f065a3ffadf016d8bdf9db16255167396a670008547dcdd697f2499906c58b",
+        "size": [
+          1531,
+          1027
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-terrace-water-yard-20-exterior-rear-backyard-wide",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "date": "2026-12-18",
+      "order": 4,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Retouch Image 1 only at the roof railing, at original 1677 × 938 dimensions, camera and exact crop. Use Image 2 only for the two roof guard heights and alignment. Keep Image 1's existing pergola, bamboo, terrace objects, stair room and small window, oak bands, exterior and lighting, entire garden and sky. At the very top only, raise the slim charcoal vertical-bar guard from its leftmost corner (x≈410) to the left edge of the rooftop stair room (x≈808). Its horizontal top rail goes about 0.45 m higher, approximately 40–50 image pixels, from y≈64 to y≈20. Extend its original same thin, regularly spaced vertical balusters upward; same bases, rest unchanged. ALSO raise the left side return rail to meet this same taller corner. Put a clear single vertical step DOWN at x≈808, where the stair room begins. Keep the right part of the existing railing at its current height, design and length, in front of the stair room and above the oak rooftop band. The higher left run may overlap existing pergola visually, but the pergola and all posts stay exactly as photographed. Image 2 omits it for clarity, do not copy that omission or any camera, cropping, building or scenery from Image 2. Tank and equipment completely hidden. Preserve every other element of Image 1, particularly roof and oak and all pixels away from the tiny railing area.",
+      "brief": {
+        "path": "interiors/TERRACE_WATER_TANK_PROMPT.md",
+        "sha256": "fb659b4327010e1ac43751f6eb2bee12a61174c7cb3688531da2cee411e67046"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/20-exterior-rear-backyard-wide.png",
+          "role": "Pre-edit photograph governing camera, crop, light and retained details",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "role": "Model projection for placement and proportion",
+          "sha256": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        }
+      ],
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+          "sha256": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "20-exterior-rear-backyard-wide",
+          "level": "ground",
+          "planEye": [
+            2.2,
+            17.8,
+            5.5
+          ],
+          "planTarget": [
+            2.2,
+            9.77,
+            3.05
+          ],
+          "verticalFov": 72
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+          "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+          "size": [
+            1677,
+            938
+          ]
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2fd5d94a-4c38-4eb8-a826-2f36841d525b.png",
+        "native_export": {
+          "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+          "size": [
+            1677,
+            938
+          ]
+        },
+        "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+        "size": [
+          1677,
+          938
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "source_target": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/20-exterior-rear-backyard-wide.png",
+        "sha256": "23cbef7ba46458e29dd125008b615204de10c92f474a57059ac4b24be99a28a4",
+        "size": [
+          1677,
+          938
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-terrace-water-yard-22-exterior-rear-utility-wide",
+      "image": "22-exterior-rear-utility-wide.png",
+      "date": "2026-12-18",
+      "order": 5,
+      "mode": "built-in-imagegen",
+      "use_case": "precise-object-edit",
+      "prompt": "Precise local edit of Image 1, preserving the exact oblique camera and 1678 × 937 canvas. Modify ONLY the visible thin charcoal ROOFTOP guard at the extreme top edge, above the oak rooftop strip and far above the drying-balcony guard. Use Image 2 for the projected roof guard step and Image 3 as the finished other angle. The roof guard section to the LEFT of the left edge of the rooftop stair room is higher by 0.45 m, with the same thin vertical bars extended up and the same slender charcoal rail higher, and part naturally clipped by the top of the photo. The height transitions with a short clean vertical step DOWN where the right-hand lower section (in front of the stair room) begins, at approximately x=710 to 750 in this angled image. See the two roof guard heights at the very top of Image 2. DO NOT raise the right-hand part or add any guard on another level. Do not zoom out to show the whole upper rail. Use original window, lights, curved charcoal frame, oak bands, wood color, lower drying railing, small white canopy and ground floor, and exactly the same warm dusk sky, outlines, trees, garden, lawn, paving, bins and brick pit. Keep all details outside that very small rooftop area pixel-identical in appearance. No tank or equipment visible, no other edit.",
+      "brief": {
+        "path": "interiors/TERRACE_WATER_TANK_PROMPT.md",
+        "sha256": "fb659b4327010e1ac43751f6eb2bee12a61174c7cb3688531da2cee411e67046"
+      },
+      "inputs": [
+        {
+          "image_number": 1,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/images/22-exterior-rear-utility-wide.png",
+          "role": "Pre-edit photograph governing camera, crop, light and retained details",
+          "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+          "size": [
+            1678,
+            937
+          ],
+          "project_path": "interiors/images/22-exterior-rear-utility-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 2,
+          "path": "/Users/hensaldeon/Documents/personal/dream-home/interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+          "role": "Model projection for placement and proportion",
+          "sha256": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690",
+          "size": [
+            1536,
+            1024
+          ],
+          "project_path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+          "git_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26"
+        },
+        {
+          "image_number": 3,
+          "path": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2fd5d94a-4c38-4eb8-a826-2f36841d525b.png",
+          "role": "Reviewed rear overview for the matching roof guard step",
+          "sha256": "37297e685acf341390ef4eea38bc90ed4b8aebce43d94c494d062d49500dea51",
+          "size": [
+            1677,
+            938
+          ],
+          "project_path": "interiors/images/20-exterior-rear-backyard-wide.png"
+        }
+      ],
+      "geometry_reference": {
+        "placement_guide": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+          "sha256": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690",
+          "role": "Model projection for placement and proportion"
+        },
+        "audit": {
+          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
+        },
+        "camera": {
+          "id": "22-exterior-rear-utility-wide",
+          "level": "ground",
+          "planEye": [
+            6.65,
+            13.6,
+            1.15
+          ],
+          "planTarget": [
+            1.8,
+            9.77,
+            1.9
+          ],
+          "verticalFov": 82
+        },
+        "source_photo": {
+          "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+          "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+          "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+          "size": [
+            1678,
+            937
+          ]
+        }
+      },
+      "prior_attempts": [],
+      "final": {
+        "path": "interiors/images/22-exterior-rear-utility-wide.png",
+        "generated_file": "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-9a40d24e-0303-4bf0-a0cb-bcf4d4c0cc8e.png",
+        "native_export": {
+          "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+          "size": [
+            1678,
+            937
+          ]
+        },
+        "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+        "size": [
+          1678,
+          937
+        ]
+      },
+      "processing": "Native imagegen PNG copied directly.",
+      "review": "The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight.",
+      "status": "assistant-reviewed",
+      "user_acceptance": "pending",
+      "source_target": {
+        "source_commit": "b0ff3c5e335da962d19d383f9d79128b2f4a9a26",
+        "path_at_commit": "interiors/images/22-exterior-rear-utility-wide.png",
+        "sha256": "9769b8c7c17f87257b7d5052390d94665a002caeddc523da9ce2c98389fa1b65",
+        "size": [
+          1678,
+          937
+        ]
+      }
     }
   ]
 }

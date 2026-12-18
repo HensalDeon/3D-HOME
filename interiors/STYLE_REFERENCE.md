@@ -6,7 +6,7 @@ Open the [visual reference board](STYLE_REFERENCE.html) for the photographs, pal
 
 ## Governing references
 
-**Terrace evening lighting proposal, 18 December.** The [dusk variant](images/15-terrace-evening.png) explores wall and bench lighting with an open sky. The [daylight terrace](images/15-terrace-wide.png) remains the reference for the pergola design. Assistant visual review complete. User acceptance pending. [Exact prompt and image hashes](.source/image-release.json). [Edit brief](TERRACE_EVENING_PROMPT.md).
+**Terrace water-tank yard and lighting, 18 December.** The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase. Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Edit brief](TERRACE_WATER_TANK_PROMPT.md). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
 
 **Projecting frames, rear canopy and balcony cladding, 17 December.** The rear curved charcoal frame projects 0.60 m in the model and meets the south corner. The rear work area has a separate white cantilevered canopy with a fine charcoal drip edge, a nominal 0.80 m projection and two warm lights. The front balcony’s north end uses horizontal honey-oak cladding on the face inside the balcony. The drawings and model govern the measured geometry. Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json).
 
