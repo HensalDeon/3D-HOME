@@ -1,5 +1,46 @@
 # Interior image register
 
+<!-- new-look -->
+## New look photographs · 19 December 2026
+
+The owner asked for the photos that show the outside to be made again for the Laterite and lime exterior, in their own folder. The old look photos stay as they are. Each is traced from a render of the new look model. The four outside views are in `drawings/exterior-v2/images`.
+
+| View | Visual review |
+|---|---|
+| [01-entrance-wide.png](images/new-look/01-entrance-wide.png) | Laterite wall, teak door, five-hole block wall on its plinth and three steps sit where the model has them. |
+| [14-balcony-wide.png](images/new-look/14-balcony-wide.png) | Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. A wall light was added on the end wall; it is not in the model. |
+| [15-terrace-wide.png](images/new-look/15-terrace-wide.png) | Finned stair room under one flat slab, shut door, open sky over the seating (the pergola is not part of the new look). |
+| [15-terrace-evening.png](images/new-look/15-terrace-evening.png) | The same terrace at dusk, made from the daylight photo. |
+| [15-terrace-evening-opposite.png](images/new-look/15-terrace-evening-opposite.png) | Looking back to the front: rail, plain parapet, fins, gate and frosted window match the model. |
+| [17-front-gallery-wide.png](images/new-look/17-front-gallery-wide.png) | Drawn at the true 1.03 m gallery width; the old photo shows it more than twice as wide. Straight rail and the block screen outside the glass. No curved frame. Bench, ledge, mirror, runner and curtain are staging. |
+| [18-rear-gallery-wide.png](images/new-look/18-rear-gallery-wide.png) | Straight rail, upright fins at the end, two high vents with the exhaust louvre. No charcoal frame. |
+
+Photo 17 (front gallery) was added after the first six, also at the owner's request. The other room photos show only planting or a little railing.
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Guides and prompts](.source/geometry/new-look-2026-12-19/new_look_jobs.py).
+
+<!-- /new-look -->
+
+## Front balcony with the oak ceiling, photo 14 · 19 December 2026
+
+The owner asked for the old look balcony photo to be made again with the oak ceiling of the plans. The earlier photo is in Git at `44335f4`.
+
+| View | Visual review |
+|---|---|
+| [14-balcony-wide.png](images/14-balcony-wide.png) | Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and is not in the model. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-balcony-oak-ceiling-2026-12-19/audit.json).
+
+## Front gallery at its true width, photo 17 · 19 December 2026
+
+The old photo 17 drew the 1.03 m wide front gallery more than twice too wide. The owner asked for it to be made again at the real width. The earlier photo is in Git at `44335f4`.
+
+| View | Visual review |
+|---|---|
+| [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. Bench, ledge, mirror, vase, lamp, runner, curtain and plant are staging and are not scheduled. |
+
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-gallery-true-width-2026-12-19/audit.json).
+
 ## Drying balcony door in photo 22 · 19 December 2026
 
 The owner found that photo 22 showed no door on the drying balcony and no room on it. The file was also still the 18 December version: the second-pass photo 22 described below never reached the images folder. The new photo is traced from a render of the v1 model, from a raised corner camera that sees the side wall.

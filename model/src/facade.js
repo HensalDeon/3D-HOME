@@ -36,6 +36,15 @@ export function cornerOutside(level,segment){
  const x=p.start[0]>1?Math.min(a.x,d.x):p.start[0],y=a.y<2?Math.min(a.y,d.y):Math.max(a.y,d.y);
  return [new THREE.Vector2(x,y),...curve];
 }
+// 19 Dec 2026: the oak behind the first-floor frame's two rounded north corners (corners.balconyInfill), from just
+// inside the band's outer edge to the oak strip. Points in elevation metres; make_ensuite_plans.py draws the same.
+export function balconyInfill(){
+ const p=facadeProfiles.first,f=fitout.exterior.facadeFrames.corners.balconyInfill,x1=fitout.exterior.facadeFrames.corners.oakStrip.box[0],off=p.width/2-.01;
+ const edge=i=>{const s=p.segments[i],c=new THREE.CubicBezierCurve(new THREE.Vector2(...p.segments[i-1].slice(-2)),new THREE.Vector2(s[1],s[2]),new THREE.Vector2(s[3],s[4]),new THREE.Vector2(s[5],s[6]));
+  return Array.from({length:49},(_,k)=>{const t=c.getTangent(k/48);return c.getPoint(k/48).add(new THREE.Vector2(-t.y,t.x).multiplyScalar(off));});};
+ const top=edge(3),low=edge(5),n=low.findIndex(v=>v.x<f.oakFrom),a=low[n-1],b=low[n],cut=new THREE.Vector2(f.oakFrom,a.y+(b.y-a.y)*(a.x-f.oakFrom)/(a.x-b.x)),V=(x,y)=>new THREE.Vector2(x,y);
+ return {top:[...top,V(x1,top.at(-1).y),V(x1,f.top),V(top[0].x,f.top)],bottom:[...low.slice(0,n),cut,V(f.oakFrom,f.bottom),V(x1,f.bottom),V(x1,low[0].y)]};
+}
 // Plan y of the wall face a frame stands on, and of its outer face.
 export function bandPlanY(level){
  const p=facadeProfiles[level];

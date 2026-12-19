@@ -198,10 +198,10 @@
     {
       "file": "images/17-front-gallery-wide.png",
       "group": "Passage and gallery",
-      "role": "The honey-oak balcony end wall appears through the gallery slider behind the chair and plant.",
-      "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18",
+      "role": "The gallery at its true 1.03 m width, with the honey-oak balcony end wall, oak ceiling and charcoal frame through the slider.",
+      "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-17-frames-canopy"
+      "presentation_revision": "2026-12-19-front-gallery-true-width"
     },
     {
       "file": "images/11-bathroom1-wide.png",
@@ -234,9 +234,9 @@
     {
       "file": "images/14-balcony-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Front balcony with horizontal honey-oak boards on the north end wall and its original charcoal sconce.",
-      "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
-      "presentation_revision": "2026-12-17-frames-canopy"
+      "role": "Front balcony at its true depth, with honey-oak boards on the ceiling, the north end wall and behind the frame corners, and its original charcoal sconce.",
+      "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4",
+      "presentation_revision": "2026-12-19-front-balcony-oak-ceiling"
     },
     {
       "file": "images/15-terrace-wide.png",

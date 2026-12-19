@@ -15,7 +15,22 @@ export const VIEWS=[
  {id:'v2-20-rear',eye:[2.2,21.5,5.4],at:[2.2,9.77,5.4],z:[-1.3,9.5]},
  {id:'v2-22-rear-corner',eye:[8.6,17.4,4.9],at:[2.9,9.6,4.9],z:[-1.2,9.7]},
 ];
-const W=1680,H=944,S=2,w=W*S,hh=H*S;
+// 19 Dec 2026: cameras of the new look photographs in interiors/images/new-look (--photos, or --view id). `hide`
+// leaves out what stands between the camera and the subject: the entrance is seen from the road, without its low wall and gate. `near` starts the picture at the balcony's end wall, with the
+// camera standing behind it, as the old photographs do. `v1` holds changes for the old look (--v1). The terrace door is drawn shut.
+const RF=6.45,FF=3.45;
+const PHOTOS=[
+ {id:'01-entrance-wide',eye:[4.15,-5.4,1.5],at:[4.15,0,1.5],z:[-.15,3.62],size:[1536,1024],hide:/^(road wall|gate pier|jaali road|gate leaf)/},
+ {id:'14-balcony-wide',eye:[2.75,.62,FF+1.45],at:[5.78,.62,FF+1.45],z:[FF-.55,FF+2.95],near:.52,size:[1536,1024],v1:{z:[FF-.42,FF+3.08]}},
+ {id:'15-terrace-wide',eye:[4.35,.25,RF+1.6],at:[3.0,6.5,RF+1.6],z:[RF-2.1,RF+3.7],size:[1536,1024]},
+ {id:'15-terrace-evening-opposite',eye:[4.25,9.35,RF+1.6],at:[3.2,3.0,RF+1.6],z:[RF-2.3,RF+3.5],size:[1536,1024]},
+ // Front gallery, 1.03 m wide. `props` are loose furniture from photograph 17, drawn to the real width: bench, ledge, mirror, runner, curtain.
+ {id:'17-front-gallery-wide',eye:[3.12,2.12,FF+1.42],at:[5.83,1.75,FF+1.42],z:[FF-.5,FF+2.98],size:[1680,944],gallery:true,props:[
+  [5.38,1.36,FF+.25,5.83,2.37,FF+.33,'#b39670'],[5.40,1.38,FF+.33,5.80,2.35,FF+.45,'#e0d8c8'],[5.80,1.36,FF+.45,5.83,2.37,FF+.72,'#b39670'],[4.75,2.17,FF+.62,5.38,2.375,FF+.76,'#b39670'],
+  [5.81,1.62,FF+1.02,5.83,2.18,FF+1.82,'#9fb0b4'],[3.4,1.55,FF,5.2,2.15,FF+.01,'#c9ab7c'],[5.50,1.36,FF,5.80,1.42,FF+2.75,'#e6dccb']]},
+ {id:'18-rear-gallery-wide',eye:[2.88,9.12,FF+1.5],at:[5.83,9.12,FF+1.5],z:[FF-.32,FF+3.22],near:.45,size:[1680,944]},
+];
+const photos=process.argv.includes('--photos');
 // --v1 renders the original curved-frame exterior from the same cameras (19 Dec 2026, for photo 22). Doors are
 // drawn shut.
 const v1=process.argv.includes('--v1');
@@ -45,23 +60,33 @@ if(v1){const {root}=house,gone=[];root.remove(house.structuralFrame,house.dimens
  for(const [a,b] of [[7.02,16],[-16,-6.2]])add(a,-3,0,b,-2.85,1.3,'#ddd8cd');
  add(8.4,.5,0,16,10.5,3.1,'#e4e0d7');add(8.2,.3,3.1,16.2,10.7,3.35,'#cfcabf');add(-16,1,0,-7.2,11,3.1,'#e4e0d7');add(-16.2,.8,3.1,-7,11.2,3.35,'#cfcabf');}
 house.root.updateMatrixWorld(true);
+if(photos||PHOTOS.some(v=>v.id===opt('--view'))){const d=openingsFor('roof').find(o=>o.kind==='door'),leaves=[];
+ house.levels.roof.traverse(o=>{if(!o.isMesh)return;const b=planBounds(o);if(b[0]>d.x+d.t-.06&&b[0]<d.x+d.t+.1&&b[3]-b[0]>.6&&b[4]-b[1]<.08&&b[5]-b[2]>1.8)leaves.push(o);});
+ if(leaves.length!==1)throw Error('terrace door leaf: '+leaves.length);const m=leaves[0].material;leaves[0].parent.remove(leaves[0]);
+ const o=new Mesh(new BoxGeometry(.045,d.height-.04,d.w-.07),new MeshStandardMaterial({color:'#9a6238'}));o.position.copy(house.V(d.x+d.t-.03,RF+d.height/2,d.y+d.w/2));house.root.add(o);house.root.updateMatrixWorld(true);}
+// The gallery's bedroom door is drawn shut, with the loose furniture, for photograph 17 only.
+const gallery=[];{const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));o.visible=false;house.root.add(o);gallery.push(o);};
+ for(const q of PHOTOS.find(v=>v.gallery).props)add(...q);add(3.39,2.43,FF,4.11,2.47,FF+2.06,'#b39670');add(4.02,2.385,FF+1.0,4.05,2.43,FF+1.03,'#33363a');house.root.updateMatrixWorld(true);}
 const light=new Vector3(.35,.75,.55).normalize();
 await mkdir(out,{recursive:true});
-for(const view of VIEWS.filter(v=>!opt('--view')||v.id===opt('--view'))){
+for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS].filter(v=>v.id===opt('--view')):VIEWS){
+ const view=v1?{...one,...one.v1}:one;
+ const [W,H]=view.size??[1680,944],S=2,w=W*S,hh=H*S,nr=view.near??.06;
+ for(const o of gallery)o.visible=!!view.gallery;
  const cam=new PerspectiveCamera();cam.position.copy(house.V(view.eye[0],view.eye[2],view.eye[1]));cam.lookAt(house.V(view.at[0],view.eye[2],view.at[1]));cam.updateMatrixWorld();
  const d=Math.hypot(view.at[0]-view.eye[0],view.at[1]-view.eye[1]),n=.05,t=(view.z[1]-view.eye[2])/d*n,b=(view.z[0]-view.eye[2])/d*n,half=(t-b)*W/H/2;
  const proj=new Matrix4().makePerspective(-half,half,t,b,n,100),depth=new Float32Array(w*hh).fill(Infinity),id=new Int32Array(w*hh),rgb=new Uint8Array(w*hh*3);
  for(let i=0;i<w*hh;i++){rgb[i*3]=205;rgb[i*3+1]=222;rgb[i*3+2]=236;}
  let key=0;
  house.root.traverse(o=>{
-  if(!o.isMesh||o.material.transparent)return;for(let p=o;p;p=p.parent)if(!p.visible)return;
+  if(!o.isMesh||o.material.transparent)return;if(view.hide){const b=planBounds(o);if(view.hide.test(o.name)||(b[4]<-1.7&&/^(jaali|rail)/.test(o.name)))return;}for(let p=o;p;p=p.parent)if(!p.visible)return;
   const pos=o.geometry.attributes.position,ix=o.geometry.index?.array??Array.from({length:pos.count},(_,i)=>i),world=[],view3=[];
   for(let i=0;i<pos.count;i++){const p=new Vector3().fromBufferAttribute(pos,i).applyMatrix4(o.matrixWorld);world.push(p);view3.push(p.clone().applyMatrix4(cam.matrixWorldInverse));}
   key+=8;
   for(let f=0;f<ix.length;f+=3){
    const [a,c,e]=[world[ix[f]],world[ix[f+1]],world[ix[f+2]]],nrm=c.clone().sub(a).cross(e.clone().sub(a)).normalize();
    const poly=[view3[ix[f]],view3[ix[f+1]],view3[ix[f+2]]],cl=[];
-   for(let i=0;i<3;i++){const p=poly[i],q=poly[(i+1)%3],ip=p.z<-.06,iq=q.z<-.06;if(ip)cl.push(p);if(ip!==iq)cl.push(p.clone().lerp(q,(-.06-p.z)/(q.z-p.z)));}
+   for(let i=0;i<3;i++){const p=poly[i],q=poly[(i+1)%3],ip=p.z<-nr,iq=q.z<-nr;if(ip)cl.push(p);if(ip!==iq)cl.push(p.clone().lerp(q,(-nr-p.z)/(q.z-p.z)));}
    if(cl.length<3)continue;
    const face=Math.abs(nrm.y)>.9?(nrm.y>0?1:2):Math.abs(nrm.x)>.9?(nrm.x>0?3:4):5,shade=.62+.38*Math.max(0,nrm.dot(light))+(face===2?-.05:0);
    const c3=o.material.color.clone().multiplyScalar(shade).getHex(),R=c3>>16,G=c3>>8&255,B=c3&255;
@@ -74,8 +99,8 @@ for(const view of VIEWS.filter(v=>!opt('--view')||v.id===opt('--view'))){
  // The balcony glass, laid over what is behind it.
  const panes=[];house.root.traverse(o=>{if(o.userData.tint)panes.push(o);});
  for(const o of panes){const b=new Box3().setFromObject(o),q=[[b.min.x,b.min.y],[b.max.x,b.min.y],[b.max.x,b.max.y],[b.min.x,b.max.y]].map(([x,y])=>{const v=new Vector3(x,y,(b.min.z+b.max.z)/2).applyMatrix4(cam.matrixWorldInverse),s=v.clone().applyMatrix4(proj);return [(s.x+1)*w/2,(1-s.y)*hh/2,-v.z];});
-  const sg=(a,c,x,y)=>(c[0]-a[0])*(y-a[1])-(c[1]-a[1])*(x-a[0]);if(q.some(v=>v[2]<.1))continue;const zn=Math.min(...q.map(v=>v[2]));
-  for(let y=Math.floor(Math.min(...q.map(v=>v[1])));y<Math.max(...q.map(v=>v[1]));y++)for(let x=Math.floor(Math.min(...q.map(v=>v[0])));x<Math.max(...q.map(v=>v[0]));x++){if(x<0||y<0||x>=w||y>=hh)continue;const s=q.map((a,i)=>Math.sign(sg(a,q[(i+1)%4],x,y)));if(!(s.every(v=>v>=0)||s.every(v=>v<=0)))continue;const i=y*w+x;if(depth[i]<zn-.05)continue;const t=o.userData.tint;for(const [c,v] of [[0,190],[1,222],[2,226]])rgb[i*3+c]=rgb[i*3+c]*(1-t)+v*t;}}
+  const sg=(a,c,x,y)=>(c[0]-a[0])*(y-a[1])-(c[1]-a[1])*(x-a[0]);if(q.some(v=>v[2]<.1))continue;const zAt=x=>Math.abs(q[1][0]-q[0][0])<1?q[0][2]:1/(1/q[0][2]+(1/q[1][2]-1/q[0][2])*(x-q[0][0])/(q[1][0]-q[0][0]));
+  for(let y=Math.floor(Math.min(...q.map(v=>v[1])));y<Math.max(...q.map(v=>v[1]));y++)for(let x=Math.floor(Math.min(...q.map(v=>v[0])));x<Math.max(...q.map(v=>v[0]));x++){if(x<0||y<0||x>=w||y>=hh)continue;const s=q.map((a,i)=>Math.sign(sg(a,q[(i+1)%4],x,y)));if(!(s.every(v=>v>=0)||s.every(v=>v<=0)))continue;const i=y*w+x;if(depth[i]<zAt(x)-.05)continue;const t=o.userData.tint;for(const [c,v] of [[0,190],[1,222],[2,226]])rgb[i*3+c]=rgb[i*3+c]*(1-t)+v*t;}}
  // Thin dark lines where the depth jumps or a face turns, then 2 x 2 averaging.
  const edge=(i,j)=>id[i]!==id[j]&&(Math.abs(depth[i]-depth[j])>.03*Math.min(depth[i],depth[j])/10||(id[i]&7)!==(id[j]&7));
  const px=Buffer.alloc(W*H*3);

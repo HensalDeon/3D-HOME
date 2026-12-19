@@ -123,6 +123,8 @@ export function applyExteriorV2(h,{explorer=false}={}){
    for(let k=0;k<=n;k++){const u=a+k*step;clear(u,u+f.width,f.depth,M.teak);if(k<n)clear(u+f.width,u+step,.006,M.backing);}};
   fins('x',0,2.2,2.15,-1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y<4));fins('x',0,2.2,6.25,1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y>4));
   fins('y',2.15,6.25,0,-1,p.top,[]);fins('y',2.15,6.25,2.2,1,f.z[0],ro.filter(o=>o.axis==='v'&&o.x>1));}
+ // 19 Dec 2026: the stair-room wall lights sit on the fins, not inside them (the low one had disappeared).
+ h.levels.roof.traverse(o=>{if(!o.isMesh||(o.material!==materials.noir&&o.material!==materials.glow))return;const b=planBounds(o);if(b[0]>=2.195&&b[3]<=2.31&&b[1]>2.15&&b[4]<6.25)o.position.x+=v2.stairRoof.fins.depth;});
  // ---- South window hoods.
  for(const level of ['ground','first'])for(const o of openingsFor(level).filter(o=>o.axis==='v'&&o.x<1&&o.kind==='window')){const d=v2.hoods,z=LEVELS[level]+o.sill+o.height+.05;box(o.x-d.projection,o.y-d.overhang,z,o.x,o.y+o.w+d.overhang,z+d.thickness,M.edge,'lime hood');}
  // ---- Outside doors, shut: entrance, rear work area, and the master's side door to the drying balcony.

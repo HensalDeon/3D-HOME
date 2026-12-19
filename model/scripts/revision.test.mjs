@@ -5,7 +5,7 @@ import {wallPieces,openingsFor,stairTreads,stairLandingExtensions,rooms,plan,STA
 import * as baseline from '../revisions/baseline-v4/geometry.js';
 import {revision,storageWallOpenings} from '../src/revision.js';
 import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js';
-import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY} from '../src/facade.js';
+import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY,balconyInfill} from '../src/facade.js';
 import {MeshBasicMaterial,Raycaster,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
 import {applyExteriorV2,planBounds,roomChanges,mergeSkin} from '../src/exterior-v2.js';
@@ -1018,6 +1018,25 @@ test('each part of the new look sits with its own floor, facade or site',()=>{
  assert.equal(h.rearBoundary.children.length,2);assert.equal(h.levels.roof.getObjectByName('cover').children.length,2);
  // No stair-room fin may show through the outer face of the south parapet.
  h.levels.roof.traverse(o=>{if(o.name!=='stair-room fin')return;const b=planBounds(o);if((b[4]<=2.151||b[1]>=6.249)&&b[0]<exteriorV2.parapet.thickness)assert.ok(b[2]>=exteriorV2.parapet.top-1e-6);});
+ // Every light on the finned stair-room wall stands clear of the fins.
+ {let n=0;h.levels.roof.traverse(o=>{if(!/^terrace (low|up-and-down) light$/.test(o.name))return;const b=planBounds(o);if(b[0]<2.4){n++;assert.ok(b[0]>=2.2+exteriorV2.stairRoof.fins.depth-1e-6,o.name);}});assert.equal(n,3);}
  const box=()=>new Box3().setFromObject(h.root),a=box();mergeSkin(h);const c=box();assert.ok(a.min.distanceTo(c.min)<1e-5&&a.max.distanceTo(c.max)<1e-5);
  let n=0;for(const g of h.skinGroups)n+=g.children.length;assert.ok(n<80,`${n} merged pieces`);
+});
+// 19 Dec 2026: the owner saw hollow corners beside the first-floor front frame in the explorer, where photographs 19
+// and 21 show oak. Looking straight at the front, nothing open may remain between the frame, the oak strip and the floor line.
+test('oak fills the first-floor frame corners and no slot stays open under the frame',()=>{
+ const h=createHouse();h.root.updateMatrixWorld(true);const c=fitout.exterior.facadeFrames.corners,ray=new Raycaster(),facade=h.facades.find(f=>f.level==='first').group;
+ const hit=(x,z)=>{ray.set(h.V(x,z,-3),new Vector3(0,0,-1));return ray.intersectObject(facade,true)[0]?.object;};
+ const oak=new Set([h.materials.wood,h.materials.grain]),outline=bandOutline('first'),inBand=(x,z)=>{let r=false;for(let i=0,j=outline.length-1;i<outline.length;j=i++){const a=outline[i],b=outline[j];if((a.y>z)!==(b.y>z)&&x<(b.x-a.x)*(z-a.y)/(b.y-a.y)+a.x)r=!r;}return r;};
+ const outside={top:(x,z)=>z>5.6&&x>4.8,bottom:(x,z)=>z<4.25&&x>=c.balconyInfill.oakFrom};let seen=0;
+ for(const [where,pts] of Object.entries(balconyInfill())){const xs=pts.map(p=>p.x),zs=pts.map(p=>p.y);near(Math.max(...xs),c.oakStrip.box[0]);
+  assert.ok(where==='top'?Math.abs(Math.max(...zs)-c.oakStrip.top)<1e-9:Math.abs(Math.min(...zs)-c.oakStrip.bottom)<1e-9);}
+ // March left from the strip at each height until the band is met: every step must be oak.
+ for(let z=3.42;z<6.29;z+=.02)for(let x=5.63;x>c.balconyInfill.oakFrom+.005;x-=.01){if(inBand(x,z))break;if(!outside.top(x,z)&&!outside.bottom(x,z))continue;assert.ok(oak.has(hit(x,z)?.material),`open at x ${x.toFixed(2)}, +${z.toFixed(2)} m`);seen++;}
+ assert.ok(seen>300,String(seen));
+ for(let x=3.27;x<c.balconyInfill.oakFrom;x+=.05)for(const z of [3.42,3.5,3.57])assert.ok(hit(x,z),`slot under the frame at x ${x.toFixed(2)}`);
+ // The glass rail stays behind the oak, so no post or pane shows in front of it.
+ assert.ok(c.balconyInfill.railY-.015>=c.balconyInfill.y[1]-1e-9);ray.set(h.V(5.5,3.6,-3),new Vector3(0,0,-1));assert.ok(oak.has(ray.intersectObject(h.levels.first,true)[0].object.material));
+ near(c.oakStrip.bottom,3.45+fitout.exterior.facadeFinish.firstBottom);
 });

@@ -1,6 +1,6 @@
 import {addTvJoineryPreview} from './tv-joinery-preview.js';
 import * as THREE from 'three';
-import {facadeBand,bandOutline,cornerOutside} from './facade.js';
+import {facadeBand,bandOutline,cornerOutside,balconyInfill} from './facade.js';
 import {revision} from './revision.js';
 import storage from './storage-layout.json' with {type:'json'};
 import fitout from './fitout-layout.json' with {type:'json'};
@@ -435,7 +435,7 @@ export function createHouse(){
    furniture(g,level,z);
    // 17 Dec 2026: the balcony's north end is a solid wall (a drawing wall command), not a glass side rail.
    // The front rail now stops at the balcony's oak pier (fitout corners.balconyPier).
-   if(level==='first'){rail(g,3.25,0,fitout.exterior.facadeFrames.corners.balconyPier.box[0],0,z,1.1,true);rail(g,3.25,9.63,5.85,9.63,z,1.1);}
+   if(level==='first'){const c=fitout.exterior.facadeFrames.corners,y=c.balconyInfill.railY;rail(g,3.25,y,c.balconyPier.box[0],y,z,1.1,true);rail(g,3.25,9.63,5.85,9.63,z,1.1);}
    const facade=new THREE.Group();g.add(facade);facades.push({group:facade,level});
    // Front finishes are split around the scheduled window so they never seal its aperture.
    const o=openingsFor(level).find(o=>o.axis==='h'&&o.y===0&&o.kind==='window');
@@ -468,6 +468,13 @@ export function createHouse(){
     // 17 Dec 2026: flat on the wall from the frame's north leg to the north face. A 0.60 m deep oak
     // return was tried and rejected the same day; photograph 19 shows a flat strip.
     {const r=fitout.exterior.facadeFrames.corners.oakStrip;cladding(facade,r.box[0],r.box[1],r.box[2],r.box[3],r.bottom,r.top);}
+    // 19 Dec 2026: the same oak fills the frame's rounded north corners, and plain wall closes the slot under it.
+    {const c=fitout.exterior.facadeFrames.corners,f=c.balconyInfill,[y0,y1]=f.y;
+     for(const [where,pts] of Object.entries(balconyInfill())){
+      const m=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(pts),{depth:y1-y0,bevelEnabled:false}),materials.wood);m.position.set(-3,0,4.85-y1);m.name=`oak balcony corner ${where}`;m.castShadow=m.receiveShadow=true;facade.add(m);
+      // Board joints at the strip's heights, cut to the curve.
+      for(let h=c.oakStrip.bottom+.13;h<c.oakStrip.top;h+=.13){const xs=[];pts.forEach((a,i)=>{const b=pts[(i+1)%pts.length];if((a.y<=h)!==(b.y<=h))xs.push(a.x+(b.x-a.x)*(h-a.y)/(b.y-a.y));});if(xs.length>1)box(facade,Math.min(...xs),y0-.001,Math.max(...xs),y0,h,h+.004,materials.grain);}}
+     box(facade,f.white[0],y0,f.white[1],y1,f.bottom,f.whiteTop,materials.wall).name='white wall under balcony frame';}
     // The balcony face of the oak pier is clad in the same oak, as in photograph 19.
     {const p=fitout.exterior.facadeFrames.corners.balconyPier,b=p.innerOak;cladding(facade,b[0],b[1],b[2],b[3],p.bottom,p.top);}
     // White band under the first-floor front window, only where its sill leaves room for one.

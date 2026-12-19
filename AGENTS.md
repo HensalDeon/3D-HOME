@@ -32,7 +32,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (51 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (52 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
@@ -51,7 +51,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 51/51 (or more if you add tests)
+npm test                                      # must be 52/52 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -123,6 +123,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - The south-west corner is the water-tank yard: one 1,000 litre tank (six people at 150 litres is 900 litres a day), space for a second, a 0.80 m gate, and a screen 1.65 m high (0.90 m ivory wall with oak-tone slats above). The tank must stay hidden from the terrace and from the rear view in photo 20.
   - The bench is an L along the screen and the rear parapet; there is a low planter box on the north side. The guard is 1.55 m beside the bench, corner planter and planter box, and 1.10 m elsewhere.
   - Two up-and-down wall lights, a hidden bench light and three low hooded lights. The pergola is a later phase, kept in the model and drawings.
+- **19 Dec 2026, front balcony corners** (`corners.balconyInfill`): the owner saw hollow triangles beside the rounded north corners of the first-floor front frame. The oak strip's wood now fills both corners, as in photos 19 and 21, and runs down to the white line between the floors. Plain white wall closes the 0.13 m slot under the rest of the frame, and the glass rail stands 35 mm back, behind the oak.
 - **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
 
 - **Two exteriors, 19 Dec 2026:** the owner keeps both this one (v1) and [exterior v2](drawings/exterior-v2/README.md), and leans towards v1. Never overwrite v1 files with v2, and fix faults in v1 properly. The explorer shows both through an Old look / New look switch (owner approved, same day): v1 loads first, and `model/src/exterior-v2.js` builds v2 on a second copy of the house.
@@ -137,7 +138,8 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 19 Dec 2026)
 
-1. **New look photographs:** not started and not yet approved. If the owner wants them, save them beside the v1 photos, never over them.
-2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+1. **New look photographs:** all seven the owner approved on 19 Dec 2026 (01, 14, the three 15s, 17 and 18) are made, in `interiors/images/new-look/`, never over the v1 photos. They wait for the owner's review. The wall light on the balcony end wall in photos 14 (both looks) is not in the model.
+2. **Old look photos 14 and 17 (front balcony and gallery):** made again on 19 Dec 2026 from the model, waiting for the owner's review. 14 now has the oak ceiling, the oak-filled frame corners and the true 1.2 m depth; 17 has the true 1.03 m width.
+3. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
 Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a raised corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

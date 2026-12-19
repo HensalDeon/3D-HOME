@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-19",
+  "view": "14-balcony-wide.png",
+  "camera": {
+    "planEye": [
+      2.75,
+      0.62,
+      4.9
+    ],
+    "planAt": [
+      5.78,
+      0.62,
+      4.9
+    ],
+    "near": 0.52,
+    "command": "node scripts/exterior-v2-guides.mjs --v1 --view 14-balcony-wide"
+  },
+  "balcony": {
+    "planX": [
+      3.25,
+      5.6
+    ],
+    "planY": [
+      0,
+      1.2
+    ],
+    "clear_length_m": 2.35,
+    "depth_m": 1.2
+  },
+  "guide": {
+    "file": "14-balcony-wide.png",
+    "sha256": "38ea14c5330d1b799f1123f7ec1259fd2fedb8989cfabd90eb265fb5813f4160"
+  },
+  "note": "The camera stands behind the south end wall, which is left out (near). The rail glass is not drawn."
+}

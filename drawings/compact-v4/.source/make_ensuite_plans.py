@@ -598,6 +598,20 @@ def band_outline(level):
   left.append((x+nx,y+ny));right.append((x-nx,y-ny))
  return left+right[::-1]
 
+def balcony_infill():
+ # The two oak corners outside the first-floor frame's north curves, as in model/src/facade.js balconyInfill().
+ e=FITOUT['exterior']['facadeFrames'];f=e['profiles']['first'];g=e['corners']['balconyInfill'];x1=e['corners']['oakStrip']['box'][0]+.01;off=f['width']/2-.01
+ def edge(i):
+  a=f['segments'][i-1][-2:];v=f['segments'][i][1:];P=[a,v[0:2],v[2:4],v[4:6]];out=[]
+  for k in range(49):
+   t=k/48;u=1-t
+   x,z=[u**3*P[0][j]+3*u*u*t*P[1][j]+3*u*t*t*P[2][j]+t**3*P[3][j] for j in (0,1)]
+   dx,dz=[u*u*(P[1][j]-P[0][j])+2*u*t*(P[2][j]-P[1][j])+t*t*(P[3][j]-P[2][j]) for j in (0,1)];n=math.hypot(dx,dz)
+   out.append((x-dz/n*off,z+dx/n*off))
+  return out
+ top=edge(3);low=[q for q in edge(5) if q[0]>=g['oakFrom']]
+ return [top+[(x1,top[-1][1]),(x1,g['top']),(top[0][0],g['top'])],low+[(g['oakFrom'],low[-1][1]),(g['oakFrom'],g['bottom']),(x1,g['bottom']),(x1,low[0][1])]]
+
 def frame_band(p,level,rear=False):
  c=p.c;c.saveState();c.setFillColor(DARK);q=c.beginPath()
  for i,(x,z) in enumerate(band_outline(level)):
@@ -615,7 +629,8 @@ def elevation(p,rear=False,labels=True):
   p.fill_rect(0,.45,ff['groundCharcoal'][1],.45+ff['groundTop'],DARK)
   p.fill_rect(0,3.45+ff['firstBottom'],ff['firstCharcoal'][1],6.30,DARK)
   ffw=FRONT_FF[0]
-  timber(p,5.6,3.5,6,6.3)
+  fc=FITOUT['exterior']['facadeFrames']['corners'];st,bi=fc['oakStrip'],fc['balconyInfill']
+  timber(p,st['box'][0],st['bottom'],6,st['top'])
   # Elevated screen sits along the south wing, visible left at front and right at rear. At the front
   # it is warm-white render with downlights (25 Oct 2026); the rear screen stays oak.
   p.fill_rect(.05,6.35,3.25,7.20,WALL)
@@ -647,6 +662,13 @@ def elevation(p,rear=False,labels=True):
   for x in [4.67,5.28]:rr(p,x-.16,.62,.32,.40,.05,HexColor('#9c7a55'))
   for x in [3.8,5.0]:rr(p,x,3.72,.35,.45,.06,HexColor('#9c7a55'))
   p.line(.75,6.11,5.2,6.11,HexColor('#ead1a1'),1)
+  # 19 Dec 2026: oak behind the first-floor frame's rounded north corners, white wall under the rest of it
+  # (fitout corners.balconyInfill, as in model/src/facade.js).
+  p.fill_rect(bi['white'][0],bi['bottom'],bi['white'][1],bi['whiteTop'],WALL)
+  for pts in balcony_infill():
+   c=p.c;c.saveState();q=c.beginPath()
+   for i,(x,z) in enumerate(pts):(q.lineTo if i else q.moveTo)(p.X(x),p.Y(z))
+   q.close();c.clipPath(q,stroke=0,fill=0);timber(p,bi['oakFrom']-.4,st['bottom'],st['box'][0]+.01,st['top']);c.restoreState()
   frame_band(p,'ground');frame_band(p,'first')
  else:
   # Rear reference: open left balcony, short canopy downturn and tall right jamb.

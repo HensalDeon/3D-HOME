@@ -1,0 +1,20 @@
+"""19 Dec 2026: photograph 14 (old look) made again with the oak ceiling, the oak-filled frame corners and the true 1.2 m depth.
+ref1 = this folder's guide (model/scripts/exterior-v2-guides.mjs --v1 --view 14-balcony-wide), the authority for shape.
+ref2 = the previous photograph 14, for finishes, furniture, planting and light. ref3 = the remade photograph 17, for the oak ceiling and frame."""
+JOBS = {'14-balcony-old': """Turn ref1 into one photorealistic architecture photograph.
+ref1 is an exact 3D render of the real house and is the ONLY authority for shape: same camera, framing, perspective and proportions, and the same position, size and number of every wall, door upright, ceiling, railing, post and curved frame. Do not add, remove, move or resize anything architectural. Its flat colours and simple blocks stand for real materials and furniture.
+ref2 is an earlier photograph of this same balcony: match its materials, colours, furniture style, plants and light, but NOT its shape and NOT its white ceiling.
+ref3 shows the same balcony seen from indoors: match its oak-board ceiling and its charcoal frame.
+THIS VIEW: standing at one end of the front balcony, looking along it. The balcony is only about 1.2 metres deep; keep it exactly as narrow as ref1.
+- CEILING: the whole balcony ceiling is natural honey-oak boards, matt, fine grain, about 120 mm wide, running along the balcony, the same wood as the end wall, with two small warm round downlights. NOT white.
+- End wall: closed, floor to ceiling, horizontal honey-oak boards. One slim charcoal up-and-down wall light near its left side, as in ref2.
+- Right: the deep smooth matt charcoal frame with its large rounded corners, exactly the shape, depth and position of ref1. Between the end wall and the frame, and behind its rounded top and bottom corners, the same honey-oak boards fill everything up to the charcoal. No hollow, no gap, no white patch there.
+- In front of the frame, one straight run of clear glass railing with slim charcoal posts and a slim brown timber handrail exactly where ref1 shows them. The railing runs out of the picture at the near edge. Below it the small low off-white kerb of ref1.
+- Left: the charcoal framed sliding glass doors with clear glass, with exactly the uprights of ref1, a slim off-white wall strip between them and the oak end wall, oatmeal linen curtains and a pale empty-looking ivory room inside.
+- Furniture: two woven-cane armchairs in natural wood with oatmeal cushions where ref1 has chairs, a small dark round side table with a little potted plant between them, an oatmeal outdoor rug, and one leafy plant in a pale pot beside the end wall, clear of the railing.
+- Floor: large pale sandy stone-look tiles. Outside: coconut palms, green trees and bright sky where ref1 shows blue and grey.
+LIGHT: the soft warm morning light of ref2.
+LOOK: natural colour, true material scale, fine real texture, crisp straight verticals, calm and uncluttered, believable lens. No people, no text, no logos."""}
+JOBS['14-balcony-old-fix'] = """Correct ref1, a photograph. Keep its camera, framing, size, light, colours and every object not named below exactly as they are. Nothing moves. ref2 is an exact 3D render of the same place from the same camera; use it ONLY for the one corner named below.
+At the bottom right, between the oak end wall and the charcoal frame, seen through and beside the far end of the glass railing: the off-white kerb under the railing is wrong there, too tall and reaching the end wall. As in ref2, the same honey-oak boards as the end wall turn the corner and run right down to the floor, filling the space between the end wall and the rounded lower corner of the charcoal frame. The charcoal frame's lower corner curves down and forward in front of that oak, as in ref2. Nearer the camera the off-white kerb continues under the glass railing, but LOW, only about 170 mm high, half its present height; it starts only after the oak corner. The plant pot, glass, posts and handrail stay exactly where they are.
+Nothing else changes. Photorealistic, no people, no text."""

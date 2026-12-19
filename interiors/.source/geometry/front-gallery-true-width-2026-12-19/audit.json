@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-19",
+  "view": "17-front-gallery-wide.png",
+  "camera": {
+    "planEye": [
+      3.12,
+      2.12,
+      4.87
+    ],
+    "planAt": [
+      5.83,
+      1.75,
+      4.87
+    ],
+    "command": "node scripts/exterior-v2-guides.mjs --v1 --view 17-front-gallery-wide"
+  },
+  "gallery": {
+    "planX": [
+      3.25,
+      5.83
+    ],
+    "planY": [
+      1.35,
+      2.375
+    ],
+    "width_m": 1.025,
+    "length_m": 2.58
+  },
+  "guide": {
+    "file": "17-front-gallery-wide.png",
+    "sha256": "4b5244c551f17689f810f214df736a5000770fe9c13c798e016b60cabdc80783"
+  },
+  "note": "The bedroom door is drawn shut. Bench, ledge, mirror, runner and curtain in the guide are staging blocks, not in the model. The rail glass is not drawn."
+}

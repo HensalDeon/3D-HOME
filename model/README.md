@@ -1,12 +1,14 @@
 # Interactive model source
 
+**19 December 2026 oak at the front balcony corners.** The first-floor front frame curves away from the straight oak strip and left hollow corners. `balconyInfill()` in `facade.js` fills them with the same oak, cut to the curve, and a white wall closes the slot under the frame; the front elevation draws the same shapes. The glass rail moved 35 mm back so the oak hides its end post. A test looks straight at the front and fails if any gap opens there again.
+
 **19 December 2026 old/new look switch.** The owner keeps both exteriors, so the explorer has Old look and New look buttons under the title.
 - **Old look** loads first and is unchanged. **New look** (Laterite and lime) is a second `createHouse()`, dressed by `applyExteriorV2(house,{explorer:true})` the first time it is chosen.
 - **Sorting.** `sortIntoHouse()` puts each new part on its floor, facade, cover, furniture or site group, so floor views, wall height, cutaway and separated floors treat both looks alike. A new part without a home throws an error. `mergeSkin()` then joins about 1,300 pieces by material.
 - **Differences inside.** Only the front balcony changes: 2.53 m clear against 2.35 m (`roomChanges`). Rooms keep their wall colour; the lime render shows only in the outside view.
 - **Garden wall.** The new look has its 1.50 m walls. The West / rear view leaves the back one out and says so in the footer, because it would hide the rear door.
 - **Plan library.** It shows the sheets and PDF of the chosen look. `make_assets.py` writes `src/assets-v2.json`, so build `drawings/exterior-v2` before it. The standalone file is 23 MB.
-- **Tests.** Two new tests cover the unchanged rooms and the sorting; `browser-check.mjs` switches both ways and compares the old view pixel for pixel.
+- **Tests.** The stair-room wall lights stand on the fins, not inside them. Two new tests cover the unchanged rooms and the sorting; `browser-check.mjs` switches both ways and compares the old view pixel for pixel.
 
 **19 December 2026 rear frame matches the photographs.** The owner accepted rear photographs 20 and 22 and asked for the plans and model to be the same as the pictures.
 - **Rear frame.** The band is now 0.20 m thick; the two front frames stay 0.145 m. Its outer edges have not moved (outer face x = 0.13, top +6.36), so it grew inwards: the underside is +6.16 and the leg stands 0.17 m clear of the master's window.

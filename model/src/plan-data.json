@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "91f506e658828cd6cf61193b7aecd58bc21653a4ec20428496a2ceecb2cd8b3d",
+  "source_sha256": "ec6cd3f08ef0747e1bf6f565bdc97f80b495e20c84f3d8b5db58498b7c5d28ec",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -6851,8 +6851,24 @@
                 6.0,
                 -0.003
               ],
-              "bottom": 3.5,
+              "bottom": 3.4,
               "top": 6.3
+            },
+            "balconyInfill": {
+              "note": "19 Dec 2026, owner review of the 3D model: the first-floor frame's two rounded north corners left hollow triangles between the curve and the straight oak strip. Photographs 19 and 21 show the oak carrying on behind the frame. The same oak now fills both corners, flush with the strip, and the strip runs down 0.10 m further to the white line between the floors, level with the charcoal on the south half. The 0.13 m open slot under the rest of the frame is closed with plain white wall, as in photograph 19. The panels are 26 mm thick. The glass rail stands 35 mm behind the front face (railY), so its end post and glass do not show in front of the oak. Fixings to be designed.",
+              "railY": 0.035,
+              "oakFrom": 5.1,
+              "bottom": 3.4,
+              "top": 6.3,
+              "y": [
+                -0.006,
+                0.02
+              ],
+              "white": [
+                3.25,
+                5.1
+              ],
+              "whiteTop": 3.62
             },
             "balconyPier": {
               "box": [
