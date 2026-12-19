@@ -1165,7 +1165,7 @@
     "14-balcony-wide.png": {
       "status": "assistant-reviewed",
       "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4",
-      "review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and is not in the model.",
+      "review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day.",
       "reviewed_at": "2026-12-19",
       "revision": "2026-12-19-front-balcony-oak-ceiling",
       "method": "codex-cli-imagegen",
@@ -1176,7 +1176,7 @@
         "interiors/images/14-balcony-wide.png at Git 44335f4",
         "interiors/images/17-front-gallery-wide.png"
       ],
-      "render_review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and is not in the model.",
+      "render_review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day.",
       "geometry_source": {
         "path": "interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/14-balcony-wide.png",
         "sha256": "38ea14c5330d1b799f1123f7ec1259fd2fedb8989cfabd90eb265fb5813f4160",
@@ -30438,7 +30438,7 @@
             "role": "New look: materials and light only"
           }
         ],
-        "assistant_review": "Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. A wall light was added on the end wall; it is not in the model.",
+        "assistant_review": "Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. The wall light on the end wall, as in the old look photo, was added to the plans and model the same day.",
         "open_correction": null,
         "user_approval": "pending"
       },

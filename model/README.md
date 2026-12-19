@@ -1,5 +1,7 @@
 # Interactive model source
 
+**19 December 2026 balcony wall light.** Both looks' photographs 14 show a small charcoal up-and-down light on the front balcony's end wall, and the owner had it added. `fitout.exterior.balconyWallLight` holds it for both looks: 0.08 × 0.08 × 0.14 m, centre 1.95 m above the floor, 0.10 m from the sliding-door wall. It is on both first-floor plans. The elevations do not show it, because the curved frame or the block screen hides it from the road.
+
 **19 December 2026 oak at the front balcony corners.** The first-floor front frame curves away from the straight oak strip and left hollow corners. `balconyInfill()` in `facade.js` fills them with the same oak, cut to the curve, and a white wall closes the slot under the frame; the front elevation draws the same shapes. The glass rail moved 35 mm back so the oak hides its end post. A test looks straight at the front and fails if any gap opens there again.
 
 **19 December 2026 old/new look switch.** The owner keeps both exteriors, so the explorer has Old look and New look buttons under the title.

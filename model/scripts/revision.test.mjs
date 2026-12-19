@@ -996,6 +996,15 @@ test('terrace guard is 1.10 m above every fixed foothold and the wall lights are
  assert.equal(count('terrace up-and-down light'),2);assert.equal(count('terrace bench light'),2);assert.equal(count('terrace low light'),3);
  const door=openingsFor('roof').find(o=>o.kind==='door');for(const y of [...t.lights.upDown.y,...t.lights.low.stairWall])assert.ok(y>door.y+door.w&&y<6.25,'stair-wall lights clear the door');
 });
+// 19 Dec 2026: the owner had the wall light of both looks' photographs 14 added to the plans and model.
+test('the balcony wall light sits on the end wall in both looks, clear of the sliding door',()=>{
+ const l=fitout.exterior.balconyWallLight,fr=fitout.exterior.facadeFrames.corners,w=exteriorV2.sideWall,slider=openingsFor('first').find(o=>o.kind==='slider');
+ near(l.face,fr.balconyPier.innerOak[0]);
+ for(const [look,face] of [['old',l.face],['new',w.x[0]-w.lining]]){const h=createHouse();if(look==='new')applyExteriorV2(h,{explorer:true});h.root.updateMatrixWorld(true);
+  const found=[];h.levels.first.traverse(o=>{if(o.name==='balcony wall light')found.push(planBounds(o));});assert.equal(found.length,1,look);const b=found[0];
+  assert.ok(Math.abs(b[3]-face)<1e-6,look+' light touches the wall');assert.ok(b[0]>=slider.x+slider.w,'clear of the sliding door');
+  assert.ok(b[4]<=1.2&&b[1]>=0&&b[2]>=LEVELS.first+1.8,'on the end wall, at least 1.80 m above the floor');}
+});
 // 19 Dec 2026: the owner approved an old/new switch in the explorer and keeps both looks. The new one may change only
 // the outside, every new part must follow its own floor, and building it must leave the old house alone.
 test('the new look keeps every room, wall and opening, and leaves the old house alone',()=>{

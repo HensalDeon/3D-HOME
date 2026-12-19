@@ -449,6 +449,9 @@ def first(p):
  p.text(4.95,1.9,'FRONT GALLERY',5.5,col=MUTED)
  p.chair(4.30,.62,.42);p.chair(5.05,.62,.42)
  fo=room_boxes('FF')['front_outdoor'];p.text(4.4,.20,'FRONT BALCONY %.3f x %.3f'%(fo[2]-fo[0],fo[3]-fo[1]),6,True)
+ # 19 Dec 2026: the up-and-down wall light on the balcony's end wall, as in photograph 14.
+ wl=FITOUT['exterior']['balconyWallLight'];d,w,_=wl['size'];p.fill_rect(wl['face']-d,wl['y']-w/2,wl['face'],wl['y']+w/2,DARK)
+ p.text(wl['face']-d-.05,wl['y']-.03,'WALL LIGHT +%.2f'%wl['height'],4.2,col=TEAL,align='r')
  p.line(3.4,9.07,5.6,9.07,MUTED,.5,dash=[2,2])
  p.line(3.4,9.32,5.6,9.32,MUTED,.5,dash=[2,2])
  label(p,4.48,8.78,'REAR DRYING',clear_size(room_boxes('FF')['rear_outdoor']))

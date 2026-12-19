@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "ec6cd3f08ef0747e1bf6f565bdc97f80b495e20c84f3d8b5db58498b7c5d28ec",
+  "source_sha256": "920511842924949760871b19f8d90b32677abd11ef365d4b6140d8adc85e909e",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -3866,6 +3866,30 @@
         "kwargs": {}
       },
       {
+        "op": "fill_rect",
+        "args": [
+          5.514,
+          1.06,
+          5.594,
+          1.1400000000000001,
+          "#42494d"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "text",
+        "args": [
+          5.464,
+          1.07,
+          "WALL LIGHT +1.95",
+          4.2
+        ],
+        "kwargs": {
+          "col": "#197a77",
+          "align": "r"
+        }
+      },
+      {
         "op": "line",
         "args": [
           3.4,
@@ -7168,6 +7192,19 @@
             ],
             "thickness": 0.015
           }
+        },
+        "balconyWallLight": {
+          "date": "2026-12-19",
+          "face": 5.594,
+          "y": 1.1,
+          "height": 1.95,
+          "size": [
+            0.08,
+            0.08,
+            0.14
+          ],
+          "finish": "small matte charcoal up-and-down light, warm white 2700-3000 K, IP65, as on the terrace",
+          "note": "19 Dec 2026, owner decision: the wall light in both looks' photographs 14 is now in the plans and model. It sits on the front balcony's wood-lined end wall, 0.10 m from the sliding-door wall. height is its centre above the first floor; size is projection, width, height. face is the old look's oak; in the new look it sits on that wall's teak-tone lining (exterior-v2.json sideWall). The conduit goes in before the boards. From the road the curved frame or the block screen hides it, so the elevations do not show it."
         },
         "frontBalconySoffit": {
           "date": "2026-12-18",

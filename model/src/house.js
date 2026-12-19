@@ -477,6 +477,9 @@ export function createHouse(){
      box(facade,f.white[0],y0,f.white[1],y1,f.bottom,f.whiteTop,materials.wall).name='white wall under balcony frame';}
     // The balcony face of the oak pier is clad in the same oak, as in photograph 19.
     {const p=fitout.exterior.facadeFrames.corners.balconyPier,b=p.innerOak;cladding(facade,b[0],b[1],b[2],b[3],p.bottom,p.top);}
+    // 19 Dec 2026: the up-and-down wall light of photograph 14, on that oak (fitout balconyWallLight).
+    {const l=fitout.exterior.balconyWallLight,[d,w,t]=l.size,c=z+l.height,a=l.face-d,y0=l.y-w/2,y1=l.y+w/2;box(facade,a,y0,l.face,y1,c-t/2,c+t/2,materials.noir).name='balcony wall light';
+     for(const s of [-1,1])box(facade,a+.01,y0+.01,l.face-.01,y1-.01,c+s*t/2-.004,c+s*t/2+.004,materials.glow).name='balcony wall light glow';}
     // White band under the first-floor front window, only where its sill leaves room for one.
     if(o.sill>.4)box(facade,.55,-.005,2.94,0,3.75,z+o.sill-.05,materials.wall);
     // Rear canopy is an open-bottom return; the drying balcony remains open. 17 Dec 2026: it is one

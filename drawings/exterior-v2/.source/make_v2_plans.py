@@ -540,6 +540,7 @@ def main():
     ex = house.FITOUT['exterior']['facadeFrames']['planExtents']  # dashed overhead lines only; in memory, not in the v1 file
     # The v1 balcony pier shrinks to the side wall, so the clear balcony width on the plan is the v2 one.
     house.FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box'][0] = X['sideWall']['x'][0]
+    house.FITOUT['exterior']['balconyWallLight']['face'] = round(X['sideWall']['x'][0]-X['sideWall']['lining'], 3)
     ex.update(groundFront=X['ledge']['x'], firstFront=X['eave']['x'], firstRear=X['eave']['x'])
     dims = validate()
     draw = {'02-ground': house.ground_sheet, '03-first': house.first_sheet, '06-under-stair': house.detail_sheet}

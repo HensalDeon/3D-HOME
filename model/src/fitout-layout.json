@@ -386,6 +386,19 @@
         "thickness": 0.015
       }
     },
+    "balconyWallLight": {
+      "date": "2026-12-19",
+      "face": 5.594,
+      "y": 1.1,
+      "height": 1.95,
+      "size": [
+        0.08,
+        0.08,
+        0.14
+      ],
+      "finish": "small matte charcoal up-and-down light, warm white 2700-3000 K, IP65, as on the terrace",
+      "note": "19 Dec 2026, owner decision: the wall light in both looks' photographs 14 is now in the plans and model. It sits on the front balcony's wood-lined end wall, 0.10 m from the sliding-door wall. height is its centre above the first floor; size is projection, width, height. face is the old look's oak; in the new look it sits on that wall's teak-tone lining (exterior-v2.json sideWall). The conduit goes in before the boards. From the road the curved frame or the block screen hides it, so the elevations do not show it."
+    },
     "frontBalconySoffit": {
       "date": "2026-12-18",
       "box": [

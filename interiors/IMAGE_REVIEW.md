@@ -8,7 +8,7 @@ The owner asked for the photos that show the outside to be made again for the La
 | View | Visual review |
 |---|---|
 | [01-entrance-wide.png](images/new-look/01-entrance-wide.png) | Laterite wall, teak door, five-hole block wall on its plinth and three steps sit where the model has them. |
-| [14-balcony-wide.png](images/new-look/14-balcony-wide.png) | Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. A wall light was added on the end wall; it is not in the model. |
+| [14-balcony-wide.png](images/new-look/14-balcony-wide.png) | Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. The wall light on the end wall, as in the old look photo, was added to the plans and model the same day. |
 | [15-terrace-wide.png](images/new-look/15-terrace-wide.png) | Finned stair room under one flat slab, shut door, open sky over the seating (the pergola is not part of the new look). |
 | [15-terrace-evening.png](images/new-look/15-terrace-evening.png) | The same terrace at dusk, made from the daylight photo. |
 | [15-terrace-evening-opposite.png](images/new-look/15-terrace-evening-opposite.png) | Looking back to the front: rail, plain parapet, fins, gate and frosted window match the model. |
@@ -27,7 +27,7 @@ The owner asked for the old look balcony photo to be made again with the oak cei
 
 | View | Visual review |
 |---|---|
-| [14-balcony-wide.png](images/14-balcony-wide.png) | Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and is not in the model. |
+| [14-balcony-wide.png](images/14-balcony-wide.png) | Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day. |
 
 Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-balcony-oak-ceiling-2026-12-19/audit.json).
 

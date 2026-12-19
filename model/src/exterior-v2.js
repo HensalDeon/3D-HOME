@@ -92,6 +92,9 @@ export function applyExteriorV2(h,{explorer=false}={}){
  {const w=v2.sideWall,[x0,x1]=w.x,s=v2.frontScreen,fx=w.frontX;
   for(const [a,b] of [[GF,FF-.15],[FF,RF-.15]]){box(x0,0,a,x1,1.20,b,M.lime,'side wall');box(x0-w.lining,0,a,x0,1.20,b,M.teak,'side wall lining');
    box(fx,s.y[1],a,x1,0,b,M.edge,'side wall');box(fx-w.lining,s.y[1],a,fx,0,b,M.teak,'side wall lining');}
+  // 19 Dec 2026: the balcony wall light of photograph 14, on the lining. Size and height are shared with the old look.
+  {const l=fitout.exterior.balconyWallLight,[d,k,t]=l.size,c=FF+l.height,f=x0-w.lining,a=f-d,y0=l.y-k/2,y1=l.y+k/2;box(a,y0,c-t/2,f,y1,c+t/2,M.metal,'balcony wall light');
+   for(const q of [-1,1])box(a+.01,y0+.01,c+q*t/2-.004,f-.01,y1-.01,c+q*t/2+.004,materials.glow,'balcony wall light glow');}
   // The hollow block screen in front of it, on its plinth; the entrance steps stop at the plinth.
   for(const [a,b] of s.z)jaali('x',...s.x,a,b,...s.y,s.module,s.rib);
   box(s.x[0],s.y[0],0,s.x[1],0,GF,M.edge,'front screen plinth');
@@ -165,7 +168,7 @@ export function applyExteriorV2(h,{explorer=false}={}){
 // had: thin cladding and shades in `facades` (hidden on floor, cutaway and separated views), end walls, screens and
 // doors cut with the walls, rails and parapets on their floor, loose things with the furniture, the rest on the site.
 const SITE=/^(road wall|gate pier|boundary wall|well |cobble|entry slab|north path slab|work pad|lawn edge|frangipani)/;
-const FACADE=/^(front eave|rear eave|ledge|teak-tone soffit|window box|window fin|laterite|lime hood|stair-room fin)/;
+const FACADE=/^(balcony wall light|front eave|rear eave|ledge|teak-tone soffit|window box|window fin|laterite|lime hood|stair-room fin)/;
 const CUT=/^(side wall|jaali|rear screen|rear work door|front door|drying balcony door)/;
 const LOOSE=/^(plant pot|planting|clothes rail|laundry)/,FIXED=/^(balcony|rail|parapet|coping|front screen plinth|entrance step)/;
 function sortIntoHouse(h,g,box){
