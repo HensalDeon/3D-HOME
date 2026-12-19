@@ -112,12 +112,15 @@ function metricUVs(mesh,finish,done){
  uv.needsUpdate=true;
 }
 
+// 19 Dec 2026: called once per exterior (old, and new on first use); both share one light and texture set.
+let shared;
 export function applyRealism({renderer,scene,root}){
  // Image-based light from three's built-in room: soft fill in the corners and believable sheen on
  // oak, stone, glass and metal. Generated locally; no HDR file or network request.
- const pmrem=new THREE.PMREMGenerator(renderer);
- scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.5;pmrem.dispose();
- const tex=makeTextures(Math.min(8,renderer.capabilities.getMaxAnisotropy())),done=new WeakSet(),seen=new Set();
+ if(!shared){const pmrem=new THREE.PMREMGenerator(renderer);
+  scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.5;pmrem.dispose();
+  shared=makeTextures(Math.min(8,renderer.capabilities.getMaxAnisotropy()));}
+ const tex=shared,done=new WeakSet(),seen=new Set();
  root.updateMatrixWorld(true);
  root.traverse(o=>{
   if(!o.isMesh)return;const m=o.material,finish=m?.userData?.finish,t=tex[finish];if(!t)return;

@@ -32,8 +32,8 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (49 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
-| `drawings/compact-v4/interactive-3d.html` | Built standalone explorer. It is generated, and it embeds the sheets and the PDF. |
+| `model/scripts/*.test.mjs` | `npm test` (51 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
 | `interiors/.source/geometry/<topic>-<date>/` | Flat model renders, with an `audit.json`, used as placement guides for photo edits. |
@@ -45,12 +45,13 @@ Each step embeds the output of the one before it, so running them out of order s
 
 ```sh
 cd drawings/compact-v4/.source && /usr/bin/python3 make_complete_plans.py   # sheets, PDF, index.html, dimensions.json; runs validate()
+/usr/bin/python3 ../../exterior-v2/.source/make_v2_plans.py   # new look sheets and PDF; reads dimensions.json
 cd ../../../model
 /usr/bin/python3 scripts/extract_plan.py      # plan-data.json (includes the PDF sha256)
-/usr/bin/python3 scripts/make_assets.py       # src/assets.json (sheets + PDF)
+/usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 49/49 (or more if you add tests)
+npm test                                      # must be 51/51 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -114,7 +115,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - Front and rear windows have charcoal outer reveals, so no white wall edge shows around them.
   - The rear oak panel around the master's window sits on the real rear face (it had been buried inside the R8 wall) and runs from the south corner to the drying balcony.
 - **18 Dec 2026, slim rear frame** (owner review of photos 20 and 22):
-  - All three charcoal frames are 0.145 m thick. The rear one had been 0.21 m. Its south leg stands 0.15 m in from the corner, with the oak panel running past it to the corner and up to the frame's top edge.
+  - The two front charcoal frames are 0.145 m thick. The rear one went from 0.21 m to 0.145 m, and is 0.20 m since 19 Dec 2026 (see below). Its south leg stands 0.15 m in from the corner, with the oak panel running past it to the corner and up to the frame's top edge.
   - Its shape follows the October picture (`exterior-concept.png`): a wide soft right corner, a short curl at the north end with no hanging block, and oak running under the frame over the drying balcony.
   - Both first-floor balconies have full oak ceilings that meet the frame undersides, and the rear louvre screen rises to the ceiling.
   - The cover and sheet 12 show photos 19 and 20 directly, so run the pipeline again whenever either photo changes.
@@ -124,6 +125,10 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
   - Two up-and-down wall lights, a hidden bench light and three low hooded lights. The pergola is a later phase, kept in the model and drawings.
 - **Realism pass** (`4310048`): ambient occlusion was deliberately left out, for performance and because it complicates the cutaway, clipping and export.
 
+- **Two exteriors, 19 Dec 2026:** the owner keeps both this one (v1) and [exterior v2](drawings/exterior-v2/README.md), and leans towards v1. Never overwrite v1 files with v2, and fix faults in v1 properly. The explorer shows both through an Old look / New look switch (owner approved, same day): v1 loads first, and `model/src/exterior-v2.js` builds v2 on a second copy of the house.
+
+- **Rear photos and frame, 19 Dec 2026:** after the new photo 22 (master's door and true depth on the drying balcony) the owner accepted the rear photos and asked for the plans and model to be the same as the pictures. The rear frame is now 0.20 m thick in the model and drawings; the front frames stay 0.145 m. The rear balcony ceiling and louvre screen dropped 0.055 m to 2.695 m above the first floor to meet it.
+
 ## Known open items
 
 - **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
@@ -132,7 +137,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 19 Dec 2026)
 
-1. **Rear frame in photos 20 and 22, second pass:** the owner rejected the first pass on 19 Dec 2026 (band too thin; in 22 the frame ran the full balcony width instead of 70 %). Run [REAR_FRAME_PROMPT.md](interiors/REAR_FRAME_PROMPT.md) in Codex, then run the build pipeline so the cover and sheet 12 pick up the new photo 20. The prompt asks for a 0.20 m band; the model and drawings still have 0.145 m, and changing them waits for the owner.
+1. **New look photographs:** not started and not yet approved. If the owner wants them, save them beside the v1 photos, never over them.
 2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
-Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a standing corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
+Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a raised corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

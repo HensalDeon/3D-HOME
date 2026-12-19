@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "aecf2f0c05d1c9053a761d9935738c0f773d98229a9517fc7bb38f377b5a4503",
+  "source_sha256": "91f506e658828cd6cf61193b7aecd58bc21653a4ec20428496a2ceecb2cd8b3d",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -7013,44 +7013,44 @@
             },
             "rear": {
               "face": "rear",
-              "width": 0.145,
+              "width": 0.2,
               "start": [
-                4.9975,
+                4.97,
                 6.04
               ],
               "segments": [
                 [
                   "C",
-                  4.9975,
+                  4.97,
                   6.195,
                   4.8575,
-                  6.2875,
+                  6.26,
                   4.6175,
-                  6.2875
+                  6.26
                 ],
                 [
                   "L",
                   0.5625,
-                  6.2875
+                  6.26
                 ],
                 [
                   "C",
                   0.3625,
-                  6.2875,
-                  0.2025,
+                  6.26,
+                  0.23,
                   6.1475,
-                  0.2025,
+                  0.23,
                   5.9475
                 ],
                 [
                   "L",
-                  0.2025,
+                  0.23,
                   3.52
                 ]
               ]
             }
           },
-          "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60."
+          "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window."
         },
         "workCanopy": {
           "date": "2026-12-17",
@@ -7139,10 +7139,10 @@
             5.83,
             9.72
           ],
-          "bottom": 2.75,
+          "bottom": 2.695,
           "top": 2.85,
           "finish": "honey-oak boards with two warm downlights",
-          "note": "18 Dec 2026: a full oak ceiling over the rear drying balcony, as photographs 18, 20 and 22 show. The model had only a thin strip at +5.88 and an open gap above the louvre screen. The underside is +6.20 m, 0.015 m below the frame's underside, with 0.10 m for boards and lights under the roof slab. The louvre screen now rises to meet it. Over the balcony the oak carries on under the projecting frame, flush with the ceiling, to 0.03 m behind the frame's front face, so only a slim charcoal edge shows from the garden, as in the October picture.",
+          "note": "18 Dec 2026: a full oak ceiling over the rear drying balcony, as photographs 18, 20 and 22 show. The model had only a thin strip at +5.88 and an open gap above the louvre screen. The underside is +6.145 m (19 Dec 2026; +6.20 m before the rear band became 0.20 m), 0.015 m below the frame's underside, with 0.155 m for boards and lights under the roof slab. The louvre screen now rises to meet it. Over the balcony the oak carries on under the projecting frame, flush with the ceiling, to 0.03 m behind the frame's front face, so only a slim charcoal edge shows from the garden, as in the October picture.",
           "underFrame": {
             "box": [
               3.25,
@@ -7175,14 +7175,14 @@
           6.0,
           9.72
         ],
-        "top": 2.75,
+        "top": 2.695,
         "blade": [
           0.1,
           0.03
         ],
         "pitch": 0.08,
         "finish": "vertical aluminium louvres, oak-tone wood-grain powder coat",
-        "note": "R20 replaces the solid first-floor north privacy screen at the end of the rear drying balcony with ventilated vertical louvres from floor to the timber soffit. It screens the drying zone from the north side while keeping airflow. The long rear railing stays open. Fixings to the C5/C6 column zones and the slab edge TO BE DESIGNED. 18 Dec 2026: the screen rises from 2.43 to 2.75 m to meet the oak ceiling, closing a gap above it."
+        "note": "R20 replaces the solid first-floor north privacy screen at the end of the rear drying balcony with ventilated vertical louvres from floor to the timber soffit. It screens the drying zone from the north side while keeping airflow. The long rear railing stays open. Fixings to the C5/C6 column zones and the slab edge TO BE DESIGNED. 18 Dec 2026: the screen rises from 2.43 to 2.75 m to meet the oak ceiling, closing a gap above it. 19 Dec 2026: its top is 2.695 m, because the ceiling dropped with the 0.20 m rear frame."
       },
       "kitchen": {
         "level": "ground",

@@ -8,6 +8,8 @@ import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js
 import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY} from '../src/facade.js';
 import {MeshBasicMaterial,Raycaster,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
+import {applyExteriorV2,planBounds,roomChanges,mergeSkin} from '../src/exterior-v2.js';
+import exteriorV2 from '../src/exterior-v2.json' with {type:'json'};
 import {LEVELS} from '../src/geometry.js';
 import storage from '../src/storage-layout.json' with {type:'json'};
 import fitout from '../src/fitout-layout.json' with {type:'json'};
@@ -906,9 +908,11 @@ test('projecting frames close the corners and the front outdoor rooms have close
  near(.45+ff.groundOakHeights[1],Math.max(...bandOutline('ground').map(v=>v.y))-.145);near(ff.firstCharcoal[1],3.25);assert.ok(3.45+ff.firstBottom-(.45+ff.groundTop)<=.101,'only a slim white line between the floors');
  // 18 Dec 2026, owner review of photographs 20 and 22: the rear frame is as slim as the front ones
  // (it was 0.21 m thick) and its south leg is set in from the corner, with oak running past it.
- assert.equal(facadeProfiles.rear.width,facadeProfiles.first.width);
+ // 19 Dec 2026: the owner wants the plans and model the same as the accepted rear photographs, so the
+ // rear band is 0.20 m; the front frames stay 0.145 m.
+ assert.equal(facadeProfiles.rear.width,.2);assert.equal(facadeProfiles.ground.width,facadeProfiles.first.width);
  const inset=Math.min(...xs('rear'))-ENVELOPE.first[0];assert.ok(Math.abs(inset-.15)<1e-6,'rear south leg 0.15 m in from the corner');
- const tallRear=openingsFor('first').find(o=>o.kind==='window'&&o.axis==='h'&&o.y>9);assert.ok(tallRear.x-(Math.min(...xs('rear'))+facadeProfiles.rear.width)>=.2,"leg clear of the master's window");
+ const tallRear=openingsFor('first').find(o=>o.kind==='window'&&o.axis==='h'&&o.y>9);assert.ok(tallRear.x-(Math.min(...xs('rear'))+facadeProfiles.rear.width)>=.165,"leg clear of the master's window");
  // The oak strip runs from the first-floor frame's north leg to the north face, flat on the wall:
  // the owner rejected a frame-deep oak return the same day, as photograph 19 shows a flat strip.
  const r=fr.corners.oakStrip.box;assert.ok(Math.abs(r[0]-Math.max(...xs('first')))<2e-4);near(r[2],ENVELOPE.first[2]);assert.ok(r[3]-r[1]<.01&&r[1]>-.01,'oak strip lies flat on the wall');
@@ -991,4 +995,29 @@ test('terrace guard is 1.10 m above every fixed foothold and the wall lights are
  assert.ok(Math.abs(new Box3().setFromObject(roof.getObjectByName('roof guards')).max.y-LEVELS.roof-G.raised)<.03,'raised guard modelled');
  assert.equal(count('terrace up-and-down light'),2);assert.equal(count('terrace bench light'),2);assert.equal(count('terrace low light'),3);
  const door=openingsFor('roof').find(o=>o.kind==='door');for(const y of [...t.lights.upDown.y,...t.lights.low.stairWall])assert.ok(y>door.y+door.w&&y<6.25,'stair-wall lights clear the door');
+});
+// 19 Dec 2026: the owner approved an old/new switch in the explorer and keeps both looks. The new one may change only
+// the outside, every new part must follow its own floor, and building it must leave the old house alone.
+test('the new look keeps every room, wall and opening, and leaves the old house alone',()=>{
+ const shape=h=>{const out=[];h.root.updateMatrixWorld(true);h.root.traverse(o=>{if(o.isMesh)out.push(planBounds(o).map(v=>v.toFixed(4)).join()+o.material.color.getHexString());});return out.join('|');};
+ const old=createHouse(),before=shape(old),h=createHouse();applyExteriorV2(h,{explorer:true});assert.equal(shape(old),before);
+ assert.deepEqual(h.counts,old.counts);
+ const tiles=x=>Object.fromEntries(x.pickables.filter(m=>m.userData.room.id!=='f-balcony').map((m,i)=>[m.userData.room.id+i,planBounds(m).map(v=>+v.toFixed(4))]));assert.deepEqual(tiles(h),tiles(old));
+ // Only the balcony floor grows, as far as the thinner side wall.
+ const balcony=h.pickables.find(m=>m.userData.room.id==='f-balcony'),b=planBounds(balcony),want=roomChanges['f-balcony'].box;[b[0],b[1],b[3],b[4]].forEach((v,i)=>assert.ok(Math.abs(v-want[i])<1e-6));
+ assert.equal(roomChanges['f-balcony'].dimensions,'2.530 × 1.200 m clear');assert.equal(want[2],exteriorV2.balconyRail.x[1]);assert.ok(Object.keys(roomChanges).length===1);
+ assert.ok(h.structuralFrame.parent===h.root&&h.dimensions.parent===h.root,'the frame and dimension layers still work');
+});
+test('each part of the new look sits with its own floor, facade or site',()=>{
+ const h=createHouse();applyExteriorV2(h,{explorer:true});h.root.updateMatrixWorld(true);
+ assert.equal(h.root.getObjectByName('exterior v2'),undefined,'no unsorted parts');
+ for(const name of ['ground-reference-charcoal-band','first-reference-charcoal-band','rear-reference-charcoal-band','sit-out jaali screen'])assert.equal(h.root.getObjectByName(name),undefined,name);
+ for(const [level,lo,hi] of [['ground',0,3.46],['first',3.29,6.46],['roof',6.44,9.01]])for(const g of h.skinGroups.filter(g=>g.parent===h.levels[level]))for(const o of g.children){const b=planBounds(o);assert.ok(b[2]>=lo-1e-6&&b[5]<=hi+1e-6,`${o.name} is on the ${level} floor`);}
+ assert.ok(h.facades.length>=3);for(const {group,level} of h.facades)assert.equal(group.parent,h.levels[level]);
+ const cuts=new Set(h.wallMaterials.map(w=>w.material));for(const g of h.skinGroups)for(const o of g.children)if(/^(side wall|jaali|rear screen)/.test(o.name)&&g.parent!==h.site)assert.ok(cuts.has(o.material),`${o.name} is cut with the walls`);
+ assert.equal(h.rearBoundary.children.length,2);assert.equal(h.levels.roof.getObjectByName('cover').children.length,2);
+ // No stair-room fin may show through the outer face of the south parapet.
+ h.levels.roof.traverse(o=>{if(o.name!=='stair-room fin')return;const b=planBounds(o);if((b[4]<=2.151||b[1]>=6.249)&&b[0]<exteriorV2.parapet.thickness)assert.ok(b[2]>=exteriorV2.parapet.top-1e-6);});
+ const box=()=>new Box3().setFromObject(h.root),a=box();mergeSkin(h);const c=box();assert.ok(a.min.distanceTo(c.min)<1e-5&&a.max.distanceTo(c.max)<1e-5);
+ let n=0;for(const g of h.skinGroups)n+=g.children.length;assert.ok(n<80,`${n} merged pieces`);
 });

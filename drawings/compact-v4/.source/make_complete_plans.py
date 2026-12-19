@@ -93,7 +93,7 @@ def references(c):
 def exterior(c):
     base(c, 12, 'Current exterior / full roof access', 'PHOTOREALISTIC APPEARANCE STUDY / NOT TO SCALE / DIMENSIONED PLANS AND ELEVATIONS GOVERN')
     exterior_pair(c, 25, 50, 184)
-    house.para(c, 25, 36, 'Presentation photographs 19 and 20. One honey-oak timber tone, oak front door, charcoal rear door and slim charcoal frames, 145 mm thick and projecting 0.60 m, on the front and rear. The rear frame stands 0.15 m in from the south corner. The photographs are generated pictures: where they differ from sheet 06 in thickness or position, sheet 06 governs.', 370, 8, 4.4)
+    house.para(c, 25, 36, 'Presentation photographs 19 and 20. One honey-oak timber tone, oak front door, charcoal rear door and charcoal frames projecting 0.60 m: 145 mm thick at the front, 200 mm at the rear. The rear frame stands 0.15 m in from the south corner. The photographs are generated pictures: where they differ from sheet 06 in thickness or position, sheet 06 governs.', 370, 8, 4.4)
 
 
 def main():

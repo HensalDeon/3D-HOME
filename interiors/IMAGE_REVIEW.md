@@ -1,8 +1,18 @@
 # Interior image register
 
+## Drying balcony door in photo 22 · 19 December 2026
+
+The owner found that photo 22 showed no door on the drying balcony and no room on it. The file was also still the 18 December version: the second-pass photo 22 described below never reached the images folder. The new photo is traced from a render of the v1 model, from a raised corner camera that sees the side wall.
+
+| View | Visual review |
+|---|---|
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | New raised north-west corner camera, traced from a render of the v1 model. The master's oak door stands in the drying balcony's plain south side wall, with the 1.22 m deep floor clear in front of it. The charcoal frame starts part way along the balcony with a short curl. The side path with its stones is inside the boundary wall. The refuse bins are hidden behind that wall. Neighbouring houses are context only. |
+
+Assistant visual review complete. Accepted by the owner on 19 December 2026. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/rear-balcony-door-2026-12-19/audit.json).
+
 ## Rear charcoal frame, second pass · 19 December 2026
 
-The photographic design uses a 0.20 m charcoal front face across the right 70% of the balcony opening. The remaining opening has a white slab edge, a continuous honey-oak ceiling and oak louvres up to the ceiling. The front face curves into the inset leg beside the oak-clad bedroom. The model and drawings retain the previous design dimensions.
+The photographic design uses a 0.20 m charcoal front face across the right 70% of the balcony opening. The remaining opening has a white slab edge, a continuous honey-oak ceiling and oak louvres up to the ceiling. The front face curves into the inset leg beside the oak-clad bedroom. Since 19 December 2026 the model and drawings use the same 0.20 m face, at the owner's request.
 
 | Check | Photo 20 | Photo 22 |
 |---|---|---|
@@ -19,7 +29,7 @@ Both photographs have completed assistant visual review. User acceptance pending
 
 ## Superseded first rear-frame pass · 19 December 2026
 
-The first-floor rear frame follows the October profile, with a slim charcoal face, a short left curl, a wider curve over the bedroom and a honey-oak soffit over the drying balcony. The model sets the fascia at 145 mm with a 0.60 m projection and places the leg 0.15 m in from the south corner. Honey-oak cladding continues to the corner.
+The first-floor rear frame follows the October profile, with a slim charcoal face, a short left curl, a wider curve over the bedroom and a honey-oak soffit over the drying balcony. The model sets the fascia at 200 mm (145 mm until 19 December 2026) with a 0.60 m projection and places the leg 0.15 m in from the south corner. Honey-oak cladding continues to the corner.
 
 | View | Visual review |
 |---|---|

@@ -46,9 +46,22 @@ await page.locator('#explode').click();await page.waitForTimeout(1000);await pag
 await page.locator('#cutaway').click();await page.waitForTimeout(1000);await page.screenshot({path:'qa/cutaway.png'});assert.equal(await page.evaluate(()=>window.houseExplorer.state.cutaway),true);assert.equal(await page.evaluate(()=>window.houseExplorer.state.explode),false);
 await page.locator('[data-mode="exterior"]').click();await page.locator('[data-view="rear"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/rear.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]<0);
 await page.locator('[data-view="front"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/front.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]>0);
+// 19 Dec 2026: the old/new switch. Old first; the new look has its own sheets and PDF; switching back restores the old.
+const oldFront=await page.locator('#viewport canvas').screenshot(),cameraBefore=await page.evaluate(()=>window.houseExplorer.audit.camera);assert.equal(await page.evaluate(()=>window.houseExplorer.state.look),'old');
+await page.getByRole('button',{name:'New look',exact:true}).click();await page.waitForTimeout(300);assert.equal(await page.evaluate(()=>window.houseExplorer.state.look),'new');
+(await page.evaluate(()=>window.houseExplorer.audit.camera)).forEach((v,i)=>assert.ok(Math.abs(v-cameraBefore[i])<1e-6,'the camera stays put'));assert.notEqual(hash(await page.locator('#viewport canvas').screenshot()),hash(oldFront));
+await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),14);
+for(let i=0;i<14;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
+const dl2=page.waitForEvent('download');await page.locator('#pdf-download').click();const newPdf=await dl2;assert.equal(newPdf.suggestedFilename(),'Hensal_Exterior_V2_Plans.pdf');assert.equal(hash(await readFile(await newPdf.path())),hash(await readFile('../drawings/exterior-v2/Hensal_Exterior_V2_Plans.pdf')));
+await page.getByRole('button',{name:'Close plan library'}).click();
+await page.locator('[data-mode="first"]').click();await page.getByLabel('Select a room',{exact:true}).selectOption('f-balcony');assert.match(await page.locator('#detail-dimension').textContent(),/2\.530 × 1\.200/);
+await page.getByRole('button',{name:'Old look',exact:true}).click();assert.match(await page.locator('#detail-dimension').textContent(),/2\.350 × 1\.200/);
+await page.getByRole('button',{name:'New look',exact:true}).click();await page.locator('[data-mode="exterior"]').click();await page.waitForTimeout(900);await page.screenshot({path:'qa/new-look.png'});
+await page.locator('[data-view="rear"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/new-look-rear.png'});
+await page.getByRole('button',{name:'Old look',exact:true}).click();await page.locator('[data-view="front"]').click();await page.waitForTimeout(300);assert.equal(hash(await page.locator('#viewport canvas').screenshot()),hash(oldFront),'the old look comes back unchanged');assert.equal(await page.locator('#sheet-list button').count(),12);
 const pngWait=page.waitForEvent('download');await page.getByRole('button',{name:'Save image',exact:true}).click();await(await pngWait).saveAs('qa/export.png');assert.ok((await readFile('qa/export.png')).length>20000);
 await page.locator('#assumptions-button').click();assert.ok(await page.getByText('Visual assumptions',{exact:true}).isVisible());await page.keyboard.press('Escape');
 await page.setViewportSize({width:390,height:844});await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await page.screenshot({path:'qa/mobile.png',fullPage:true});
 await page.getByLabel('Model assumptions',{exact:true}).click();assert.ok(await page.getByText('Visual assumptions',{exact:true}).isVisible());await page.keyboard.press('Escape');
-assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 12 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, exports, source notes, responsive layout, zero external requests and zero JS errors.');
+assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 12 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, old/new look switch, exports, source notes, responsive layout, zero external requests and zero JS errors.');
 await browser.close();

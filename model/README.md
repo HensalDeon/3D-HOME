@@ -1,5 +1,18 @@
 # Interactive model source
 
+**19 December 2026 old/new look switch.** The owner keeps both exteriors, so the explorer has Old look and New look buttons under the title.
+- **Old look** loads first and is unchanged. **New look** (Laterite and lime) is a second `createHouse()`, dressed by `applyExteriorV2(house,{explorer:true})` the first time it is chosen.
+- **Sorting.** `sortIntoHouse()` puts each new part on its floor, facade, cover, furniture or site group, so floor views, wall height, cutaway and separated floors treat both looks alike. A new part without a home throws an error. `mergeSkin()` then joins about 1,300 pieces by material.
+- **Differences inside.** Only the front balcony changes: 2.53 m clear against 2.35 m (`roomChanges`). Rooms keep their wall colour; the lime render shows only in the outside view.
+- **Garden wall.** The new look has its 1.50 m walls. The West / rear view leaves the back one out and says so in the footer, because it would hide the rear door.
+- **Plan library.** It shows the sheets and PDF of the chosen look. `make_assets.py` writes `src/assets-v2.json`, so build `drawings/exterior-v2` before it. The standalone file is 23 MB.
+- **Tests.** Two new tests cover the unchanged rooms and the sorting; `browser-check.mjs` switches both ways and compares the old view pixel for pixel.
+
+**19 December 2026 rear frame matches the photographs.** The owner accepted rear photographs 20 and 22 and asked for the plans and model to be the same as the pictures.
+- **Rear frame.** The band is now 0.20 m thick; the two front frames stay 0.145 m. Its outer edges have not moved (outer face x = 0.13, top +6.36), so it grew inwards: the underside is +6.16 and the leg stands 0.17 m clear of the master's window.
+- **Balcony ceiling.** The rear oak ceiling and the louvre screen drop 0.055 m to 2.695 m above the first floor, to meet the thicker frame.
+- **Tests.** The corner test checks 0.20 m at the rear, equal front frames and at least 0.165 m beside the window.
+
 **18 December 2026 slim rear frame and balcony ceilings.**
 - **One source for the frames.** The three frame shapes moved from `facade.js` to `fitout.exterior.facadeFrames.profiles`. The elevations draw the same outlines; they were hand-drawn before, thicker than the model and with a slanted rear down-turn.
 - **Rear frame.** The band is 0.145 m thick like the front frames (it was 0.21 m), and its south leg stands 0.15 m in from the corner (outer face x = 0.13). The front's 0.34 m inset would crowd the master's window. The oak panel runs past the leg to the corner and up to +6.36, the frame's top edge. Projection stays 0.60 m. Its north end is a short soft curl, 0.32 m deep, as in the October picture; it used to hang straight down to +5.60.

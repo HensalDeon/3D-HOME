@@ -297,9 +297,9 @@
     {
       "file": "images/22-exterior-rear-utility-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "e215b0aa29d418bc2ad2b24f379a96651a2d15aaf77b42ddfec26ead6c5433e0",
-      "role": "Utility view showing the open left end of the balcony, short charcoal curl, honey-oak ceiling and lower charcoal drip edge on the white work canopy.",
-      "presentation_revision": "2026-12-19-rear-frame-second-pass"
+      "sha256": "bea9e5a3e616cf36797dd8e332d5ba8484b4d0bb2bfccda4c1132ce1d27f8c41",
+      "role": "Raised rear corner view showing the master bedroom door and the clear floor of the drying balcony, the short charcoal curl, honey-oak ceiling, white work canopy and side path.",
+      "presentation_revision": "2026-12-19-rear-balcony-door"
     }
   ],
   "common_floor_reference": {
@@ -534,5 +534,17 @@
       "images/22-exterior-rear-utility-wide.png"
     ],
     "role": "Photo treatment with a 0.20 m charcoal face over the right 70% of the drying-balcony opening, a short curl, an inset leg and a continuous honey-oak soffit."
+  },
+  "rear_balcony_door_reference": {
+    "date": "2026-12-19",
+    "prompt_key": "rear_balcony_door_generation_history",
+    "geometry_audit": {
+      "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/audit.json",
+      "sha256": "cefa9a6b09f3ad857b567826915d17bee43e923956effb6b9287ead2c7ca51d4"
+    },
+    "images": [
+      "images/22-exterior-rear-utility-wide.png"
+    ],
+    "role": "Drying balcony with the master door in its side wall and its true depth, from a raised corner camera."
   }
 }

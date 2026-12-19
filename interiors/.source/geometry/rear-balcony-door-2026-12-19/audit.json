@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-19",
+  "ownerReview": "The owner found that photo 22 had no door on the drying balcony and no space. The plan has a 2.58 x 1.22 m balcony and the 0.85 m master door in the side wall x = 3.10-3.25, y = 8.60-9.45.",
+  "camera": {
+    "planEye": [
+      8.6,
+      17.4,
+      4.9
+    ],
+    "planAt": [
+      2.9,
+      9.6,
+      4.9
+    ],
+    "command": "node scripts/exterior-v2-guides.mjs --v1 --view v2-22-rear-corner"
+  },
+  "frame": "0.20 m face in the guide only, as the owner asked for the photographs; the shared model keeps 0.145 m",
+  "additionsToModel": [
+    "closed doors",
+    "1.50 m boundary walls",
+    "work pad, planting, wheel tracks, side path, bins and pit",
+    "plain neighbouring houses"
+  ],
+  "files": {
+    "22-finishes-from-second-pass.png": "5f0698ae73343c7814246ee32d4d2017e958ac283da70d454c36d7f99bc4fe14",
+    "22-first-result.png": "101b514c0c657cbfa8e8d3843bad6f956fa92206fb6aead0bd1a0d3a8963528e",
+    "22-raised-corner.png": "29425d2e45647936fd306240dd488cdbb5fe4281df047bad6d3450550e1fd38d",
+    "photo22_jobs.py": "bb72118147767e3634e94260cee0e96780ba8ff329b4d37aee0687fd147f413a"
+  }
+}
