@@ -9,7 +9,7 @@ export const revision={
  tv:layout.tv,
  oldSlopedStorageFootprint:layout.oldSlopedStorageFootprint,
  wash:layout.wash,
- stair:layout.stair,
+ stair:layout.stair,roofStair:layout.roofStair,
  structure:layout.structure,
  bedroomWallFace:layout.bedroomWallFace,
  wardrobe:{existing:northWardrobe.segments[1].box,extension:northWardrobe.segments[0].box,filler:northWardrobe.corner,depth:.55,height:storage.mainHeight,loftHeight:storage.loftTop-storage.mainHeight,finish:storage.finish,corner:'paired doors with no fixed corner post'},

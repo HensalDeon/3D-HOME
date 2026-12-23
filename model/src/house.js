@@ -298,9 +298,11 @@ export function createHouse(){
   else{ // Leave a genuine opening over both flights and the intermediate landing. R8: a slab
    // spans the envelope of the storey below, so the first-floor slab covers the 220 mm walls.
    // R10: the first-floor slab now runs to y = 4.2 under the arrival landing R9 extended to that
-   // line; the roof slab keeps the unchanged first-to-roof trimmer at y = 3.45.
+   // line; since 23 Dec 2026 the roof slab does too, and the first-floor slab is left out under the
+   // corner landing and second step of the first-to-roof stair (roofStair.slabCut).
    const [wx,,,dy]=ENVELOPE[level==='first'?'ground':'first'];
-   for(const b of [[wx,0,6,3.2],[wx,3.2,.15,6.1],[2.05,3.2,6,6.1],[.15,6.1,6,dy],[wx,6.1,.15,dy],[1.05,3.2,2.05,level==='first'?4.2:3.45]])box(g,...b,z-.15,z,materials.stone);
+   const cut=revision.roofStair.slabCut,south=level==='first'?[[wx,0,6,cut[1]],[wx,cut[1],cut[0],cut[3]],[cut[2],cut[1],6,cut[3]]]:[[wx,0,6,3.2]];
+   for(const b of [...south,[wx,3.2,.15,6.1],[2.05,3.2,6,6.1],[.15,6.1,6,dy],[wx,6.1,.15,dy],[1.05,3.2,2.05,4.2]])box(g,...b,z-.15,z,materials.stone);
   }
   const pieces=wallPieces(level);
   for(const p of pieces)box(walls,...p.box,z+p.bottom,z+p.top,wm);
@@ -346,9 +348,9 @@ export function createHouse(){
     box(stairGroup,...s.box,z+s.top-FIN,z+s.top,materials.stone);
    }
    // Support zones shown as massing only, inside walls and slab edges that already exist.
-   // R9: the intermediate landing rises from riser 9 to riser 12 on the ground-to-first stair
-   // only; the first-to-roof stair keeps its own landing at riser 9, unaffected.
-   const landingRiser=level==='ground'?12:9,beamZones=stairBeamZones(level);
+   // R9 raised the ground stair's half landing to riser 12; since 23 Dec 2026 the first-to-roof
+   // stair's is at riser 12 too.
+   const landingRiser=12,beamZones=stairBeamZones(level);
    const beams=new THREE.Group();structure.add(beams);beams.name='Landing beam and trimmer zones (indicative)';
    for(const bz of beamZones){
     const b=[bz.box[0]+.002,bz.box[1]+.002,bz.box[2]-.002,bz.box[3]-.002];
@@ -388,22 +390,22 @@ export function createHouse(){
     box(stairGroup,...b,top-FIN,top,materials.stone);
     line(stairGroup,[[b[0],b[1],top+.002],[b[2],b[1],top+.002]],'#a8ab9b');
    }
-   // R9: the upper flight has 4 risers on the ground-to-first stair (landingRiser 12 -> 16) and
-   // keeps 7 on the first-to-roof stair (landingRiser 9 -> 16); same tread y-positions either way.
-   const upperCount=level==='ground'?4:7;
+   // Both upper flights have 4 treads (landingRiser 12 -> 16) at the same y-positions.
+   const upperCount=4;
    // The two risers that land on something other than a tread: the last of the lower flight, which
    // finishes against the landing recessed for it above, and the top riser on to the arrival floor.
-   const lowerEnd=level==='ground'?4.7:5.2,lastLowerRiser=level==='ground'?11:8;
+   const lowerEnd=level==='ground'?4.7:5.2,lastLowerRiser=11;
    box(stairGroup,.15,lowerEnd,1.05,lowerEnd+FIN,z+lastLowerRiser*rise-FIN,z+(lastLowerRiser+1)*rise-FIN,materials.stone);
-   const trimmerY=level==='ground'?4.2:3.45;
+   const trimmerY=4.2;
    box(stairGroup,1.15,trimmerY-FIN,2.05,trimmerY,z+16*rise-FIN,z+17*rise-FIN,materials.stone);
-   const lowerStart=3.2,lowerFirst=level==='ground'?6:1;
+   const lowerStart=3.2,lowerFirst=level==='ground'?6:4;
    rod(stairGroup,[1.07,lowerStart,z+lowerFirst*rise+.9],[1.07,lowerEnd,z+landingRiser*rise+.9],.019,materials.dark);
    for(let i=0;i<(level==='ground'?6:8);i++)rod(stairGroup,[1.07,3.3+i*.25,z+(lowerFirst+i)*rise],[1.07,3.3+i*.25,z+(lowerFirst+i)*rise+.9],.012,materials.dark);
    if(level==='ground'){
     rod(stairGroup,[1.30,3.21,z+4*rise+.9],[1.05,3.21,z+5*rise+.9],.019,materials.dark);
     rail(stairGroup,1.07,4.7,1.07,5.2,z+landingRiser*rise,.9);
    }
+   if(level==='first')rod(stairGroup,[1.55,3.21,z+rise+.9],[1.05,3.21,z+3*rise+.9],.019,materials.dark);
    rod(stairGroup,[1.13,5.2,z+(landingRiser+1)*rise+.9],[1.13,trimmerY,z+3.9],.019,materials.dark);
    for(let i=0;i<upperCount;i++)rod(stairGroup,[1.13,5.07-i*.25,z+(landingRiser+1+i)*rise],[1.13,5.07-i*.25,z+(landingRiser+1+i)*rise+.9],.012,materials.dark);
    rail(stairGroup,1.06,5.2,1.14,5.2,z+landingRiser*rise,.9);
@@ -431,9 +433,20 @@ export function createHouse(){
     }
     const edge=spec.floorEdge;guardRun('Level passage drop-edge guard',edge.x,...edge.y,()=>0,()=>0);
     const flight=spec.upperFlight,steps=stairTreads('first').filter(t=>!t.arrival&&!t.landing&&t.box[0]>=1.15-1e-6&&t.box[2]<=2.05+1e-6);
-    const base=y=>steps.find(t=>y>=t.box[1]-1e-6&&y<=t.box[3]+1e-6)?.height??9*rise;
-    const topLine=y=>3+(y-flight.y[0])*(10*rise-3)/(flight.y[1]-flight.y[0]);
+    const base=y=>steps.find(t=>y>=t.box[1]-1e-6&&y<=t.box[3]+1e-6)?.height??landingRiser*rise;
+    const topLine=y=>3+(y-flight.y[0])*((landingRiser+1)*rise-3)/(flight.y[1]-flight.y[0]);
     guardRun('First-to-roof outer flight guard',flight.x,...flight.y,base,topLine);
+    // 23 Dec 2026: bars from the arrival floor up to the underside of the west flight, and two stone
+    // plates where the first-floor slab is cut under the corner landing and second step.
+    const af=spec.arrivalFloor,west=stairFlights('first').find(f=>f.id==='lower'),bars=new THREE.Group();bars.name='Arrival floor side guard';guard.add(bars);
+    const under=y=>west.a[1]+(west.b[1]-west.a[1])*(y-west.a[0])/(west.b[0]-west.a[0])-STAIR_STRUCTURE.waistVertical;
+    const n=Math.ceil((af.y[1]-af.y[0])/spec.maximumCentrePitch);
+    for(let i=0;i<=n;i++){const y=af.y[0]+(af.y[1]-af.y[0])*i/n;rod(bars,[af.x,y,z],[af.x,y,z+under(y)+.02],spec.balusterDiameter/2,materials.noir).name='Vertical guard baluster';}
+    const rs=revision.roofStair,[cx0,cy0,cx1,cy1]=rs.slabCut,land=rs.starterLanding,p=rs.closingPlate,cab=storage.units.find(u=>u.id==='linen').segments[0].box;
+    box(stairGroup,cab[2],cy0-p,land[2],cy0,z,z+rs.starterRisers*rise,materials.stone).name='corner landing closing plate';
+    box(stairGroup,land[2],cy0-p,rs.starterTreads[0][2],cy0,z,z+rise,materials.stone).name='corner landing closing plate';
+    box(stairGroup,land[2],cy0-p,cx1,cy0,z+rise,z+2*rise,materials.stone).name='corner landing closing plate';
+    box(stairGroup,land[2],cy1,cx1,cy1+p,z,z+rise,materials.stone).name='corner landing closing plate';
    }
    // Front and rear corner piers came directly from the wall commands.
    furniture(g,level,z);
@@ -542,7 +555,7 @@ export function createHouse(){
     for(const r of runs){run(from,r.from,guards.height);run(r.from,r.to,guards.raised);from=r.to;}
     run(from,end,guards.height);
    }
-   rail(g,.15,3.2,1.05,3.2,z,1.1);
+   rail(g,.15,3.2,1.05,3.2,z,1.1);{const a=revision.stairPassage.guards.roofArrival;rail(g,a.x,a.y[0],a.x,a.y[1],z,1.1);}
    const cover=new THREE.Group();g.add(cover);cover.name='cover';box(cover,0,2.15,2.2,6.25,8.85,9,materials.wall);box(cover,0,2.15,2.2,6.25,8.955,9,materials.dark);
    const roofFinish=new THREE.Group();g.add(roofFinish);facades.push({group:roofFinish,level});
    for(const y of [2.147,6.25])for(const b of [[0,.55,6.45,8.85],[1.45,2.2,6.45,8.85],[.55,1.45,6.45,7.95],[.55,1.45,8.4,8.85]])cladding(roofFinish,b[0],y,b[1],y+.003,b[2],b[3],true);

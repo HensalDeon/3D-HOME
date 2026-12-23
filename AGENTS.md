@@ -32,13 +32,13 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (61 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (63 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both looks. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
 | `interiors/.source/geometry/<topic>-<date>/` | Flat model renders, with an `audit.json`, used as placement guides for photo edits. |
-| `interiors/*_PROMPT.md` | Photo prompts waiting to be run (none on 23 Dec 2026). Finished ones are removed and stay in Git. |
+| `interiors/*_PROMPT.md` | Photo prompts waiting to be run (see "Pending work"). Finished ones are removed and stay in Git. |
 
 ## Build pipeline (strict order)
 
@@ -52,7 +52,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 61/61 (or more if you add tests)
+npm test                                      # must be 63/63 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -139,21 +139,18 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Rear wall light, 23 Dec 2026**: the light on the rear oak in photographs 20 and 22 is in the model and elevation (`fitout.exterior.rearWallLight`, old look only).
 - **Sit-out frame leg, 23 Dec 2026** (owner review of the entrance view): the ground front frame's north leg is 0.22 m thick, so the leg, the corner pier and the pierced screen are one flat charcoal face with no step (`fitout.exterior.facadeFrames.groundReturn`, old look only). Charcoal also closes the slot above that corner of the frame (`groundReturn.outsideCorner`). The band and the other legs stay 0.145 m.
 - **Front roofline and wall lights, 23 Dec 2026** (owner check against photograph 19): the white front roof screen over the south 3.40 m is a solid 1.10 m parapet (top +7.55, charcoal coping, two downlights) and the front railing starts at its north end (`fitout.terrace.frontParapet`), and the two charcoal wall lights on the front oak are in (`fitout.exterior.frontWallLights`). Both old look only. Left alone on purpose: window panel counts (the photos disagree) and the sit-out downlight (staging).
+- **Upper stair changed for headroom, 23 Dec 2026** (owner decision; `roofStair` in `under-stair-layout.json`, both looks): the ground stair's main flight had 1.73 m. Only the first-to-roof stair changed, to two steps, a corner landing and 3 + 9 + 4 risers and arrival, with the first-floor slab cut under its start and the roof arrival at y = 4.20. Every step now has at least 2.26 m, and a test measures it on the model. The ground stair, TV bay and basin stay fixed. Do not bring back the 9 + 8 stair.
 - **Walk inside and guided tour, 23 Dec 2026:** the owner asked for these two from the walkable-house idea (jump to a room and evening light were not chosen). They live in `model/src/walk.js` and `main.js`, and only touch the explorer, not the drawings or photos.
 
 ## Known open items
 
-- **Stair headroom defect (needs a decision before building):** 12 of 16 ground-stair surfaces are under the 2.20 m benchmark; the main flight has only 1.73 m, constant along its length. The owner has not chosen a fix.
-  - **Recommended, tested 23 Dec 2026 in a scratch copy, not in the design:** change only the first-to-roof stair. It starts with two steps at x = 1.05-1.55 and a corner landing (riser 3) at y = 2.30-3.20, then eight treads over the same y = 3.20-5.20, the half landing at riser 12 and a four-riser return with its trimmer at y = 4.20, like the ground stair. The first-floor slab is left out under the corner landing and second step. Measured on the model meshes, every ground step then has at least 2.27 m and every first-floor step at least 2.32 m. The TV bay, basin and ground stair do not move.
-  - It needs a guard beside the arrival floor at x = 1.07, y = 3.20-4.20, new roof slab opening and guards, the engineer's check, and new photos 10-passage-wide and 08-bedroom2-opposite.
-  - The earlier conclusion that any fix breaks the TV bay assumed the first-floor stair-side wall, which R19 opened. A 4-riser ground starter alone gives about 1.91 m on the main flight, not 2.00 m as this file said before.
-- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **For the specialists:** structural design (the frame is conceptual), the suspended corner landing and slab cut of the upper stair, the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
 ## Pending work (as of 23 Dec 2026)
 
 1. **Old look photos 14 and 17 (front balcony and gallery):** made again on 19 Dec 2026 from the model, waiting for the owner's review.
-2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+2. **Photos 10-passage-wide and 08-bedroom2-opposite:** they show the old upper stair. Prompt: [interiors/UPPER_STAIR_PROMPT.md](interiors/UPPER_STAIR_PROMPT.md), not run yet. The terrace photos 15-terrace-wide and 15-terrace-evening also show steps going up inside the roof stair room, where the stair only goes down; no prompt yet.
 
 The owner is not interested in the new look (23 Dec 2026): keep its files, but do no further work on it and do not ask for reviews of its photos.
 

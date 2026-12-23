@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "reason": "First-to-roof stair changed to two steps, a corner landing and 3 + 9 + 4 risers and arrival, for headroom on the ground stair.",
+  "renderer": "model/scripts/interior-references.mjs, views 10-passage-wide and 08-bedroom2-opposite",
+  "guides": {
+    "10-passage-wide.png": "9471e0a9ba26fb0cb2f85a49377c9c616a3b1ca0f35ab9ef69a17266d04c46ea",
+    "08-bedroom2-opposite.png": "2a94c624fc54cf9e39befdd5e25ad8547497aba5d8395066c1aa5ad3c3d689aa"
+  },
+  "layout_sha256": {
+    "under-stair-layout.json": "cf0a9e852c3c55408c4e1743f25dad9c952d0c8a98328ee2cf7059def22c97cc",
+    "stair-passage-layout.json": "81920123c74ae1913c07f76831e7a9fa3e01ccb335f5451c5e06735f4c005fae"
+  },
+  "photos_out_of_date": [
+    "10-passage-wide.png",
+    "08-bedroom2-opposite.png"
+  ],
+  "status": "photos not remade yet"
+}

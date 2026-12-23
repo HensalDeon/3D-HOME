@@ -28,7 +28,7 @@ export const rooms=[
  ['f-drying','first','Rear drying balcony',plan.dimensions.room_boxes_m['f-drying'],'','Covered and ventilated. Entry is from the master side wall, never through either bathroom.',4],
  ['f-gallery','first','Front gallery',plan.dimensions.room_boxes_m['f-gallery'],'','Common access between study, bedroom and front balcony, with a small wall-hung oak bench, side ledge and mirror at its north end.',4],
  ['f-passage','first','Common passage',plan.dimensions.room_boxes_m['f-passage'],'','900 mm design clear between the stair guard reserve and aligned central partition; R19 opens the stair side below the retained overhead beam band.',4],
- ['f-stair','first','Stair continuation',plan.dimensions.room_boxes_m['f-stair'],'','The upward flight remains open. Full stair access to +6.45 m, with a separate downward arrival from ground. The FF-to-roof stair repeats the same conceptual RCC waist and landing slabs, springing off the first-floor slab edge and framing into the roof slab. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER.',8],
+ ['f-stair','first','Stair continuation',plan.dimensions.room_boxes_m['f-stair'],'','The upward flight remains open. Full stair access to +6.45 m, with a separate downward arrival from ground. 23 Dec 2026: two steps and a corner landing now start the FF-to-roof stair, then 9 + 5 risers, so every ground-floor stair step has at least 2.20 m of headroom. It repeats the same conceptual RCC waist and landing slabs and frames into the roof slab at y = 4.20. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER.',8],
  ['r-head','roof','Roof stair enclosure',[0,2.15,2.2,6.25],'2.20 × 4.10 m outside','9.02 m² additional area. 2.40 m clear landing height; cap +9.00 m. North-side 900 mm outward-opening exit.',9],
  ['r-terrace','roof','Open roof terrace',[2.2,.15,5.85,9.55],'Roof level +6.45 m','Open to sky, with 1.10 m perimeter guarding. 18 Dec 2026: an L-shaped masonry bench along the tank-yard screen and the rear parapet, a square table, two chairs, planters and a low planter box, with the guard raised to +1.55 m beside the bench, the corner planter and the planter box. Warm wall, bench and low lights work without a roof. The charcoal pergola with bamboo shade over the B4/B5/C4/C5 column zones is a later phase; plan its post anchors with the slab. Not an enclosed room or added floor area. Drainage falls, outlet and overflow are indicative.',5],
  ['r-services','roof','Water tank yard',[.15,6.25,2.08,9.525],'1.93 × 3.28 m · 1,000 litre tank','One 1,000 litre tank holds about a day of water for six people at 150 litres each. It stands on a 150 mm base behind a 1.65 m slatted screen, with a 0.80 m gate and about 0.70 m to walk beside it. The dashed square keeps space for a second tank. A full tank weighs about 1,030 kg: the slab and base must be designed by the structural engineer. Allow a pressure pump for the first-floor showers.',5],
@@ -103,12 +103,22 @@ export function baselineStairTreads(){
 }
 
 // R9: the ground-to-first stair is fully custom (5 + 7 + 4-risers-and-arrival = 17); the
-// first-to-roof stair keeps the original baseline (2 + 7 + 8-risers-and-arrival) untouched, so
-// this no longer reuses baselineStairTreads() past index 0 for the ground level.
+// first-to-roof stair kept the original baseline until 23 Dec 2026. It is now 3 + 9 + 4 risers and
+// arrival (layout.roofStair), which lifts it 3 risers over the ground stair for headroom. Level
+// 'baseline' keeps the superseded shape for the historical option studies only.
 export function stairTreads(level='ground'){
- const retained=baselineStairTreads();
- if(level!=='ground')return retained;
  const r=3/17,steps=[];
+ if(level==='baseline')return baselineStairTreads();
+ if(level!=='ground'){
+  const s=layout.roofStair;
+  s.starterTreads.forEach((box,i)=>steps.push({box:[...box],height:(i+1)*r,direction:'S'}));
+  steps.push({box:[...s.starterLanding],height:s.starterRisers*r,landing:true});
+  for(let i=0;i<s.westRisers-1;i++)steps.push({box:[.15,3.2+i*.25,1.05,3.45+i*.25],height:(s.starterRisers+1+i)*r,direction:'W'});
+  steps.push({box:[.15,5.2,2.05,6.1],height:s.landingRiser*r,landing:true});
+  for(let i=0;i<s.upperFlightRisers;i++)steps.push({box:[1.15,4.95-i*.25,2.05,5.2-i*.25],height:(s.landingRiser+1+i)*r});
+  steps.push({box:[1.15,2.3,2.05,s.trimmerY],height:3,arrival:true});
+  return steps;
+ }
  for(let i=0;i<4;i++)steps.push({box:[1.8-i*.25,2.3,2.05-i*.25,3.2],height:(i+1)*r,direction:'S'});
  steps.push({box:[.15,2.3,1.05,3.2],height:5*r,landing:true});
  for(let i=0;i<6;i++)steps.push({box:[.15,3.2+i*.25,1.05,3.45+i*.25],height:(6+i)*r,direction:'W'});
@@ -145,12 +155,12 @@ export const STAIR_STRUCTURE={
  waistConcreteVertical:(layout.structure.waist+layout.structure.finish)*SLOPE/.25-layout.structure.finish,
  landingZone:layout.structure.landingSlab+layout.structure.finish,
 };
-// R9 moves the ground-to-first upper flight's trimmer to y = 4.2, but the first-to-roof stair
-// keeps its own trimmer at y = 3.2-3.45 (unchanged), so the two levels need different zones here.
+// R9 moved the ground-to-first upper flight's trimmer to y = 4.2; since 23 Dec 2026 the
+// first-to-roof stair's trimmer stands on the same line one storey up.
 export function stairBeamZones(level='ground'){
  const [landingBeam,groundTrimmer]=layout.structure.beamZones;
  if(level==='ground')return [landingBeam,groundTrimmer];
- return [landingBeam,{...groundTrimmer,box:[1.05,3.2,2.05,3.45],within:'existing floor-slab edge at the stairwell opening (first-to-roof stair, unchanged by R9)'}];
+ return [landingBeam,{...groundTrimmer,within:'roof-slab edge at the stairwell opening (first-to-roof stair, moved from y = 3.45 on 23 Dec 2026)'}];
 }
 export const STAIR_BEAM_ZONES=stairBeamZones('ground');
 
@@ -163,21 +173,23 @@ export function stairFlights(level='ground'){
  // ends that meet the intermediate landing get none: there the waist stops at the landing edge
  // and the landing slab takes over, so nothing hangs into the store below it.
  // R9: the ground-to-first upper flight sheds 3 risers (7 -> 4) and its trimmer moves from
- // y = 3.45 to y = 4.2; the first-to-roof upper flight is untouched, so the two levels now need
- // separate 'upper' flight objects instead of one shared between them.
+ // y = 3.45 to y = 4.2. 23 Dec 2026: the first-to-roof return is the same shape one storey up.
  const r=3/17;
  const upperGround={id:'upper',x:[1.15,2.05],a:[5.2,12*r],b:[4.2,16*r],runIn:[0,.15],bearing:['intermediate landing slab','floor-slab trimmer at y = 4.2']};
- const upperFirst={id:'upper',x:[1.15,2.05],a:[5.2,9*r],b:[3.45,16*r],runIn:[0,.15],bearing:['intermediate landing slab','floor-slab trimmer at y = 3.45']};
+ const upperFirst={...upperGround,bearing:['intermediate landing slab','roof-slab trimmer at y = 4.2']},n=layout.roofStair.starterRisers;
+ if(level==='baseline')return [{id:'lower',x:[.15,1.05],a:[3.2,0],b:[5.2,8*r],runIn:[.15,0],bearing:['floor slab edge at y = 3.20','intermediate landing slab']},
+  {id:'upper',x:[1.15,2.05],a:[5.2,9*r],b:[3.45,16*r],runIn:[0,.15],bearing:['intermediate landing slab','floor-slab trimmer at y = 3.45']}];
  return level==='ground'
   ?[{id:'lower',x:[.15,1.05],a:[3.2,5*r],b:[4.7,11*r],runIn:[.15,0],bearing:['starter landing on plinth fill','intermediate landing slab']},upperGround]
-  :[{id:'lower',x:[.15,1.05],a:[3.2,0],b:[5.2,8*r],runIn:[.15,0],bearing:['floor slab edge at y = 3.20','intermediate landing slab']},upperFirst];
+  :[{id:'lower',x:[.15,1.05],a:[3.2,n*r],b:[5.2,(n+8)*r],runIn:[0,0],bearing:['corner landing slab at riser 3','intermediate landing slab']},upperFirst];
 }
 export function stairLandingSlabs(level='ground'){
- const r=3/17,top=level==='ground'?12*r:9*r;
+ const r=3/17,top=level==='baseline'?9*r:12*r;
  const slabs=[{id:'intermediate',box:[.15,5.2,2.05,6.1],top,bearing:'indicative landing beam ending at x = 2.05; end bearing to be designed'}];
  if(level==='ground')slabs.push(
   {id:'extension',box:[.15,4.7,1.05,5.2],top,bearing:'monolithic with the intermediate landing'},
   {id:'starter',box:[.15,2.3,1.05,3.2],top:5*r,bearing:'plinth fill / ground slab',onGround:true});
+ else if(level!=='baseline')slabs.push({id:'starter',box:layout.roofStair.starterLanding,top:layout.roofStair.starterRisers*r,bearing:'suspended corner landing; support at the south external wall and grid 3 beam line to be designed'});
  return slabs;
 }
 const boxesOverlap=(a,b)=>Math.min(a[2],b[2])-Math.max(a[0],b[0])>1e-9&&Math.min(a[3],b[3])-Math.max(a[1],b[1])>1e-9;

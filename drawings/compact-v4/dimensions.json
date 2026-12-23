@@ -465,7 +465,7 @@
       "minimumDesignClearM": 0.9,
       "guardReserve": [
         2.05,
-        3.2,
+        4.2,
         2.2,
         6.1
       ],
@@ -484,15 +484,31 @@
           6.1
         ],
         "baseHeight": 0,
-        "note": "Continuous guard beside the actual drop; leave level stair access at y = 2.30-3.20 clear."
+        "note": "Continuous guard beside the actual drop; leave level stair access at y = 2.30-4.20 clear (the first-to-roof steps start at x = 1.55)."
       },
       "upperFlight": {
         "x": 2.075,
         "y": [
-          3.45,
+          4.2,
           5.2
         ],
         "note": "Additional outer guard follows the first-to-roof return flight; existing inner handrails retained. Coordinate connections where the guard meets the retained overhead support."
+      },
+      "arrivalFloor": {
+        "x": 1.07,
+        "y": [
+          3.2,
+          4.2
+        ],
+        "note": "23 Dec 2026: upright bars from the arrival floor to the underside of the first-to-roof west flight, closing the drop to the ground flight beside the arrival floor."
+      },
+      "roofArrival": {
+        "x": 1.07,
+        "y": [
+          3.2,
+          4.2
+        ],
+        "note": "23 Dec 2026: 1.10 m guard on the roof arrival floor, which now runs to y = 4.20, along its open side."
       }
     },
     "structure": "Existing frame beams, columns, floor/slab opening, waist slabs, landing supports and treads retained. Confirm the partition is non-load-bearing and coordinate the overhead finish/support, guard loads, fixings and rail connections before construction. This is a coordinated concept, not engineered demolition or fabrication detailing.",

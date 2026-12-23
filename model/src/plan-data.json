@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "f0f03b389ad45952abd84b6b6005e723e779a21e45edc421035942c8d61296b6",
+  "source_sha256": "1ced804a929de5879cd7185d00fa0b0e556be063562a5357941898c8ca5c7885",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -621,7 +621,7 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
+          4.2,
           1.15,
           5.2,
           "#25343b",
@@ -741,42 +741,6 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
-          2.05,
-          3.45,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.7,
-          2.05,
-          3.7,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.95,
-          2.05,
-          3.95,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
           4.2,
           2.05,
           4.2,
@@ -863,7 +827,7 @@
             ],
             [
               1.6,
-              3.47
+              4.22
             ]
           ],
           "#197a77",
@@ -2923,7 +2887,7 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
+          4.2,
           1.15,
           5.2,
           "#25343b",
@@ -3043,42 +3007,6 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
-          2.05,
-          3.45,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.7,
-          2.05,
-          3.7,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.95,
-          2.05,
-          3.95,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
           4.2,
           2.05,
           4.2,
@@ -3130,6 +3058,42 @@
           5.2,
           2.05,
           5.2,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          1.3,
+          2.3,
+          1.55,
+          3.2,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          1.05,
+          2.3,
+          1.3,
+          3.2,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          0.15,
+          2.3,
+          1.05,
+          3.2,
           "#25343b",
           0.4
         ],
@@ -3152,8 +3116,12 @@
         "args": [
           [
             [
+              1.92,
+              2.75
+            ],
+            [
               0.6,
-              3.25
+              2.75
             ],
             [
               0.6,
@@ -3165,7 +3133,7 @@
             ],
             [
               1.6,
-              3.47
+              4.22
             ]
           ],
           "#197a77",
@@ -3177,10 +3145,10 @@
       {
         "op": "text",
         "args": [
-          0.6,
-          3.03,
+          1.8,
+          2.9,
           "UP / ROOF",
-          4.8,
+          4.2,
           true
         ],
         "kwargs": {
@@ -3191,7 +3159,7 @@
         "op": "text",
         "args": [
           1.6,
-          3.03,
+          3.6,
           "DN / GF",
           4.8,
           true
@@ -3215,9 +3183,9 @@
         "op": "text",
         "args": [
           1.1,
-          2.55,
+          5.38,
           "17R / 176.5 mm",
-          5.4
+          4.8
         ],
         "kwargs": {
           "col": "#457b9d"
@@ -3267,9 +3235,19 @@
         "op": "railing",
         "args": [
           2.075,
-          3.45,
+          4.2,
           2.075,
           5.2
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "railing",
+        "args": [
+          1.07,
+          3.2,
+          1.07,
+          4.2
         ],
         "kwargs": {}
       },
@@ -4411,7 +4389,7 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
+          4.2,
           1.15,
           5.2,
           "#25343b",
@@ -4531,42 +4509,6 @@
         "op": "line",
         "args": [
           1.15,
-          3.45,
-          2.05,
-          3.45,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.7,
-          2.05,
-          3.7,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
-          3.95,
-          2.05,
-          3.95,
-          "#25343b",
-          0.4
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          1.15,
           4.2,
           2.05,
           4.2,
@@ -4641,7 +4583,7 @@
           [
             [
               1.6,
-              3.47
+              4.22
             ],
             [
               1.6,
@@ -4705,6 +4647,16 @@
           3.2,
           1.05,
           3.2
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "railing",
+        "args": [
+          1.07,
+          3.2,
+          1.07,
+          4.2
         ],
         "kwargs": {}
       },
@@ -6206,7 +6158,7 @@
         "minimumDesignClearM": 0.9,
         "guardReserve": [
           2.05,
-          3.2,
+          4.2,
           2.2,
           6.1
         ],
@@ -6225,15 +6177,31 @@
             6.1
           ],
           "baseHeight": 0,
-          "note": "Continuous guard beside the actual drop; leave level stair access at y = 2.30-3.20 clear."
+          "note": "Continuous guard beside the actual drop; leave level stair access at y = 2.30-4.20 clear (the first-to-roof steps start at x = 1.55)."
         },
         "upperFlight": {
           "x": 2.075,
           "y": [
-            3.45,
+            4.2,
             5.2
           ],
           "note": "Additional outer guard follows the first-to-roof return flight; existing inner handrails retained. Coordinate connections where the guard meets the retained overhead support."
+        },
+        "arrivalFloor": {
+          "x": 1.07,
+          "y": [
+            3.2,
+            4.2
+          ],
+          "note": "23 Dec 2026: upright bars from the arrival floor to the underside of the first-to-roof west flight, closing the drop to the ground flight beside the arrival floor."
+        },
+        "roofArrival": {
+          "x": 1.07,
+          "y": [
+            3.2,
+            4.2
+          ],
+          "note": "23 Dec 2026: 1.10 m guard on the roof arrival floor, which now runs to y = 4.20, along its open side."
         }
       },
       "structure": "Existing frame beams, columns, floor/slab opening, waist slabs, landing supports and treads retained. Confirm the partition is non-load-bearing and coordinate the overhead finish/support, guard loads, fixings and rail connections before construction. This is a coordinated concept, not engineered demolition or fabrication detailing.",

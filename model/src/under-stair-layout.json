@@ -8,12 +8,13 @@
   "finish": 0.02,
   "indicative": true,
   "status": "TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER",
-  "note": "STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R9 RE-DISTRIBUTED RISERS BETWEEN THE STARTER AND THE UPPER RETURN FLIGHT ON THE GROUND-TO-FIRST STAIR ONLY; THE FIRST-TO-ROOF STAIR IS UNCHANGED. R10 CHANGES NO RISER, FLIGHT, LANDING OR SUPPORT: IT ONLY BUILDS THE TV UNIT INTO THE UNDER-STAIR VOLUME AND CUTS THE 150 MM FINISHED STAIR-SIDE PARTITION AWAY BELOW +2.10 m BETWEEN y = 3.20 AND y = 5.20, RETAINING IT ABOVE AS A PLASTERED HEADER TO THE 2.85 m SLAB SOFFIT. THAT HEADED OPENING IS THE COORDINATED CONDITION AND IS WHAT SHEET 11 AND structural-frame.json ARE DRAWN TO. A FULL-HEIGHT REMOVAL WITH NO HEADER IS NOT ASSUMED AND MUST NOT BE INFERRED: IT WOULD HAVE TO BE SEPARATELY VERIFIED STRUCTURALLY AND ARCHITECTURALLY BEFORE IT COULD BE DRAWN. THE PARTITION IS NOT ASSUMED LOAD-BEARING AND THE STAIR-SIDE TRIMMER ZONE ALREADY SPANS THE WALL LINE AT THE SLAB, BUT THE OPENING MUST STILL BE CONFIRMED WITH THE REST OF THE STAIR SUPPORT SYSTEM.",
+  "note": "STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R9 RE-DISTRIBUTED RISERS BETWEEN THE STARTER AND THE UPPER RETURN FLIGHT ON THE GROUND-TO-FIRST STAIR ONLY; THE FIRST-TO-ROOF STAIR IS UNCHANGED. R10 CHANGES NO RISER, FLIGHT, LANDING OR SUPPORT: IT ONLY BUILDS THE TV UNIT INTO THE UNDER-STAIR VOLUME AND CUTS THE 150 MM FINISHED STAIR-SIDE PARTITION AWAY BELOW +2.10 m BETWEEN y = 3.20 AND y = 5.20, RETAINING IT ABOVE AS A PLASTERED HEADER TO THE 2.85 m SLAB SOFFIT. THAT HEADED OPENING IS THE COORDINATED CONDITION AND IS WHAT SHEET 11 AND structural-frame.json ARE DRAWN TO. A FULL-HEIGHT REMOVAL WITH NO HEADER IS NOT ASSUMED AND MUST NOT BE INFERRED: IT WOULD HAVE TO BE SEPARATELY VERIFIED STRUCTURALLY AND ARCHITECTURALLY BEFORE IT COULD BE DRAWN. THE PARTITION IS NOT ASSUMED LOAD-BEARING AND THE STAIR-SIDE TRIMMER ZONE ALREADY SPANS THE WALL LINE AT THE SLAB, BUT THE OPENING MUST STILL BE CONFIRMED WITH THE REST OF THE STAIR SUPPORT SYSTEM. 23 DEC 2026: THE FIRST-TO-ROOF STAIR IS RE-DISTRIBUTED (3 + 9 + 4-PLUS-ARRIVAL, SEE roofStair); THE GROUND-TO-FIRST STAIR IS UNCHANGED.",
   "supports": [
    "starter landing at +0.882 m (riser 5) bears on plinth fill / ground slab",
    "west 150 mm external wall at x = 0.00-0.15 along both flights",
    "landing beam zone at the rear stair landing edge x = 0.15-2.05, y = 6.10-6.20; no extension across the bedroom entrance; bearing at the landing edge requires structural design",
-   "floor-slab trimmer at the stairwell opening edge, y = 4.20 (ground-to-first upper flight, moved from y = 3.45 by R9) and y = 3.20 (first-floor lower flight, unchanged)"
+   "floor-slab trimmer at the stairwell opening edge, y = 4.20, on both upper flights (ground-to-first since R9, first-to-roof since 23 Dec 2026, both moved from y = 3.45)",
+   "first-floor corner landing (riser 3) of the first-to-roof stair at x = 0.15-1.05, y = 2.30-3.20, suspended over the ground starter landing: support from the south external wall and the grid 3 beam line to be designed"
   ],
   "beamZones": [
    {
@@ -61,31 +62,43 @@
    "measuredAgainst": "the underside of whatever the flight passes beneath, measured vertically from the finished nosing line",
    "flights": [
     {
+     "id": "ground starter",
+     "clear": 2.321,
+     "under": "first-floor slab edge, over tread 3",
+     "meetsBenchmark": true
+    },
+    {
+     "id": "ground starter landing",
+     "clear": 2.477,
+     "under": "corner landing of the first-to-roof stair",
+     "meetsBenchmark": true
+    },
+    {
      "id": "ground lower / west",
-     "clear": 1.733,
+     "clear": 2.262,
      "under": "first-to-roof west flight",
-     "meetsBenchmark": false
+     "meetsBenchmark": true
     },
     {
      "id": "ground upper return",
-     "clear": 2.086,
+     "clear": 2.616,
      "under": "first-to-roof upper return",
-     "meetsBenchmark": false
+     "meetsBenchmark": true
     },
     {
-     "id": "first lower / west",
-     "clear": 2.674,
+     "id": "first starter landing",
+     "clear": 2.321,
      "under": "roof slab",
      "meetsBenchmark": true
     },
     {
-     "id": "first upper return",
+     "id": "first upper return / arrival",
      "clear": 2.4,
-     "under": "roof enclosure landing",
+     "under": "roof enclosure cover",
      "meetsBenchmark": true
     }
    ],
-   "note": "NOT UNIFORM, AND THE TWO GROUND FLIGHTS ARE BELOW THE 2.20 m BENCHMARK THIS SET USES. The ground west flight has 1.73 m. This is a consequence of R9: it moved 3 risers out of the upper return into the starter flight, which raised the whole west flight 0.529 m (3 x 176.47 mm) closer to the first-to-roof flight running parallel above it. The two flights are parallel, so 1.73 m is constant over the whole run, not a local pinch. Sheet 09 previously stated a flat 2.26 m for all flights; that was the PRE-R9 value for the ground west flight (3.00 - 3 risers - the 208 mm waist zone) and was never recomputed when R9 shifted the risers. TO BE RESOLVED WITH THE ARCHITECTURAL AND STRUCTURAL DESIGN - it is a stair geometry question, not a drawing or modelling one, and no revision through R14 addresses it."
+   "note": "23 Dec 2026, owner decision: every walking surface now clears the 2.20 m benchmark. R9 had raised the ground west flight to 1.73 m under the parallel first-to-roof flight, and the return to 2.09 m. Only the first-to-roof stair changed: it gains two starter steps and a corner landing (risers 1-3) before the same west run, so its flights stand 3 risers higher over the ground stair. The first-floor slab is left out under that landing and its second step. The ground stair, TV bay and basin did not move. Waist, landing and support design remain the structural engineer's."
   },
   "coordination": "Bedroom-door clash correction: the indicative landing support zone previously extended to x = 3.05 and intersected the bedroom entrance at both levels. Its massing now ends at the stair landing edge x = 2.05. This is a conceptual coordination change, not an engineered beam deletion or approval; support, connections and reinforcement remain to be designed. Stair treads, landings, waist slabs, full-height frame beams and floor areas are unchanged."
  },
@@ -111,6 +124,41 @@
   "route": "SOUTH \u2192 WEST \u2192 EAST",
   "kitchenDepth": 2.05,
   "r9Change": "Starter grows from 2 to 5 risers, using the ~0.75 m of floor between the old riser 1 and the TV/closing-panel wall (x = 1.30-2.05, y = 2.30-3.20), inside the stair's own footprint. West flight keeps its R2 tread positions, now numbered risers 6-12. Upper return flight shortens from 7 to 4 risers (13-16) over the same 250 mm going, ending at the new trimmer y = 4.2 instead of y = 3.45. First-to-roof stair (2 + 7 + 8) is untouched."
+ },
+ "roofStair": {
+  "starterRisers": 3,
+  "westRisers": 9,
+  "landingRiser": 12,
+  "upperFlightRisers": 4,
+  "trimmerY": 4.2,
+  "starterTreads": [
+   [
+    1.3,
+    2.3,
+    1.55,
+    3.2
+   ],
+   [
+    1.05,
+    2.3,
+    1.3,
+    3.2
+   ]
+  ],
+  "starterLanding": [
+   0.15,
+   2.3,
+   1.05,
+   3.2
+  ],
+  "slabCut": [
+   0.15,
+   2.3,
+   1.3,
+   3.2
+  ],
+  "closingPlate": 0.02,
+  "note": "23 Dec 2026, owner decision, for headroom on the ground stair. First-to-roof stair: two steps up from the arrival floor, a corner landing at riser 3, eight treads west over y = 3.20-5.20, the half landing at riser 12, four treads back and the roof arrival at y = 4.20 (was 9 + 8 risers with the arrival at y = 3.45). 17 equal risers, 250 mm treads and 0.90 m flights as before. slabCut is the part of the first-floor slab left out under the corner landing and second step; 20 mm stone plates close its two open edges."
  },
  "bedroomWallFace": 6.1,
  "tv": {

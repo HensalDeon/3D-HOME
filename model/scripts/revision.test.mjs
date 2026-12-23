@@ -21,8 +21,14 @@ const sameBox=(a,b)=>a.length===b.length&&a.every((v,i)=>Math.abs(v-b[i])<eps);
 // flat 120 mm lid under each separate tread. Infinity when nothing is overhead.
 const clearance=box=>stairSoffit(box,'ground');
 const cm=box=>Math.round(clearance(box)*100)/100;
+// 23 Dec 2026, owner decision: the first-to-roof stair is 3 + 9 + 4 risers and arrival (was 9 + 8), so
+// the ground stair under it has headroom. Written out in full so any later drift fails here.
+const UPPER_STAIR=[[[1.3,2.3,1.55,3.2],1],[[1.05,2.3,1.3,3.2],2],[[.15,2.3,1.05,3.2],3],
+ ...[0,1,2,3,4,5,6,7].map(i=>[[.15,3.2+i*.25,1.05,3.45+i*.25],4+i]),[[.15,5.2,2.05,6.1],12],
+ ...[0,1,2,3].map(i=>[[1.15,4.95-i*.25,2.05,5.2-i*.25],13+i]),[[1.15,2.3,2.05,4.2],17]];
+const isUpperStair=()=>{const t=stairTreads('first');assert.equal(t.length,17);t.forEach((s,i)=>{assert.ok(sameBox(s.box,UPPER_STAIR[i][0]),`upper stair step ${i+1}: ${s.box}`);near(s.height,UPPER_STAIR[i][1]*R);});};
 test('retained exterior schedules allow only the requested window changes',()=>{
- assert.deepEqual(stairTreads('first'),baseline.stairTreads());
+ isUpperStair();
  assert.deepEqual(wallPieces('roof'),baseline.wallPieces('roof'));
  assert.deepEqual(openingsFor('roof'),baseline.openingsFor('roof'));
  // Every door and opening is unchanged; windows changed only as the user asked on 9 Oct and 7 Nov 2026.
@@ -53,11 +59,9 @@ test('passage partition removed only in the requested ground living/stair interv
  assert.ok(pieces.some(p=>overlaps(p.box,[3.05,6.1,3.15,6.4])));
  assert.ok(pieces.some(p=>overlaps(p.box,[3.05,0,3.15,1.2])));
 });
-test('R17 preserves upper stairs and coordinates the thicker headed stair wall and basin archway',()=>{
- for(const l of ['first','roof']){
-  assert.deepEqual(stairTreads(l),fixedArchitecture[l].stairs);
-  assert.deepEqual(stairLandingExtensions(l),fixedArchitecture[l].landings);
- }
+test('R17 coordinates the thicker headed stair wall and basin archway beside the upper stairs',()=>{
+ isUpperStair();
+ for(const l of ['first','roof'])assert.deepEqual(stairLandingExtensions(l),fixedArchitecture[l].landings);
  // R9 gave the basin a direct 0.90 m archway at the old store-door position (y = 5.2-6.1), with
  // no door leaves. R10 cuts the one remaining solid span of the same 100 mm stair-side partition,
  // y = 3.2-5.2, to a headed opening and puts the TV unit in it. Both apertures are joinery, so no
@@ -301,9 +305,9 @@ test('R6 represents the stair as a continuous RCC waist/landing system carried o
  }
  // Support zones stay inside walls and slab edges that already exist: no new element in any room,
  // no load on either 100 mm partition, no wall or column below the upper flight.
- // R9 moves the ground stairwell trimmer to y = 4.2; the first-to-roof trimmer stays at 3.2-3.45.
+ // R9 moves the ground stairwell trimmer to y = 4.2; the first-to-roof trimmer joined it on 23 Dec 2026.
  assert.deepEqual(STAIR_BEAM_ZONES.map(z=>z.box),[[.15,6.1,2.05,6.2],[1.05,3.95,2.05,4.2]]);
- assert.deepEqual(stairBeamZones('first').map(z=>z.box),[[.15,6.1,2.05,6.2],[1.05,3.2,2.05,3.45]]);
+ assert.deepEqual(stairBeamZones('first').map(z=>z.box),[[.15,6.1,2.05,6.2],[1.05,3.95,2.05,4.2]]);
  assert.ok(wallPieces('ground').some(p=>p.box[1]===6.1&&p.box[3]===6.25));
  for(const zone of STAIR_BEAM_ZONES){
   assert.ok(!overlaps(zone.box,[2.05,2.3,2.15,6.1]),'no bearing on the stair-side partition');
@@ -316,15 +320,15 @@ test('R6 represents the stair as a continuous RCC waist/landing system carried o
  assert.ok(STAIR_STRUCTURE.waistVertical>S.supersededTreadZone);
  near(STAIR_STRUCTURE.pitchDeg,Math.atan2(R,.25)*180/Math.PI);
 });
-test('R9 raises the ground intermediate landing 3 risers above the first-to-roof one, unchanged',()=>{
- assert.deepEqual(stairTreads('first'),fixedArchitecture.first.stairs);
+test('the half landings of both stairs stand at riser 12 since 23 Dec 2026',()=>{
+ isUpperStair();
  assert.deepEqual(stairLandingExtensions('first'),fixedArchitecture.first.landings);
  // Landing slabs sit exactly under their own tread tops; walking levels do not move.
  for(const l of ['ground','first'])for(const s of stairLandingSlabs(l)){
   const tread=[...stairTreads(l),...stairLandingExtensions(l)].find(t=>sameBox(t.box,s.box));
   if(tread)near(s.top,tread.height);
  }
- near(stairLandingSlabs('ground').find(s=>s.id==='intermediate').top,stairLandingSlabs('first').find(s=>s.id==='intermediate').top+3*R);
+ near(stairLandingSlabs('ground').find(s=>s.id==='intermediate').top,stairLandingSlabs('first').find(s=>s.id==='intermediate').top);near(stairLandingSlabs('first').find(s=>s.id==='starter').top,3*R);
  // Under-stair functions survive with their plan positions intact.
  for(const b of [revision.wash.box,revision.wash.standing,revision.tv.panel,revision.tv.unit,revision.tv.screen.box])assert.ok(b.every(Number.isFinite));
  near(revision.wash.height,.86);near(revision.tv.cabinet.top,.45);near(revision.tv.unitLength,2.25);
@@ -365,7 +369,7 @@ test('every waist slab is seated with its top face on the flight line, under eve
    const ends=[line(step.box[1]),line(step.box[3])].sort((a,b)=>a-b);
    near(ends[0],step.height-R);near(ends[1],step.height);
   }
-  assert.equal(carried,level==='ground'?10:15); // R9: ground carries 6 west + 4 upper treads (4 S-going starter risers are on the plinth)
+  assert.equal(carried,level==='ground'?10:12); // ground: 6 west + 4 upper treads; first-to-roof: 8 west + 4 upper; the starter treads belong to no flight
  }
 });
 test('R7 whole-house frame is set out on existing wall lines and adds only one new member',()=>{
@@ -414,13 +418,13 @@ test('R7 whole-house frame is set out on existing wall lines and adds only one n
  assert.match(grid4.within,/landing beam/);
  assert.ok(landing.box[0]>=grid4.box[0]-eps&&landing.box[2]<=grid4.box[2]+eps&&landing.box[1]>=grid4.box[1]-eps&&landing.box[3]<=grid4.box[3]+eps);
  // Stairwell trimmers keep clear of everything stored under the stair; R9 splits the arrival
- // trimmer into a ground-only zone (moved to y = 4.2) and an unchanged roof-level zone (y = 3.45).
+ // trimmer into a ground-only zone (moved to y = 4.2) and a roof-level zone, on the same line since 23 Dec 2026.
  for(const t of frameTrimmers()){
   assert.match(t.note,/TO BE DESIGNED \/ VERIFIED BY STRUCTURAL ENGINEER/);
   for(const b of [revision.wash.box])assert.ok(!overlaps(t.box,b),t.id);
  }
  assert.deepEqual(frameTrimmers().find(t=>t.id==='stair-arrival-ground').box,[1.05,3.95,2.05,4.2]);
- assert.deepEqual(frameTrimmers().find(t=>t.id==='stair-arrival-first').box,[1.05,3.2,2.05,3.45]);
+ assert.deepEqual(frameTrimmers().find(t=>t.id==='stair-arrival-first').box,[1.05,3.95,2.05,4.2]);
  assert.ok(FRAME.coordination.some(c=>/wider than the wall/.test(c)&&/declared side/.test(c)));
  assert.ok(FRAME.coordination.some(c=>/Foundations/.test(c)));
 });
@@ -446,7 +450,7 @@ test('R8 thickens the external walls per floor without moving a single inner fac
  }
  // The stair and everything built under it depend on the west and rear inner faces, which is
  // exactly why those two walls were grown outward rather than inward.
- assert.deepEqual(stairTreads('first'),fixedArchitecture.first.stairs);
+ isUpperStair();
  for(const f of stairFlights('ground'))near(f.x[1]-f.x[0],.9);
  near(revision.bedroomWallFace,6.1);
  assert.ok(revision.wash.box[0]>=.15-eps,'under-stair unit must not cross the west inner face');
@@ -683,11 +687,11 @@ test('R19 opens the upper stair side, retains structure and guards the actual dr
  assert.ok(b.min.x+3>2.05&&b.max.x+3<2.2,'guard fits former wall band and preserves passage');
  assert.ok(b.max.y-LEVELS.first>1.1-.001);
  for(const group of [low,high]){
-  const bars=group.children.filter(o=>o.name==='Vertical guard baluster');assert.ok(bars.length>15);
+  const bars=group.children.filter(o=>o.name==='Vertical guard baluster');assert.ok(bars.length>=(group===low?16:11));
   const centres=bars.map(o=>o.position.z).sort((a,b)=>a-b);
   for(let i=1;i<centres.length;i++)assert.ok(centres[i]-centres[i-1]-cfg.guards.balusterDiameter<.1);
  }
- assert.deepEqual(stairTreads('first'),baseline.stairTreads());
+ isUpperStair();
  assert.deepEqual(wallPieces('roof'),baseline.wallPieces('roof'));
  assert.ok(frameTrimmers().some(t=>t.id==='stair-arrival-first'),'roof-arrival trimmer retained');
  near(cfg.passage.clearBox[2]-cfg.passage.clearBox[0],.9);near(plan.dimensions.total_including_roof_sqft,1365.28);
@@ -1191,4 +1195,30 @@ test('the rear oak panel has its wall light in the old look only',()=>{
  close((b[0]+b[3])/2,l.x);close((b[2]+b[5])/2,LEVELS[l.level]+l.height);assert.ok(b[1]>=ENVELOPE.first[3]&&b[1]<ENVELOPE.first[3]+.02,'on the rear face');
  const win=openingsFor('first').find(o=>o.axis==='h'&&o.y>9&&o.x<1&&o.kind==='window');assert.ok(win&&b[0]>win.x+win.w+.25&&b[3]<3.0,'on the oak, clear of the window and the balcony');
  const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('rear wall light'),undefined);
+});
+test('every stair step has at least 2.20 m of headroom, measured on the model',()=>{
+ // 23 Dec 2026: the ground west flight had 1.73 m under the first-to-roof stair. Rays go up from a grid on
+ // every tread and landing to whatever is really built above it.
+ for(const fl of revision.structure.walkingLineHeadroom.flights)assert.ok(fl.clear>=revision.headroomBenchmark&&fl.meetsBenchmark,fl.id);
+ const h=createHouse();h.root.updateMatrixWorld(true);
+ const meshes=[];h.root.traverse(o=>{if(o.isMesh&&!o.userData.room&&![o.material].flat().every(m=>m.transparent&&m.opacity===0)){for(const m of [o.material].flat())m.side=2;meshes.push(o);}});
+ const ray=new Raycaster(),up=new Vector3(0,1,0),taken=revision.roofStair.slabCut[2]+.25;
+ for(const level of ['ground','first'])for(const [i,s] of stairTreads(level).entries()){
+  const [a,b,c,d]=s.box;
+  for(let x=a+.12;x<=c-.1;x+=.13)for(const y of [b+.03,(b+d)/2,d-.03]){
+   if(level==='ground'&&s.arrival&&x<taken+.02&&y<3.25)continue; // the next stair's own first steps stand on this floor
+   ray.set(h.V(x,LEVELS[level]+s.height+.3,y),up);const hit=ray.intersectObjects(meshes,false)[0];
+   assert.ok(!hit||hit.distance+.3>=revision.headroomBenchmark,`${level} step ${i+1} has ${(hit?.distance+.3).toFixed(2)} m under ${hit?.object.name} at ${x.toFixed(2)},${y.toFixed(2)}`);
+  }
+ }
+});
+test('the upper stair starts clear of the way in, with its slab cut and drops closed',()=>{
+ // 23 Dec 2026: the first steps stop at x = 1.55, so the arrival floor opens on to the passage over y = 3.20-4.20.
+ const rs=revision.roofStair,cfg=revision.stairPassage;
+ assert.ok(Math.max(...rs.starterTreads.map(b=>b[2]))<=1.55+eps);near(cfg.guards.floorEdge.y[0],rs.trimmerY);near(cfg.guards.upperFlight.y[0],rs.trimmerY);
+ const linen=storage.units.find(u=>u.id==='linen').segments[0];assert.ok(!overlaps(linen.box,rs.starterLanding));assert.equal(linen.face,'x1','cabinet doors open away from the landing');
+ const h=createHouse();h.root.updateMatrixWorld(true);const side=h.levels.first.getObjectByName('Arrival floor side guard');assert.ok(side);
+ const y=side.children.map(o=>4.85-o.position.z).sort((a,b)=>a-b);near(Math.round(y[0]*1e6)/1e6,3.2);near(Math.round(y.at(-1)*1e6)/1e6,4.2);
+ for(let i=1;i<y.length;i++)assert.ok(y[i]-y[i-1]-cfg.guards.balusterDiameter<.1);
+ let plates=0;h.levels.first.traverse(o=>{if(o.name==='corner landing closing plate')plates++;});assert.equal(plates,4);
 });

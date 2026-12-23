@@ -21,9 +21,9 @@ export function modeledHeadroom(option){
  // only restudies the ground starter/lower flight, so that flight and its landing extension are
  // not overhead. R9 changed the live ground upper flight and landing, but the fixed R2/R6 upper
  // flight and landing these historical options were studied against are exactly what the
- // untouched first-to-roof stair still models, so use 'first' at offset 0 as that fixed reference.
+ // superseded first-to-roof stair modelled; since 23 Dec 2026 that shape lives on as 'baseline'.
  return Math.min(...optionTreads(option).slice(0,8).map(s=>{
-  const c=[stairSoffit(s.box,'first',{exclude:['lower']}),stairSoffit(s.box,'first',{offset:3})]
+  const c=[stairSoffit(s.box,'baseline',{exclude:['lower']}),stairSoffit(s.box,'baseline',{offset:3})]
    .filter(v=>Number.isFinite(v)&&v>s.height).map(v=>v-s.height);
   for(const b of slabs)if(overlap(b,s.box))c.push(2.85-s.height);
   return Math.min(...c);

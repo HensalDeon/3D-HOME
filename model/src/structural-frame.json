@@ -630,11 +630,11 @@
       "level": "roof",
       "box": [
         1.05,
-        3.2,
+        3.95,
         2.05,
-        3.45
+        4.2
       ],
-      "within": "edge of the roof-level arrival landing; the first-to-roof stair is unchanged by R9",
+      "within": "edge of the roof-level arrival landing; moved from y = 3.45 to y = 4.2 on 23 Dec 2026 with the first-to-roof stair",
       "note": "FLOOR-SLAB TRIMMER ZONE - TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER"
     }
   ],
@@ -657,6 +657,17 @@
           4.2
         ],
         "exceptNote": "R9 extended the first-floor arrival landing to y = 4.20 and said the freed 0.75 m becomes new first-floor floor area, but left this exception at the trimmer zone alone, which implied a hole in the slab between y = 3.20 and y = 3.95. R10 corrects it to the whole arrival landing: slab from y = 3.20 to y = 4.20 across x = 1.05-2.05, with the trimmer zone at y = 3.95-4.20 inside it. This is what gives the R10 TV unit its 2.85 m soffit over the tall and screen bays."
+      },
+      {
+        "id": "first-floor-starter",
+        "level": "first",
+        "box": [
+          0.15,
+          2.3,
+          1.3,
+          3.2
+        ],
+        "note": "23 Dec 2026: first-floor slab left out under the corner landing and second step of the first-to-roof stair, for headroom over the ground starter. Trimming and landing support TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
       }
     ],
     "ground": "ground floor is on grade over plinth fill; no suspended ground slab is shown",
@@ -673,7 +684,8 @@
     "Foundations, plinth beams and the ground-slab build-up are not shown and are entirely for the engineer.",
     "The staircase follows the R6 conceptual waist-slab system, with R9's riser shift; the grid 4 beam between A4 and B4 is its landing beam line, now carrying the landing at riser 12 instead of riser 9.",
     "R10 adds no member. It removes the lower 2.10 m of the 150 mm finished stair-side partition between y = 3.20 and y = 5.20 for the built-in TV unit and retains it above as a plastered header; the stair-side trimmer zone already spans that whole wall line at the first-floor slab. R10 also closes the first-floor slab over the arrival landing R9 extended to y = 4.20 (see slabs.openings.stairwell.exceptNote).",
-    "R17 rear cross-wall moves to y = 8.35-8.50. Recheck the rear cross-beam, grid B, piers and increased partition loads against final finished faces. Architectural walls/pier caps are flush; the separate indicative frame can project beyond those bands and is not a construction design."
+    "R17 rear cross-wall moves to y = 8.35-8.50. Recheck the rear cross-beam, grid B, piers and increased partition loads against final finished faces. Architectural walls/pier caps are flush; the separate indicative frame can project beyond those bands and is not a construction design.",
+    "23 Dec 2026: the first-to-roof stair starts with a suspended corner landing at riser 3 beside the grid 3 beam, over a cut in the first-floor slab, and its roof trimmer moves to y = 4.20. No beam or column moves; the engineer must design the landing support and the trimmed slab edges."
   ],
   "indicativeBeamNote": "Beams are drawn as an indicative 300 mm downstand under the slab soffit. No size is specified.",
   "memberWidth": 0.23,

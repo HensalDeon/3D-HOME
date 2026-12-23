@@ -35,7 +35,7 @@ def framing_plan(p, bubbles=True):
     # Slab openings before the members, so the stairwell reads as a hole in the floor above.
     for o in F['slabs']['openings']:
         p.rect(*o['box'], h.MUTED, .4, dash=[2, 2])
-        p.text((o['box'][0] + o['box'][2]) / 2, o['box'][1] + .32, 'STAIRWELL / SLAB OPENING', 4.2, col=h.MUTED)
+        p.text((o['box'][0] + o['box'][2]) / 2, o['box'][1] + .32, 'FF SLAB CUT' if o.get('level') else 'STAIRWELL / SLAB OPENING', 4.2, col=h.MUTED)
     for b in F['beams']:
         p.fill_rect(*b['box'], BEAM)
     for t in F['trimmers']:
@@ -98,7 +98,7 @@ def sheet(c):
                     '3 south into the kitchen, 4 north into Bedroom 1, 5 north into the rear work '
                     'area. Grids 3 and 4 matter - the other way would leave 2.20 m over the stair starter landing and clash '
                     'with the R9 basin against the bedroom wall. 230 mm is indicative only.'),
-        ('BEAMS AND SLABS', '%d beam lines; longest %.2f m, shortest %.2f m. Indicative floor slabs are 150 mm. Stair trimmers retain the ground arrival at y = 4.20 and the roof arrival at y = 3.45. The rear cross-beam grid follows the revised wall at y = 8.425. A3 and A4 continue to the +9.00 m stair cover. Grid 4 A4-B4 carries the 12R landing. The ground-floor stair-side opening retains its +2.10 to +2.85 m header. R19 opens the first-floor stair side below +2.55 m, retaining the overhead band to +2.85 m. Guard loads, fixings and connections need structural design; frame members remain unchanged. The ground floor is on grade.'
+        ('BEAMS AND SLABS', '%d beam lines; longest %.2f m, shortest %.2f m. Indicative floor slabs are 150 mm. Stair trimmers stand at y = 4.20 for both the first-floor and roof arrivals; the first-floor slab is also cut under the roof stair corner landing (23 Dec 2026). The rear cross-beam grid follows the revised wall at y = 8.425. A3 and A4 continue to the +9.00 m stair cover. Grid 4 A4-B4 carries the 12R landing. The ground-floor stair-side opening retains its +2.10 to +2.85 m header. R19 opens the first-floor stair side below +2.55 m, retaining the overhead band to +2.85 m. Guard loads, fixings and connections need structural design; frame members remain unchanged. The ground floor is on grade.'
          % (len(F['beams']), spans[0]['span'], spans[-1]['span'])),
         ('COORDINATION TO RESOLVE', F['coordination'][1] + ' ' + F['coordination'][3]),
         ('STATUS', 'CONCEPTUAL FRAMING ONLY. The revised rear grid and retained member sizes are an option for review, not a structural design. Column and beam sizes, partition loads, slab thicknesses, reinforcement, foundations and connections require engineering. Partitions are not assumed load-bearing.'),

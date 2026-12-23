@@ -14,6 +14,7 @@ from make_plans import Plan
 ROOT = Path(__file__).resolve().parent
 STORAGE = json.loads((ROOT.parents[2] / 'model/src/storage-layout.json').read_text())
 STAIR_PASSAGE = json.loads((ROOT.parents[2] / 'model/src/stair-passage-layout.json').read_text())
+UNDER_STAIR = json.loads((ROOT.parents[2] / 'model/src/under-stair-layout.json').read_text())
 # R20 fit-out and exterior finishes, shared with the 3D model.
 FITOUT = json.loads((ROOT.parents[2] / 'model/src/fitout-layout.json').read_text())
 OUT = ROOT / 'compact-v4'
@@ -271,32 +272,38 @@ def outer(p,floor):
 
 
 def stair(p,floor,show_passage=True,continue_to_roof=False,show_stair_passage=True):
- # 17 risers at 3/17 m. First flight 9R, 8T; second 8R, 7T.
+ # First-to-roof stair, 17 risers at 3/17 m. 23 Dec 2026: 3 + 9 + 4 and arrival (roofStair in
+ # under-stair-layout.json): two steps and a corner landing, then the west run and a shorter return.
+ # On the roof plan (continue_to_roof False) the roof floor hides the starter.
+ RS=UNDER_STAIR['roofStair'];ty=RS['trimmerY']
  # 0.90 m clear flights + 0.10 central well, 0.90 m intermediate landing.
  fill(p,(.15,2.3,2.05,6.1),HexColor('#f4f5f3'))
  p.rect(.15,2.3,2.05,6.1,INK,.6)
- p.line(1.05,3.2,1.05,5.2,INK,.7);p.line(1.15,3.45,1.15,5.2,INK,.7)
+ p.line(1.05,3.2,1.05,5.2,INK,.7);p.line(1.15,ty,1.15,5.2,INK,.7)
  for i in range(9):p.line(.15,3.2+i*.25,1.05,3.2+i*.25,INK,.4)
- for i in range(8):p.line(1.15,3.45+i*.25,2.05,3.45+i*.25,INK,.4)
+ for i in range(RS['upperFlightRisers']+1):p.line(1.15,ty+i*.25,2.05,ty+i*.25,INK,.4)
+ if continue_to_roof:
+  for b in RS['starterTreads']+[RS['starterLanding']]:p.rect(*b,INK,.4)
  p.line(.15,5.2,2.05,5.2,INK,.5)
- pts=[(.60,3.25),(.60,5.65),(1.60,5.65),(1.60,3.47)]
+ pts=[(1.92,2.75),(.60,2.75),(.60,5.65),(1.60,5.65),(1.60,ty+.02)] if continue_to_roof else [(.60,3.25),(.60,5.65),(1.60,5.65),(1.60,ty+.02)]
  if floor=='FF' and not continue_to_roof:pts=pts[::-1]
  p.polyline(pts,TEAL,.9,True)
  if continue_to_roof:
-  p.text(.60,3.03,'UP / ROOF',4.8,True,col=TEAL)
-  p.text(1.60,3.03,'DN / GF',4.8,True,col=MUTED)
+  p.text(1.80,2.90,'UP / ROOF',4.2,True,col=TEAL)
+  p.text(1.60,3.60,'DN / GF',4.8,True,col=MUTED)
  else:
   p.text(.60 if floor=='GF' else 1.60,3.03,'UP' if floor=='GF' else 'DN',6,True,col=TEAL)
  p.text(1.10,5.80,'LANDING',5,True)
- p.text(1.10,2.55,'17R / 176.5 mm',5.4,col=BLUE)
+ p.text(1.10,5.38 if continue_to_roof else 2.55,'17R / 176.5 mm',4.8 if continue_to_roof else 5.4,col=BLUE)
  if show_passage:p.text(2.62,4.25,'PASSAGE 0.90',5.6,rot=90,col=MUTED)
  if floor=='FF' and show_stair_passage:
   b=STAIR_PASSAGE['opening']['box'];p.rect(*b,MUTED,.35,dash=[2,2])
-  for name in ['floorEdge','upperFlight']:
+  for name in ['floorEdge','upperFlight','arrivalFloor']:
    guard=STAIR_PASSAGE['guards'][name];p.railing(guard['x'],guard['y'][0],guard['x'],guard['y'][1])
   p.text(2.36,4.3,'OPEN STAIR / GUARD / BEAM ABOVE',3.4,rot=90,col=TEAL)
  # Roof arrival is guarded; the first-floor upward flight remains accessible.
- if floor=='FF' and not continue_to_roof:p.railing(.15,3.2,1.05,3.2)
+ if floor=='FF' and not continue_to_roof:
+  p.railing(.15,3.2,1.05,3.2);a=STAIR_PASSAGE['guards']['roofArrival'];p.railing(a['x'],a['y'][0],a['x'],a['y'][1])
 
 
 def bathroom(p,floor):
@@ -852,7 +859,9 @@ def validate():
  # so those two setbacks absorb the whole increase; the 1.00 m path and 3.00 m yard do not move.
  assert abs(1+W+(2.7-grow('GF'))+grow('GF')-9.7)<1e-9
  assert abs(3+D+(4.1-grow('GF'))+grow('GF')-16.8)<1e-9
- assert abs((9+8)*(3/17)-3)<1e-9
+ RS=UNDER_STAIR['roofStair'];assert abs((RS['starterRisers']+RS['westRisers']+RS['upperFlightRisers']+1)*(3/17)-3)<1e-9
+ # 23 Dec 2026: every published stair headroom must meet the 2.20 m benchmark.
+ HR=UNDER_STAIR['structure']['walkingLineHeadroom'];assert all(f['clear']>=HR['benchmark'] and f['meetsBenchmark'] for f in HR['flights'])
  assert .9+8*.25+.9<=3.8+1e-9
  assert .9+7*.25+.9<=3.8+1e-9
  for ops in [FRONT_GF,FRONT_FF,REAR_GF,REAR_FF]:

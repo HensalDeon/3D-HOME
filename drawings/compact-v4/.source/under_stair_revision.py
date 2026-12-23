@@ -319,11 +319,11 @@ def detail_sheet(c):
  h.para(c,318,33,'Same R2 tread positions, now risers 6-12. Backing held 60 mm clear of the real flight underside; 2.25 x 0.35 m cabinet, then the full-height fin, then the 0.62 m vanity to the wall - one face plane at x = 1.04 throughout, all facing EAST. Waist slab conceptual.',84,7,3.8)
 
 def section(p):
- # Developed paths: GF now 5 + 7 + (4 + arrival) risers under R9; roof stair stays 9 + 8. Every
+ # Developed paths: GF now 5 + 7 + (4 + arrival) risers under R9; roof stair is 3 + 9 + (4 + arrival) since 23 Dec 2026. Every
  # flight is a continuous RCC waist slab and every turn a landing slab, so nothing reads as floating.
- for x0,x1,z in [(-.35,5.7,roof.GF),(-.35,0,roof.FF),(5.8,6.35,roof.FF),(4.65,5.2,roof.RF)]:
+ for x0,x1,z in [(-.35,5.7,roof.GF),(-.35,0,roof.FF),(5.8,6.35,roof.FF),(5.3,5.85,roof.RF)]:
   p.fill_rect(x0,z-.15,x1,z,SLAB)
- for z0,groups in [(roof.GF,[(5,.9),(7,1.4),(5,0)]),(roof.FF,[(9,.9),(8,0)])]:
+ for z0,groups in [(roof.GF,[(5,.9),(7,1.4),(5,0)]),(roof.FF,[(3,.9),(9,.9),(5,0)])]:
   top=[(0,z0)];bot=[];x=0;z=z0
   for count,landing in groups:
    fx,fz=x,z
@@ -336,7 +336,7 @@ def section(p):
    if landing:
     bot+=[(x,z-LZONE)];x+=landing;top.append((x,z));bot+=[(x,z-LZONE)]
   poly(p,top+bot[::-1],SLAB,h.INK,.85)
-  p.text(2.7,z0+.25,'5 + 7 + 5 / GF (R9)' if z0==roof.GF else '9 + 8 / TO ROOF',5,col=h.TEAL)
+  p.text(2.7,z0+.25,'5 + 7 + 5 / GF (R9)' if z0==roof.GF else '3 + 9 + 5 / TO ROOF',5,col=h.TEAL)
   p.text(2.7,z0+.05,'CONTINUOUS RCC WAIST SLAB / LANDING SLAB',3.8,col=h.MUTED)
  p.fill_rect(-.1,roof.COVER_UNDER,5.7,roof.COVER_TOP,SLAB)
  p.dims('y',6.0,roof.RF,[2.4],size=6,side=-1)

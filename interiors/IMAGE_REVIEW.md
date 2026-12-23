@@ -1,5 +1,17 @@
 # Interior image register
 
+## Out of date: upper stair changed · 23 December 2026
+
+The stair to the roof now starts with two steps and a corner landing, for headroom on the ground stair.
+
+| View | What is out of date |
+|---|---|
+| [10-passage-wide.png](images/10-passage-wide.png) | Shows the old stair start and the longer return flight. |
+| [08-bedroom2-opposite.png](images/08-bedroom2-opposite.png) | Shows the old return flight through the open door. |
+| [15-terrace-wide.png](images/15-terrace-wide.png), [15-terrace-evening.png](images/15-terrace-evening.png) | Older fault: steps rise inside the open stair room, but the stair only goes down from the roof. |
+
+Prompts for 10 and 08: [UPPER_STAIR_PROMPT.md](UPPER_STAIR_PROMPT.md). [Guides and audit](.source/geometry/upper-stair-2026-12-23/audit.json).
+
 ## Rear photos 20 and 22 in the blue dusk · 23 December 2026
 
 The front photos have a blue dusk, so the owner remade the rear ones to match, in the Gemini web app with only the model render attached. The earlier photos are in Git at `65bcddc`.
