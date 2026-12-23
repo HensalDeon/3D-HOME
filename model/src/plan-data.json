@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "cf659f49e725b111bbb8507e3ec93cf3494a2eefb07aa9dfb6c5c909cd92aecd",
+  "source_sha256": "f57726a831c55600284a24660261eceb9bf9cd7d975143b97474877ab60dd990",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -6501,7 +6501,14 @@
       ],
       "projection_m": 0.8,
       "top_above_ground_floor_m": 2.4,
-      "clear_under_m": 2.3
+      "clear_under_m": 2.3,
+      "wall_above_m": [
+        3.25,
+        9.55,
+        5.78,
+        9.77
+      ],
+      "wall_above_top_m": 2.85
     },
     "room_clear_areas_m2": {
       "g-kitchen": 5.6935,
@@ -7228,6 +7235,18 @@
           "drip": {
             "height": 0.03,
             "depth": 0.03
+          },
+          "wallAbove": {
+            "date": "2026-12-23",
+            "box": [
+              3.25,
+              9.55,
+              5.78,
+              9.77
+            ],
+            "top": 2.85,
+            "finish": "plain warm-white render, flush with the rear wall, old look only",
+            "note": "23 Dec 2026, owner decision: the 0.45 m opening between the canopy and the slab let wind-driven rain over the canopy onto the back door, counter and washing machine. A 220 mm wall (or a deeper edge beam, for the engineer to choose) now closes it from the canopy underside to the slab, across the whole opening. The opening below stays 2.30 m high. Slope the canopy top outward and seal its joint with this wall, so rain does not collect there."
           },
           "finish": "slim cantilevered RCC canopy in warm-white render with a fine charcoal drip edge along its outer edge; no posts and no charcoal beam or columns around the work-area opening",
           "note": "17 Dec 2026, user decision: the black posts and beam drawn and photographed around the rear work area are replaced by a small canopy that shelters the work area and its steps from sun and rain. It projects 0.80 m from the rear face (y = 9.77 to 10.57), past the bottom step nosing at y = 10.54, across x = 3.10-5.95 inside the north face of the house. Its top is 2.40 m above the work floor, so the underside clears the floor and the top step by 2.30 m and sits above the 2.15 m door and vent heads. The piers and the beam over the opening are plain warm-white render. Cantilever, reinforcement and drip detail to be designed by the structural engineer."

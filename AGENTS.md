@@ -32,7 +32,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (59 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (60 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both looks. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
@@ -52,7 +52,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 59/59 (or more if you add tests)
+npm test                                      # must be 60/60 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -133,6 +133,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Rear photos and frame, 19 Dec 2026:** after the new photo 22 (master's door and true depth on the drying balcony) the owner accepted the rear photos and asked for the plans and model to be the same as the pictures. The rear frame is now 0.20 m thick in the model and drawings; the front frames stay 0.145 m. The rear balcony ceiling and louvre screen dropped 0.055 m to 2.695 m above the first floor to meet it.
 
 - **Sit-out corner and kitchen door, 23 Dec 2026** (owner review against photograph 21): the 0.22 m corner pier between the ground frame and the jaali is charcoal (`sitoutScreen.pier`), the frame's north leg runs straight down into a charcoal planter on a white base beside the steps (`fitout.exterior.sitoutPlanter`, old look only), and the kitchen door hinges on the north side (x = 2.90), as photographs 06 show, so the open leaf no longer pinches the way in to 0.38 m.
+- **Wall above the rear work canopy, 23 Dec 2026** (owner decision): the 0.45 m opening between the canopy and the slab is closed with plain white wall, against wind-driven rain (`workCanopy.wallAbove`, old look only).
 - **North window hoods, 23 Dec 2026** (owner decision): the two tall windows on the north wall have the same 300 mm charcoal hoods as the south stair windows (`fitout.exterior.windowHoods.walls`, old look only).
 - **Rear wall light, 23 Dec 2026**: the light on the rear oak in photographs 20 and 22 is in the model and elevation (`fitout.exterior.rearWallLight`, old look only).
 - **Sit-out frame leg, 23 Dec 2026** (owner review of the entrance view): the ground front frame's north leg is 0.22 m thick, so the leg, the corner pier and the pierced screen are one flat charcoal face with no step (`fitout.exterior.facadeFrames.groundReturn`, old look only). Charcoal also closes the slot above that corner of the frame (`groundReturn.outsideCorner`). The band and the other legs stay 0.145 m.
@@ -142,7 +143,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 ## Known open items
 
 - **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
-- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
 ## Pending work (as of 19 Dec 2026)

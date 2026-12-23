@@ -140,6 +140,8 @@ export function createHouse(){
   const c=fitout.exterior.workCanopy,[x0,y0,x1,y1]=c.box,top=z+c.top;
   box(g,x0,y0-.02,x1,y1,top-c.thickness,top,materials.wall).name='rear work canopy';
   box(g,x0,y1-c.drip.depth,x1,y1,top-c.thickness-c.drip.height,top-c.thickness,materials.dark).name='rear work canopy drip edge';
+  // 23 Dec 2026: wall from the canopy up to the slab, so wind cannot drive rain in over the canopy.
+  const [a0,b0,a1,b1]=c.wallAbove.box;box(g,a0,b0,a1,b1,top-c.thickness,z+c.wallAbove.top,materials.wall).name='rear work canopy wall above';
  }
  // 15 Dec 2026: one window-mounted exhaust fan per ensuite, centred in its high obscured vent.
  function exhaustFans(g,level,z){

@@ -908,6 +908,17 @@ test('a slim canopy covers the rear work area and its steps, with no posts',()=>
  assert.deepEqual(under,[],'no posts under the canopy');
 });
 
+test('a wall closes the opening above the rear work canopy in the old look',()=>{
+ // 23 Dec 2026: owner decision, against wind-driven rain. It runs jamb to jamb, canopy to slab, flush with the rear face.
+ const c=fitout.exterior.workCanopy,z=LEVELS.ground,h=createHouse();h.root.updateMatrixWorld(true);
+ const w=h.levels.ground.getObjectByName('rear work canopy wall above');assert.ok(w,'wall is modelled');const b=planBounds(w);
+ [3.25,ENVELOPE.ground[3]-.22,z+c.top-c.thickness,5.78,ENVELOPE.ground[3],z+2.85].forEach((v,i)=>assert.ok(Math.abs(b[i]-v)<1e-5,`edge ${i}: ${b[i]} != ${v}`));
+ assert.ok(b[2]-z>=2.2,'head clearance under it');
+ // Rays straight in from the garden above the canopy all stop at the wall, right across the opening.
+ for(const x of [3.27,3.8,4.5,5.2,5.76])for(const up of [2.42,2.6,2.83]){const ray=new Raycaster(h.V(x,z+up,11),new Vector3(0,0,1),0,3),hit=ray.intersectObject(w)[0];assert.ok(hit,`open at x ${x}, +${up}`);}
+ const v=createHouse();applyExteriorV2(v);assert.ok(!v.root.getObjectByName('rear work canopy wall above'),'new look unchanged');
+});
+
 // 17 Dec 2026: the user found see-through slots beside the projecting frames and open sides at the
 // sit-out and balcony; the frame ends now meet the house faces and both north sides are closed.
 test('projecting frames close the corners and the front outdoor rooms have closed north sides',()=>{

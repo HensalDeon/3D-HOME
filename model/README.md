@@ -1,5 +1,7 @@
 # Interactive model source
 
+**23 December 2026 wall above the rear work canopy** (`fitout.exterior.workCanopy.wallAbove`). The owner pointed out that wind could drive rain through the 0.45 m opening between the canopy and the slab, onto the back door, counter and washing machine. A 220 mm white wall now closes it across the full 2.53 m, from the canopy underside to the slab; the opening below stays 2.30 m high. Old look only. In the model, the rear elevation and `dimensions.json`. One test (60 in all).
+
 **23 December 2026 hoods on the north windows** (`fitout.exterior.windowHoods.walls`). Owner decision: the tall living/dining and Bedroom 3 windows on the north wall get the same 300 mm charcoal hoods as the south stair windows. They are 1.70 m long, dashed on the plans, and their lowest edge is 2.45 m above the path. Old look only; Ensuite 3's small vent has none. One test (59 in all).
 
 **23 December 2026 rear wall light** (`fitout.exterior.rearWallLight`). Photographs 20 and 22 and the rear elevation show an up-and-down light on the rear oak, but the model did not have it. It is now in the model at x = 2.60, 1.65 m above the first floor, and the elevation follows the same values (it was 0.25 m lower). Old look only. One test (58 in all).

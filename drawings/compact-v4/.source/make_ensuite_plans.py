@@ -745,6 +745,8 @@ def elevation(p,rear=False,labels=True):
   # 17 Dec 2026: no charcoal posts or beam around the work area; its piers and beam are plain render.
   # A slim warm-white canopy with a fine charcoal drip edge shelters the work area and its steps.
   wc=FITOUT['exterior']['workCanopy'];u0,u1=6-wc['box'][2],6-wc['box'][0];top=.45+wc['top'];bot=top-wc['thickness']
+  # 23 Dec 2026: plain wall closes the opening above the canopy, against wind-driven rain.
+  p.fill_rect(.15,bot,2.85,3.16,WALL)
   p.fill_rect(u0,bot,u1,top,HexColor('#f4f1ea'),1,.35)
   p.fill_rect(u0,bot-wc['drip']['height'],u1,bot,DARK)
   # Recessed counter and freestanding sink; aligns with x4.25..5.85 plan counter.
@@ -855,6 +857,7 @@ def validate():
  # leaves at least 2.20 m under it, and stays inside the north face so the 1.00 m path stays open.
  wc=FITOUT['exterior']['workCanopy'];assert wc['box'][3]>=9.70+3*.28 and wc['box'][0]<=4.6 and wc['box'][2]>=5.7
  assert wc['top']-wc['thickness']-wc['drip']['height']>=2.2 and wc['box'][2]<=W
+ wa=wc['wallAbove'];assert wa['top']==2.85 and abs(wa['box'][3]-wc['box'][1])<1e-9 and wa['box'][0]==3.25 and wa['box'][2]==5.78  # closes the opening, jamb to jamb
  # Frames project as sunshades, but leave most of each yard open.
  assert .3<=FITOUT['exterior']['facadeFrames']['projection']<=.75
  # R17 checks geometry at junctions, circulation and fixture clearances.
@@ -921,7 +924,7 @@ def validate():
          'bedroom_bathroom_pairs':{'GF_Bed1':'GF_Ensuite1','FF_Master':'FF_Ensuite2','FF_Bed3':'FF_Ensuite3'},
          'rear_balcony_access':'private side door from master, opening outward onto the balcony','rear_work_access':'independent north passage',
          'facade_frame_projection_m':FITOUT['exterior']['facadeFrames']['projection'],
-         'rear_work_canopy':{'box_m':FITOUT['exterior']['workCanopy']['box'],'projection_m':round(FITOUT['exterior']['workCanopy']['box'][3]-FITOUT['exterior']['workCanopy']['box'][1],3),'top_above_ground_floor_m':FITOUT['exterior']['workCanopy']['top'],'clear_under_m':round(FITOUT['exterior']['workCanopy']['top']-FITOUT['exterior']['workCanopy']['thickness'],3)},
+         'rear_work_canopy':{'box_m':FITOUT['exterior']['workCanopy']['box'],'projection_m':round(FITOUT['exterior']['workCanopy']['box'][3]-FITOUT['exterior']['workCanopy']['box'][1],3),'top_above_ground_floor_m':FITOUT['exterior']['workCanopy']['top'],'clear_under_m':round(FITOUT['exterior']['workCanopy']['top']-FITOUT['exterior']['workCanopy']['thickness'],3),'wall_above_m':FITOUT['exterior']['workCanopy']['wallAbove']['box'],'wall_above_top_m':FITOUT['exterior']['workCanopy']['wallAbove']['top']},
          'room_clear_areas_m2':areas,
          'room_clear_areas_sqft':{k:round(v/.09290304,2) for k,v in areas.items()},
          'named_clear_zone_totals_m2':clear_totals,

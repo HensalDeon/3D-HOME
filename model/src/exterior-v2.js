@@ -32,7 +32,7 @@ export function applyExteriorV2(h,{explorer=false}={}){
  root.remove(h.structuralFrame,h.dimensions);
  const gone=[];
  const inside=(b,a)=>b[0]>=a[0]-.01&&b[1]>=a[1]-.01&&b[2]>=a[2]-.01&&b[3]<=a[3]+.01&&b[4]<=a[4]+.01&&b[5]<=a[5]+.01;
- const names=/^(window hood|window hood cheek|roof guards|cover|front roof-level render band|rear work canopy drip edge|window outer reveal|pergola|bamboo chick-blind shade)/;
+ const names=/^(window hood|window hood cheek|roof guards|cover|front roof-level render band|rear work canopy drip edge|rear work canopy wall above|window outer reveal|pergola|bamboo chick-blind shade)/;
  const solidEnds=[[5.59,-.01,FF,6,1.20,RF],[5.78,8.50,GF,6,9.77,FF]]; // the v1 oak pier, and the rear end that becomes an open screen
  const leaves=[[3.25,9.40,FF,4.12,9.50,FF+2.2],[5.55,7.40,GF,5.65,8.40,GF+2.2],[3.2,1.30,GF,3.35,2.30,GF+2.3]]; // open leaves, redrawn shut
  root.traverse(o=>{

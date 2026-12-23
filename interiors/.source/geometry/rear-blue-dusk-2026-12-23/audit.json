@@ -5,7 +5,7 @@
   "views": {
     "20-exterior-rear-backyard-wide.png": {
       "guide": "20-model-view.png",
-      "sha256": "cebdfa56b20d0fe63c6dc20a215203e12347d688568c437a2f9c0b059e1d0d3f",
+      "sha256": "73f61f25eab02e270a1f46dce01f53d487b8b3f32fad7fc9fdf77befbe7adca9",
       "planEye": [
         2.2,
         21.5,
@@ -29,7 +29,7 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "guide": "22-model-view.png",
-      "sha256": "1f00086bff33bca5000161aac3a47770304485a669a67ff0c4eeefa32343784a",
+      "sha256": "347a8a4ccf0adfc6160c841ad8ce8c18a3db10684340890c6aa93846cf004eaa",
       "planEye": [
         8.6,
         17.4,
@@ -44,15 +44,15 @@
       "finding": "The current photograph follows the model; only the light changes. Same camera.",
       "result": {
         "file": "interiors/images/22-exterior-rear-utility-wide.png",
-        "sha256": "a208cb86e0fd454c27cdaafad4994a8af3abb1be91593769cc2830a1ee231f08",
+        "sha256": "af3a781e37daae5748566b4af96190621c37a3851e5b784af91a07d8b8124414",
         "size": [
           1344,
           756
         ],
-        "note": "The second result dropped the work canopy, so that area comes from the first one, which has the same view; see image-release.json."
+        "note": "The second result dropped the work canopy, so that area comes from the first one, which has the same view; see image-release.json. The opening above the canopy was then painted closed, to follow workCanopy.wallAbove."
       }
     }
   },
-  "note": "Both guides were rendered again on 23 Dec 2026, after the owner asked for hoods on the two tall north windows (fitout.exterior.windowHoods).",
+  "note": "Both guides were rendered again on 23 Dec 2026, after the owner asked for hoods on the two tall north windows (fitout.exterior.windowHoods). And again after the owner asked to close the opening above the work canopy (workCanopy.wallAbove).",
   "removedFiles": "gemini-app-20 and gemini-app-22 (prompts, how-to notes and the four downloaded results), removed with the owner's agreement; prompts and hashes are in image-release.json rear_blue_dusk_generation_history."
 }
