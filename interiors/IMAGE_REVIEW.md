@@ -1,19 +1,40 @@
 # Interior image register
 
-## Out of date: cane shelf divider and kitchen · 23 December 2026
+## One look for every photo · complete, 24 December 2026
 
-Open oak shelves with cane panels now stand between the sofa and the dining table, instead of the slatted screen.
+The owner wanted every old look photo made with Gemini, all in the same look. All of them are now, and none still shows the slatted screen, the old kitchen door or the short sink run. The model views and prompts are in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23); all prompts share one paragraph for materials and light. Several cameras moved, because the older photos drew the rooms larger than they are. [Audit](.source/geometry/one-look-2026-12-23/audit.json).
 
-| View | What is out of date |
+### 24 December 2026
+
+The earlier photos are in Git at `4901743`. Nine were retouched by hand; Gemini's own pictures of those nine are kept as `image.png` in their folders.
+
+| View | Visual review |
 |---|---|
-| [02-living-wide.png](images/02-living-wide.png), [02-living-evening.png](images/02-living-evening.png), [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png), [16-dining-wide.png](images/16-dining-wide.png) | Show the old slatted screen. |
-| [06-kitchen-wide.png](images/06-kitchen-wide.png), [06-kitchen-detail.png](images/06-kitchen-detail.png) | Show the door hinged on the other side, the shorter sink run and no slim cupboard. |
+| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matches its render. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box. |
+| [02-living-evening.png](images/02-living-evening.png) | Matches its render. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread. |
+| [02-living-wide.png](images/02-living-wide.png) | Matches its render. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane. |
+| [06-kitchen-detail.png](images/06-kitchen-detail.png) | Matches its render. Angled counter end, sink, slim cupboard and lit stone splashback. Retouched by hand after the run: the wall cupboards were taken up to their full height and drawn as two doors, as in the wide view. |
+| [06-kitchen-wide.png](images/06-kitchen-wide.png) | Matches its render. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway. |
+| [07-bedroom1-detail.png](images/07-bedroom1-detail.png) | Matches its render. Headboard, pillows and the window corner. The wall lamp and picture are staging. |
+| [07-bedroom1-opposite.png](images/07-bedroom1-opposite.png) | Matches its render. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging. |
+| [07-bedroom1-wide.png](images/07-bedroom1-wide.png) | Matches its render. Six-door wardrobe with lofts, bed, oak pelmet and three-panel window. The sliding door edge at the far left is drawn as plain wall. |
+| [08-bedroom2-detail.png](images/08-bedroom2-detail.png) | Matches its render. Headboard, pillows and the window corner. The wall lamp is staging. |
+| [08-bedroom2-wide.png](images/08-bedroom2-wide.png) | Matches its render. Bed, oak pelmet, three-panel window and the way to the study. Retouched by hand after the run: an invented awning outside the window was replaced with garden; the charcoal frame leg stays. |
+| [09-bedroom3-detail.png](images/09-bedroom3-detail.png) | Matches its render. Wardrobe doors, lofts and pulls, with the balcony and study shelves through the doorway. |
+| [09-bedroom3-opposite.png](images/09-bedroom3-opposite.png) | Matches its render. Sliding ensuite door with the vent fan beyond, bed, pelmet and window. The pictures are staging. |
+| [09-bedroom3-wide.png](images/09-bedroom3-wide.png) | Matches its render. Three-panel window with its pelmet, wardrobe with lofts, open door and the front balcony beyond. |
+| [10-study-storage.png](images/10-study-storage.png) | Matches its render. Tall storage, sewing table, corner shelves and the stair landing. Retouched by hand after the run: the end of the front frame outside the window, drawn as a small open window, is a plain charcoal block. The chairs have an open back here and a solid one in the wide view; they are loose furniture. |
+| [10-study-wide.png](images/10-study-wide.png) | Matches its render. One table at the left, one long table at the right, three chairs, corner shelves and the window. The blind and boxes are staging. |
+| [11-bathroom1-wide.png](images/11-bathroom1-wide.png) | Matches its render. Pale grey-sage accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet. |
+| [12-bathroom2-wide.png](images/12-bathroom2-wide.png) | Matches its render. Soft olive-grey accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet. Retouched by hand after the run: the vent window, drawn with extra bars, was taken from the matching picture of Ensuite 1. |
+| [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Matches its render. Dusty clay accent wall, niche, clear glass panel, the fan only in the north vent, WC, vanity and mirror cabinet. |
+| [14-balcony-wide.png](images/14-balcony-wide.png) | Matches its render. Oak ceiling and end wall, curved charcoal frame, small wall light, glass rail with an oak handrail, and the gallery seat and mirror through the glass. |
+| [15-terrace-evening-opposite.png](images/15-terrace-evening-opposite.png) | Matches its render. Shut stair-room door, two up-and-down wall lights, low hooded light, tank-yard gate and railings. The later-phase pergola is left out. |
+| [16-dining-wide.png](images/16-dining-wide.png) | Matches its render. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white. |
+| [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | Matches its render. Wall-hung oak bench, side ledge and mirror at the true gallery width, with the balcony beyond. Retouched by hand after the run: the boards of the balcony end wall, drawn upright, now run level as in photographs 14 and 19. |
+| [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) | Matches its render. Drying balcony with its oak ceiling, slatted screen, railing and two high vents. The louvre shows in place of the exhaust fan. The clothes are staging. |
 
-## One look for every photo · in progress, 23 December 2026
-
-The owner wants every old look photo made with Gemini, all in the same look. The 23 that are left, including the six above, each have a folder with a model view and a prompt in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23); [HOW-TO.txt](.source/geometry/one-look-2026-12-23/HOW-TO.txt) gives the order. All prompts share one paragraph for materials and light. Several cameras moved, because the older photos drew the rooms larger than they are. [Audit](.source/geometry/one-look-2026-12-23/audit.json).
-
-### Placed so far
+### 23 December 2026
 
 The earlier photos are in Git (`416ea82`, `bc265a5` and `60e9ba6`).
 
@@ -24,7 +45,7 @@ The earlier photos are in Git (`416ea82`, `bc265a5` and `60e9ba6`).
 | [05-wash-wide.png](images/05-wash-wide.png) | Matches its render. |
 | [06-kitchen-opposite.png](images/06-kitchen-opposite.png) | Matches its render. The changed door and sink run are behind the camera. |
 
-Not placed: the first tries of 02-ground-floor-overview-wide and 02-living-evening left two cane panels open, the living view stretched the TV (a camera fault, now corrected), 02-living-wide was a second copy of the evening picture, and 06-kitchen-detail shows the old sink run. They are kept as `first-try.png` in their folders. Assistant visual review only; the owner has not recorded acceptance. [Prompts and hashes](.source/image-release.json) (`one_look_generation_history`).
+Not used: the first tries of 02-living-evening (open cane panels, stretched TV), 02-living-wide (a second copy of the evening picture) and 06-kitchen-detail (the old sink run). They are in Git at `4901743`. Assistant visual review only; the owner has not recorded acceptance. [Prompts and hashes](.source/image-release.json) (`one_look_generation_history`).
 
 ## Upper stair and terrace door, photos 10, 08 and 15 · 23 December 2026
 

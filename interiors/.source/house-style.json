@@ -54,21 +54,21 @@
     {
       "file": "images/06-kitchen-wide.png",
       "group": "Kitchen",
-      "role": "Kitchen window size, panel layout and counter-height sill retained; oak reveal lining and horizontal matte-charcoal bars added behind hood. Existing solid hood/underside LEDs, cupboards/lofts, four canisters/shelf/boards, counters/props and matte floor visually retained. No pelmet or curtains.",
-      "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
+      "role": "Traced from a render of the model; every main outline lies on it. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway.",
+      "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Kitchen floor now has pale sandy soft-matte stone-look tiles, low mineral variation and diffuse sun patches without cabinet/window reflections or glare streaks. Honed counters/backsplash, cabinetry, lofts, slanted hood, hob, sink, door/window and cotton runner visually retained.",
       "appliance_revision": "2026-10-24-kitchen-solid-hood-fridge",
       "appliance_role": "Thin hood replaced with a solid matte-charcoal inclined canopy and rectangular chimney, horizontal brushed-stainless underside, two baffle-filter panels and two small warm round lights. Source hob retained with only subtle local LED illumination. Original framing/pixel dimensions preserved; every pixel outside the hood/light masks is identical to the source.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/06-kitchen-detail.png",
       "group": "Kitchen",
-      "role": "Only far-right existing window slice gets oak lining and fine horizontal bars; original tight sink-detail composition, door, sink/tap, ceramics/plant/board, cabinets/counters/backsplash and LED light visually retained. No window added above sink, no pelmet/curtains.",
-      "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "role": "Traced from a render of the model; every main outline lies on it. Angled counter end, sink, slim cupboard and lit stone splashback. Retouched by hand after the run: the wall cupboards were taken up to their full height and drawn as two doors, as in the wide view.",
+      "sha256": "098a57e9df12d74ef8e5cd95aa0de355fab4786f1507119c06fe1177a6866fff",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/06-kitchen-opposite.png",
@@ -84,52 +84,52 @@
     {
       "file": "images/16-dining-wide.png",
       "group": "Dining",
-      "role": "Two full-length upholstered benches flank the longer oak table. The cane globe hangs clear above the artwork.",
-      "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8",
+      "role": "Traced from a render of the model; every main outline lies on it. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white.",
+      "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Dining floor now reads matte without the previous bright window/furniture reflections, matching the living material. Two near-side chairs, cushioned bench, table, artwork, linen pendant, window and door visually retained. Native imagegen export is 1532 x 1026 rather than source 1531 x 1027; no external resize or crop was applied.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-15-dining-for-six"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/07-bedroom1-wide.png",
       "group": "Bedroom 1",
-      "role": "PASS: exactly three equal tall vertical glass panels separated by two charcoal dividers; horizontal bars, oak lining/pelmet and open oatmeal curtains. Back narrow window and its curtain removed; wardrobe/bed/floor/camera visually retained.",
-      "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+      "role": "Traced from a render of the model; every main outline lies on it. Six-door wardrobe with lofts, bed, oak pelmet and three-panel window. The sliding door edge at the far left is drawn as plain wall.",
+      "sha256": "f4b0334d5034aa367ad4e62d164f912f3a175bab143d21f1a4ea469cd07aac4a",
       "revision": "R19",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/07-bedroom1-detail.png",
       "group": "Bedroom 1",
-      "role": "Sage accents, ivory linen and natural oak; warm oatmeal ceiling-level ripple curtains and one compact oak tree-style dress stand by the entry/wardrobe, visible in the opposite view. The wide view governs light oak wood-look bedroom flooring.",
-      "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6"
+      "role": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp and picture are staging.",
+      "sha256": "a8d9ff13e6803fa4e742ff021735885f8f0801b5f59f6ad986ee13a220fb54f9"
     },
     {
       "file": "images/07-bedroom1-opposite.png",
       "group": "Bedroom 1",
-      "role": "Removed right-of-wardrobe window, curtains and track; plain ivory wall. Original wardrobe, bed/textiles, peg rail, doorway/passage and stone threshold visually retained. No new window.",
-      "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
+      "role": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging.",
+      "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685",
       "revision": "R18",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Bedroom floor matched to the light natural-oak matte reference, with soft diffuse sunlight. A slim flush transition separates bedroom planks from large pale sandy stone tiles in the passage and distant rooms. Wardrobe, wall peg rail/shirt, bed, curtains, doors and original camera visually retained.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/08-bedroom2-wide.png",
       "group": "Master bedroom",
-      "role": "Left wall window/curtains removed with lamp/shelf retained; back artwork replaced by three-panel tall window with oak lining/grill/pelmet and curtains, partly behind bed. Balcony leaf reads edge-on outside the opening; foreground entry leaf and clear bedroom floor retained.",
-      "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "role": "Traced from a render of the model; every main outline lies on it. Bed, oak pelmet, three-panel window and the way to the study. Retouched by hand after the run: an invented awning outside the window was replaced with garden; the charcoal frame leg stays.",
+      "sha256": "4de52b40150d5c827c5f33e982c20deed7a1a37975ccb3d5bed398095497c31b",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/08-bedroom2-detail.png",
       "group": "Master bedroom",
-      "role": "Artwork replaced by cropped new-window edge at top-right, oak lining/pelmet, horizontal bars and oatmeal curtain; original close framing, lamp, bedside shelf/props, bedding, rug and warm lighting retained.",
-      "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
+      "role": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp is staging.",
+      "sha256": "16593248e9d766357905ead88a034dd48466b5410380e43c0a35bf676c0c01b7",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Only the small visible floor area receives light natural-oak matte wood-look planks; bed/headboard, olive throw, white linen, rug, bedside cabinet/books/plant, black lamp and artwork visually retained.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/08-bedroom2-opposite.png",
@@ -144,46 +144,46 @@
     {
       "file": "images/09-bedroom3-wide.png",
       "group": "Bedroom 3",
-      "role": "Side window extended downward in same wall position; three equal vertical panels/two dividers, horizontal bars, oak lining/pelmet and open curtains. Wardrobe, bed, entry leaf/peg rail and original camera retained visually.",
-      "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
+      "role": "Traced from a render of the model; every main outline lies on it. Three-panel window with its pelmet, wardrobe with lofts, open door and the front balcony beyond.",
+      "sha256": "0791f51792f9adfa3e04b2b189995c66edd5496648c508ca60332ef04e4bd295",
       "revision": "R18",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/09-bedroom3-detail.png",
       "group": "Bedroom 3",
-      "role": "Only visible left slice of tall window converted, with lowered sill/oak lining/bars and partial pelmet/curtain. Wardrobe close-up framing, corner/loft/recessed pulls and passage sliver retained.",
-      "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46",
+      "role": "Traced from a render of the model; every main outline lies on it. Wardrobe doors, lofts and pulls, with the balcony and study shelves through the doorway.",
+      "sha256": "f0ff50a305bf3a7954dc2ecfbe14c76631c93a42c079d5e7250f26b19de23108",
       "revision": "R18",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Small bedroom floor area below the L wardrobe converted from stone to light natural-oak wood-look planks with a matte fine-grained finish. Narrow doorway beyond retains sandy stone. Original wardrobe close-up camera, oak main doors, ivory lofts, recessed pulls, right-angle corner and curtain retained. Initial wrong-camera output was rejected and never installed.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/09-bedroom3-opposite.png",
       "group": "Bedroom 3",
-      "role": "Right side window has three tall panels, lining/bars/pelmet/open curtains. Closed flush oak surface slider replaces hinged bathroom door, charcoal top track continues left and vertical pull/no hinges. Shelf/mirror/lamp/vase/books/switch translated left leaving clear parking wall; reflection updated. Bed and camera retained visually.",
-      "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
+      "role": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door with the vent fan beyond, bed, pelmet and window. The pictures are staging.",
+      "sha256": "de989f768be136596a81c88d0d4ca59144cec2b52af4ecca08fd2ebf1f4d7209",
       "revision": "R18",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Bedroom floor now has pale honey-beige natural-oak wood-look planks with fine grain, narrow joints and a matte surface without glossy glare. Clay/cream bed, rug, floating shelf/vase/books, door, window, curtains and wardrobe edge visually retained.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/10-study-wide.png",
       "group": "Study",
-      "role": "Study end window extended downward with three equal vertical panels, oak reveal lining and fine horizontal bars; original raised Roman blind retained, no pelmet/drapery. Benches, three chairs, sewing machines, task lamps, thread rack, boxes and adjacent sliding door visually retained.",
-      "sha256": "7b4491944c930c32ae79d9b84fc27a9bc0c017b05e161975f6eb5f29bfefc1ac",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "role": "Traced from a render of the model; every main outline lies on it. One table at the left, one long table at the right, three chairs, corner shelves and the window. The blind and boxes are staging.",
+      "sha256": "9040330137efec4ec1bbe31b97c816ce9300649e107ed679d0455be17368eb2a",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/10-study-storage.png",
       "group": "Study",
-      "role": "Tall low-sill three-panel study window with oak reveal and horizontal bars; partially raised full-drop Roman blind retained, no pelmet or curtains. Shared ivory cupboard, benches, three chairs, machines, lamps, thread rack/boxes and source composition visually retained.",
-      "sha256": "7b990e2113d70aab59256fcd9f4849b950a031269863f0655d713da667747d06",
+      "role": "Traced from a render of the model; every main outline lies on it. Tall storage, sewing table, corner shelves and the stair landing. Retouched by hand after the run: the end of the front frame outside the window, drawn as a small open window, is a plain charcoal block. The chairs have an open back here and a solid one in the wide view; they are loose furniture.",
+      "sha256": "efa4ae281e22e0880c09491f1f9ccca8862393334b88eea1e3eb4f7cff6f75c0",
       "revision": "R19",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/10-passage-wide.png",
@@ -198,31 +198,31 @@
     {
       "file": "images/17-front-gallery-wide.png",
       "group": "Passage and gallery",
-      "role": "The gallery at its true 1.03 m width, with the honey-oak balcony end wall, oak ceiling and charcoal frame through the slider.",
-      "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d",
+      "role": "Traced from a render of the model; every main outline lies on it. Wall-hung oak bench, side ledge and mirror at the true gallery width, with the balcony beyond. Retouched by hand after the run: the boards of the balcony end wall, drawn upright, now run level as in photographs 14 and 19.",
+      "sha256": "65b8891ed23eb4fa19e8849c85d232c2116a06fa4b1a2a2d25a8d9fbf360202d",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-19-front-gallery-true-width"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/11-bathroom1-wide.png",
       "group": "Bathrooms",
-      "role": "Small high frosted vent and centred white exhaust fan above the sage-tiled niche.",
-      "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "role": "Traced from a render of the model; every main outline lies on it. Pale grey-sage accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet.",
+      "sha256": "a2394d80733da89e31ef3672c89c07cd7a27c8f0966913df2fe5f33f4d69f312",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/12-bathroom2-wide.png",
       "group": "Bathrooms",
-      "role": "Round white exhaust fan in the existing rear frosted vent above the olive shower wall.",
-      "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "role": "Traced from a render of the model; every main outline lies on it. Soft olive-grey accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet. Retouched by hand after the run: the vent window, drawn with extra bars, was taken from the matching picture of Ensuite 1.",
+      "sha256": "f5a9f1a1652919fc4090a3444ffb3b5983ebc630577839065a9fbc34e8428c4f",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/13-bathroom3-wide.png",
       "group": "Bathrooms",
-      "role": "Round white exhaust fan in the north side vent beside the mirror. The rear shower vent stays plain.",
-      "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "role": "Traced from a render of the model; every main outline lies on it. Dusty clay accent wall, niche, clear glass panel, the fan only in the north vent, WC, vanity and mirror cabinet.",
+      "sha256": "f425934e621c0803b75f2f0e5534bd244a2a99b57f0af67091a8e2ef1c977bca",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/01-entrance-wide.png",
@@ -234,9 +234,9 @@
     {
       "file": "images/14-balcony-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Front balcony at its true depth, with honey-oak boards on the ceiling, the north end wall and behind the frame corners, and its original charcoal sconce.",
-      "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4",
-      "presentation_revision": "2026-12-19-front-balcony-oak-ceiling"
+      "role": "Traced from a render of the model; every main outline lies on it. Oak ceiling and end wall, curved charcoal frame, small wall light, glass rail with an oak handrail, and the gallery seat and mirror through the glass.",
+      "sha256": "cad083d529294b17d6810373edd617482ffb629d2f13d15bdb0b7713a7d2f47e",
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/15-terrace-wide.png",
@@ -248,28 +248,28 @@
     {
       "file": "images/02-living-wide.png",
       "group": "Living",
-      "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
-      "role": "Long oak table with two oatmeal-cushioned benches, shorter sofa and shifted slatted divider in daylight.",
+      "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
+      "role": "Traced from a render of the model; every main outline lies on it. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-15-dining-for-six"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/02-ground-floor-overview-wide.png",
       "group": "Living",
-      "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
-      "role": "Ground-floor overview with the cropped stair window, two dining benches, oak divider and corner sofa.",
+      "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc",
+      "role": "Traced from a render of the model; every main outline lies on it. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "2026-12-16-stair-window-interiors"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/02-living-evening.png",
       "group": "Living",
-      "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
-      "role": "The two-bench dining set and shorter sofa under blue dusk and warm practical lighting.",
+      "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
+      "role": "Traced from a render of the model; every main outline lies on it. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread.",
       "styling_revision": "2026-10-25-video-inspired-styling",
       "variant_of": "images/02-living-wide.png",
       "role_scope": "Evening lighting example; daytime kitchen/detail remain house material authorities.",
-      "presentation_revision": "2026-12-15-dining-for-six"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/19-exterior-front-wide.png",
@@ -315,7 +315,7 @@
   },
   "living_slatted_screen_reference": {
     "path": "images/02-living-wide.png",
-    "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
+    "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
     "size": [
       1536,
       1024
@@ -325,7 +325,7 @@
   },
   "window_reference": {
     "path": "images/07-bedroom1-wide.png",
-    "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
+    "sha256": "f4b0334d5034aa367ad4e62d164f912f3a175bab143d21f1a4ea469cd07aac4a",
     "size": [
       1536,
       1024
@@ -422,7 +422,7 @@
       "status": "assistant-reviewed",
       "user_acceptance": "pending",
       "opposite_image": "images/15-terrace-evening-opposite.png",
-      "opposite_sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+      "opposite_sha256": "fe071a0b16dbab97e2f7fc81e73ac39e0903ab6f4ee88257961ef63b4b1c115c",
       "initial_prompt_key": "terrace_evening_generation_history"
     }
   },

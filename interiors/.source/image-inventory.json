@@ -10,26 +10,26 @@
   {
     "file": "02-ground-floor-overview-wide.png",
     "size": [
-      1671,
-      941
+      1248,
+      832
     ],
-    "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6"
+    "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc"
   },
   {
     "file": "02-living-evening.png",
-    "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+    "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ]
   },
   {
     "file": "02-living-wide.png",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ],
-    "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4"
+    "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33"
   },
   {
     "file": "03-stair-tv-wide.png",
@@ -58,10 +58,10 @@
   {
     "file": "06-kitchen-detail.png",
     "size": [
-      1494,
-      1053
+      1248,
+      832
     ],
-    "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21"
+    "sha256": "098a57e9df12d74ef8e5cd95aa0de355fab4786f1507119c06fe1177a6866fff"
   },
   {
     "file": "06-kitchen-opposite.png",
@@ -74,42 +74,42 @@
   {
     "file": "06-kitchen-wide.png",
     "size": [
-      1495,
-      1052
+      2496,
+      1664
     ],
-    "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1"
+    "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e"
   },
   {
     "file": "07-bedroom1-detail.png",
     "size": [
-      1448,
-      1086
+      2496,
+      1664
     ],
-    "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6"
+    "sha256": "a8d9ff13e6803fa4e742ff021735885f8f0801b5f59f6ad986ee13a220fb54f9"
   },
   {
     "file": "07-bedroom1-opposite.png",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ],
-    "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775"
+    "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685"
   },
   {
     "file": "07-bedroom1-wide.png",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ],
-    "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757"
+    "sha256": "f4b0334d5034aa367ad4e62d164f912f3a175bab143d21f1a4ea469cd07aac4a"
   },
   {
     "file": "08-bedroom2-detail.png",
     "size": [
-      1490,
-      1055
+      2496,
+      1664
     ],
-    "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074"
+    "sha256": "16593248e9d766357905ead88a034dd48466b5410380e43c0a35bf676c0c01b7"
   },
   {
     "file": "08-bedroom2-opposite.png",
@@ -122,34 +122,34 @@
   {
     "file": "08-bedroom2-wide.png",
     "size": [
-      1490,
-      1055
+      2496,
+      1664
     ],
-    "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3"
+    "sha256": "4de52b40150d5c827c5f33e982c20deed7a1a37975ccb3d5bed398095497c31b"
   },
   {
     "file": "09-bedroom3-detail.png",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ],
-    "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46"
+    "sha256": "f0ff50a305bf3a7954dc2ecfbe14c76631c93a42c079d5e7250f26b19de23108"
   },
   {
     "file": "09-bedroom3-opposite.png",
     "size": [
-      1536,
-      1024
+      2496,
+      1664
     ],
-    "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c"
+    "sha256": "de989f768be136596a81c88d0d4ca59144cec2b52af4ecca08fd2ebf1f4d7209"
   },
   {
     "file": "09-bedroom3-wide.png",
     "size": [
-      1536,
-      1024
+      1248,
+      832
     ],
-    "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f"
+    "sha256": "0791f51792f9adfa3e04b2b189995c66edd5496648c508ca60332ef04e4bd295"
   },
   {
     "file": "10-passage-wide.png",
@@ -162,50 +162,50 @@
   {
     "file": "10-study-storage.png",
     "size": [
-      1536,
-      1024
+      1248,
+      832
     ],
-    "sha256": "7b990e2113d70aab59256fcd9f4849b950a031269863f0655d713da667747d06"
+    "sha256": "efa4ae281e22e0880c09491f1f9ccca8862393334b88eea1e3eb4f7cff6f75c0"
   },
   {
     "file": "10-study-wide.png",
     "size": [
-      1452,
-      1083
+      2496,
+      1664
     ],
-    "sha256": "7b4491944c930c32ae79d9b84fc27a9bc0c017b05e161975f6eb5f29bfefc1ac"
+    "sha256": "9040330137efec4ec1bbe31b97c816ce9300649e107ed679d0455be17368eb2a"
   },
   {
     "file": "11-bathroom1-wide.png",
     "size": [
-      1451,
-      1084
+      2496,
+      1664
     ],
-    "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760"
+    "sha256": "a2394d80733da89e31ef3672c89c07cd7a27c8f0966913df2fe5f33f4d69f312"
   },
   {
     "file": "12-bathroom2-wide.png",
     "size": [
-      1451,
-      1084
+      2496,
+      1664
     ],
-    "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4"
+    "sha256": "f5a9f1a1652919fc4090a3444ffb3b5983ebc630577839065a9fbc34e8428c4f"
   },
   {
     "file": "13-bathroom3-wide.png",
     "size": [
-      1451,
-      1084
+      2496,
+      1664
     ],
-    "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f"
+    "sha256": "f425934e621c0803b75f2f0e5534bd244a2a99b57f0af67091a8e2ef1c977bca"
   },
   {
     "file": "14-balcony-wide.png",
     "size": [
-      1536,
-      1024
+      1248,
+      832
     ],
-    "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4"
+    "sha256": "cad083d529294b17d6810373edd617482ffb629d2f13d15bdb0b7713a7d2f47e"
   },
   {
     "file": "15-terrace-wide.png",
@@ -227,10 +227,10 @@
   },
   {
     "file": "15-terrace-evening-opposite.png",
-    "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+    "sha256": "fe071a0b16dbab97e2f7fc81e73ac39e0903ab6f4ee88257961ef63b4b1c115c",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
     "variant_of": "15-terrace-wide.png",
     "is_default": false
@@ -238,26 +238,26 @@
   {
     "file": "16-dining-wide.png",
     "size": [
-      1532,
-      1027
+      1248,
+      832
     ],
-    "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8"
+    "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae"
   },
   {
     "file": "17-front-gallery-wide.png",
     "size": [
-      1673,
-      940
+      1344,
+      756
     ],
-    "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d"
+    "sha256": "65b8891ed23eb4fa19e8849c85d232c2116a06fa4b1a2a2d25a8d9fbf360202d"
   },
   {
     "file": "18-rear-gallery-wide.png",
     "size": [
-      1678,
-      937
+      1344,
+      756
     ],
-    "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6"
+    "sha256": "e7fc1463e2d00aa8d326442842dd3a90a4577cd866b7a28aea477c16152e1c6f"
   },
   {
     "file": "19-exterior-front-wide.png",

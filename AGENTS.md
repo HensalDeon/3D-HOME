@@ -151,10 +151,9 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **For the specialists:** structural design (the frame is conceptual), the suspended corner landing and slab cut of the upper stair, the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
-## Pending work (as of 23 Dec 2026)
+## Pending work (as of 24 Dec 2026)
 
-1. **Old look photos 14 and 17 (front balcony and gallery):** made on 19 Dec 2026; both are in the list below to be made again.
-2. **One look for all photos:** the owner wants every old look photo made with Gemini, all in the same look. Photos 01, 03, 04, 05, 06-opposite, 08-opposite, 10-passage, 15-wide, 15-evening and 19 to 22 are done. The other 23 have a folder each in `interiors/.source/geometry/one-look-2026-12-23/`, with `HOW-TO.txt` for the order; `make_folders.py` writes them, with one shared look paragraph. Check each `result.png` against its `model-view.png`, then place it with `interiors/.source/place_gemini_results.py`. Until then photos 02 (all three) and 16 still show the old slatted screen. Photos 06-wide and 06-detail show the old door and short sink run. The owner relies on `model-view.png` being right: open every one at full size and check it before handing folders over.
+No photos are waiting. Every old look photo is now made with Gemini in one look (finished 24 Dec 2026); the owner has not recorded acceptance of the last 23. For any new photo, use the same route and the shared look paragraph in `interiors/.source/geometry/one-look-2026-12-23/make_folders.py`: check `model-view.png` at full size before handing a folder over, check the result against it, retouch small faults by hand, then place it with `interiors/.source/place_gemini_results.py` and delete the copy left in its folder (keep Gemini's own picture only when the photo was retouched).
 
 The owner is not interested in the new look (23 Dec 2026): keep its files, but do no further work on it and do not ask for reviews of its photos.
 

@@ -58,52 +58,33 @@
     },
     "02-living-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
-      "review": "Both backless benches and the table read behind the perpendicular slatted divider. The sofa arm ends earlier and the original stair, TV joinery, wash area, window and daylight are visually retained.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-dining-for-six",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": {
-        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
-        "role": "Current model guide for the daylight camera and changed furniture positions",
-        "design_source": {
-          "path": "model/src/fitout-layout.json",
-          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
-        }
-      },
+      "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
+      "review": "Traced from a render of the model; every main outline lies on it. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-02-living-wide",
       "style_source": [
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png",
-        "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-2663059d-565f-404c-836c-4ffabe5adf6c.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Both backless benches and the table read behind the perpendicular slatted divider. The sofa arm ends earlier and the original stair, TV joinery, wash area, window and daylight are visually retained.",
-      "source_camera": "02-living-wide / square-on R19 camera",
-      "design_source": {
-        "path": "model/src/fitout-layout.json",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
+        "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "dining_six_seat_generation_history",
-      "prompt_id": "2026-12-15-dining-for-six-02-living-wide",
-      "presentation_revision": "2026-12-15-dining-for-six",
-      "finish_revision": "common-stone-matte-floor-2026-10-24",
-      "floor_reference": "images/02-living-wide.png",
-      "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
-      "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "path_at_commit": "interiors/images/02-living-wide.png",
+        "path": "interiors/images/02-living-wide.png",
+        "git_commit": "a256512",
+        "sha256": "f1a887606a9882611601e7e27432fafd482bafa5357c304f59a4013bc2f83fe4",
         "size": [
           1536,
           1024
-        ],
-        "sha256": "02255c057a60a8de649347c1a5cce4c4c9e18ef763b807cfa9ad81a0583c0c37"
+        ]
       },
       "dimension_review": {
         "source": [
@@ -111,12 +92,10 @@
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Selected native PNG copied byte-for-byte."
-      },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
+          2496,
+          1664
+        ]
+      }
     },
     "03-stair-tv-wide.png": {
       "status": "assistant-reviewed",
@@ -243,47 +222,44 @@
     },
     "06-kitchen-detail.png": {
       "status": "assistant-reviewed",
-      "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
-      "review": "Only far-right existing window slice gets oak lining and fine horizontal bars; original tight sink-detail composition, door, sink/tap, ceramics/plant/board, cabinets/counters/backsplash and LED light visually retained. No window added above sink, no pelmet/curtains. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 2598a4fad275b6b27d76c1d5046691abe74f01516d567cbad29de460b5b262ba; only named user window/door changes supersede it.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-06-kitchen-detail",
-      "prompt_file": ".source/image-release.json",
-      "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/06-kitchen-detail.png",
-        "sha256": "2598a4fad275b6b27d76c1d5046691abe74f01516d567cbad29de460b5b262ba",
-        "size": [
-          1495,
-          1052
-        ]
-      },
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "upper_storage_concept": "Muted natural oak main upper fronts matching base cupboards; topmost continuous loft/window bridge remains creamy ivory; existing chimney and geometry retained.",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_key": "window_pelmet_grill_generation_history",
+      "sha256": "098a57e9df12d74ef8e5cd95aa0de355fab4786f1507119c06fe1177a6866fff",
+      "review": "Traced from a render of the model; every main outline lies on it. Angled counter end, sink, slim cupboard and lit stone splashback. Retouched by hand after the run: the wall cupboards were taken up to their full height and drawn as two doors, as in the wide view.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-06-kitchen-detail",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "dimension_review": {
-        "source": [
-          1495,
-          1052
-        ],
-        "output": [
+      "render_review": "Traced from a render of the model; every main outline lies on it. Angled counter end, sink, slim cupboard and lit stone splashback. Retouched by hand after the run: the wall cupboards were taken up to their full height and drawn as two doors, as in the wide view.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-detail/model-view.png",
+        "sha256": "075128e8d2b07e0270433233443d47d795ec5f0ed42daf7b53a9a8002dd8fb0a",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
+      "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
+      "superseded": {
+        "path": "interiors/images/06-kitchen-detail.png",
+        "git_commit": "60e9ba6",
+        "sha256": "6dee75b763c21c4fdffc882bcbdc9d7946af6790ac8072fb4472bab495d37a21",
+        "size": [
           1494,
           1053
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring.",
-        "note": "Native generated canvas differs by one pixel on an axis; source composition compared visually. No resizing/cropping applied."
+        ]
       },
-      "window_treatment": "Existing window size/sash layout retained; oak reveal and horizontal safety bars only. No pelmet or curtains."
+      "dimension_review": {
+        "source": [
+          1536,
+          1024
+        ],
+        "output": [
+          1248,
+          832
+        ]
+      }
     },
     "06-kitchen-opposite.png": {
       "status": "assistant-reviewed",
@@ -328,218 +304,208 @@
     },
     "06-kitchen-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
-      "review": "Kitchen window size, panel layout and counter-height sill retained; oak reveal lining and horizontal matte-charcoal bars added behind hood. Existing solid hood/underside LEDs, cupboards/lofts, four canisters/shelf/boards, counters/props and matte floor visually retained. No pelmet or curtains. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 f0898260a44745f086e5b272ce846bf83274bf472483830bfc9642e8df20fd5b; only named user window/door changes supersede it.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-06-kitchen-wide",
+      "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e",
+      "review": "Traced from a render of the model; every main outline lies on it. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-06-kitchen-wide",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
+        "sha256": "e9db44c9468ceabb3009db8ef65f454a8314c90617f63249f5cf65ed4d3856ad",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/06-kitchen-wide.png",
-        "sha256": "f0898260a44745f086e5b272ce846bf83274bf472483830bfc9642e8df20fd5b",
+        "path": "interiors/images/06-kitchen-wide.png",
+        "git_commit": "60e9ba6",
+        "sha256": "d5354d35a86199c342343041670949da5e48e9dbc814a7bdfd5a8f299e2dfde1",
         "size": [
           1495,
           1052
         ]
       },
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "upper_storage_concept": "Muted natural oak main upper fronts matching base cupboards; topmost continuous loft/window bridge remains creamy ivory; existing chimney and geometry retained.",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
-      ],
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "finish_revision": "common-stone-matte-floor-2026-10-24",
-      "floor_reference": "images/02-living-wide.png",
-      "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
-      "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Kitchen soft-matte appearance, at most a faint diffuse sheen; honed counters retained.",
       "dimension_review": {
         "source": [
-          1495,
-          1052
+          1536,
+          1024
         ],
         "output": [
-          1495,
-          1052
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
-      },
-      "window_treatment": "Existing window size/sash layout retained; oak reveal and horizontal safety bars only. No pelmet or curtains."
+          2496,
+          1664
+        ]
+      }
     },
     "07-bedroom1-detail.png": {
-      "status": "accepted",
-      "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
-      "review": "Bedside detail with oak nightstand, reading lamp, sage green cushions, and textured linen.",
-      "reviewed_at": "2026-09-10T21:39:06.114661"
+      "status": "assistant-reviewed",
+      "sha256": "a8d9ff13e6803fa4e742ff021735885f8f0801b5f59f6ad986ee13a220fb54f9",
+      "review": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp and picture are staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-07-bedroom1-detail",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp and picture are staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-detail/model-view.png",
+        "sha256": "ebbea7ba7f207ee414a454d676d9df7f4659164b4b0d5281d5738011930ea75f",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
+      "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
+      "superseded": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "git_commit": "8efc0e7",
+        "sha256": "29a37c2005ae3235cd71e61ce884b5db37841d2502a63a35c63b6e4d19190be6",
+        "size": [
+          1448,
+          1086
+        ]
+      },
+      "dimension_review": {
+        "source": [
+          1536,
+          1024
+        ],
+        "output": [
+          2496,
+          1664
+        ]
+      }
     },
     "07-bedroom1-opposite.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
-      "review": "Removed right-of-wardrobe window, curtains and track; plain ivory wall. Original wardrobe, bed/textiles, peg rail, doorway/passage and stone threshold visually retained. No new window. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "method": "built-in-imagegen-precise-object-edit",
+      "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685",
+      "review": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-07-bedroom1-opposite",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-07-bedroom1-opposite",
-      "geometry_authority": {
-        "storage_layout": "../model/src/storage-layout.json",
-        "house_model": "../model/src/house.js",
-        "historical_source_commit": "0333b6d"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
+        "sha256": "54e80d3506c4f61f3f5c4d6efe5bcfe31d42f8ce3719f5656737c1be6aa8007b",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
-      "finish_revision": "bedroom-matte-porcelain-oak-2026-10-24",
-      "floor_reference": "images/07-bedroom1-wide.png",
-      "floor_scope": "Bedroom floor only; pale sandy stone retained/restored beyond doorway thresholds",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/07-bedroom1-opposite.png",
-        "sha256": "3afffb7c1ed0298db2a338490772c1914522947414cf3a6549e3fdb5058a355a",
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "git_commit": "60e9ba6",
+        "sha256": "9d0a72d5aa7af0d3ec0ea1d1bf25b64b08d1eefad23d808a9446d64e9f366775",
         "size": [
           1536,
           1024
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "valet_stand": "Historical freestanding stand superseded by the 23 October wall peg rail; current floor edit retains the peg rail/shirt exactly in its existing location.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 3afffb7c1ed0298db2a338490772c1914522947414cf3a6549e3fdb5058a355a; only named user window/door changes supersede it.",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "floor_finish": "Fully matte porcelain wood-look plank concept, light natural oak/pale honey-beige, low colour variation, fine straight grain, narrow colour-matched joints and staggered one-third offset. Nominal 200 x 1200 mm design intent; image is illustrative.",
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          2496,
+          1664
+        ]
       }
     },
     "07-bedroom1-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
-      "review": "PASS: exactly three equal tall vertical glass panels separated by two charcoal dividers; horizontal bars, oak lining/pelmet and open oatmeal curtains. Back narrow window and its curtain removed; wardrobe/bed/floor/camera visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-07-bedroom1-wide",
-      "user_approval": "pending",
+      "sha256": "f4b0334d5034aa367ad4e62d164f912f3a175bab143d21f1a4ea469cd07aac4a",
+      "review": "Traced from a render of the model; every main outline lies on it. Six-door wardrobe with lofts, bed, oak pelmet and three-panel window. The sliding door edge at the far left is drawn as plain wall.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-07-bedroom1-wide",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 6b6a8ac7ec968db0fd0dc3b09663c362bbe315332cca81233113275627dba864; only named user window/door changes supersede it.",
-      "camera": {
-        "id": "07-bedroom1-wide",
-        "level": "ground",
-        "eye": [
-          2.9,
-          7.45,
-          1.5
-        ],
-        "at": [
-          0.8,
-          8.05,
-          1.5
-        ],
-        "fov": 75,
-        "meshCount": 434,
-        "triangleCount": 1070
-      },
-      "floor_finish_source": {
-        "source_commit": "abe0fd7",
-        "path_at_commit": "interiors/images/07-bedroom1-wide.png",
-        "sha256": "89c37abc5272c4aa53d850cd2009818e59e467b32474ade8c2706f768481c9f8"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Six-door wardrobe with lofts, bed, oak pelmet and three-panel window. The sliding door edge at the far left is drawn as plain wall.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-wide/model-view.png",
+        "sha256": "9aa681bedf07ddd9d65dbed54339c9489ce1e257567686adaff8e7911e657ecd",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/07-bedroom1-wide.png",
-        "sha256": "6b6a8ac7ec968db0fd0dc3b09663c362bbe315332cca81233113275627dba864",
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "git_commit": "60e9ba6",
+        "sha256": "13554faf8ad1e09448780c5a2fadca278040c6b6acb8ed5a7f90f0e8cdb24757",
         "size": [
           1536,
           1024
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "prompt_key": "window_pelmet_grill_generation_history",
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          2496,
+          1664
+        ]
       }
     },
     "08-bedroom2-detail.png": {
       "status": "assistant-reviewed",
-      "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
-      "review": "Artwork replaced by cropped new-window edge at top-right, oak lining/pelmet, horizontal bars and oatmeal curtain; original close framing, lamp, bedside shelf/props, bedding, rug and warm lighting retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-08-bedroom2-detail",
+      "sha256": "16593248e9d766357905ead88a034dd48466b5410380e43c0a35bf676c0c01b7",
+      "review": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp is staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-08-bedroom2-detail",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. Headboard, pillows and the window corner. The wall lamp is staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/08-bedroom2-detail/model-view.png",
+        "sha256": "66afa8c950fec3f84154cb0cd4fb021aca1de4e1c482c6c424385da8d3fb496b",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "finish_revision": "bedroom-matte-porcelain-oak-2026-10-24",
-      "floor_reference": "images/07-bedroom1-wide.png",
-      "floor_scope": "Bedroom floor only; pale sandy stone retained/restored beyond doorway thresholds",
-      "floor_finish": "Fully matte porcelain wood-look plank concept, light natural oak/pale honey-beige, low colour variation, fine straight grain, narrow colour-matched joints and staggered one-third offset. Nominal 200 x 1200 mm design intent; image is illustrative.",
-      "user_approval": "pending",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/08-bedroom2-detail.png",
-        "sha256": "d16034a3f23e43b5369b73249842c9b333852394aaf0773faf6aa488dde89718",
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "git_commit": "60e9ba6",
+        "sha256": "efd0a67d6ded1e81b8d207602843bb9f2ff017f712ccc7a4057dfa646b51c074",
         "size": [
           1490,
           1055
         ]
       },
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 d16034a3f23e43b5369b73249842c9b333852394aaf0773faf6aa488dde89718; only named user window/door changes supersede it.",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
-      ],
       "dimension_review": {
         "source": [
-          1490,
-          1055
+          1536,
+          1024
         ],
         "output": [
-          1490,
-          1055
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
-      },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified."
+          2496,
+          1664
+        ]
+      }
     },
     "08-bedroom2-opposite.png": {
       "status": "assistant-reviewed",
@@ -584,194 +550,166 @@
     },
     "08-bedroom2-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
-      "review": "Left wall window/curtains removed with lamp/shelf retained; back artwork replaced by three-panel tall window with oak lining/grill/pelmet and curtains, partly behind bed. Balcony leaf reads edge-on outside the opening; foreground entry leaf and clear bedroom floor retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "user_approval": "pending",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-08-bedroom2-wide",
+      "sha256": "4de52b40150d5c827c5f33e982c20deed7a1a37975ccb3d5bed398095497c31b",
+      "review": "Traced from a render of the model; every main outline lies on it. Bed, oak pelmet, three-panel window and the way to the study. Retouched by hand after the run: an invented awning outside the window was replaced with garden; the charcoal frame leg stays.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-08-bedroom2-wide",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. Bed, oak pelmet, three-panel window and the way to the study. Retouched by hand after the run: an invented awning outside the window was replaced with garden; the charcoal frame leg stays.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/08-bedroom2-wide/model-view.png",
+        "sha256": "47e36882678998ae2356cb71b719c03c33aa968d1d5ed10d75791e02fd02b875",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/08-bedroom2-wide.png",
-        "sha256": "59c2cdd95b856cbde6d9ccf9aa51d67595ebabed89bcc07ed14292fa8973da92",
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "git_commit": "60e9ba6",
+        "sha256": "e0f5db8a3d9a52b9e8936f98d5233751770b6a977b8dd0b139fa5114365465a3",
         "size": [
           1490,
           1055
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "valet_stand": "The room has one stand by its entry, behind this camera and outside this crop. No duplicate in this view.",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 59c2cdd95b856cbde6d9ccf9aa51d67595ebabed89bcc07ed14292fa8973da92; only named user window/door changes supersede it.",
-      "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
-      ],
       "dimension_review": {
         "source": [
-          1490,
-          1055
+          1536,
+          1024
         ],
         "output": [
-          1490,
-          1055
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          2496,
+          1664
+        ]
       }
     },
     "09-bedroom3-detail.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46",
-      "review": "Only visible left slice of tall window converted, with lowered sill/oak lining/bars and partial pelmet/curtain. Wardrobe close-up framing, corner/loft/recessed pulls and passage sliver retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "method": "built-in-imagegen-precise-object-edit",
+      "sha256": "f0ff50a305bf3a7954dc2ecfbe14c76631c93a42c079d5e7250f26b19de23108",
+      "review": "Traced from a render of the model; every main outline lies on it. Wardrobe doors, lofts and pulls, with the balcony and study shelves through the doorway.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-09-bedroom3-detail",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-09-bedroom3-detail",
-      "geometry_authority": {
-        "storage_layout": "../model/src/storage-layout.json",
-        "house_model": "../model/src/house.js",
-        "historical_source_commit": "0333b6d"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Wardrobe doors, lofts and pulls, with the balcony and study shelves through the doorway.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-detail/model-view.png",
+        "sha256": "452b1bb0c29d4b3e36d803b3caa3de9f9be4106b5c2438798a5949c31387ba27",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/09-bedroom3-detail.png",
-        "sha256": "287b8df715b9199efbf710875782c596d90fa17865ce4e9223276ea5c59cd15e",
+        "path": "interiors/images/09-bedroom3-detail.png",
+        "git_commit": "60e9ba6",
+        "sha256": "8f0f20ada31f37fd9ffc3cced46ad4968e68ed2e9a1e358312e34fa4dc925b46",
         "size": [
           1536,
           1024
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 287b8df715b9199efbf710875782c596d90fa17865ce4e9223276ea5c59cd15e; only named user window/door changes supersede it.",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "finish_revision": "bedroom-matte-porcelain-oak-2026-10-24",
-      "floor_reference": "images/07-bedroom1-wide.png",
-      "floor_scope": "Bedroom floor only; pale sandy stone retained/restored beyond doorway thresholds",
-      "floor_finish": "Fully matte porcelain wood-look plank concept, light natural oak/pale honey-beige, low colour variation, fine straight grain, narrow colour-matched joints and staggered one-third offset. Nominal 200 x 1200 mm design intent; image is illustrative.",
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          2496,
+          1664
+        ]
       }
     },
     "09-bedroom3-opposite.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
-      "review": "Right side window has three tall panels, lining/bars/pelmet/open curtains. Closed flush oak surface slider replaces hinged bathroom door, charcoal top track continues left and vertical pull/no hinges. Shelf/mirror/lamp/vase/books/switch translated left leaving clear parking wall; reflection updated. Bed and camera retained visually. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 972a0f3972bda577cb53490016300ba21cd7e1c4857493425a6e2afc8035162d; only named user window/door changes supersede it.",
+      "sha256": "de989f768be136596a81c88d0d4ca59144cec2b52af4ecca08fd2ebf1f4d7209",
+      "review": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door with the vent fan beyond, bed, pelmet and window. The pictures are staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-09-bedroom3-opposite",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-09-bedroom3-opposite",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door with the vent fan beyond, bed, pelmet and window. The pictures are staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-opposite/model-view.png",
+        "sha256": "0d85b9b93f5bad07a0de440a677d1d4f71f6055e4da1537f3bca76a2c0ef8948",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/09-bedroom3-opposite.png",
-        "sha256": "972a0f3972bda577cb53490016300ba21cd7e1c4857493425a6e2afc8035162d",
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "git_commit": "60e9ba6",
+        "sha256": "fb6e5bf86e01ce0d62501178396464990f6bc30b10566828be4f7331c897e93c",
         "size": [
           1536,
           1024
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "valet_stand": "Historical freestanding stand superseded by the 23 October wall peg rail; current floor edit retains the peg rail/shirt exactly in its existing location.",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "finish_revision": "bedroom-matte-porcelain-oak-2026-10-24",
-      "floor_reference": "images/07-bedroom1-wide.png",
-      "floor_scope": "Bedroom floor only; pale sandy stone retained/restored beyond doorway thresholds",
-      "floor_finish": "Fully matte porcelain wood-look plank concept, light natural oak/pale honey-beige, low colour variation, fine straight grain, narrow colour-matched joints and staggered one-third offset. Nominal 200 x 1200 mm design intent; image is illustrative.",
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          2496,
+          1664
+        ]
       }
     },
     "09-bedroom3-wide.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
-      "review": "Side window extended downward in same wall position; three equal vertical panels/two dividers, horizontal bars, oak lining/pelmet and open curtains. Wardrobe, bed, entry leaf/peg rail and original camera retained visually. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "method": "built-in-imagegen-precise-object-edit",
+      "sha256": "0791f51792f9adfa3e04b2b189995c66edd5496648c508ca60332ef04e4bd295",
+      "review": "Traced from a render of the model; every main outline lies on it. Three-panel window with its pelmet, wardrobe with lofts, open door and the front balcony beyond.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-09-bedroom3-wide",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-09-bedroom3-wide",
-      "geometry_authority": {
-        "storage_layout": "../model/src/storage-layout.json",
-        "house_model": "../model/src/house.js",
-        "historical_source_commit": "0333b6d"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Three-panel window with its pelmet, wardrobe with lofts, open door and the front balcony beyond.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-wide/model-view.png",
+        "sha256": "e754fdbd75816f8b7edddec78c18749871d50a714fd9c16309670f178222105c",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
-      "finish_revision": "bedroom-wood-look-floor-2026-10-08",
-      "floor_reference": "images/07-bedroom1-wide.png",
-      "floor_scope": "Bedroom exposed flooring only; common-area stone beyond door retained",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
       "prompt_file": ".source/image-release.json",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/09-bedroom3-wide.png",
-        "sha256": "8d638471fbbc06e35882af56151935279f76475a620ac013b3974eb5d4aba7bd",
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "git_commit": "60e9ba6",
+        "sha256": "947b6d6fecb1d74e716fa2d1f4bbb150f4fe470715efdd37cb9862bb362ae73f",
         "size": [
           1536,
           1024
         ]
       },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "valet_stand": "Compact muted-oak freestanding tree-style stand, staggered upright hooks, two small round shelves and round base; one neutral shirt and folded cloth. Bedroom 3 uses a slimmer version.",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 8d638471fbbc06e35882af56151935279f76475a620ac013b3974eb5d4aba7bd; only named user window/door changes supersede it.",
-      "prompt_key": "window_pelmet_grill_generation_history",
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
+          1248,
+          832
+        ]
       }
     },
     "10-passage-wide.png": {
@@ -817,28 +755,29 @@
     },
     "10-study-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "7b4491944c930c32ae79d9b84fc27a9bc0c017b05e161975f6eb5f29bfefc1ac",
-      "review": "Study end window extended downward with three equal vertical panels, oak reveal lining and fine horizontal bars; original raised Roman blind retained, no pelmet/drapery. Benches, three chairs, sewing machines, task lamps, thread rack, boxes and adjacent sliding door visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 e7b082b0e8adef24afc96d986b11015c487722359900fa7658ab457a4b96e938; only named user window/door changes supersede it.",
+      "sha256": "9040330137efec4ec1bbe31b97c816ce9300649e107ed679d0455be17368eb2a",
+      "review": "Traced from a render of the model; every main outline lies on it. One table at the left, one long table at the right, three chairs, corner shelves and the window. The blind and boxes are staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-10-study-wide",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. One table at the left, one long table at the right, three chairs, corner shelves and the window. The blind and boxes are staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/10-study-wide/model-view.png",
+        "sha256": "5825d860e8a8e83e46562367e6efaf9ad55263bd3c963886c5431b9159c29f16",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-10-study-wide",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/10-study-wide.png",
-        "sha256": "e7b082b0e8adef24afc96d986b11015c487722359900fa7658ab457a4b96e938",
+        "path": "interiors/images/10-study-wide.png",
+        "git_commit": "60e9ba6",
+        "sha256": "7b4491944c930c32ae79d9b84fc27a9bc0c017b05e161975f6eb5f29bfefc1ac",
         "size": [
           1452,
           1083
@@ -846,230 +785,176 @@
       },
       "dimension_review": {
         "source": [
-          1452,
-          1083
+          1536,
+          1024
         ],
         "output": [
-          1452,
-          1083
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
-      },
-      "window_treatment": "Tall3panel low-sill study window, oak reveal/horizontal bars and full-drop oatmeal Roman blind. No pelmet or side curtains."
+          2496,
+          1664
+        ]
+      }
     },
     "11-bathroom1-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
-      "review": "The old large window is replaced by one compact frosted vent and a centered round white fan. The same-style shower head is shown to its left. Sage stack bond continues around the new aperture. Niche and three bottles, glass, towels, vanity, WC, mat and lighting visually align with the original.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/11-bathroom1-wide.png",
-          "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
-          "size": [
-            1451,
-            1084
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
-        },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
-          "role": "Approximate model guide, opening position and proportion only"
-        }
-      },
+      "sha256": "a2394d80733da89e31ef3672c89c07cd7a27c8f0966913df2fe5f33f4d69f312",
+      "review": "Traced from a render of the model; every main outline lies on it. Pale grey-sage accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-11-bathroom1-wide",
       "style_source": [
-        "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Pale grey-sage accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/11-bathroom1-wide/model-view.png",
+        "sha256": "002fcbe46f1be29d0c226641901658126454233dada8cad5ea4e55375c672abb",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
-      "prompt_id": "2026-12-16-windows-vents-fans-11-bathroom1-wide",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-        "path_at_commit": "interiors/images/11-bathroom1-wide.png",
-        "sha256": "5f69754b0585ff28f8d585408fbad8e022a913c756b9fb62801cdb9b7a893e30",
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "git_commit": "59fc293",
+        "sha256": "1af62cd8f2853e7f17989921f7ffe8738f1c76f129f8a61e2e3d04893dc3a760",
         "size": [
           1451,
           1084
         ]
       },
-      "render_review": "The old large window is replaced by one compact frosted vent and a centered round white fan. The same-style shower head is shown to its left. Sage stack bond continues around the new aperture. Niche and three bottles, glass, towels, vanity, WC, mat and lighting visually align with the original.",
       "dimension_review": {
         "source": [
-          1451,
-          1084
+          1536,
+          1024
         ],
         "output": [
-          1451,
-          1084
-        ],
-        "processing": "Native imagegen PNG copied directly."
+          2496,
+          1664
+        ]
       }
     },
     "12-bathroom2-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
-      "review": "One round fan is centered in the existing rear frost pane, with the visible mirror reflection in the reflected portion of that window. Original vent frame, tile, shower fittings and room staging visually preserved.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/12-bathroom2-wide.png",
-          "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
-          "size": [
-            1451,
-            1084
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
-        }
-      },
+      "sha256": "f5a9f1a1652919fc4090a3444ffb3b5983ebc630577839065a9fbc34e8428c4f",
+      "review": "Traced from a render of the model; every main outline lies on it. Soft olive-grey accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet. Retouched by hand after the run: the vent window, drawn with extra bars, was taken from the matching picture of Ensuite 1.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-12-bathroom2-wide",
       "style_source": [
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Soft olive-grey accent wall, niche, clear glass panel, vent with its fan, WC, vanity and mirror cabinet. Retouched by hand after the run: the vent window, drawn with extra bars, was taken from the matching picture of Ensuite 1.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/12-bathroom2-wide/model-view.png",
+        "sha256": "411531f20d6e3ba18110afca80c70e42b5b0eed4a898daa672321115a91359d6",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
-      "prompt_id": "2026-12-16-windows-vents-fans-12-bathroom2-wide",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-        "path_at_commit": "interiors/images/12-bathroom2-wide.png",
-        "sha256": "e2ec15a6445e39723fea702569638541af04393cd3a6e47ac926269279ef702e",
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "git_commit": "59fc293",
+        "sha256": "37121186fc81049ff2b8618dc32ba157512c589fbf725bb735d1ec4faa717ed4",
         "size": [
           1451,
           1084
         ]
       },
-      "render_review": "One round fan is centered in the existing rear frost pane, with the visible mirror reflection in the reflected portion of that window. Original vent frame, tile, shower fittings and room staging visually preserved.",
       "dimension_review": {
         "source": [
-          1451,
-          1084
+          1536,
+          1024
         ],
         "output": [
-          1451,
-          1084
-        ],
-        "processing": "Native imagegen PNG copied directly."
+          2496,
+          1664
+        ]
       }
     },
     "13-bathroom3-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
-      "review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/13-bathroom3-wide.png",
-          "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
-          "size": [
-            1451,
-            1084
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
-        }
-      },
+      "sha256": "f425934e621c0803b75f2f0e5534bd244a2a99b57f0af67091a8e2ef1c977bca",
+      "review": "Traced from a render of the model; every main outline lies on it. Dusty clay accent wall, niche, clear glass panel, the fan only in the north vent, WC, vanity and mirror cabinet.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-13-bathroom3-wide",
       "style_source": [
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-97ae2feb-4900-4587-a2ee-ff5abc0e00d3.png",
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Dusty clay accent wall, niche, clear glass panel, the fan only in the north vent, WC, vanity and mirror cabinet.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/13-bathroom3-wide/model-view.png",
+        "sha256": "d44c869d113593ee48d46a9427ecebe0800ebe22855e7e223922153fbcd2ed65",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
-      "prompt_id": "2026-12-16-windows-vents-fans-13-bathroom3-wide",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-        "path_at_commit": "interiors/images/13-bathroom3-wide.png",
-        "sha256": "501fa7669453483740c253e565696934d987aac4404752056b7c8b6b916185bf",
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "git_commit": "59fc293",
+        "sha256": "62c8816de5ff780d85924ce5ebd91efb36265d9801589be9ff26a704f9fd8b9f",
         "size": [
           1451,
           1084
         ]
       },
-      "render_review": "One round white fan appears foreshortened on the original right side vent. The frosted shower-end vent is plain in both direct and reflected view. The clay tile, niche, door, stall and vanity remain visually aligned to the source.",
       "dimension_review": {
         "source": [
-          1451,
-          1084
+          1536,
+          1024
         ],
         "output": [
-          1451,
-          1084
-        ],
-        "processing": "Native imagegen PNG copied directly."
+          2496,
+          1664
+        ]
       }
     },
     "14-balcony-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4",
-      "review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day.",
-      "reviewed_at": "2026-12-19",
-      "revision": "2026-12-19-front-balcony-oak-ceiling",
-      "method": "codex-cli-imagegen",
-      "user_approval": "pending",
-      "presentation_revision": "2026-12-19-front-balcony-oak-ceiling",
-      "prompt_id": "2026-12-19-front-balcony-oak-ceiling-14-balcony-wide",
+      "sha256": "cad083d529294b17d6810373edd617482ffb629d2f13d15bdb0b7713a7d2f47e",
+      "review": "Traced from a render of the model; every main outline lies on it. Oak ceiling and end wall, curved charcoal frame, small wall light, glass rail with an oak handrail, and the gallery seat and mirror through the glass.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-14-balcony-wide",
       "style_source": [
-        "interiors/images/14-balcony-wide.png at Git 44335f4",
-        "interiors/images/17-front-gallery-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day.",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Oak ceiling and end wall, curved charcoal frame, small wall light, glass rail with an oak handrail, and the gallery seat and mirror through the glass.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/14-balcony-wide.png",
-        "sha256": "38ea14c5330d1b799f1123f7ec1259fd2fedb8989cfabd90eb265fb5813f4160",
-        "camera": {
-          "planEye": [
-            2.75,
-            0.62,
-            4.9
-          ],
-          "planAt": [
-            5.78,
-            0.62,
-            4.9
-          ],
-          "near": 0.52,
-          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 14-balcony-wide"
-        }
+        "path": "interiors/.source/geometry/one-look-2026-12-23/14-balcony-wide/model-view.png",
+        "sha256": "4e74bbb365bd8f1fe2c19386e8e0cfca280a1d57b469c2ffaa35dccba4aa299d",
+        "camera": "model/scripts/exterior-v2-guides.mjs --v1"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "front_balcony_oak_ceiling_generation_history",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
         "path": "interiors/images/14-balcony-wide.png",
-        "git_commit": "44335f4",
-        "sha256": "93ca305cad25c64bdf5f33dfd30515aa02af8e7648b45c1057f1fbd3a9e2a948",
+        "git_commit": "b68113c",
+        "sha256": "1e1c36b0785dd1f1bc2fd4313cf265fad74b32cc745f1f24d7891d8869e409d4",
         "size": [
           1536,
           1024
+        ]
+      },
+      "dimension_review": {
+        "source": [
+          1536,
+          1024
+        ],
+        "output": [
+          1248,
+          832
         ]
       }
     },
@@ -1116,173 +1001,111 @@
     },
     "16-dining-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8",
-      "review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-dining-for-six",
-      "method": "built-in-imagegen-precise-object-edit",
-      "geometry_source": {
-        "path": "drawings/compact-v4/02-ground.png",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "498aabfb45e0315a03ad289bafefc92992dde8da81ee1f79892f5b5b5a7b27a8",
-        "role": "Sheet 03 plan and fit-out envelope, for dimensions and orientation only",
-        "design_source": {
-          "path": "model/src/fitout-layout.json",
-          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
-        }
-      },
+      "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae",
+      "review": "Traced from a render of the model; every main outline lies on it. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-16-dining-wide",
       "style_source": [
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png",
-        "drawings/compact-v4/02-ground.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
+        "sha256": "0cac61735596e5a0bccd43fa6ca8742919f4fb948e07e1cfabc75e457334d2ce",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "dining_six_seat_generation_history",
-      "prompt_id": "2026-12-15-dining-for-six-16-dining-wide",
-      "presentation_revision": "2026-12-15-dining-for-six",
-      "finish_revision": "common-stone-matte-floor-2026-10-24",
-      "floor_reference": "images/02-living-wide.png",
-      "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
-      "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "path_at_commit": "interiors/images/16-dining-wide.png",
+        "path": "interiors/images/16-dining-wide.png",
+        "git_commit": "a256512",
+        "sha256": "74edcf036776aa3634bd30a198b5b8fdcf287011698779839013ac7110c15bd8",
         "size": [
           1532,
           1027
-        ],
-        "sha256": "746db79819f301c8bf2accb5c29c6b5e98cd015e2b73dac967d7194376dbf6d2"
+        ]
       },
-      "render_review": "Two backless cushioned benches flank the table. The rear passage, artwork, smoked bowl and vase remain visible, with bare wall between pendant and artwork. The furniture sizes and clearances follow the plan as visual intent. Native output was one pixel narrower than the source.",
       "dimension_review": {
         "source": [
-          1532,
-          1027
+          1536,
+          1024
         ],
         "output": [
-          1532,
-          1027
-        ],
-        "processing": "Canvas width adjusted by one pixel to match the source; height unchanged."
-      },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "design_source": {
-        "path": "model/src/fitout-layout.json",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+          1248,
+          832
+        ]
       }
     },
     "17-front-gallery-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d",
-      "review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled.",
-      "reviewed_at": "2026-12-19",
-      "revision": "2026-12-19-front-gallery-true-width",
-      "method": "codex-cli-imagegen",
-      "user_approval": "pending",
-      "presentation_revision": "2026-12-19-front-gallery-true-width",
-      "prompt_id": "2026-12-19-front-gallery-true-width-17-front-gallery-wide",
+      "sha256": "65b8891ed23eb4fa19e8849c85d232c2116a06fa4b1a2a2d25a8d9fbf360202d",
+      "review": "Traced from a render of the model; every main outline lies on it. Wall-hung oak bench, side ledge and mirror at the true gallery width, with the balcony beyond. Retouched by hand after the run: the boards of the balcony end wall, drawn upright, now run level as in photographs 14 and 19.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-17-front-gallery-wide",
       "style_source": [
-        "interiors/images/17-front-gallery-wide.png at Git 44335f4",
-        "interiors/images/14-balcony-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled.",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Wall-hung oak bench, side ledge and mirror at the true gallery width, with the balcony beyond. Retouched by hand after the run: the boards of the balcony end wall, drawn upright, now run level as in photographs 14 and 19.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/front-gallery-true-width-2026-12-19/17-front-gallery-wide.png",
-        "sha256": "4b5244c551f17689f810f214df736a5000770fe9c13c798e016b60cabdc80783",
-        "camera": {
-          "planEye": [
-            3.12,
-            2.12,
-            4.87
-          ],
-          "planAt": [
-            5.83,
-            1.75,
-            4.87
-          ],
-          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 17-front-gallery-wide"
-        }
+        "path": "interiors/.source/geometry/one-look-2026-12-23/17-front-gallery-wide/model-view.png",
+        "sha256": "6a2c2146173a2e99e750c95e581492eeaae9e0f5317adbd81ea1df7065925175",
+        "camera": "model/scripts/exterior-v2-guides.mjs --v1"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "front_gallery_true_width_generation_history",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
         "path": "interiors/images/17-front-gallery-wide.png",
-        "git_commit": "44335f4",
-        "sha256": "230f7923e8aa84be42d728f25ec1be75e07f7de3c0a7c578a78bafe871414a18",
+        "git_commit": "b68113c",
+        "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d",
         "size": [
-          1678,
-          937
+          1673,
+          940
+        ]
+      },
+      "dimension_review": {
+        "source": [
+          1680,
+          944
+        ],
+        "output": [
+          1344,
+          756
         ]
       }
     },
     "02-ground-floor-overview-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-stair-window-interiors",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "review": "One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source.",
-      "geometry_source": {
-        "photo": {
-          "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
-          "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
-          "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
-          "size": [
-            1671,
-            941
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
-          "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e"
-        },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
-          "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
-          "role": "Model projection for stair window position and proportion"
-        },
-        "camera": {
-          "id": "02-ground-floor-overview-wide",
-          "planEye": [
-            5.0,
-            2.2,
-            1.55
-          ],
-          "planTarget": [
-            2.2,
-            4.9,
-            1.3
-          ],
-          "verticalFov": 58.3,
-          "viewOffsetPx": [
-            80,
-            125
-          ],
-          "crop": "1536 x 865 from the top, to match the photograph's aspect ratio"
-        }
-      },
+      "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc",
+      "review": "Traced from a render of the model; every main outline lies on it. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-02-ground-floor-overview-wide",
       "style_source": [
-        "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
-        "interiors/images/03-stair-tv-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source.",
+      "render_review": "Traced from a render of the model; every main outline lies on it. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
+        "sha256": "6a57f2345390a35fa930994550fcac006a01f9fdffd167bab81b6d08a4c6d430",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "stair_window_interiors_generation_history",
-      "prompt_id": "2026-12-16-stair-window-interiors-02-ground-floor-overview-wide",
-      "presentation_revision": "2026-12-16-stair-window-interiors",
-      "finish_revision": "common-stone-matte-floor-2026-10-24",
-      "floor_reference": "images/02-living-wide.png",
-      "floor_scope": "Existing stone floor material only; any visible bedroom wood-look flooring retained. Fine paired grooves only on existing stone tread tops; oak treads unchanged.",
-      "floor_finish": "Pale warm beige porcelain stone-look concept, low mineral variation, no marble-style veining, fine colour-matched joints and existing layout. Fully matte appearance without mirror reflections or glare; soft diffuse light.",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "65b3506eac61306e15490274774db5254803d4b2",
-        "path_at_commit": "interiors/images/02-ground-floor-overview-wide.png",
-        "sha256": "25d13a31ffe08b42af803495ec4f1cc878bcf51d7d5d21618a54fff9ae5188f1",
+        "path": "interiors/images/02-ground-floor-overview-wide.png",
+        "git_commit": "416ea82",
+        "sha256": "f344e830f80d81609ad60be1f5636a82437c93b9dcd5302853da94060293d0e6",
         "size": [
           1671,
           941
@@ -1290,62 +1113,40 @@
       },
       "dimension_review": {
         "source": [
-          1671,
-          941
+          1536,
+          1024
         ],
         "output": [
-          1671,
-          941
-        ],
-        "processing": "Resampled from 1672 × 941 to the original 1671 × 941 canvas with sips."
-      },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "design_source": {
-        "path": "model/src/fitout-layout.json",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+          1248,
+          832
+        ]
       }
     },
     "18-rear-gallery-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6",
-      "review": "The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source.",
-      "reviewed_at": "2026-12-17",
-      "revision": "2026-12-17-frames-canopy",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "geometry_source": {
-        "photo": {
-          "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
-          "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
-          "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
-          "size": [
-            1678,
-            937
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
-          "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4"
-        },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
-          "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
-          "role": "Model geometry consulted during visual review"
-        }
-      },
+      "sha256": "e7fc1463e2d00aa8d326442842dd3a90a4577cd866b7a28aea477c16152e1c6f",
+      "review": "Traced from a render of the model; every main outline lies on it. Drying balcony with its oak ceiling, slatted screen, railing and two high vents. The louvre shows in place of the exhaust fan. The clothes are staging.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-18-rear-gallery-wide",
       "style_source": [
-        "interiors/images/20-exterior-rear-backyard-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. Drying balcony with its oak ceiling, slatted screen, railing and two high vents. The louvre shows in place of the exhaust fan. The clothes are staging.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/18-rear-gallery-wide/model-view.png",
+        "sha256": "fbc5903868720e3f66ad373aac5173e2d2be62bde678298cb5d05858a9f3176e",
+        "camera": "model/scripts/exterior-v2-guides.mjs --v1"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_frames_canopy_generation_history",
-      "presentation_revision": "2026-12-17-frames-canopy",
-      "prompt_id": "2026-12-17-frames-canopy-18-rear-gallery-wide",
-      "render_review": "The dark underside extends toward the garden beyond the oak ceiling. Its short return ends above the railing and beside the louvre screen. Daylight, oak soffit, two frosted vents, drying rails and the balcony floor remain visually consistent with the source.",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "bef458358f6b684dc564a41fc2a676c2cf5af960",
-        "path_at_commit": "interiors/images/18-rear-gallery-wide.png",
-        "sha256": "14fba000cf841ccd5ead3f240b5b6070a09a02baad7e2d78ba3beced835c9f63",
+        "path": "interiors/images/18-rear-gallery-wide.png",
+        "git_commit": "44335f4",
+        "sha256": "facb1748369d9df28280cae409dba16cb9f30e298d017f0a8e0fb489264e32c6",
         "size": [
           1678,
           937
@@ -1353,14 +1154,13 @@
       },
       "dimension_review": {
         "source": [
-          1678,
-          937
+          1680,
+          944
         ],
         "output": [
-          1678,
-          937
-        ],
-        "processing": "Native imagegen PNG copied directly."
+          1344,
+          756
+        ]
       }
     },
     "19-exterior-front-wide.png": {
@@ -1581,33 +1381,29 @@
     },
     "10-study-storage.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-11-07-window-pelmet-grill-and-door-edit",
-      "sha256": "7b990e2113d70aab59256fcd9f4849b950a031269863f0655d713da667747d06",
-      "review": "Tall low-sill three-panel study window with oak reveal and horizontal bars; partially raised full-drop Roman blind retained, no pelmet or curtains. Shared ivory cupboard, benches, three chairs, machines, lamps, thread rack/boxes and source composition visually retained. Assistant visual review; generated imagery does not establish pixel-identical scene preservation or measured window/door dimensions.",
-      "reviewed_at": "2026-11-07",
-      "method": "built-in-imagegen-precise-object-edit",
+      "sha256": "efa4ae281e22e0880c09491f1f9ccca8862393334b88eea1e3eb4f7cff6f75c0",
+      "review": "Traced from a render of the model; every main outline lies on it. Tall storage, sewing table, corner shelves and the stair landing. Retouched by hand after the run: the end of the front frame outside the window, drawn as a small open window, is a plain charcoal block. The chairs have an open back here and a solid one in the wide view; they are loose furniture.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-10-study-storage",
       "style_source": [
-        ".source/materials/window-references/ref-window-pelmet-grill-1.png",
-        ".source/materials/window-references/ref-window-pelmet-grill-2.png",
-        "06-kitchen-detail.png frozen at Git b09fbd9a80060f678f4de053719e05d907443d28 (interior palette)",
-        "Reviewed new 07-bedroom1-wide.png (all runs after Step1)"
+        "described in the prompt only; no photograph was attached"
       ],
-      "user_approval": "pending",
-      "render_review": "Compared each selected output with original target and explicit references. Reviewed panel count where fully visible, cropped partial windows, lining/bar/pelmet/curtain exceptions, doors, retained scene and day/evening light. Selected generated output saved directly.",
-      "prompt_id": "2026-11-07-window-pelmet-grill-and-door-edit-10-study-storage",
-      "geometry_authority": {
-        "storage_layout": "../model/src/storage-layout.json",
-        "house_model": "../model/src/house.js",
-        "historical_source_commit": "0333b6d"
+      "render_review": "Traced from a render of the model; every main outline lies on it. Tall storage, sewing table, corner shelves and the stair landing. Retouched by hand after the run: the end of the front frame outside the window, drawn as a small open window, is a plain charcoal block. The chairs have an open back here and a solid one in the wide view; they are loose furniture.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/10-study-storage/model-view.png",
+        "sha256": "8bbff5bfc07a333378567ec47da4b0d6749726cbf85cd4c10076d5cbbbf19a7f",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
-      "geometry_source": "Original target at Git b09fbd9a80060f678f4de053719e05d907443d28, SHA-256 7f6f383518e4117c81b91842b346de874c1765fc98a6e443db3b23656eee99c7; only named user window/door changes supersede it.",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "window_pelmet_grill_generation_history",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit",
+      "prompt_key": "one_look_generation_history",
       "superseded": {
-        "source_commit": "b09fbd9a80060f678f4de053719e05d907443d28",
-        "path_at_commit": "interiors/images/10-study-storage.png",
-        "sha256": "7f6f383518e4117c81b91842b346de874c1765fc98a6e443db3b23656eee99c7",
+        "path": "interiors/images/10-study-storage.png",
+        "git_commit": "60e9ba6",
+        "sha256": "7b990e2113d70aab59256fcd9f4849b950a031269863f0655d713da667747d06",
         "size": [
           1536,
           1024
@@ -1619,70 +1415,50 @@
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Native selected built-in imagegen output copied byte-for-byte. No local raster editing, compositing, crop, resize or recolouring."
-      },
-      "window_treatment": "Tall3panel low-sill study window, oak reveal/horizontal bars and full-drop oatmeal Roman blind. No pelmet or side curtains."
+          1248,
+          832
+        ]
+      }
     },
     "02-living-evening.png": {
       "status": "assistant-reviewed",
-      "revision": "2026-12-15-dining-for-six",
-      "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
-      "review": "Matched dining layout to daylight. Two backless benches, no wishbone chairs. The frame is slightly further right in projection than in the daylight render. Kept blue dusk with only the existing practical lights and no lit downlights.",
-      "reviewed_at": "2026-12-15",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "prompt_id": "2026-12-15-dining-for-six-02-living-evening",
+      "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
+      "review": "Traced from a render of the model; every main outline lies on it. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-02-living-evening",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the model; every main outline lies on it. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
+        "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+        "camera": "model/scripts/interior-references.mjs --set photos"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "dining_six_seat_generation_history",
-      "presentation_revision": "2026-12-15-dining-for-six",
+      "prompt_key": "one_look_generation_history",
+      "superseded": {
+        "path": "interiors/images/02-living-evening.png",
+        "git_commit": "a256512",
+        "sha256": "8d1913b69d0d7c56e4cfbbdf64166af64a0f075951bb49ba2c16a7a112b6f990",
+        "size": [
+          1536,
+          1024
+        ]
+      },
       "dimension_review": {
         "source": [
           1536,
           1024
         ],
         "output": [
-          1536,
-          1024
-        ],
-        "processing": "Selected native PNG copied byte-for-byte."
-      },
-      "geometry_source": {
-        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
-        "role": "Current model guide for furniture positions in the corresponding daylight camera",
-        "design_source": {
-          "path": "model/src/fitout-layout.json",
-          "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-          "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
-        }
-      },
-      "render_review": "Matched dining layout to daylight. Two backless benches, no wishbone chairs. The frame is slightly further right in projection than in the daylight render. Kept blue dusk with only the existing practical lights and no lit downlights.",
-      "variant_of": "02-living-wide.png",
-      "default_view": false,
-      "style_source": [
-        "interiors/images/06-kitchen-wide.png",
-        "interiors/images/06-kitchen-detail.png",
-        "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-f84574d9-c326-4bf6-aaf9-2f15735e4fbe.png"
-      ],
-      "superseded": {
-        "source_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "path_at_commit": "interiors/images/02-living-evening.png",
-        "size": [
-          1536,
-          1024
-        ],
-        "sha256": "7bf679fffd75a279946d43ecb06e23b488540a6c32804b0612d5fed52d40f898"
-      },
-      "window_treatment": "User window/pelmet scheme7Nov: muted-oak reveal and box pelmet, horizontal charcoal flat safety bars, open floor-length oatmeal ripple curtains. Tall windows have3equal glass panels; only visible crop shown. Wardrobe-side openings removed where specified.",
-      "design_source": {
-        "path": "model/src/fitout-layout.json",
-        "git_commit": "b7fc8e02f385b7ba0cbac0fe5d1a3ed9ecb79ffb",
-        "sha256": "d16dbf0a5c03f138d8bd3a2bb7f1faf1d69e07e02e19cc4eaf0f97c09e98053e"
+          2496,
+          1664
+        ]
       }
     },
     "15-terrace-evening.png": {
@@ -1728,59 +1504,44 @@
     },
     "15-terrace-evening-opposite.png": {
       "status": "assistant-reviewed",
-      "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
-      "review": "The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide.",
-      "reviewed_at": "2026-12-18",
-      "method": "built-in-imagegen-sketch-to-render",
-      "revision": "2026-12-18-terrace-water-yard",
-      "presentation_revision": "2026-12-18-terrace-water-yard",
-      "user_approval": "pending",
-      "render_review": "The reverse view keeps the stair room and screen on the right and charcoal guard on the left, with east-facing blue dusk. Three low lights and two wall sconces match the forward view. The tank stays screened. The stair-room window and furniture project somewhat larger than in the flat guide.",
-      "geometry_source": {
-        "placement_guide": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
-          "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
-          "role": "Model projection for placement and proportion"
-        },
-        "audit": {
-          "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
-          "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8"
-        },
-        "camera": {
-          "id": "15-terrace-evening-opposite",
-          "level": "roof",
-          "planEye": [
-            5.0,
-            9.3,
-            1.95
-          ],
-          "planTarget": [
-            2.2,
-            3.6,
-            0.75
-          ],
-          "verticalFov": 68
-        }
-      },
+      "sha256": "fe071a0b16dbab97e2f7fc81e73ac39e0903ab6f4ee88257961ef63b4b1c115c",
+      "review": "Traced from a render of the model; every main outline lies on it. Shut stair-room door, two up-and-down wall lights, low hooded light, tank-yard gate and railings. The later-phase pergola is left out.",
+      "reviewed_at": "2026-12-24",
+      "revision": "one-look-2026-12-23",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "The owner supplied the picture for placing on 24 Dec 2026; no separate acceptance recorded",
+      "presentation_revision": "one-look-2026-12-23",
+      "prompt_id": "one-look-2026-12-23-15-terrace-evening-opposite",
       "style_source": [
-        "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
-        "interiors/images/15-terrace-evening.png",
-        "interiors/images/20-exterior-rear-backyard-wide.png",
-        "interiors/images/19-exterior-front-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "prompt_key": "terrace_water_yard_generation_history",
+      "render_review": "Traced from a render of the model; every main outline lies on it. Shut stair-room door, two up-and-down wall lights, low hooded light, tank-yard gate and railings. The later-phase pergola is left out.",
+      "geometry_source": {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/15-terrace-evening-opposite/model-view.png",
+        "sha256": "cdb5dcac39ef38d4d867a380e2d6a38525490889fa2227f2b44cbb4fbf0c63d9",
+        "camera": "model/scripts/exterior-v2-guides.mjs --v1"
+      },
       "prompt_file": ".source/image-release.json",
-      "prompt_id": "2026-12-18-terrace-water-yard-15-terrace-evening-opposite",
-      "dimension_review": {
-        "output": [
+      "prompt_key": "one_look_generation_history",
+      "superseded": {
+        "path": "interiors/images/15-terrace-evening-opposite.png",
+        "git_commit": "4a8756d",
+        "sha256": "7c78f7bfc10ad0cd8a7ee3b742870037efb751cef4c917cbbac7c2c56bcd3044",
+        "size": [
           1531,
           1027
-        ],
-        "processing": "Resampled from 1532 × 1027 to 1531 × 1027 using sips."
+        ]
       },
-      "default_view": false,
-      "variant_of": "15-terrace-wide.png",
-      "related_view": "15-terrace-evening.png"
+      "dimension_review": {
+        "source": [
+          1536,
+          1024
+        ],
+        "output": [
+          1248,
+          832
+        ]
+      }
     }
   },
   "approval": "Latest7November front upper-left window-height correction: assistant comparison complete; user acceptance pending. Earlier scoped approvals retained in history.",
@@ -30919,6 +30680,648 @@
         ]
       },
       "result": "placed 2026-12-23"
+    },
+    {
+      "id": "one-look-2026-12-23-02-ground-floor-overview-wide",
+      "date": "2026-12-24",
+      "image": "02-ground-floor-overview-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, seen from the sofa corner. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The open shelf is close to the camera. It is NOT a wall: you can see through its open squares and over its top.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall open shelf between the sofa and the dining table = muted oak, on a low oak cabinet with small doors. It has 4 rows of 3 squares. EIGHT squares are CLOSED with a panel of natural woven cane webbing (the filled yellow squares in the render) and FOUR are OPEN right through. From the top:\n  Row 1 (top): open, CANE, open.\n  Row 2: CANE, open, CANE.\n  Row 3: CANE, CANE, CANE.\n  Row 4 (bottom): CANE, open, CANE.\n  Every closed square is filled with cane from edge to edge. Never leave one of them open. Put a few things only in the four open squares: one trailing green plant, two plain clay or ivory vases, a few books. Nothing stands in front of the cane.\n- The round ball = a woven cane globe lamp hanging over the dining table.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many as in the render: one bar on each step. The handrail is one joined line that turns the corner on two slim posts; no piece of it floats. The grey-green shapes under the stair are plain ivory plaster.\n- The TV wall under the stair = a muted oak panel, a slim black TV, open oak shelves and a long low cabinet with plain greige fronts, with a soft warm light strip under it.\n- The basin at the end = an oak cabinet with a pale stone top, a black tap, an oak-framed mirror and one small black wall light.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
+          "sha256": "6a57f2345390a35fa930994550fcac006a01f9fdffd167bab81b6d08a4c6d430",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-ground-floor-overview-wide.png",
+        "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-02-living-wide",
+      "date": "2026-12-24",
+      "image": "02-living-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, looking to the dining place behind an open shelf. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The open shelf stands between the sofa and the table and hides most of the dining table. It is NOT a wall: you can see through its open squares and over its top.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall open shelf between the sofa and the dining table = muted oak, on a low oak cabinet with small doors. It has 4 rows of 3 squares. EIGHT squares are CLOSED with a panel of natural woven cane webbing (the filled yellow squares in the render) and FOUR are OPEN right through. From the top:\n  Row 1 (top): open, CANE, open.\n  Row 2: CANE, open, CANE.\n  Row 3: CANE, CANE, CANE.\n  Row 4 (bottom): CANE, open, CANE.\n  Every closed square is filled with cane from edge to edge. Never leave one of them open. Put a few things only in the four open squares: one trailing green plant, two plain clay or ivory vases, a few books. Nothing stands in front of the cane.\n- The round ball = a woven cane globe lamp hanging over the dining table.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many as in the render: one bar on each step. The handrail is one joined line that turns the corner on two slim posts; no piece of it floats. The grey-green shapes under the stair are plain ivory plaster.\n- The TV wall under the stair = a muted oak panel, a slim black TV, open oak shelves and a long low cabinet with plain greige fronts, with a soft warm light strip under it.\n- The basin at the end = an oak cabinet with a pale stone top, a black tap, an oak-framed mirror and one small black wall light.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
+          "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-living-wide.png",
+        "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-02-living-evening",
+      "date": "2026-12-24",
+      "image": "02-living-evening.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, looking to the dining place behind an open shelf. Turn it into a photorealistic early evening interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The open shelf stands between the sofa and the table and hides most of the dining table. It is NOT a wall: the warm light of the dining lamp glows softly through the cane panels and the open squares.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall open shelf between the sofa and the dining table = muted oak, on a low oak cabinet with small doors. It has 4 rows of 3 squares. EIGHT squares are CLOSED with a panel of natural woven cane webbing (the filled yellow squares in the render) and FOUR are OPEN right through. From the top:\n  Row 1 (top): open, CANE, open.\n  Row 2: CANE, open, CANE.\n  Row 3: CANE, CANE, CANE.\n  Row 4 (bottom): CANE, open, CANE.\n  Every closed square is filled with cane from edge to edge. Never leave one of them open. Put a few things only in the four open squares: one trailing green plant, two plain clay or ivory vases, a few books. Nothing stands in front of the cane.\n- The round ball = a woven cane globe lamp hanging over the dining table. It is switched on.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many as in the render: one bar on each step. The handrail is one joined line that turns the corner on two slim posts; no piece of it floats. The grey-green shapes under the stair are plain ivory plaster.\n- The TV wall under the stair = a muted oak panel, a slim black TV, open oak shelves and a long low cabinet with plain greige fronts, with a soft warm light strip under it.\n- The basin at the end = an oak cabinet with a pale stone top, a black tap, an oak-framed mirror and one small black wall light.\n\nLIGHT: early evening. Deep blue dusk outside the windows, and small warm lamps (2700 K) inside. The walls still look warm ivory in the lamp light, not orange. Clear detail in the shadows.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
+          "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-living-evening.png",
+        "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-06-kitchen-wide",
+      "date": "2026-12-24",
+      "image": "06-kitchen-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small kitchen with its door standing open. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL, NARROW kitchen. Do NOT widen it. The worktop ends in an ANGLED corner beside a tall slim cupboard. The door is fully open, folded back flat against the wall, so only its plain oak face shows at the far left.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- Lower and upper cupboards = muted oak flat doors with thin black shadow gaps; the row at the very top = creamy ivory doors. Worktop = honed pale sandy stone. The wall between = plain pale sandy stone.\n- A soft warm light strip shines under the upper cupboards.\n- The plain oak panel at the far left edge = the open kitchen door. The black frame beside it = the slim door frame. Through the doorway you see the living room: the oak and cane shelf and the round oak table.\n- The tall narrow oak door with one black pull = a slim cupboard. Keep it exactly as narrow as it is.\n- The dark rectangle in the worktop = a stainless steel sink. The grey stick = a slim steel tap.\n- The window has thin black horizontal bars and an oak lining.\n- On the worktop only a small herb pot, two ivory jars and one wooden board.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
+          "sha256": "e9db44c9468ceabb3009db8ef65f454a8314c90617f63249f5cf65ed4d3856ad",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/06-kitchen-wide.png",
+        "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-06-kitchen-detail",
+      "date": "2026-12-24",
+      "image": "06-kitchen-detail.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the sink corner of a small kitchen, close up. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: the worktop ends in an ANGLED corner at the left, right beside a tall slim cupboard. Copy that angle and the outline of every cupboard exactly.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- Lower and upper cupboards = muted oak flat doors with thin black shadow gaps; the row at the very top = creamy ivory doors. Worktop = honed pale sandy stone. The wall between = plain pale sandy stone.\n- A soft warm light strip shines under the upper cupboards.\n- The tall oak panel with one black pull at the left = the door of a slim cupboard.\n- The dark rectangle in the worktop = a stainless steel sink. The grey stick = a slim steel tap.\n- On the worktop only a small herb pot, a brown soap bottle and two ivory jars.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-detail/model-view.png",
+          "sha256": "075128e8d2b07e0270433233443d47d795ec5f0ed42daf7b53a9a8002dd8fb0a",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/06-kitchen-detail.png",
+        "sha256": "098a57e9df12d74ef8e5cd95aa0de355fab4786f1507119c06fe1177a6866fff",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-07-bedroom1-wide",
+      "date": "2026-12-24",
+      "image": "07-bedroom1-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small bedroom. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it or make the bed smaller.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall cupboard = a wardrobe with muted oak doors below and creamy ivory doors on top, with short black pulls, exactly as many doors as in the render.\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in muted sage green, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The oak box above the window hides a curtain track: hang plain oatmeal linen curtains, open, gathered at the sides of the window, only where there is wall for them. The window keeps its three tall panels and its thin black horizontal bars.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-wide/model-view.png",
+          "sha256": "9aa681bedf07ddd9d65dbed54339c9489ce1e257567686adaff8e7911e657ecd",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/07-bedroom1-wide.png",
+        "sha256": "f4b0334d5034aa367ad4e62d164f912f3a175bab143d21f1a4ea469cd07aac4a",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-07-bedroom1-opposite",
+      "date": "2026-12-24",
+      "image": "07-bedroom1-opposite.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the same small bedroom, looking back to its door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Through the open door you see the passage and, behind a second doorway, a little of the kitchen.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall cupboard = a wardrobe with muted oak doors below and creamy ivory doors on top, with short black pulls, exactly as many doors as in the render.\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in muted sage green, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The open door = plain muted oak with a black lever handle, in a slim black frame. The oak panel at the far left = a sliding door. The passage floor = sandy stone tiles.\n- A small oak peg rail with one linen shirt may hang on the bare wall between the door and the wardrobe.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
+          "sha256": "54e80d3506c4f61f3f5c4d6efe5bcfe31d42f8ce3719f5656737c1be6aa8007b",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/07-bedroom1-opposite.png",
+        "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-07-bedroom1-detail",
+      "date": "2026-12-24",
+      "image": "07-bedroom1-detail.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the head of a bed in a small bedroom, close up. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the headboard, the pillows and the window edge exactly.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The bed = a plain oatmeal linen headboard, ivory linen and soft natural pillows. No throw.\n- One extra long cushion in muted sage green in front of the pillows. One small black reading light on the wall above the headboard, and one small framed leaf print.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-detail/model-view.png",
+          "sha256": "ebbea7ba7f207ee414a454d676d9df7f4659164b4b0d5281d5738011930ea75f",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/07-bedroom1-detail.png",
+        "sha256": "a8d9ff13e6803fa4e742ff021735885f8f0801b5f59f6ad986ee13a220fb54f9",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-08-bedroom2-wide",
+      "date": "2026-12-24",
+      "image": "08-bedroom2-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small master bedroom with a door to a rear balcony at the right. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The window has three tall panels, and the balcony door is at the right.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in deep olive green, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The oak box above the window hides a curtain track: hang plain oatmeal linen curtains, open, gathered at the sides of the window, only where there is wall for them. The window keeps its three tall panels and its thin black horizontal bars.\n- The balcony door = muted oak in a slim black frame, standing open to the outside, so you see its oak face in the doorway.\n- The dark upright band behind the left part of the window = a charcoal sunshade frame outside.\n- The oak panel at the right edge = a sliding door.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/08-bedroom2-wide/model-view.png",
+          "sha256": "47e36882678998ae2356cb71b719c03c33aa968d1d5ed10d75791e02fd02b875",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/08-bedroom2-wide.png",
+        "sha256": "4de52b40150d5c827c5f33e982c20deed7a1a37975ccb3d5bed398095497c31b",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-08-bedroom2-detail",
+      "date": "2026-12-24",
+      "image": "08-bedroom2-detail.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the bed in a small master bedroom, close up. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the headboard, the pillows and the window edge exactly.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in deep olive green, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- One extra cushion in deep olive green in front of the pillows. One small black reading light on the wall above the headboard.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/08-bedroom2-detail/model-view.png",
+          "sha256": "66afa8c950fec3f84154cb0cd4fb021aca1de4e1c482c6c424385da8d3fb496b",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/08-bedroom2-detail.png",
+        "sha256": "16593248e9d766357905ead88a034dd48466b5410380e43c0a35bf676c0c01b7",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-09-bedroom3-wide",
+      "date": "2026-12-24",
+      "image": "09-bedroom3-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small bedroom, looking to its wardrobe and door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Through the open door you see only the passage, a glass balcony door with a big curved charcoal frame outside it, and a little of a sewing table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall cupboard = a wardrobe with muted oak doors below and creamy ivory doors on top, with short black pulls, exactly as many doors as in the render.\n- The narrow part of the wardrobe beside the window = creamy ivory.\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in dusty clay, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The oak box above the window hides a curtain track: hang plain oatmeal linen curtains, open, gathered at the sides of the window, only where there is wall for them. The window keeps its three tall panels and its thin black horizontal bars.\n- The open door = plain muted oak with a black lever handle, in a slim black frame.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-wide/model-view.png",
+          "sha256": "e754fdbd75816f8b7edddec78c18749871d50a714fd9c16309670f178222105c",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/09-bedroom3-wide.png",
+        "sha256": "0791f51792f9adfa3e04b2b189995c66edd5496648c508ca60332ef04e4bd295",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-09-bedroom3-opposite",
+      "date": "2026-12-24",
+      "image": "09-bedroom3-opposite.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the same small bedroom, looking to its sliding bathroom door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The sliding oak door hangs from a black rail and is half open; behind it you see a little of the bathroom.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in dusty clay, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The oak box above the window hides a curtain track: hang plain oatmeal linen curtains, open, gathered at the sides of the window, only where there is wall for them. The window keeps its three tall panels and its thin black horizontal bars.\n- The grey stick over the sliding door = its slim black rail. The dark box at the top of the window = part of the charcoal sunshade outside.\n- Two small framed prints in soft clay and ivory may hang on the wall over the headboard.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-opposite/model-view.png",
+          "sha256": "0d85b9b93f5bad07a0de440a677d1d4f71f6055e4da1537f3bca76a2c0ef8948",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/09-bedroom3-opposite.png",
+        "sha256": "de989f768be136596a81c88d0d4ca59144cec2b52af4ecca08fd2ebf1f4d7209",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-09-bedroom3-detail",
+      "date": "2026-12-24",
+      "image": "09-bedroom3-detail.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the fitted wardrobe of a small bedroom. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the number, width and height of the cupboard doors exactly.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall cupboard = a wardrobe with muted oak doors below and creamy ivory doors on top, with short black pulls, exactly as many doors as in the render.\n- The narrow part beside the window = creamy ivory.\n- The floor = pale oak planks, matte.\n- Through the open doorway at the right you see only the passage, a glass balcony door with a big curved charcoal frame and an oak handrail outside it, and a little of a sewing table with two small shelves.\n- The dark box at the top of the window = part of the charcoal sunshade outside.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/09-bedroom3-detail/model-view.png",
+          "sha256": "452b1bb0c29d4b3e36d803b3caa3de9f9be4106b5c2438798a5949c31387ba27",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/09-bedroom3-detail.png",
+        "sha256": "f0ff50a305bf3a7954dc2ecfbe14c76631c93a42c079d5e7250f26b19de23108",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-10-study-wide",
+      "date": "2026-12-24",
+      "image": "10-study-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small sewing room, seen straight on. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. ONE table on the left, ONE long table on the right, and three chairs.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- Tables and shelves = muted oak. The black shapes on the tables = three domestic sewing machines.\n- The chairs = simple solid oak chairs with a low back.\n- On the small shelves, plain oatmeal linen boxes. The cupboard at the right = creamy ivory with black pulls.\n- A plain oatmeal linen blind is pulled up at the top of the window. The floor = sandy stone tiles.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/10-study-wide/model-view.png",
+          "sha256": "5825d860e8a8e83e46562367e6efaf9ad55263bd3c963886c5431b9159c29f16",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/10-study-wide.png",
+        "sha256": "9040330137efec4ec1bbe31b97c816ce9300649e107ed679d0455be17368eb2a",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-10-study-storage",
+      "date": "2026-12-24",
+      "image": "10-study-storage.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the corner of a small sewing room, with a tall cupboard. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Copy the number and width of the cupboard doors exactly.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- Tables, chairs and shelves = muted oak. The black shapes on the table = two domestic sewing machines.\n- The tall cupboard = creamy ivory doors with short black pulls.\n- On the small shelves, plain oatmeal linen boxes. The floor = sandy stone tiles. The window at the right is a second, smaller window over the stair, and the pale block below it is the stone stair landing.\n- The dark band in the right part of the large window = a charcoal sunshade frame outside.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/10-study-storage/model-view.png",
+          "sha256": "8bbff5bfc07a333378567ec47da4b0d6749726cbf85cd4c10076d5cbbbf19a7f",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/10-study-storage.png",
+        "sha256": "efa4ae281e22e0880c09491f1f9ccca8862393334b88eea1e3eb4f7cff6f75c0",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-11-bathroom1-wide",
+      "date": "2026-12-24",
+      "image": "11-bathroom1-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a very small bathroom. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a VERY SMALL bathroom, only 1.2 metres wide. Do NOT widen it. The shower is at the left, the WC in the middle, the basin at the right.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The wall at the shower end, with the small window in it = narrow upright satin tiles in pale grey-sage green. The pale rectangle in that wall is a recessed niche in the same tile, with two plain bottles. The other walls = large matte ivory tiles.\n- The grey pole and disc = a slim black rain shower. The round thing in the small frosted window = a small white exhaust fan.\n- The pale blue-green sheet between the shower and the WC = one panel of clear glass without a frame. The thin grey strip in the floor = a slim steel drain.\n- The white drum shape = a modern white wall-hung WC with a closed white lid and a small flush plate above it.\n- The cabinet = a wall-hung oak vanity with a pale stone top, a white under-counter basin and a black tap (the black stick). Above it = a mirror cabinet with a soft warm light under it.\n- One waffle towel in pale grey-sage green may hang on a small black hook.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. A small ceiling light is on.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/11-bathroom1-wide/model-view.png",
+          "sha256": "002fcbe46f1be29d0c226641901658126454233dada8cad5ea4e55375c672abb",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/11-bathroom1-wide.png",
+        "sha256": "a2394d80733da89e31ef3672c89c07cd7a27c8f0966913df2fe5f33f4d69f312",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-12-bathroom2-wide",
+      "date": "2026-12-24",
+      "image": "12-bathroom2-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a very small bathroom. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a VERY SMALL bathroom, only 1.2 metres wide. Do NOT widen it. The shower is at the left, the WC in the middle, the basin at the right.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The wall at the shower end, with the small window in it = narrow upright satin tiles in soft olive-grey green. The pale rectangle in that wall is a recessed niche in the same tile, with two plain bottles. The other walls = large matte ivory tiles.\n- The grey pole and disc = a slim black rain shower. The round thing in the small frosted window = a small white exhaust fan.\n- The pale blue-green sheet between the shower and the WC = one panel of clear glass without a frame. The thin grey strip in the floor = a slim steel drain.\n- The white drum shape = a modern white wall-hung WC with a closed white lid and a small flush plate above it.\n- The cabinet = a wall-hung oak vanity with a pale stone top, a white under-counter basin and a black tap (the black stick). Above it = a mirror cabinet with a soft warm light under it.\n- One waffle towel in soft olive-grey green may hang on a small black hook.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. A small ceiling light is on.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/12-bathroom2-wide/model-view.png",
+          "sha256": "411531f20d6e3ba18110afca80c70e42b5b0eed4a898daa672321115a91359d6",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/12-bathroom2-wide.png",
+        "sha256": "f5a9f1a1652919fc4090a3444ffb3b5983ebc630577839065a9fbc34e8428c4f",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-13-bathroom3-wide",
+      "date": "2026-12-24",
+      "image": "13-bathroom3-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a very small bathroom. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a VERY SMALL, NARROW bathroom, only 1.2 metres wide. Do NOT widen it. The basin is at the left, the WC at the right, the shower at the far end. There are two small windows, and the round fan is in the one on the right wall.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The wall at the shower end, with the small window in it = narrow upright satin tiles in dusty clay pink. The pale rectangle in that wall is a recessed niche in the same tile, with two plain bottles. The other walls = large matte ivory tiles.\n- The grey pole and disc = a slim black rain shower. The round thing in the small frosted window = a small white exhaust fan.\n- The pale blue-green sheet between the shower and the WC = one panel of clear glass without a frame. The thin grey strip in the floor = a slim steel drain.\n- The white drum shape = a modern white wall-hung WC with a closed white lid and a small flush plate above it.\n- The cabinet = a wall-hung oak vanity with a pale stone top, a white under-counter basin and a black tap (the black stick). Above it = a mirror cabinet with a soft warm light under it.\n- One waffle towel in dusty clay pink may hang on a small black hook.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. A small ceiling light is on.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/13-bathroom3-wide/model-view.png",
+          "sha256": "d44c869d113593ee48d46a9427ecebe0800ebe22855e7e223922153fbcd2ed65",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/13-bathroom3-wide.png",
+        "sha256": "f425934e621c0803b75f2f0e5534bd244a2a99b57f0af67091a8e2ef1c977bca",
+        "size": [
+          2496,
+          1664
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-16-dining-wide",
+      "date": "2026-12-24",
+      "image": "16-dining-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the dining place of a real house, with the back of an open shelf and the living room behind it. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The table has two long benches WITHOUT backs and NO chairs. Behind the open shelf you see only parts of the sofa and the round table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The table and both benches = muted oak, the benches with thin oatmeal cushions. On the table, one dark vase with a dry branch and one small bowl.\n- The tall open shelf between the sofa and the dining table = muted oak, on a low oak cabinet with small doors. It has 4 rows of 3 squares. EIGHT squares are CLOSED with a panel of natural woven cane webbing (the filled yellow squares in the render) and FOUR are OPEN right through. From the top:\n  Row 1 (top): open, CANE, open.\n  Row 2: CANE, open, CANE.\n  Row 3: CANE, CANE, CANE.\n  Row 4 (bottom): CANE, open, CANE.\n  Every closed square is filled with cane from edge to edge. Never leave one of them open. Put a few things only in the four open squares: one trailing green plant, two plain clay or ivory vases, a few books. Nothing stands in front of the cane.\n- The round ball = a woven cane globe lamp hanging over the dining table.\n- The oak box above the window hides a curtain track: hang plain oatmeal linen curtains, open, gathered at the sides of the window, only where there is wall for them. The window keeps its three tall panels and its thin black horizontal bars.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
+          "sha256": "0cac61735596e5a0bccd43fa6ca8742919f4fb948e07e1cfabc75e457334d2ce",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/16-dining-wide.png",
+        "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-14-balcony-wide",
+      "date": "2026-12-24",
+      "image": "14-balcony-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the small front balcony of a real house. Turn it into a photorealistic daylight photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL balcony, 1.2 metres deep. Do NOT widen it. The big black curved shape at the right is a smooth charcoal frame around the balcony.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The brown end wall and the ceiling = natural honey-oak boards with fine real grain. The small black box = a charcoal up-and-down wall light.\n- The railing = clear glass with a slim oak handrail. The sliding door = clear glass in slim black frames; behind it, a small bench and a round mirror.\n- The chairs = woven cane with oatmeal cushions, the same size and place as in the render. The floor = sandy stone tiles.\n- Behind the railing, green treetops and coconut palms. No buildings.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/14-balcony-wide/model-view.png",
+          "sha256": "4e74bbb365bd8f1fe2c19386e8e0cfca280a1d57b469c2ffaa35dccba4aa299d",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/14-balcony-wide.png",
+        "sha256": "cad083d529294b17d6810373edd617482ffb629d2f13d15bdb0b7713a7d2f47e",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-15-terrace-evening-opposite",
+      "date": "2026-12-24",
+      "image": "15-terrace-evening-opposite.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the roof terrace of a real house, seen from its seat to the front. Turn it into a photorealistic dusk photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: the terrace is small and OPEN to the sky: no pergola, no roof, no string lights. The door in the white stair room is closed.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The stair room = ivory-white render on its long side and honey-oak boards on its short side, with a plain white flat roof edge. The two black boxes on it = charcoal up-and-down wall lights, switched on. The small black box low on the wall = a low light, switched on.\n- The screen at the right = honey-oak slats in a black frame. The railing = slim black bars.\n- The round green shapes = leafy areca palms in big round ivory pots.\n- The table = pale oak top; the chair = woven cane with an oatmeal cushion. The floor = matte sandy stone tiles.\n- Behind the railing, dark coconut palms. No buildings.\n\nLIGHT: blue dusk. A deep blue sky with a soft pink and orange glow low behind the palms, and warm 2700 K light from the wall lights and low lights. White walls stay white, not orange.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/15-terrace-evening-opposite/model-view.png",
+          "sha256": "cdb5dcac39ef38d4d867a380e2d6a38525490889fa2227f2b44cbb4fbf0c63d9",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/15-terrace-evening-opposite.png",
+        "sha256": "fe071a0b16dbab97e2f7fc81e73ac39e0903ab6f4ee88257961ef63b4b1c115c",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-17-front-gallery-wide",
+      "date": "2026-12-24",
+      "image": "17-front-gallery-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a narrow gallery beside a balcony in a real house. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this gallery is NARROW, only 1 metre wide. Do NOT widen it. A small bench with a side shelf and an oval mirror fill its end.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The bench, its back and the side shelf = muted oak, with an oatmeal cushion and one sage cushion. The mirror has a thin black rim. One clay vase with a dry branch may stand on the side shelf.\n- The door at the left = plain muted oak with a black handle. The sliding door = clear glass in slim black frames, with a plain ivory linen curtain at its far end.\n- The balcony outside = honey-oak boards, woven cane chairs, a glass railing with an oak handrail and a big curved charcoal frame. Behind it, green treetops and coconut palms.\n- The floor = sandy stone tiles with a flat woven jute runner.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/17-front-gallery-wide/model-view.png",
+          "sha256": "6a2c2146173a2e99e750c95e581492eeaae9e0f5317adbd81ea1df7065925175",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/17-front-gallery-wide.png",
+        "sha256": "65b8891ed23eb4fa19e8849c85d232c2116a06fa4b1a2a2d25a8d9fbf360202d",
+        "size": [
+          1344,
+          756
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "one-look-2026-12-23-18-rear-gallery-wide",
+      "date": "2026-12-24",
+      "image": "18-rear-gallery-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the small rear drying balcony of a real house. Turn it into a photorealistic daylight photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this balcony is NARROW, 1.2 metres wide. Do NOT widen it.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The upright brown strips at the end = a screen of honey-oak slats. The ceiling = honey-oak boards. The wall = ivory-white render.\n- The two black windows at the right are high bathroom windows with white frosted glass; nothing shows through them. The near one has a small matte black louvred fan cover.\n- The dark shape at the top left = the underside of a charcoal sunshade frame.\n- The railing = slim black bars. A few light clothes hang to dry from a slim black rail under the ceiling, in front of the slats.\n- The floor = matte sandy stone tiles. Behind the railing, green treetops and coconut palms.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/18-rear-gallery-wide/model-view.png",
+          "sha256": "fbc5903868720e3f66ad373aac5173e2d2be62bde678298cb5d05858a9f3176e",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/18-rear-gallery-wide.png",
+        "sha256": "e7fc1463e2d00aa8d326442842dd3a90a4577cd866b7a28aea477c16152e1c6f",
+        "size": [
+          1344,
+          756
+        ]
+      },
+      "result": "placed 2026-12-24"
     }
-  ]
+  ],
+  "geometry_cleanup_2026_12_24": {
+    "note": "24 Dec 2026, owner request: exact copies of placed photographs, unused first tries, finished how-to notes and the divider option pictures removed. Model views, prompts, audits and the unretouched Gemini originals (image.png) of the eleven retouched one-look photographs stay.",
+    "removed": [
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/image-retouched.png",
+        "sha256": "b681e8bde133930337c1f9f76a4f9649b5be0f9798f0cef433f3731b7721c800",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/image-retouched.png",
+        "why": "Exact copy of interiors/images/03-stair-tv-wide.png"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/image-retouched.png",
+        "sha256": "461096f566b1f0de12e5d93c909c3f8fce18ede9c3779db028c28efd026c8b2a",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/image-retouched.png",
+        "why": "Exact copy of interiors/images/04-storage-wide.png"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/image.png",
+        "sha256": "852f97b3b45ac70d671a21c92b1485cb68df9bb7d0a6cc46d31b28493bf14ac5",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/image.png",
+        "why": "Exact copy of interiors/images/05-wash-wide.png"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-opposite/image.png",
+        "sha256": "353b24221238302fd7cadac285cad08952399353e83a7e26d44c6edf8ce0edfd",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/06-kitchen-opposite/image.png",
+        "why": "Exact copy of interiors/images/06-kitchen-opposite.png"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-08-master/result.png",
+        "sha256": "73f3fdce08a6b49bb23f1c02262bdc67dbac84ffb1f09c6ed04a1af9433a3c33",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-08-master/result.png",
+        "why": "Exact copy of interiors/images/08-bedroom2-opposite.png"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-10-passage/result.png",
+        "sha256": "ab2ad794dd7ef836450d05d2d383072b23e6b1dfe812638bf93cddf4f0ac7530",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-10-passage/result.png",
+        "why": "Exact copy of interiors/images/10-passage-wide.png"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-day/result.png",
+        "sha256": "cfa9f2d4b6441d8310fbfe2dbad996e38912a9ead1902abc02e297c1d6824992",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-day/result.png",
+        "why": "Exact copy of interiors/images/15-terrace-wide.png"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-evening/result.png",
+        "sha256": "2218bd919b8069475fd93cc1b3aab8ab2fa5e0460722791109d836ac33572c28",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-evening/result.png",
+        "why": "Exact copy of interiors/images/15-terrace-evening.png"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/first-try.png",
+        "sha256": "fbebd2a01ce08baed922adb23c92ab68f943cc1f6429905b1ff59491f60828a6",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/02-living-evening/first-try.png",
+        "why": "First try, not used; a later picture was placed"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/first-try.png",
+        "sha256": "fbebd2a01ce08baed922adb23c92ab68f943cc1f6429905b1ff59491f60828a6",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/02-living-wide/first-try.png",
+        "why": "First try, not used; a later picture was placed"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-detail/first-try.png",
+        "sha256": "7a6ef79ca41cd36cef46f04ead649cdf675c9ef6d4afcde4acfb17f3efea8ef0",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/06-kitchen-detail/first-try.png",
+        "why": "First try, not used; a later picture was placed"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-divider-options-2026-12-23/from-the-dining.png",
+        "sha256": "217b2077b382fbea168bed5d40d03fba613d609b65f0d506be267327646c0367",
+        "recover_from_git": "4901743:interiors/.source/geometry/dining-divider-options-2026-12-23/from-the-dining.png",
+        "why": "Divider options; the owner chose B and it is built. notes.json stays"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-divider-options-2026-12-23/from-the-living.png",
+        "sha256": "8c73a55aa29cb13ed051fb35a4fcdae639fe4ca2799bdd6cc425d0cc40a5df04",
+        "recover_from_git": "4901743:interiors/.source/geometry/dining-divider-options-2026-12-23/from-the-living.png",
+        "why": "Divider options; the owner chose B and it is built. notes.json stays"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/HOW-TO.txt",
+        "sha256": "7765f5246e6866c496f13a7d672e992bb2720e63dc279a8edb187ea331434435",
+        "recover_from_git": "4901743:interiors/.source/geometry/one-look-2026-12-23/HOW-TO.txt",
+        "why": "Steps for finished runs"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-08-master/HOW-TO.txt",
+        "sha256": "e73c2d8203840fff3783866caa47b55cf77c79df1fef0ebe9c908bf794ea36c1",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-08-master/HOW-TO.txt",
+        "why": "Steps for finished runs"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-10-passage/HOW-TO.txt",
+        "sha256": "d6c35de1a627f002c99e9169434eddfffc1650b8b48ea1cef30857e990e4893c",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-10-passage/HOW-TO.txt",
+        "why": "Steps for finished runs"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-day/HOW-TO.txt",
+        "sha256": "13188360f5851fcdbcd6cac14cdd3c5a1e531525e883f176a7bba1923bd1f35e",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-day/HOW-TO.txt",
+        "why": "Steps for finished runs"
+      },
+      {
+        "path": "interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-evening/HOW-TO.txt",
+        "sha256": "ff15a77ab232d8082c22fe98f9bf49eed4223dd13f347163e9e5130c377ef83b",
+        "recover_from_git": "4901743:interiors/.source/geometry/upper-stair-2026-12-23/gemini-app-15-terrace-evening/HOW-TO.txt",
+        "why": "Steps for finished runs"
+      }
+    ]
+  }
 }

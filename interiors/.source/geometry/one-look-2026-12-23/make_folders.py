@@ -57,7 +57,6 @@ def bath(acc): return f"""- The wall at the shower end, with the small window in
 KIT = "- Lower and upper cupboards = muted oak flat doors with thin black shadow gaps; the row at the very top = creamy ivory doors. Worktop = honed pale sandy stone. The wall between = plain pale sandy stone.\n- A soft warm light strip shines under the upper cupboards.\n"
 
 G = 'inside'; X = 'outside'
-DONE = {'03-stair-tv-wide', '04-storage-wide', '05-wash-wide', '06-kitchen-opposite'}  # placed 23 Dec 2026
 JOBS = [  # batch, photo, renderer, prompt
  (1, '02-living-wide', G, prompt(IN, 'the living room of a real house, looking to the dining place behind an open shelf', 'this is a SMALL room. Do NOT widen it. The open shelf stands between the sofa and the table and hides most of the dining table. It is NOT a wall: you can see through its open squares and over its top.', '\n'.join([DIVIDER, LAMP, SOFA, STAIR]), DAY)),
  (1, '02-living-evening', G, prompt(EVE, 'the living room of a real house, looking to the dining place behind an open shelf', 'this is a SMALL room. Do NOT widen it. The open shelf stands between the sofa and the table and hides most of the dining table. It is NOT a wall: the warm light of the dining lamp glows softly through the cane panels and the open squares.', '\n'.join([DIVIDER, LAMP + ' It is switched on.', SOFA, STAIR]), DUSK_IN)),
@@ -87,6 +86,7 @@ JOBS = [  # batch, photo, renderer, prompt
  (6, '18-rear-gallery-wide', X, prompt('daylight photograph', 'the small rear drying balcony of a real house', 'this balcony is NARROW, 1.2 metres wide. Do NOT widen it.', "- The upright brown strips at the end = a screen of honey-oak slats. The ceiling = honey-oak boards. The wall = ivory-white render.\n- The two black windows at the right are high bathroom windows with white frosted glass; nothing shows through them. The near one has a small matte black louvred fan cover.\n- The dark shape at the top left = the underside of a charcoal sunshade frame.\n- The railing = slim black bars. A few light clothes hang to dry from a slim black rail under the ceiling, in front of the slats.\n- The floor = matte sandy stone tiles. Behind the railing, green treetops and coconut palms.", DAY, '16:9')),
  (6, '15-terrace-evening-opposite', X, prompt('dusk photograph', 'the roof terrace of a real house, seen from its seat to the front', 'the terrace is small and OPEN to the sky: no pergola, no roof, no string lights. The door in the white stair room is closed.', "- The stair room = ivory-white render on its long side and honey-oak boards on its short side, with a plain white flat roof edge. The two black boxes on it = charcoal up-and-down wall lights, switched on. The small black box low on the wall = a low light, switched on.\n- The screen at the right = honey-oak slats in a black frame. The railing = slim black bars.\n- The round green shapes = leafy areca palms in big round ivory pots.\n- The table = pale oak top; the chair = woven cane with an oatmeal cushion. The floor = matte sandy stone tiles.\n- Behind the railing, dark coconut palms. No buildings.", DUSK_OUT)),
 ]
+DONE = {j[1] for j in JOBS}  # all placed by 24 Dec 2026; take a name out to make that folder again
 
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()
@@ -113,5 +113,5 @@ if __name__ == '__main__':
     json.dump({'date': '2026-12-23', 'request': 'Owner: remake every remaining old look photograph with Gemini, all with one same look.',
         'method': 'Owner runs each PROMPT.txt in the free Gemini web app with only model-view.png attached. Every prompt shares the LOOK and light paragraphs of make_folders.py.',
         'cameras': 'model/scripts/interior-references.mjs --set photos; model/scripts/exterior-v2-guides.mjs --v1 for 14, 15, 17 and 18',
-        'layout_sha256': sha(f'{MODEL}/src/fitout-layout.json'), 'status': 'waiting for the owner', 'views': views}, open(f'{HERE}/audit.json', 'w'), indent=1)
+        'layout_sha256': sha(f'{MODEL}/src/fitout-layout.json'), 'status': 'all placed' if len(DONE) == len(JOBS) else 'waiting for the owner', 'views': views}, open(f'{HERE}/audit.json', 'w'), indent=1)
     shutil.rmtree(tmp); print(len(JOBS), 'folders')
