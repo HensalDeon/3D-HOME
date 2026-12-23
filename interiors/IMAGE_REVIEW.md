@@ -46,7 +46,7 @@ The owner asked for the photos that show the outside to be made again for the La
 | [15-terrace-wide.png](images/new-look/15-terrace-wide.png) | Finned stair room under one flat slab, shut door, open sky over the seating (the pergola is not part of the new look). |
 | [15-terrace-evening.png](images/new-look/15-terrace-evening.png) | The same terrace at dusk, made from the daylight photo. |
 | [15-terrace-evening-opposite.png](images/new-look/15-terrace-evening-opposite.png) | Looking back to the front: rail, plain parapet, fins, gate and frosted window match the model. |
-| [17-front-gallery-wide.png](images/new-look/17-front-gallery-wide.png) | Drawn at the true 1.03 m gallery width; the old photo shows it more than twice as wide. Straight rail and the block screen outside the glass. No curved frame. Bench, ledge, mirror, runner and curtain are staging. |
+| [17-front-gallery-wide.png](images/new-look/17-front-gallery-wide.png) | Drawn at the true 1.03 m gallery width; the old photo shows it more than twice as wide. Straight rail and the block screen outside the glass. No curved frame. The bench, ledge and mirror are in the plan and model since 23 Dec 2026; the runner and curtain are staging. |
 | [18-rear-gallery-wide.png](images/new-look/18-rear-gallery-wide.png) | Straight rail, upright fins at the end, two high vents with the exhaust louvre. No charcoal frame. |
 
 Photo 17 (front gallery) was added after the first six, also at the owner's request. The other room photos show only planting or a little railing.
@@ -100,7 +100,7 @@ The photographic design uses a 0.20 m charcoal front face across the right 70% o
 | Fixtures and work canopy | Two balcony downlights at their source positions. | Both sets of two downlights at their source positions. Lower drip edge visible from the left return to the front tip. |
 | Original pixels outside the edit bounds | Identical | Identical |
 
-Both photographs have completed assistant visual review. User acceptance pending. [Exact prompts, input roles, measured values and hashes](.source/image-release.json). [Second-pass brief](REAR_FRAME_PROMPT.md). [Targets and geometry audit](.source/geometry/rear-frame-corrected-2026-12-19/audit.json).
+Both photographs have completed assistant visual review. User acceptance pending. [Exact prompts, input roles, measured values and hashes](.source/image-release.json). Second-pass brief (removed; in Git at `6cfad42`). [Targets and geometry audit](.source/geometry/rear-frame-corrected-2026-12-19/audit.json).
 
 ## Superseded first rear-frame pass · 19 December 2026
 
@@ -125,7 +125,7 @@ The terrace views show the screened 1,000 litre water-tank yard, a closed slatte
 | [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition. |
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Edit brief](TERRACE_WATER_TANK_PROMPT.md). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). Edit brief (removed; in Git at `b0ff3c5`). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
 
 ## Projecting frames, rear canopy and balcony cladding · 17 December 2026
 
@@ -139,7 +139,7 @@ This pass added the 0.60 m projection. The slim rear frame revision sets the cur
 | [14-balcony-wide.png](images/14-balcony-wide.png) | Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent. |
 | [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](EXTERIOR_FRAMES_CANOPY_PROMPT.md). [Model geometry audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `bef4583`). [Model geometry audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
 
 ## Stair window in the interior photos · 16 December 2026
 
@@ -152,7 +152,7 @@ The ground-floor stair landing has one 0.80 × 1.20 m two-panel window with a sl
 | [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source. |
 | [10-passage-wide.png](images/10-passage-wide.png) | Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](STAIR_WINDOW_INTERIORS_PROMPT.md). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `65b3506`). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
 
 ## Rear garden depth · 16 December 2026
 
@@ -163,7 +163,7 @@ The two rear photographs depict the planned 4.03 m setback with the narrow 1.00 
 | [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide. |
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](REAR_GARDEN_PROMPT.md). [Model camera audit](.source/geometry/rear-garden-depth-2026-12-16/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed). [Model camera audit](.source/geometry/rear-garden-depth-2026-12-16/audit.json).
 
 ## Stair windows, ensuite vents and exhaust fans · 16 December 2026
 
@@ -178,7 +178,7 @@ The 16 December model places two stacked 0.80 × 1.20 m stair windows 2.35 m beh
 | [12-bathroom2-wide.png](images/12-bathroom2-wide.png) | Round white exhaust fan in the existing rear frosted vent above the olive shower wall. |
 | [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Round white exhaust fan in the north side vent beside the mirror. The rear shower vent stays plain. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). [Edit brief](WINDOWS_VENTS_FANS_PROMPT.md).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `a41428f`).
 
 ## Exterior landscape update · 15 December 2026
 
@@ -214,7 +214,7 @@ The three photographs were reviewed visually. User acceptance is pending. [Exact
 
 ## Bedroom finishing details · 13 December 2026
 
-Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible. [Compare the eight views](variants/floor-mattress/index.html). [Prompts and image records](.source/image-release.json).
+Bedroom 1 has an oak-framed botanical print above the mattress. Bedroom 2 has a small charcoal sketch near the entry. Bedroom 3 keeps its abstract print and groups the existing lamp and vase at one end of the oak ledge, leaving room to use the rest. The rooms use neat throw folds, even ripple curtains and warm bedside lighting where visible. Compare the eight views (removed). [Prompts and image records](.source/image-release.json).
 
 ## Bedroom mirrors and oak ledges · 13 December 2026
 
@@ -222,11 +222,11 @@ Bedrooms 1 and 2 pick up Bedroom 3’s slim charcoal mirror frame and floating o
 
 ## Two-tone bedroom styling · 13 December 2026
 
-The **13 December two-tone bedroom update** adds muted grey-sage in Bedroom 1, soft olive-grey in Bedroom 2, and dusty clay in Bedroom 3. The colour runs from the skirting to a straight line above the pillows, approximately 55–65 cm above the mattress surface. Soft ivory bedding, two accent cushions and a textured throw coordinate with each paint colour. See all eight `-v2.png` views on the [comparison page](variants/floor-mattress/index.html). The shades and height are visual references for paint sampling. Exact prompts, inputs and output hashes are in [the release manifest](.source/image-release.json).
+The **13 December two-tone bedroom update** adds muted grey-sage in Bedroom 1, soft olive-grey in Bedroom 2, and dusty clay in Bedroom 3. The colour runs from the skirting to a straight line above the pillows, approximately 55–65 cm above the mattress surface. Soft ivory bedding, two accent cushions and a textured throw coordinate with each paint colour. See all eight `-v2.png` views on the comparison page (removed). The shades and height are visual references for paint sampling. Exact prompts, inputs and output hashes are in [the release manifest](.source/image-release.json).
 
 ## Floor-mattress refinement · 12 December 2026
 
-[Compare the cot and refined floor-mattress versions](variants/floor-mattress/index.html). The user liked the first alternatives and requested more mattress height, a rug beneath the whole mattress, and practical/aesthetic improvements. All eight variants now show one substantial piped ivory mattress (nominal 28–30 cm), thin open roll-up oak slats (nominal 3–4 cm), and a bound oatmeal low-pile flat-weave rug underneath the full support/mattress. Short sage/olive/clay bedding hems stay clear of the rug. No cot, headboard, solid platform or new decor is introduced. Rug edges and bedding preserve door, wardrobe, curtain and Bedroom 3 sliding-door routes visually.
+Compare the cot and refined floor-mattress versions (removed). The user liked the first alternatives and requested more mattress height, a rug beneath the whole mattress, and practical/aesthetic improvements. All eight variants now show one substantial piped ivory mattress (nominal 28–30 cm), thin open roll-up oak slats (nominal 3–4 cm), and a bound oatmeal low-pile flat-weave rug underneath the full support/mattress. Short sage/olive/clay bedding hems stay clear of the rug. No cot, headboard, solid platform or new decor is introduced. Rug edges and bedding preserve door, wardrobe, curtain and Bedroom 3 sliding-door routes visually.
 
 | Room | Wide alternative | Other angles |
 |---|---|---|

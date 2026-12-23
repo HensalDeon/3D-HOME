@@ -499,14 +499,15 @@ def site(c):
  p.rect(2.7,3,8.7,12.7,INK,.8)
  p.fill_rect(2.7,3,8.7,12.7,HexColor('#d5e2de'))
  p.fill_rect(5.85,3,8.7,4.2,white);p.fill_rect(5.85,11.3,8.7,12.7,white)
- p.text(5.7,8.6,'6.00 x 9.70 m',11,True,col=TEAL)
+ p.text(5.7,8.6,'6.07 x 9.77 m',11,True,col=TEAL)
  p.text(5.7,7.8,'59.30 / 58.51 m2',8,True)
  p.text(5.7,7.1,'GF 638.34 / FF 629.84 sq ft',7)
  p.text(7.25,3.5,'SIT-OUT',6)
  p.text(7.25,11.8,'REAR WORK',6,True)
  p.steps(5.95,8.35,3,3,tread=.28)
  p.text(9.25,7.3,'WALKWAY / NOMINAL 1.00',6,rot=90)
- # Nominal 2.70 m south strip, swapped from the north so the car gate clears the
+ # 23 Dec 2026: the words on this sheet now give the same 2.63 m, 4.03 m and 6.07 x 9.77 m as its dimension lines.
+ # Nominal 2.63 m south strip, swapped from the north so the car gate clears the
  # open-well corner the Vastu review reserves in the northeast (sheet 07/05).
  p.rect(.10,3.7,2.60,8.7,TEAL,.9,dash=[3,2])
  p.rect(.65,4.1,2.4,8.3,INK,.7)
@@ -519,7 +520,7 @@ def site(c):
  p.text(1.35,-.48,'2.60 CLEAR GATE*',5.8)
  p.line(5.95,0,7.1,0,white,2);p.line(5.95,0,7.1,0,TEAL,.6,dash=[2,2])
  p.text(6.55,1.0,'SEPARATE ENTRY PATH',5.5)
- p.text(4.85,14.7,'REAR GARDEN / 4.10 NOMINAL',7,True)
+ p.text(4.85,14.7,'REAR GARDEN / 4.03 NOMINAL',7,True)
  p.text(4.85,13.9,'Work area opens directly to this yard',6)
  p.text(4.85,-2,'EAST / PRIVATE ROAD 3.60 m',7,True)
  g=grow('GF')
@@ -536,7 +537,7 @@ def site(c):
  y=225
  for a,b in [('Ground external envelope','59.30 m2 / 638.3 sq ft'),('First external envelope','58.51 m2 / 629.8 sq ft'),('Main floors only (roof additional)','117.82 m2 / 1,268.2 sq ft'),('Included on each floor','Walls, stairs + covered open spaces')]:
   tx(c,180,y,a,8);tx(c,290,y,b,8,INK,True);y-=8
- y=block(c,180,185,'SIDE PARKING - FITS AS A SPACE STUDY','A 2.50 x 5.00 m stall fits in the nominal 2.70 m south strip. The drawn car is 1.75 x 4.20 m without mirrors. This is for a compact car, with tight door clearance; no covered carport is added.',213)
+ y=block(c,180,185,'SIDE PARKING - FITS AS A SPACE STUDY','A 2.50 x 5.00 m stall fits in the nominal 2.63 m south strip. The drawn car is 1.75 x 4.20 m without mirrors. This is for a compact car, with tight door clearance; no covered carport is added.',213)
  y=block(c,180,y,'THE GATE IS THE UNRESOLVED PART','The 3.60 m road, boundary-wall thickness and actual vehicle turning circle control entry. The arrow shows approach only, not a verified swept path. Confirm with the real car and surveyed gate position; do not infer parking approval from this rectangle.',213)
  y=block(c,180,y,'SOURCE PLOT IS SLIGHTLY SKEWED','The 4-cent plot sketch gives 9.70 m frontage/rear and side lengths 16.82 / 16.84 m, with 1.62 are stated area. This study uses a nominal 9.70 x 16.80 m rectangle. The separate old site plan has different geometry; a measured boundary overlay is needed before fixing yard clearances.',213)
  y=block(c,180,y,'WALKWAY AND BUILDING EDGES','Keep the north path free of equipment and the south parking strip free of projecting fins or drains. Yard widths shown are nominal wall-to-boundary distances, not guaranteed finished clear widths. Front and rear steps sit in the yards.',213)

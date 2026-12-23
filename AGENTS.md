@@ -38,7 +38,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
 | `interiors/IMAGE_REVIEW.md`, `STYLE_REFERENCE.md`, `.source/image-release.json`, `.source/image-inventory.json` | Image register, style rules, prompt and hash history. |
 | `interiors/.source/geometry/<topic>-<date>/` | Flat model renders, with an `audit.json`, used as placement guides for photo edits. |
-| `interiors/*_PROMPT.md` | Codex prompts waiting to be run (see "Pending work"). |
+| `interiors/*_PROMPT.md` | Photo prompts waiting to be run (none on 23 Dec 2026). Finished ones are removed and stay in Git. |
 
 ## Build pipeline (strict order)
 
@@ -143,14 +143,18 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Known open items
 
-- **Stair headroom defect:** 12 of 16 ground-stair surfaces are under the 2.20 m headroom benchmark, and fixing it provably breaks the R14 TV bay under the flight. This is the owner's decision to make, and they have not chosen. A 2.00 m benchmark would need only a 4-riser starter.
+- **Stair headroom defect (needs a decision before building):** 12 of 16 ground-stair surfaces are under the 2.20 m benchmark; the main flight has only 1.73 m, constant along its length. The owner has not chosen a fix.
+  - **Recommended, tested 23 Dec 2026 in a scratch copy, not in the design:** change only the first-to-roof stair. It starts with two steps at x = 1.05-1.55 and a corner landing (riser 3) at y = 2.30-3.20, then eight treads over the same y = 3.20-5.20, the half landing at riser 12 and a four-riser return with its trimmer at y = 4.20, like the ground stair. The first-floor slab is left out under the corner landing and second step. Measured on the model meshes, every ground step then has at least 2.27 m and every first-floor step at least 2.32 m. The TV bay, basin and ground stair do not move.
+  - It needs a guard beside the arrival floor at x = 1.07, y = 3.20-4.20, new roof slab opening and guards, the engineer's check, and new photos 10-passage-wide and 08-bedroom2-opposite.
+  - The earlier conclusion that any fix breaks the TV bay assumed the first-floor stair-side wall, which R19 opened. A 4-riser ground starter alone gives about 1.91 m on the main flight, not 2.00 m as this file said before.
 - **For the specialists:** structural design (the frame is conceptual), the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
-## Pending work (as of 19 Dec 2026)
+## Pending work (as of 23 Dec 2026)
 
-1. **New look photographs:** all seven the owner approved on 19 Dec 2026 (01, 14, the three 15s, 17 and 18) are made, in `interiors/images/new-look/`, never over the v1 photos. They wait for the owner's review.
-2. **Old look photos 14 and 17 (front balcony and gallery):** made again on 19 Dec 2026 from the model, waiting for the owner's review. 14 now has the oak ceiling, the oak-filled frame corners and the true 1.2 m depth; 17 has the true 1.03 m width.
-3. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+1. **Old look photos 14 and 17 (front balcony and gallery):** made again on 19 Dec 2026 from the model, waiting for the owner's review.
+2. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+
+The owner is not interested in the new look (23 Dec 2026): keep its files, but do no further work on it and do not ask for reviews of its photos.
 
 Already done by the owner: the rear photos 20 and 22 in the same blue dusk as the front (23 Dec 2026, Gemini web app; 22 joins two results), the front photos 19, 21 and 01 at their true proportions (23 Dec 2026, run in the free Gemini web app with only the model render attached, because Codex and the `.env` Gemini key both refused; attaching the old photo makes Gemini copy its width), the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a raised corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.
