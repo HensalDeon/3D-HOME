@@ -39,7 +39,8 @@ def base(c, ignored_number, title, subtitle):
 # 18 Dec 2026: the cover and sheet 12 show photographs 19 and 20 themselves, cropped square to the house,
 # so "current exterior" follows the photographs at every build. They used the October composite
 # (exterior-concept.png), which still had the black work-area posts and no master rear window.
-EXTERIOR_PHOTOS = [('FRONT', '19-exterior-front-wide.png', 392), ('REAR', '20-exterior-rear-backyard-wide.png', 270)]
+# 23 Dec 2026: photograph 19 was made again at the true width (1344 x 756); its crop starts at 325 to centre the house.
+EXTERIOR_PHOTOS = [('FRONT', '19-exterior-front-wide.png', 325), ('REAR', '20-exterior-rear-backyard-wide.png', 270)]
 
 
 def exterior_pair(c, x, y, size, gap=2):

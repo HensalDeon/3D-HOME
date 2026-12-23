@@ -1,5 +1,22 @@
 # Interior image register
 
+## Front photo 19 at its true width · 23 December 2026
+
+The owner noticed that photo 19 makes the house look wider than the model, and asked for it to be made again. The earlier photo is in Git at `3461798`. Codex refused the run (account workspace deactivated, 402) and the `.env` Gemini key is free tier with no image allowance (429), so the owner ran the prompt in the free Gemini web app. The first try attached the old photos and copied their width; it was rejected. The second, in a new chat with only the model render attached, was accepted.
+
+| View | Visual review |
+|---|---|
+| [19-exterior-front-wide.png](images/19-exterior-front-wide.png) | Traced from a render of the v1 model from the same camera. The front is a little taller than it is wide (about 0.88 to 1, against 0.85 in the model; the previous photo was about 1.2 to 1, some 40% too wide), and the windows and door have their scheduled shapes. Shows the solid white front roof parapet with its two downlights and the railing only to its north, and the two front wall lights. Lower resolution (1344 × 756), a cooler blue dusk than photos 20 and 21, and the Gemini app's small sparkle mark at the bottom right. Chairs, plants, car and garden lights are staging. |
+
+Assistant visual review complete. User acceptance: approved 23 Dec 2026. [Prompts, references and hashes](.source/image-release.json) (`front_true_width_generation_history`). [Guide and audit](.source/geometry/front-true-width-2026-12-23/audit.json).
+
+Measured the same day and still drawn too wide, not remade yet:
+
+| View | Finding |
+|---|---|
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | Front face about a third too wide and the south side too shallow. |
+| [01-entrance-wide.png](images/01-entrance-wide.png) | The sit-out window and door are about 35% too wide for their height, so the sit-out reads wider than its 2.6 m. |
+
 <!-- new-look -->
 ## New look photographs · 19 December 2026
 

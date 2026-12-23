@@ -274,10 +274,10 @@
     {
       "file": "images/19-exterior-front-wide.png",
       "group": "Exterior",
-      "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
-      "role": "Warm grey entry paving with slim charcoal edges, a glimpse of the south drive and sand-grey stepping stones beside the original stone well.",
+      "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
+      "role": "The front at its true narrow proportions, with the solid front roof parapet and the front wall lights, at a cool blue dusk.",
       "cladding_revision": "2026-10-25-upper-right-strip-restored",
-      "presentation_revision": "2026-12-15-exterior-landscape"
+      "presentation_revision": "2026-12-23-front-true-width"
     },
     {
       "file": "images/21-exterior-south-parking-wide.png",
@@ -430,7 +430,9 @@
     "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
     "date": "2026-12-15",
     "role": "Warm mid-grey pavers with charcoal borders, dark river pebbles, sand-grey steps and repeated tropical planting.",
-    "prompt_key": "exterior_landscape_generation_history"
+    "prompt_key": "exterior_landscape_generation_history",
+    "git_commit": "3461798",
+    "note": "The landscape reference is the 15 Dec 2026 photograph, kept in Git; photograph 19 was made again on 23 Dec 2026 at the true width."
   },
   "windows_vents_fans_reference": {
     "date": "2026-12-16",

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-23",
+  "view": "19-exterior-front-wide.png",
+  "camera": {
+    "worldEye": [
+      2.6,
+      -14.5,
+      3.0
+    ],
+    "worldAt": [
+      2.6,
+      0,
+      3.0
+    ],
+    "command": "node scripts/exterior-v2-guides.mjs --view v2-19-front --v1"
+  },
+  "proportion": {
+    "front_width_m": 6.07,
+    "sitout_floor_to_parapet_top_m": 7.1,
+    "true_width_to_height": 0.85,
+    "previous_photo_width_to_height": 1.2,
+    "note": "Measured on the previous photograph 19 and on the model guide from the same camera: the photograph drew the front about 40% wider than the house. Photographs 21 (about a third wider at the front, the south side too shallow) and 01 (sit-out openings about 35% too wide for their height) were measured the same day and are not remade here."
+  },
+  "guide": {
+    "file": "19-model-same-camera.png",
+    "sha256": "133e2c0c714c293cd496c2378986184e48338babbb7c0cbdd82661182e9bd109"
+  },
+  "previous": {
+    "file": "interiors/images/19-exterior-front-wide.png at Git 3461798",
+    "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+    "size": [
+      1678,
+      937
+    ]
+  },
+  "note": "The guide includes the 23 Dec 2026 solid front roof parapet and the two front wall lights. The car, plants and neighbouring houses are blocks; the front door is drawn open in the guide and closed in the photograph.",
+  "result": {
+    "file": "gemini-app/result-2-accepted.png",
+    "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
+    "size": [
+      1344,
+      756
+    ],
+    "width_to_height": 0.88,
+    "note": "Accepted by the owner on 23 Dec 2026 and copied to images/19-exterior-front-wide.png. gemini-app/result-1-too-wide.png (first try, about 1.2 to 1) was rejected."
+  }
+}

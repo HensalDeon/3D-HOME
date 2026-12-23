@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "2abbc9bb75ab5b833f4c0a8980d69ef8d66803566c941531e8f12b8121aa420c",
+  "source_sha256": "12b2e31cad8b18d1930f0d7110a157edaa07df226e65d389a9ffe826d1fbec24",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [

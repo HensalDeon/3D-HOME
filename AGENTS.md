@@ -146,6 +146,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 1. **New look photographs:** all seven the owner approved on 19 Dec 2026 (01, 14, the three 15s, 17 and 18) are made, in `interiors/images/new-look/`, never over the v1 photos. They wait for the owner's review.
 2. **Old look photos 14 and 17 (front balcony and gallery):** made again on 19 Dec 2026 from the model, waiting for the owner's review. 14 now has the oak ceiling, the oak-filled frame corners and the true 1.2 m depth; 17 has the true 1.03 m width.
-3. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
+3. **Front photos 21 and 01** are drawn about a third too wide (measured 23 Dec 2026, see `IMAGE_REVIEW.md`); photo 19 was made again at the true width the same day in the Gemini web app, because Codex (402, deactivated workspace) and the `.env` Gemini key (free tier, no image allowance) both refused.
+4. **Headroom decision:** waiting on the owner (see the stair headroom defect above).
 
 Already done by the owner: the terrace water-tank photos (`4a8756d`), the rear frame, work canopy and balcony end photos (`44335f4`), the first dusk terrace photo (`6fb25fb`), the ensuite accent walls (photos 11 to 13), the dining-for-six photos (`a256512`), the exterior landscape photos (`8c09097`), the stair-window, vent and fan photos (`59fc293`), and the rear photos 20 and 22 recreated at the true 4.03 m garden depth from new cameras (`3ac7f96`), and the stair window added to photos 03, 04 and 02 with the stray high window removed from 10 (`416ea82`). The rear photos are deliberately a raised view (20) and a raised corner view (22), because a camera inside a 4 m garden cannot see the whole rear straight on.

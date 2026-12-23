@@ -1531,57 +1531,57 @@
     },
     "19-exterior-front-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
-      "review": "Compared with the original front elevation and entrance palette. The street, gate and number, stone well and tap, three-panel upper window and facade visually align with the source. Grey rectangular pavers and dark borders stop at the sidewalk. The north path and low repeated front planting remain readable.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-exterior-landscape",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
+      "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
+      "review": "Traced from a render of the v1 model from the same camera. The front is at its true proportions, a little taller than wide (about 0.88 to 1 against 0.85 in the model; the previous photo was about 1.2 to 1, some 40% too wide), and the windows and door have their scheduled shapes. It shows the solid white front roof parapet with its two downlights and the railing only to its north, and the two front wall lights, all added on 23 Dec 2026. Lower resolution (1344 x 756) and a cooler blue dusk than photographs 20 and 21; the Gemini app's small sparkle mark is at the bottom right. Chairs, plants, the car and the garden lights are staging.",
+      "reviewed_at": "2026-12-23",
+      "revision": "2026-12-23-front-true-width",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "approved 2026-12-23 (owner: put it in as photo 19)",
+      "presentation_revision": "2026-12-23-front-true-width",
+      "prompt_id": "2026-12-23-front-true-width-19-exterior-front-wide-2",
+      "style_source": [
+        "described in the prompt only; no photograph was attached to the accepted run"
+      ],
+      "render_review": "Traced from a render of the v1 model from the same camera. The front is at its true proportions, a little taller than wide (about 0.88 to 1 against 0.85 in the model; the previous photo was about 1.2 to 1, some 40% too wide), and the windows and door have their scheduled shapes. It shows the solid white front roof parapet with its two downlights and the railing only to its north, and the two front wall lights, all added on 23 Dec 2026. Lower resolution (1344 x 756) and a cooler blue dusk than photographs 20 and 21; the Gemini app's small sparkle mark is at the bottom right. Chairs, plants, the car and the garden lights are staging.",
       "geometry_source": {
-        "path": "interiors/images/19-exterior-front-wide.png",
-        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
-        "size": [
-          1678,
-          937
-        ],
-        "role": "Source photo fixes camera, elevation, site and built elements",
-        "site_reference": {
-          "path": "drawings/compact-v4/01-site.png",
-          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
-          "role": "Site arrangement and nominal landscape zones"
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/19-model-same-camera.png",
+        "sha256": "133e2c0c714c293cd496c2378986184e48338babbb7c0cbdd82661182e9bd109",
+        "camera": {
+          "worldEye": [
+            2.6,
+            -14.5,
+            3.0
+          ],
+          "worldAt": [
+            2.6,
+            0,
+            3.0
+          ],
+          "command": "node scripts/exterior-v2-guides.mjs --view v2-19-front --v1"
         }
       },
-      "style_source": [
-        "interiors/images/01-entrance-wide.png"
-      ],
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_landscape_generation_history",
-      "prompt_id": "2026-12-15-exterior-landscape-19-exterior-front-wide",
-      "presentation_revision": "2026-12-15-exterior-landscape",
+      "prompt_key": "front_true_width_generation_history",
       "superseded": {
-        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "path_at_commit": "interiors/images/19-exterior-front-wide.png",
-        "sha256": "959254d2fbb961ce592c094c92e7a510abc28c278ed75bcdc9fa5952402d764a",
+        "path": "interiors/images/19-exterior-front-wide.png",
+        "git_commit": "3461798",
+        "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
         "size": [
           1678,
           937
         ]
       },
-      "render_review": "Compared with the original front elevation and entrance palette. The street, gate and number, stone well and tap, three-panel upper window and facade visually align with the source. Grey rectangular pavers and dark borders stop at the sidewalk. The north path and low repeated front planting remain readable.",
       "dimension_review": {
         "source": [
-          1678,
-          937
+          1680,
+          944
         ],
         "output": [
-          1678,
-          937
+          1344,
+          756
         ],
-        "processing": "Selected native imagegen PNG copied byte-for-byte."
-      },
-      "cladding_revision": "exterior-upper-right-strip-restored-2026-10-25"
+        "processing": "Gemini app PNG copied byte-for-byte."
+      }
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
@@ -30683,6 +30683,77 @@
         ],
         "processing": "Native PNG copied directly."
       }
+    }
+  ],
+  "front_true_width_generation_history": [
+    {
+      "id": "2026-12-23-front-true-width-19-exterior-front-wide-0",
+      "date": "2026-12-23",
+      "image": "19-exterior-front-wide.png",
+      "mode": "codex-cli-imagegen gpt-6.1-sol",
+      "result": "refused: 402 Payment Required, deactivated_workspace; no image",
+      "prompt_source": "interiors/.source/geometry/front-true-width-2026-12-23/photo19_jobs.py JOBS['photo19']"
+    },
+    {
+      "id": "2026-12-23-front-true-width-19-exterior-front-wide-api",
+      "date": "2026-12-23",
+      "mode": "Gemini API with the .env key (gemini-3-pro-image, gemini-3.1-flash-image, gemini-2.5-flash-image)",
+      "result": "refused: 429, free tier limit 0; no image"
+    },
+    {
+      "id": "2026-12-23-front-true-width-19-exterior-front-wide-1",
+      "date": "2026-12-23",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by editing and combining the three images I attached. Make exactly one image.\n\nTurn Image 1 (the plain flat 3D render) into one photorealistic dusk architecture photograph of the front of the house, seen straight on from the road.\nImage 1 is an exact 3D render of the real house and is the ONLY authority for geometry. Trace it: same camera, framing, perspective and proportions, and the same position, size and shape of every wall, frame, window, door, balcony, railing, parapet, step, boundary wall and gate opening. Do not add, remove, move or resize anything architectural. Its flat colours and simple blocks stand for real materials, car and plants.\nImage 2 (the sunset photo seen straight on) is an earlier photograph of this same front and Image 3 (the sunset photo from the front corner) shows the same house from the front corner: use them ONLY for materials, colours, dusk light, planting, the car, the gate and the well. They show the house far too WIDE. If they disagree with Image 1 about shape, width or position, Image 1 is right.\nMOST IMPORTANT: the house is NARROW AND TALL, exactly as in Image 1: its front is a little taller than it is wide. Keep its width, the width of every window, the door, the sit-out and the balcony exactly as in Image 1. Do not stretch it sideways.\nGROUND FLOOR: one deep smooth matte charcoal curved frame with large rounded corners, exactly as in Image 1; its left leg stands straight on a charcoal wall, its right leg runs straight down into a low charcoal planter on a white base beside the entrance steps, with a few leafy plants in it. Inside the frame at the left, a honey-oak horizontal-board panel with a three-panel charcoal window with horizontal charcoal grill bars and warm lit curtains, and one small charcoal up-and-down wall light on the oak to the right of the window. At the right, the sit-out: warm-white walls, a closed honey-oak front door with a black handle, a charcoal window with horizontal grill bars, two woven-cane armchairs, two small warm ceiling lights, and a dark charcoal pierced screen on its right side. Three pale stone steps down to the front path.\nFIRST FLOOR: matte charcoal wall at the left with a tall three-panel charcoal window with horizontal grill bars; the charcoal frame curls down in a short leg at its left end. At the right, the open balcony inside the curved charcoal frame with big rounded corners: honey-oak board ceiling with small warm downlights, glass doors to a lit room, two cane chairs, a clear glass rail with a slim timber handrail, a small up-and-down wall light on its end wall. Right of the frame, a narrow strip of honey-oak vertical boards with one more small charcoal up-and-down wall light on it. A thin white line between the floors.\nROOF: over the left part, a SOLID warm-white parapet wall rising to railing height, with a thin charcoal top edge and two small warm downlights under it. The slim black railing stands only to its right, over the right part. Behind, set back, the small honey-oak stair room with one small high window and a white top.\nSITE, exactly where Image 1 shows it: at the left the narrow parking strip with the dark grey hatchback car on two paved wheel tracks in dark pebbles; the low warm-white front boundary wall with a dark coping, the pedestrian opening with a slim charcoal gate and the house number 23 09 on its pier as in Image 2; paved front path in warm mid-grey pavers with charcoal borders; tropical planting and low warm garden lights in the front yard; at the right the narrow 1 m side path with irregular pale stepping stones in dark pebbles and the round stone-faced well with its small tap stand. Low pale neighbouring houses at both sides, coconut palms and trees behind.\nLOOK: the same calm dusk as Image 2, blue sky with a few warm pink-orange clouds, warm interior and wall lights just on, true material scale, natural colour, crisp straight verticals, no people, no text other than the house number.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/front-true-width-2026-12-23/19-model-same-camera.png",
+          "sha256": "133e2c0c714c293cd496c2378986184e48338babbb7c0cbdd82661182e9bd109",
+          "role": "Geometry"
+        },
+        {
+          "path": "interiors/images/19-exterior-front-wide.png",
+          "git_commit": "3461798",
+          "sha256": "4dc735feff1b55b782151989f2f47a51070c374791cdb931465af0f4a87c92ea",
+          "role": "Finishes, planting and light"
+        },
+        {
+          "path": "interiors/images/21-exterior-south-parking-wide.png",
+          "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
+          "role": "Same house at the same dusk"
+        }
+      ],
+      "output": {
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-1-too-wide.png",
+        "sha256": "2640d1d703b8bbb24875b42483584a9b59f60f1e45cf849d939f1a584ae6e31c",
+        "size": [
+          1344,
+          756
+        ]
+      },
+      "result": "rejected: redrew the previous photograph's width (about 1.2 to 1); parapet and wall lights correct"
+    },
+    {
+      "id": "2026-12-23-front-true-width-19-exterior-front-wide-2",
+      "date": "2026-12-23",
+      "mode": "Gemini web app, run by the owner, new chat",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a real house seen straight on from the road. Turn it into a photorealistic dusk architecture photograph. TRACE IT EXACTLY: the same camera, the same framing, and the same position, size and outline of the house and every wall, frame, window, door, balcony, railing, roof wall, step, boundary wall and gate opening. Do not add, remove, move or resize anything architectural.\n\nMOST IMPORTANT: the house is NARROW AND TALL. Its front is a little TALLER than it is wide, exactly as in the render. The house must cover exactly the same part of the picture as in the render, from the same left edge to the same right edge and the same top. Do NOT widen it, do NOT make it squatter, do NOT widen the windows, door, sit-out or balcony. If in doubt, copy the render's outline.\n\nTurn the flat colours into real materials:\n- Black in the render = smooth matte charcoal render. The two big curved bands with rounded corners are deep charcoal frames that stand out from the wall.\n- Brown = natural honey-oak boards (horizontal on the ground floor panel, vertical on the strip right of the balcony and on the small roof stair room).\n- White and pale grey = warm ivory-white render.\n- The black-striped rectangles = three-panel charcoal windows with horizontal charcoal grill bars, with warm lit curtained rooms behind.\n- The small black squares on the brown wood = small charcoal up-and-down wall lights, glowing warm: one on the ground-floor oak right of the window, one on the oak strip right of the balcony, one on the balcony end wall.\n- Ground floor right: the sit-out with a closed honey-oak front door with a black handle, a grilled window, two woven-cane armchairs with oatmeal cushions, two small warm ceiling lights, a dark charcoal pierced screen at its right side, and three pale stone steps. The right leg of the curved frame runs straight down into a low charcoal planter with leafy plants, beside the steps.\n- First floor balcony: honey-oak ceiling with small warm downlights, glass doors to a lit room, two cane chairs, a clear glass rail with a slim timber handrail.\n- Roof: at the left a SOLID ivory-white wall at railing height with a thin charcoal top edge and two small warm downlights under it; the slim black railing stands only at the right. Behind, the small honey-oak stair room with one small high window.\n- The grey box at the left is a dark grey hatchback car parked on two paved wheel tracks with dark pebbles between them. The low wall in front is the white front boundary wall with a dark coping, with an opening and a slim charcoal gate; put the house number 23 09 in dark numerals on the gate pier at the right of the opening. The front path is warm mid-grey pavers with charcoal edges. Fill the front yard with lush tropical planting and a few small warm garden lights. At the right, the narrow side path has irregular pale stepping stones in dark pebbles, and the round object is a round stone-faced well with a small tap stand.\n- The big pale boxes at both sides are low white neighbouring houses with a few dark windows. Behind everything, coconut palms and green trees.\n\nLIGHT AND LOOK: calm Kerala dusk, blue sky with a few warm pink-orange clouds, warm interior and wall lights just on, true material scale, natural colour, crisp straight verticals, a real camera photo. No people, no text other than the house number.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/front-true-width-2026-12-23/19-model-same-camera.png",
+          "sha256": "133e2c0c714c293cd496c2378986184e48338babbb7c0cbdd82661182e9bd109",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-2-accepted.png",
+        "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
+        "size": [
+          1344,
+          756
+        ]
+      },
+      "result": "accepted by the owner 2026-12-23; now images/19-exterior-front-wide.png"
     }
   ]
 }
