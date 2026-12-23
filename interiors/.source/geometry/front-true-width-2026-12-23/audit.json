@@ -43,5 +43,14 @@
     ],
     "width_to_height": 0.88,
     "note": "Accepted by the owner on 23 Dec 2026 and copied to images/19-exterior-front-wide.png. gemini-app/result-1-too-wide.png (first try, about 1.2 to 1) was rejected."
+  },
+  "removedFiles": {
+    "date": "2026-12-23",
+    "files": [
+      "gemini-app/result-1-too-wide.png",
+      "gemini-app/result-2-accepted.png"
+    ],
+    "recoverFromGit": "04f2f27",
+    "note": "Large in-between or duplicate pictures, removed to keep this folder small; see image-release.json geometry_cleanup_2026_12_23."
   }
 }

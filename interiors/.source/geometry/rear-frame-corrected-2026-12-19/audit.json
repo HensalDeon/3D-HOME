@@ -70,5 +70,14 @@
   "comparedPhotographs": {
     "20-exterior-rear-backyard-wide.png": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
     "22-exterior-rear-utility-wide.png": "bdc56f19078f70eca0f4d5a9c419088b7f2126ce3794b4d590d05606d8c7c484"
+  },
+  "removedFiles": {
+    "date": "2026-12-23",
+    "files": [
+      "20-target.png",
+      "22-target.png"
+    ],
+    "recoverFromGit": "81c1c90",
+    "note": "Large in-between or duplicate pictures, removed to keep this folder small; see image-release.json geometry_cleanup_2026_12_23."
   }
 }

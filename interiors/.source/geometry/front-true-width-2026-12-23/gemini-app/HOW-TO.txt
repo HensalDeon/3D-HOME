@@ -21,3 +21,4 @@ Second try (the first result, result-1-too-wide.png, copied the old photo's widt
 23 Dec 2026, done: result-2-accepted.png is now images/19-exterior-front-wide.png (owner approved).
 The three attached pictures were removed from this folder; they were copies of
 ../19-model-same-camera.png, images/19-exterior-front-wide.png at Git 3461798 and images/21-exterior-south-parking-wide.png.
+Both results were then removed from this folder (Git 04f2f27 has them); the accepted one is images/19-exterior-front-wide.png.

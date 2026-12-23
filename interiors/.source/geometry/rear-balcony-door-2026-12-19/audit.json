@@ -26,5 +26,14 @@
     "22-first-result.png": "101b514c0c657cbfa8e8d3843bad6f956fa92206fb6aead0bd1a0d3a8963528e",
     "22-raised-corner.png": "29425d2e45647936fd306240dd488cdbb5fe4281df047bad6d3450550e1fd38d",
     "photo22_jobs.py": "bb72118147767e3634e94260cee0e96780ba8ff329b4d37aee0687fd147f413a"
+  },
+  "removedFiles": {
+    "date": "2026-12-23",
+    "files": [
+      "22-first-result.png",
+      "22-finishes-from-second-pass.png"
+    ],
+    "recoverFromGit": "7717528",
+    "note": "Large in-between or duplicate pictures, removed to keep this folder small; see image-release.json geometry_cleanup_2026_12_23."
   }
 }

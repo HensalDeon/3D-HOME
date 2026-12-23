@@ -30755,5 +30755,46 @@
       },
       "result": "accepted by the owner 2026-12-23; now images/19-exterior-front-wide.png"
     }
-  ]
+  ],
+  "geometry_cleanup_2026_12_23": {
+    "note": "23 Dec 2026, owner request: large in-between and duplicate pictures removed from interiors/.source/geometry to keep it small. Guides, audits and prompts stay. Each removed file is recoverable from Git as listed; paths above that name them refer to these.",
+    "removed": [
+      {
+        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-first-result.png",
+        "sha256": "101b514c0c657cbfa8e8d3843bad6f956fa92206fb6aead0bd1a0d3a8963528e",
+        "recover_from_git": "7717528:interiors/.source/geometry/rear-balcony-door-2026-12-19/22-first-result.png",
+        "why": "First Codex result for photo 22, superseded by the fix pass"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-finishes-from-second-pass.png",
+        "sha256": "5f0698ae73343c7814246ee32d4d2017e958ac283da70d454c36d7f99bc4fe14",
+        "recover_from_git": "7717528:interiors/.source/geometry/rear-balcony-door-2026-12-19/22-finishes-from-second-pass.png",
+        "why": "In-between photo 22 used only as a finishes reference"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+        "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012",
+        "recover_from_git": "81c1c90:interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
+        "why": "Temporary target for the second rear frame pass of photo 20; never a presentation image"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+        "sha256": "c4b1b2a08feabbdaef52281c03daa63964005d31f686e400f71857fb4538d581",
+        "recover_from_git": "81c1c90:interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-target.png",
+        "why": "Temporary target for the second rear frame pass of photo 22; never a presentation image"
+      },
+      {
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-1-too-wide.png",
+        "sha256": "2640d1d703b8bbb24875b42483584a9b59f60f1e45cf849d939f1a584ae6e31c",
+        "recover_from_git": "04f2f27:interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-1-too-wide.png",
+        "why": "Rejected first Gemini try for photo 19 (copied the old width)"
+      },
+      {
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-2-accepted.png",
+        "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
+        "recover_from_git": "04f2f27:interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-2-accepted.png",
+        "why": "Exact copy of interiors/images/19-exterior-front-wide.png"
+      }
+    ]
+  }
 }
