@@ -1049,3 +1049,31 @@ test('oak fills the first-floor frame corners and no slot stays open under the f
  assert.ok(c.balconyInfill.railY-.015>=c.balconyInfill.y[1]-1e-9);ray.set(h.V(5.5,3.6,-3),new Vector3(0,0,-1));assert.ok(oak.has(ray.intersectObject(h.levels.first,true)[0].object.material));
  near(c.oakStrip.bottom,3.45+fitout.exterior.facadeFinish.firstBottom);
 });
+// 23 Dec 2026: walk inside and the guided tour. The tour walks its route through the same collision code the
+// explorer uses (walk.js), so every stop must be reached on foot, in both looks: through the doors, up both stairs,
+// never through a wall, rail or piece of furniture, and never stepping off an edge.
+test('the guided tour walks every stop on foot in both looks, and walls, rails and furniture stop a walker',async()=>{
+ const {createWalker,TOUR,TOUR_START,toWorld,toPlan,WALK}=await import('../src/walk.js');
+ const floors={'g-':LEVELS.ground,'f-':LEVELS.first,'r-':LEVELS.roof};
+ for(const look of ['old','new']){
+  const h=createHouse();if(look==='new'){applyExteriorV2(h,{explorer:true});mergeSkin(h);}
+  h.dimensions.visible=false;h.structuralFrame.visible=false;h.arrivalStair.visible=false;
+  const w=createWalker(h.root,{skip:[h.dimensions,h.siteDimensions,h.roofDimensions,h.structuralFrame]});w.refresh();
+  let p=w.settle(toWorld(TOUR_START.x,TOUR_START.y,0));assert.ok(p.y>-.05&&p.y<.1,`${look}: the tour starts on the front yard`);
+  for(const stop of TOUR){
+   for(const [x,y] of stop.path){const t=toWorld(x,y),q=w.toward(p,t,80);
+    assert.ok(Math.hypot(q.x-t.x,q.z-t.z)<.03,`${look}: ${stop.title} is blocked short of [${x}, ${y}] at ${JSON.stringify(toPlan(q))}`);p=q;}
+   // The stair stop is the half landing, looking up the upper flight.
+   const half=LEVELS.ground+stairTreads('ground').find(t=>t.landing&&t.box[1]===5.2).height;
+   if(stop.room){const want=stop.room==='g-stair'?half:floors[stop.room.slice(0,2)];assert.ok(Math.abs(p.y-want)<.02,`${look}: ${stop.title} stands on its floor (${p.y.toFixed(3)} vs ${want})`);
+    const r=rooms.find(r=>r.id===stop.room),[x0,y0,x1,y1]=r.box??r.rect??r.bounds,at=toPlan(p);
+    if(stop.room!=='g-stair')assert.ok(at.x>x0-.05&&at.x<x1+.05&&at.y>y0-.05&&at.y<y1+.05,`${look}: ${stop.title} stands inside ${r.name}`);}
+  }
+  // Straight at a wall, at the rail of the front balcony and into the bed: each walker stops short.
+  for(const [from,to,lvl,what] of [[[3.73,3.0],[3.73,9.0],'ground','the living-room wall to the ensuite'],[[3.8,.6],[3.8,-1.5],'first','the front balcony rail'],[[2.6,7.1],[1.2,8.2],'first','the master bed']]){
+   const s=w.settle(toWorld(...from,LEVELS[lvl])),e=w.toward(s,toWorld(...to,LEVELS[lvl]),20),at=toPlan(e);
+   assert.ok(Math.hypot(at.x-to[0],at.y-to[1])>.3,`${look}: a walker passes through ${what}`);assert.ok(Math.abs(e.y-LEVELS[lvl])<.02,`${look}: and stays on the floor`);
+  }
+  assert.ok(WALK.probes[0]>2*.1765&&WALK.probes[0]<.39,'the low feeler clears two stair risers but not the 0.39 m coffee table');
+ }
+});
