@@ -275,7 +275,34 @@
         }
       },
       "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window.",
-      "groundNote": "23 Dec 2026: the ground frame's north leg runs straight down into the sit-out planter (exterior.sitoutPlanter), as in photographs 01, 19 and 21. The short curl at its foot (to x = 5.80 at the sit-out floor) hung 0.46 m over the yard with nothing under it."
+      "groundNote": "23 Dec 2026: the ground frame's north leg runs straight down into the sit-out planter (exterior.sitoutPlanter), as in photographs 01, 19 and 21. The short curl at its foot (to x = 5.80 at the sit-out floor) hung 0.46 m over the yard with nothing under it.",
+      "groundReturn": {
+        "date": "2026-12-23",
+        "face": 5.78,
+        "from": [
+          5.05,
+          3.155
+        ],
+        "curve": [
+          5.48,
+          3.155,
+          5.78,
+          2.96,
+          5.78,
+          2.52
+        ],
+        "bottom": 0.56,
+        "finish": "the same matte charcoal render as the frame, in one flat face with the corner pier and the pierced screen",
+        "note": "23 Dec 2026, owner review of the entrance view: the ground frame's north leg was 0.145 m thick against the 0.22 m corner pier and pierced screen behind it, so its inner face stood 75 mm back and the side read as two layers. Photographs 01 and 21 show one flat charcoal side. The pier holds conceptual column C1 and stays, so the leg is brought in to x = 5.78, 0.22 m thick, over the frame's whole 0.60 m projection, with one smooth curve into the top band. The band and the other legs stay 0.145 m. It starts at the planter's soil, which keeps about 0.09 m of open planting beside it and the full width below.",
+        "outsideCorner": {
+          "date": "2026-12-23",
+          "from": 5.1,
+          "to": 5.78,
+          "top": 3.3,
+          "depth": 0.22,
+          "note": "23 Dec 2026, owner review of the front elevation: above the ground frame's rounded north corner a slot stayed open between the band, the corner pier and the white floor line, and the white sit-out wall showed through it. Charcoal closes it, flush with the pier's front and as deep as the pier, like the charcoal outside the frame's south corners. Conceptual beam 1 runs behind it."
+        }
+      }
     },
     "workCanopy": {
       "date": "2026-12-17",

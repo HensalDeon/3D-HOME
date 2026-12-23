@@ -1,6 +1,6 @@
 import {addTvJoineryPreview} from './tv-joinery-preview.js';
 import * as THREE from 'three';
-import {facadeBand,bandOutline,cornerOutside,balconyInfill} from './facade.js';
+import {facadeBand,bandOutline,cornerOutside,balconyInfill,groundReturn,groundOutsideCorner} from './facade.js';
 import {revision} from './revision.js';
 import storage from './storage-layout.json' with {type:'json'};
 import fitout from './fitout-layout.json' with {type:'json'};
@@ -455,14 +455,20 @@ export function createHouse(){
      for(const s of [-1,1])box(facade,l.x-w/2+.01,face-d+.01,l.x+w/2-.01,face-.01,c+s*t/2-.004,c+s*t/2+.004,materials.glow).name='front wall light glow';}}
    if(level==='ground'){
     facade.add(facadeBand('ground',materials.dark));
+    // 23 Dec 2026 (facadeFrames.groundReturn): the north leg is as thick as the corner pier behind it, in one flat face.
+    {const d=fitout.exterior.facadeFrames.projection,m=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(groundReturn()),{depth:d,bevelEnabled:false}),materials.dark);
+     m.position.set(-3-.003,0,4.85);m.name='ground frame north return';m.castShadow=true;m.receiveShadow=true;facade.add(m);
+     // The slot above the frame's rounded corner is closed in charcoal, flush with the pier skin (groundReturn.outsideCorner).
+     const t=fitout.exterior.facadeFrames.groundReturn.outsideCorner.depth,k=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(groundOutsideCorner()),{depth:t+.003,bevelEnabled:false}),materials.dark);
+     k.position.set(-3,0,4.85-t);k.name='charcoal above frame north corner';k.castShadow=true;k.receiveShadow=true;facade.add(k);}
     for(const segment of [1,3]){const m=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(cornerOutside('ground',segment)),{depth:.002,bevelEnabled:false}),materials.dark);
      m.position.set(-3,0,4.85+.0075);m.name='charcoal outside frame corner';facade.add(m);}
     // 17 Dec 2026: charcoal perforated screen wall on the sit-out's north side (fitout.exterior.sitoutScreen).
     {const s=fitout.exterior.sitoutScreen,[x0,y0,x1,y1]=s.box,hs=s.hole/2,shape=new THREE.Shape([new THREE.Vector2(y0,z),new THREE.Vector2(y1,z),new THREE.Vector2(y1,z+s.top),new THREE.Vector2(y0,z+s.top)]);
      for(const [y,h] of s.holes)shape.holes.push(new THREE.Path([new THREE.Vector2(y-hs,z+h-hs),new THREE.Vector2(y-hs,z+h+hs),new THREE.Vector2(y+hs,z+h+hs),new THREE.Vector2(y+hs,z+h-hs)]));
      // Shape u = plan y, v = height; rotated so its extrusion runs along plan x from x0 to x1.
-     const m=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:x1-x0,bevelEnabled:false}),materials.dark);
-     m.rotation.y=Math.PI/2;m.position.set(x0-3,0,4.85);m.name='sit-out jaali screen';m.castShadow=true;m.receiveShadow=true;facade.add(m);}
+     const m=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:x1-x0+.003,bevelEnabled:false}),materials.dark);
+     m.rotation.y=Math.PI/2;m.position.set(x0-3-.003,0,4.85);m.name='sit-out jaali screen';m.castShadow=true;m.receiveShadow=true;facade.add(m);}
     // 23 Dec 2026: the corner pier between the frame and the screen is charcoal on its sit-out face and front
     // edge, so the side reads as one charcoal wall from the frame back (photographs 01, 19, 21). Its north face
     // stays white with the north wall, so the skin stops 3 mm short of it.
@@ -473,7 +479,7 @@ export function createHouse(){
      box(facade,x0,y0,x1,y1,pl.base,pl.top,materials.dark).name='sit-out planter';
      box(facade,x0+i,y0+i,x1-i,y1-i,pl.top-pl.soilDrop,pl.top+.002,materials.soil).name='sit-out planter soil';
      // Staging only: one low plant, as the site shrubs are drawn.
-     const plant=new THREE.Mesh(new THREE.IcosahedronGeometry(.2,1),materials.green);plant.position.copy(V((x0+x1)/2-.02,pl.top+.1,(y0+y1)/2));plant.scale.set(.85,.75,1.25);plant.castShadow=true;plant.name='sit-out planter plant';facade.add(plant);}
+     const plant=new THREE.Mesh(new THREE.IcosahedronGeometry(.2,1),materials.green);plant.position.copy(V((x0+i+fitout.exterior.facadeFrames.groundReturn.face)/2,pl.top+.1,(y0+y1)/2));plant.scale.set(.42,.75,1.25);plant.castShadow=true;plant.name='sit-out planter plant';facade.add(plant);}
     // Entry break in frame is kept clear by placing its sill above ground only outside the entry width.
    }else{
     facade.add(facadeBand('first',materials.dark));

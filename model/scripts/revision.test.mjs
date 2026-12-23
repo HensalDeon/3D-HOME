@@ -5,7 +5,7 @@ import {wallPieces,openingsFor,stairTreads,stairLandingExtensions,rooms,plan,STA
 import * as baseline from '../revisions/baseline-v4/geometry.js';
 import {revision,storageWallOpenings} from '../src/revision.js';
 import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js';
-import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY,balconyInfill} from '../src/facade.js';
+import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY,balconyInfill,groundReturn,groundOutsideCorner} from '../src/facade.js';
 import {MeshBasicMaterial,Raycaster,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
 import {applyExteriorV2,planBounds,roomChanges,mergeSkin} from '../src/exterior-v2.js';
@@ -943,7 +943,8 @@ test('projecting frames close the corners and the front outdoor rooms have close
  // Sit-out: a charcoal perforated screen from the corner pier to the north wall, with its holes.
  const s=fitout.exterior.sitoutScreen,j=h.levels.ground.getObjectByName('sit-out jaali screen');assert.ok(j,'jaali modelled');
  const b=new Box3().setFromObject(j),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-6,`${a} != ${c}`);
- close(b.min.x+3,s.box[0]);close(b.max.x+3,s.box[2]);close(4.85-b.max.z,s.box[1]);close(4.85-b.min.z,s.box[3]);
+ // 23 Dec 2026: its sit-out face is 3 mm proud, level with the charcoal render on the corner pier and the frame leg.
+ close(b.min.x+3,s.box[0]-.003);close(b.max.x+3,s.box[2]);close(4.85-b.max.z,s.box[1]);close(4.85-b.min.z,s.box[3]);
  assert.equal(j.geometry.parameters.shapes.holes.length,s.holes.length);
  const pier=wallPieces('ground').some(w=>w.box[0]<=s.box[0]+1e-6&&w.box[2]>=s.box[2]-1e-6&&w.box[1]<=1e-6&&w.box[3]>=s.box[1]-1e-6);assert.ok(pier,'corner pier meets the screen');
  const north=wallPieces('ground').some(w=>Math.abs(w.box[1]-s.box[3])<1e-6&&w.box[0]<=s.box[0]+1e-6);assert.ok(north,'north wall meets the screen');
@@ -1124,4 +1125,26 @@ test('the front roofline and wall lights match photograph 19 in the old look onl
  for(const l of L.lights){const z=LEVELS[l.level]+l.height;assert.ok(lights.some(q=>Math.abs((q[0]+q[3])/2-l.x)<1e-5&&Math.abs((q[2]+q[5])/2-z)<1e-5&&q[4]<=0),`${l.level} light on the front face`);}
  const v2=createHouse();applyExteriorV2(v2,{explorer:true});
  for(const n of ['front wall light','front roof-level render band coping','front roof-level render band trim','front roof-level render band downlight'])assert.equal(v2.root.getObjectByName(n),undefined,n);
+});
+
+// 23 Dec 2026: owner review of the entrance view. The ground frame's north leg, the corner pier and the pierced
+// screen are one flat charcoal face, as in photographs 01 and 21; the leg used to stand 75 mm back from the wall.
+test('the sit-out frame leg and its charcoal side wall are one flat face',()=>{
+ const r=fitout.exterior.facadeFrames.groundReturn,h=createHouse();h.root.updateMatrixWorld(true);
+ const b=n=>planBounds(h.levels.ground.getObjectByName(n)),leg=b('ground frame north return'),pier=b('charcoal corner pier skin'),screen=b('sit-out jaali screen'),band=b('ground-reference-charcoal-band'),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-5,`${a} != ${c}`);
+ near(r.face,fitout.exterior.sitoutScreen.pier.box[0]);near(r.face,fitout.exterior.sitoutScreen.box[0]);
+ // The curve bulges nowhere past the face it runs into, so the leg's inner line below the curve is that face.
+ const pts=groundReturn(),low=pts.filter(p=>Math.abs(p.y-r.bottom)<1e-9);close(Math.min(...low.map(p=>p.x)),r.face);
+ assert.ok(pts.slice(0,33).every(p=>p.x<=r.face+1e-9),'no step along the curve');
+ close(pier[0],r.face-.003);close(screen[0],r.face-.003);
+ close(leg[1],band[1]);assert.ok(Math.abs(leg[4]-pier[1])<.004&&Math.abs(pier[4]-screen[1])<1e-5,'no gap from the frame front to the screen');
+ assert.ok(leg[3]<=band[3]+1e-6,'the outer face is unchanged');
+ const pl=fitout.exterior.sitoutPlanter;assert.ok(r.bottom<=pl.top-pl.soilDrop+1e-9,'the leg reaches the soil');assert.ok(r.face-pl.box[0]-pl.soilInset>=.08,'planting strip');
+ // 23 Dec 2026: no open slot above the frame's rounded corner; it showed the white sit-out wall through it.
+ const o=r.outsideCorner,k=b('charcoal above frame north corner'),fill=groundOutsideCorner();
+ close(k[1],pier[1]);close(k[4],pier[4]);close(k[3],pier[0]+.003);close(k[5],LEVELS.ground+fitout.exterior.facadeFinish.groundTop);close(o.top,k[5]);
+ const outer=bandOutline('ground');for(const p of fill.slice(1,-1))assert.ok(outer.some(v=>Math.abs(v.x-p.x)<.12&&v.y>p.y),'the charcoal starts behind the band');
+ const ray=new Raycaster();for(const [x,z] of [[5.5,3.28],[5.65,3.25],[5.74,3.2]]){ray.set(new Vector3(x-3,z,8),new Vector3(0,0,-1));
+  const hit=ray.intersectObject(h.levels.ground,true).find(v=>v.object.visible);assert.ok(hit&&4.85-hit.point.z<.01,`closed at x ${x}`);}
+ const v2=createHouse();applyExteriorV2(v2,{explorer:true});for(const n of ['ground frame north return','charcoal above frame north corner'])assert.equal(v2.root.getObjectByName(n),undefined);
 });

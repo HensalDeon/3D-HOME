@@ -45,6 +45,21 @@ export function balconyInfill(){
  const top=edge(3),low=edge(5),n=low.findIndex(v=>v.x<f.oakFrom),a=low[n-1],b=low[n],cut=new THREE.Vector2(f.oakFrom,a.y+(b.y-a.y)*(a.x-f.oakFrom)/(a.x-b.x)),V=(x,y)=>new THREE.Vector2(x,y);
  return {top:[...top,V(x1,top.at(-1).y),V(x1,f.top),V(top[0].x,f.top)],bottom:[...low.slice(0,n),cut,V(f.oakFrom,f.bottom),V(x1,f.bottom),V(x1,low[0].y)]};
 }
+// 23 Dec 2026 (facadeFrames.groundReturn): the ground frame's north leg brought in to the face of the corner pier and
+// pierced screen, so the side is one flat charcoal wall. Elevation points: the new inner line, then back along the
+// band's centreline. make_ensuite_plans.py draws the same.
+export function groundReturn(){
+ const r=fitout.exterior.facadeFrames.groundReturn,s=facadeProfiles.ground.segments,V=(x,y)=>new THREE.Vector2(x,y),[a,b]=[s[4],s[5]],c=r.curve;
+ return [...new THREE.CubicBezierCurve(V(...r.from),V(c[0],c[1]),V(c[2],c[3]),V(c[4],c[5])).getPoints(32),V(r.face,r.bottom),V(b[5],r.bottom),
+  ...new THREE.CubicBezierCurve(V(a[1],a[2]),V(b[1],b[2]),V(b[3],b[4]),V(b[5],b[6])).getPoints(32).reverse(),V(r.from[0],a[2])];
+}
+// 23 Dec 2026 (groundReturn.outsideCorner): the charcoal above the ground frame's rounded north corner, from the band's
+// centreline up to the floor line and across to the corner pier. make_ensuite_plans.py draws the same.
+export function groundOutsideCorner(){
+ const o=fitout.exterior.facadeFrames.groundReturn.outsideCorner,s=facadeProfiles.ground.segments,[a,b]=[s[4],s[5]],V=(x,y)=>new THREE.Vector2(x,y);
+ const curve=new THREE.CubicBezierCurve(V(a[1],a[2]),V(b[1],b[2]),V(b[3],b[4]),V(b[5],b[6])).getPoints(64),n=curve.findIndex(p=>p.x>o.to),[p,q]=[curve[n-1],curve[n]];
+ return [V(o.from,o.top),...curve.slice(0,n),V(o.to,p.y+(q.y-p.y)*(o.to-p.x)/(q.x-p.x)),V(o.to,o.top)];
+}
 // Plan y of the wall face a frame stands on, and of its outer face.
 export function bandPlanY(level){
  const p=facadeProfiles[level];

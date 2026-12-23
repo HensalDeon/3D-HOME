@@ -30,6 +30,12 @@ const PHOTOS=[
   [5.81,1.62,FF+1.02,5.83,2.18,FF+1.82,'#9fb0b4'],[3.4,1.55,FF,5.2,2.15,FF+.01,'#c9ab7c'],[5.50,1.36,FF,5.80,1.42,FF+2.75,'#e6dccb']]},
  {id:'18-rear-gallery-wide',eye:[2.88,9.12,FF+1.5],at:[5.83,9.12,FF+1.5],z:[FF-.32,FF+3.22],near:.45,size:[1680,944]},
 ];
+// 23 Dec 2026: old look cameras for photographs 21 and 01 at the house's true proportions (--v1 --view id). `shut` draws the
+// front door closed; `near` drops the road wall in front of the entrance. Kept apart so the earlier guides stay repeatable.
+const TRUE=[
+ {id:'21-true-proportions',eye:[-3.6,-13.0,3.3],at:[1.9,.6,3.3],z:[-1.5,9.9],size:[1680,944],shut:true},
+ {id:'01-true-proportions',eye:[4.15,-6.6,1.55],at:[4.15,0,1.55],z:[-.72,3.72],near:3.75,size:[1536,1024],shut:true},
+];
 const photos=process.argv.includes('--photos');
 // --v1 renders the original curved-frame exterior from the same cameras (19 Dec 2026, for photo 22). Doors are
 // drawn shut.
@@ -67,9 +73,14 @@ if(photos||PHOTOS.some(v=>v.id===opt('--view'))){const d=openingsFor('roof').fin
 // The gallery's bedroom door is drawn shut, with the loose furniture, for photograph 17 only.
 const gallery=[];{const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));o.visible=false;house.root.add(o);gallery.push(o);};
  for(const q of PHOTOS.find(v=>v.gallery).props)add(...q);add(3.39,2.43,FF,4.11,2.47,FF+2.06,'#b39670');add(4.02,2.385,FF+1.0,4.05,2.43,FF+1.03,'#33363a');house.root.updateMatrixWorld(true);}
+if(v1&&TRUE.some(v=>v.shut&&v.id===opt('--view'))){const d=openingsFor('ground').find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.x-3.28)<.02),gone=[];
+ house.levels.ground.traverse(o=>{if(!o.isMesh)return;const b=planBounds(o);if(b[0]>=3.2&&b[3]<=3.4&&b[1]>=d.y-.06&&b[4]<=2.35&&b[2]>=.45&&b[5]<=2.75&&b[4]-b[1]>.6)gone.push(o);});
+ if(!gone.length)throw Error('front door leaf');for(const o of gone)o.parent.remove(o);
+ const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));house.root.add(o);};
+ add(d.x+.03,d.y+.03,.45,d.x+d.w-.03,d.y+.075,.45+d.height-.03,'#b07a45');add(d.x+d.w-.13,d.y-.01,1.25,d.x+d.w-.10,d.y+.03,1.75,'#1c1e1f');house.root.updateMatrixWorld(true);}
 const light=new Vector3(.35,.75,.55).normalize();
 await mkdir(out,{recursive:true});
-for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS].filter(v=>v.id===opt('--view')):VIEWS){
+for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS,...TRUE].filter(v=>v.id===opt('--view')):VIEWS){
  const view=v1?{...one,...one.v1}:one;
  const [W,H]=view.size??[1680,944],S=2,w=W*S,hh=H*S,nr=view.near??.06;
  for(const o of gallery)o.visible=!!view.gallery;

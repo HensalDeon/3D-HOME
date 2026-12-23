@@ -263,7 +263,9 @@ def outer(p,floor):
   pl=FITOUT['exterior'].get('sitoutPlanter')
   if pl:
    a=pl['box'];p.fill_rect(*a,DARK);i=pl['soilInset'];p.fill_rect(a[0]+i,a[1]+i,a[2]-i,a[3]-i,HexColor('#8d9a6c'))
-   p.text((a[0]+a[2])/2+.04,(a[1]+a[3])/2,'PLANTER',3.6,rot=90,col=white)
+   # The frame's north leg, as thick as the corner pier behind it (facadeFrames.groundReturn).
+   p.fill_rect(FITOUT['exterior']['facadeFrames']['groundReturn']['face'],a[1],a[2],a[3],DARK)
+   p.text((a[0]+a[2])/2+.07,(a[1]+a[3])/2,'PLANTER',3.6,rot=90,col=white)
 
 
 def stair(p,floor,show_passage=True,continue_to_roof=False,show_stair_passage=True):
@@ -622,6 +624,21 @@ def balcony_infill():
  top=edge(3);low=[q for q in edge(5) if q[0]>=g['oakFrom']]
  return [top+[(x1,top[-1][1]),(x1,g['top']),(top[0][0],g['top'])],low+[(g['oakFrom'],low[-1][1]),(g['oakFrom'],g['bottom']),(x1,g['bottom']),(x1,low[0][1])]]
 
+def ground_return():
+ # 23 Dec 2026: the ground frame's north leg brought in to the corner pier's face, as in model/src/facade.js groundReturn().
+ e=FITOUT['exterior']['facadeFrames'];r=e['groundReturn'];s=e['profiles']['ground']['segments']
+ def bez(P,n=32):return [tuple((1-k/n)**3*P[0][j]+3*(1-k/n)**2*(k/n)*P[1][j]+3*(1-k/n)*(k/n)**2*P[2][j]+(k/n)**3*P[3][j] for j in (0,1)) for k in range(n+1)]
+ c=r['curve'];a=s[4][1:];b=s[5][1:]
+ return bez([r['from'],c[0:2],c[2:4],c[4:6]])+[(r['face'],r['bottom']),(b[4],r['bottom'])]+bez([a,b[0:2],b[2:4],b[4:6]])[::-1]+[(r['from'][0],a[1])]
+
+def ground_outside_corner():
+ # 23 Dec 2026: charcoal above the ground frame's rounded north corner, as in model/src/facade.js groundOutsideCorner().
+ e=FITOUT['exterior']['facadeFrames'];o=e['groundReturn']['outsideCorner'];s=e['profiles']['ground']['segments'];P=[s[4][1:],s[5][1:3],s[5][3:5],s[5][5:7]]
+ pts=[tuple((1-t)**3*P[0][j]+3*(1-t)**2*t*P[1][j]+3*(1-t)*t*t*P[2][j]+t**3*P[3][j] for j in (0,1)) for t in [k/64 for k in range(65)]]
+ low=[q for q in pts if q[0]<=o['to']]
+ # Runs 20 mm over the pier strip, so no hairline shows between the two fills.
+ return [(o['from'],o['top'])]+low+[(o['to']+.02,low[-1][1]),(o['to']+.02,o['top'])]
+
 def frame_band(p,level,rear=False):
  c=p.c;c.saveState();c.setFillColor(DARK);q=c.beginPath()
  for i,(x,z) in enumerate(band_outline(level)):
@@ -684,11 +701,15 @@ def elevation(p,rear=False,labels=True):
    q.close();c.clipPath(q,stroke=0,fill=0);timber(p,bi['oakFrom']-.4,st['bottom'],st['box'][0]+.01,st['top']);c.restoreState()
   # 23 Dec 2026: the corner pier behind the frame's north leg is charcoal (fitout sitoutScreen.pier).
   pb=FITOUT['exterior']['sitoutScreen']['pier']['box'];p.fill_rect(pb[0],.45,pb[2],.45+FITOUT['exterior']['sitoutScreen']['top'],DARK)
+  for pts in (ground_outside_corner(),ground_return()):
+   c=p.c;c.saveState();c.setFillColor(DARK);q=c.beginPath()
+   for i,(x,z) in enumerate(pts):(q.lineTo if i else q.moveTo)(p.X(x),p.Y(z))
+   q.close();c.drawPath(q,fill=1,stroke=0);c.restoreState()
   frame_band(p,'ground');frame_band(p,'first')
   # The planter the north leg stands in, drawn over the leg's foot and the end of the steps.
   pl=FITOUT['exterior']['sitoutPlanter'];a=pl['box']
   p.fill_rect(a[0],0,a[2],pl['base'],WALL);p.rect(a[0],0,a[2],pl['base'],LINE,.4);p.fill_rect(a[0],pl['base'],a[2],pl['top'],DARK)
-  rr(p,a[0]+.03,pl['top']-.03,a[2]-a[0]-.06,.26,.1,HexColor('#6f8a5a'))
+  rr(p,a[0]+.01,pl['top']-.03,FITOUT['exterior']['facadeFrames']['groundReturn']['face']-a[0]-.01,.26,.05,HexColor('#6f8a5a'))
   # 23 Dec 2026 (fitout exterior.frontWallLights): the two charcoal wall lights on the front oak, photograph 19.
   fl=FITOUT['exterior']['frontWallLights'];w,_,t=fl['size']
   for l in fl['lights']:

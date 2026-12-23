@@ -1,5 +1,10 @@
 # Interactive model source
 
+**23 December 2026 sit-out frame leg and side wall in one face** (owner review of the entrance view).
+- The ground frame's north leg was 0.145 m thick and the corner pier and pierced screen behind it 0.22 m, so the leg's inner face stood 75 mm back and the side read as two layers. Photographs 01 and 21 show one flat charcoal side. The pier holds conceptual column C1, so the leg comes in to x = 5.78 instead (`fitout.exterior.facadeFrames.groundReturn`), over the full 0.60 m projection, with one curve into the top band. The top band and the other legs stay 0.145 m.
+- Above the frame's rounded north corner an open slot showed the white sit-out wall. Charcoal now closes it up to the white floor line (`groundReturn.outsideCorner`), flush with the pier, like the frame's south corners.
+- The planter keeps its size, but its open planting strip beside the leg is now about 0.09 m wide. Model, ground plan and front elevation; old look only. One test (57 in all).
+
 **23 December 2026 front roofline and wall lights** (owner check of the old look against photograph 19, with 21 and 15-terrace-evening-opposite).
 - **Front roof parapet** (`fitout.terrace.frontParapet`). The white front screen over the south 3.40 m stopped at +7.40 and the 1.10 m roof railing ran in front of it, so from the road it read as a picket fence. The screen is now itself the guard: a solid white parapet to +7.55 (1.10 m above the roof) with a 0.20 m charcoal coping and its two downlights under it, and the front railing starts at its north end (x = 3.40). Model, front elevation, roofline elevation and roof plan. On the roof plan it is drawn as a fill, because `extract_plan.py` turns roof `wall()` calls into full-height walls.
 - **Front wall lights** (`fitout.exterior.frontWallLights`). The two small charcoal up-and-down lights in photograph 19 are in the model and the front elevation: on the ground oak between the window and the door (x = 2.75) and on the first-floor oak strip right of the balcony frame (x = 5.80), both 1.65 m above their floor.
