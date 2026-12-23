@@ -85,10 +85,11 @@ class Plan:
             self.text(x, y, name, size, True, rot)
 
     # --- openings ---------------------------------------------------------
-    def door(self, x, y, w, t, axis, swing, hinge, leaf=True):
+    def door(self, x, y, w, t, axis, swing, hinge, leaf=True, flat=False):
         """axis 'h': wall along x occupying y..y+t, opening x..x+w.
            axis 'v': wall along y occupying x..x+t, opening y..y+w.
-           swing +1/-1 = side the leaf swings to; hinge 'lo'/'hi' end of the opening."""
+           swing +1/-1 = side the leaf swings to; hinge 'lo'/'hi' end of the opening.
+           flat (axis 'h' only): the leaf folds back 180 degrees on to the wall beside the opening."""
         c = self.c
         if axis == "h":
             self.fill_rect(x, y, x + w, y + t, white)
@@ -105,11 +106,16 @@ class Plan:
             if hinge == "lo": start = 0 if swing > 0 else 90
             else: start = 270 if swing > 0 else 180
         if not leaf: return
+        sweep = 90
+        if flat:
+            assert axis == 'h'
+            end = (hx - w if hinge == 'lo' else hx + w, hy + swing * .04); hy += swing * .04
+            start = 0 if swing > 0 else 180; sweep = 180
         c.saveState(); c.setStrokeColor(black); c.setLineWidth(0.5)
         c.line(self.X(hx), self.Y(hy), self.X(end[0]), self.Y(end[1]))
         c.setLineWidth(0.25); c.setDash([1, 1])
         r = self.L(w)
-        c.arc(self.X(hx) - r, self.Y(hy) - r, self.X(hx) + r, self.Y(hy) + r, start, 90)
+        c.arc(self.X(hx) - r, self.Y(hy) - r, self.X(hx) + r, self.Y(hy) + r, start, sweep)
         c.restoreState()
 
     def opening(self, x, y, w, t, axis):

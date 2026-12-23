@@ -1,18 +1,22 @@
 {
   "date": "2026-12-23",
   "reason": "First-to-roof stair changed to two steps, a corner landing and 3 + 9 + 4 risers and arrival, for headroom on the ground stair.",
-  "renderer": "model/scripts/interior-references.mjs, views 10-passage-wide and 08-bedroom2-opposite",
+  "renderer": "model/scripts/interior-references.mjs, views 10-passage-wide and 08-bedroom2-opposite; the terrace guides use the cameras fitted on 18 Dec 2026 (terrace-water-yard-2026-12-18/audit.json) with the stair-room door drawn shut and, for the evening, no pergola",
   "guides": {
-    "10-passage-wide.png": "9471e0a9ba26fb0cb2f85a49377c9c616a3b1ca0f35ab9ef69a17266d04c46ea",
-    "08-bedroom2-opposite.png": "2a94c624fc54cf9e39befdd5e25ad8547497aba5d8395066c1aa5ad3c3d689aa"
+    "gemini-app-10-passage/model-view.png": "9471e0a9ba26fb0cb2f85a49377c9c616a3b1ca0f35ab9ef69a17266d04c46ea",
+    "gemini-app-08-master/model-view.png": "2a94c624fc54cf9e39befdd5e25ad8547497aba5d8395066c1aa5ad3c3d689aa",
+    "gemini-app-15-terrace-day/model-view.png": "992373b279bfbe886152ec12dcf04843d9c87f956f9db6f33960bb8884fe7bb5",
+    "gemini-app-15-terrace-evening/model-view.png": "014e1a70b85c56e60d818f170ab207b27f6c3ba58a0d7b98afcf690ce1d056f0"
   },
   "layout_sha256": {
     "under-stair-layout.json": "cf0a9e852c3c55408c4e1743f25dad9c952d0c8a98328ee2cf7059def22c97cc",
     "stair-passage-layout.json": "81920123c74ae1913c07f76831e7a9fa3e01ccb335f5451c5e06735f4c005fae"
   },
-  "photos_out_of_date": [
+  "status": "all four photos remade by the owner and placed 23 Dec 2026",
+  "photos_replaced": [
     "10-passage-wide.png",
-    "08-bedroom2-opposite.png"
-  ],
-  "status": "photos not remade yet"
+    "08-bedroom2-opposite.png",
+    "15-terrace-wide.png",
+    "15-terrace-evening.png"
+  ]
 }

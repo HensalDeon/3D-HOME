@@ -11,7 +11,7 @@ export const LEVELS={ground:.45,first:3.45,roof:6.45};
 export const EXTERNAL_WALL={ground:.22,first:.17,roof:.17};
 export const ENVELOPE={ground:[-.07,0,6,9.77],first:[-.02,0,6,9.72],roof:[-.02,0,6,9.72]};
 export const rooms=[
- ['g-kitchen','ground','Kitchen / southeast',plan.dimensions.room_boxes_m['g-kitchen'],'','East-facing hob; separate sink on the north counter. Door opens from the stair passage.',3],
+ ['g-kitchen','ground','Kitchen / southeast',plan.dimensions.room_boxes_m['g-kitchen'],'','East-facing hob; separate sink on the north counter, which runs on to a slim cupboard at the passage wall. The door opens from the stair passage and folds back flat on the wall beside it.',3],
  ['g-living','ground','Living & dining',plan.dimensions.room_boxes_m['g-living'],'','R1: the passage partition is removed conditionally, opening the former passage into the living area. R14 holds the coordinated R10 opening in the stair-side partition from y = 3.20 to y = 5.20: cut away to +2.10 m, retained above as a plastered header to the 2.85 m slab soffit. A full-height opening is not assumed and needs separate structural and architectural verification. Nothing is built against that wall any more - R14 moves the TV joinery across the stairwell into the bay under the lower/west flight, so from the living room you look through the opening, under the header, to the fitted composition about 1.40 m beyond. Nothing projects into the open living connection. Beyond y = 5.20 the wall still opens directly onto the basin nook through the 0.90 m archway, with no doors. The living floor is open. Independent rear access is retained.',3],
  ['g-bed','ground','Bedroom 1 / southwest',plan.dimensions.room_boxes_m['g-bed'],'','Bed head faces south. R18: 1500 x 550 mm fitted wardrobe with 400 mm loft, narrow paired doors, and a lift-up storage bed base. R20: oak main doors, ivory lofts and sides. 7 Nov 2026: one tall three-panel rear window, 1.50 x 1.90 m from +0.30 m, with oak pelmet; the side window beside the wardrobe is removed. Private sliding access to Ensuite 1; entrance from the level stair passage.',3],
  ['g-bath','ground','Ensuite 1',plan.dimensions.room_boxes_m['g-bath'],'','WC, basin and shower; accessible only from Bedroom 1.',3],
@@ -66,7 +66,7 @@ export function openingsFor(level){
    if(c.op==='opening'&&x===3.1&&y===6.6)kind='surface-slider';
    if(c.op==='door'&&c.kwargs?.leaf===false)kind='surface-slider';
   }
-  return {x,y,w,t,axis,sill,height,kind,assumed,swing,hinge,box:axis==='h'?[x,y,x+w,y+t]:[x,y,x+t,y+w]};
+  return {x,y,w,t,axis,sill,height,kind,assumed,swing,hinge,...(c.kwargs?.flat?{flat:true}:{}),box:axis==='h'?[x,y,x+w,y+t]:[x,y,x+t,y+w]};
  });
  return level==='ground'?[...openings,...storageWallOpenings]:openings;
 }

@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-23",
+ "request": "Owner: remake every remaining old look photograph with Gemini, all with one same look.",
+ "method": "Owner runs each PROMPT.txt in the free Gemini web app with only model-view.png attached. Every prompt shares the LOOK and light paragraphs of make_folders.py.",
+ "cameras": "model/scripts/interior-references.mjs --set photos; model/scripts/exterior-v2-guides.mjs --v1 for 14, 15, 17 and 18",
+ "layout_sha256": "9e47ec00f58d2d75effc3fc3a1aa3e2a893d7fa300a816b20081d7a21846ae7a",
+ "status": "waiting for the owner",
+ "views": {
+  "02-living-wide.png": {
+   "batch": 1,
+   "guide_sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+   "prompt_sha256": "039ab0c9ac7dfa6c208f4f125f525e4098846ac66f2ce5c899841e18cdae878c"
+  },
+  "02-living-evening.png": {
+   "batch": 1,
+   "guide_sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+   "prompt_sha256": "b1e13cb0f79769a193b5b71c22834fcbeba653cf7785fc2f814e8794e4fb92e0"
+  },
+  "02-ground-floor-overview-wide.png": {
+   "batch": 1,
+   "guide_sha256": "6a57f2345390a35fa930994550fcac006a01f9fdffd167bab81b6d08a4c6d430",
+   "prompt_sha256": "95f989f2c58a14f08ba352d121a0d4e72ea7ac640b9e3ab5656559411db39e00"
+  },
+  "16-dining-wide.png": {
+   "batch": 1,
+   "guide_sha256": "0cac61735596e5a0bccd43fa6ca8742919f4fb948e07e1cfabc75e457334d2ce",
+   "prompt_sha256": "5165437e44095395a0760857cafe7e46c3cc9041c0d3088f68146ab455c4dbcd"
+  },
+  "06-kitchen-wide.png": {
+   "batch": 2,
+   "guide_sha256": "e9db44c9468ceabb3009db8ef65f454a8314c90617f63249f5cf65ed4d3856ad",
+   "prompt_sha256": "51f2ad97ee041e73b6f2618a83c572a3786ab7268b12fb195aaaba2b4467947b"
+  },
+  "06-kitchen-opposite.png": {
+   "batch": 2,
+   "guide_sha256": "5e0788199baff8c4ccac3fda6e7c2771a20a32f6bbeae0a5c23f096c59b5dc04",
+   "prompt_sha256": "48fdd6ea143ddb97e83c21d7e7c48fbcfd89cb25ccdba056a8301daaff3f5e0c",
+   "status": "placed"
+  },
+  "06-kitchen-detail.png": {
+   "batch": 2,
+   "guide_sha256": "075128e8d2b07e0270433233443d47d795ec5f0ed42daf7b53a9a8002dd8fb0a",
+   "prompt_sha256": "d02dcc206a6c0ac02cc559fa507739ce1661309f2cf96c99b9bd96d61fb3937c"
+  },
+  "07-bedroom1-wide.png": {
+   "batch": 3,
+   "guide_sha256": "9aa681bedf07ddd9d65dbed54339c9489ce1e257567686adaff8e7911e657ecd",
+   "prompt_sha256": "8895691275a6df55e91400d34d2e2ee108dd8fdea2444e37e1b1a767483d6eb8"
+  },
+  "07-bedroom1-opposite.png": {
+   "batch": 3,
+   "guide_sha256": "54e80d3506c4f61f3f5c4d6efe5bcfe31d42f8ce3719f5656737c1be6aa8007b",
+   "prompt_sha256": "6d385822addd73574d638903c27fa3b97f4dd7886dea9fed3b2b2c944cf8dfcd"
+  },
+  "07-bedroom1-detail.png": {
+   "batch": 3,
+   "guide_sha256": "ebbea7ba7f207ee414a454d676d9df7f4659164b4b0d5281d5738011930ea75f",
+   "prompt_sha256": "609057afd8282f43f0f3083a73c6f7115d431f9635859e29832f126e97e92ee5"
+  },
+  "08-bedroom2-wide.png": {
+   "batch": 3,
+   "guide_sha256": "47e36882678998ae2356cb71b719c03c33aa968d1d5ed10d75791e02fd02b875",
+   "prompt_sha256": "9de83cb7169d25175a637fe7e76c098f1082f0773eb731af9dae5af3cd9488e9"
+  },
+  "08-bedroom2-detail.png": {
+   "batch": 3,
+   "guide_sha256": "66afa8c950fec3f84154cb0cd4fb021aca1de4e1c482c6c424385da8d3fb496b",
+   "prompt_sha256": "f1f8d4cbb6e7a23450f8d674bd2ee2d1e6274ca01ca8f639437cc62886a5d834"
+  },
+  "09-bedroom3-wide.png": {
+   "batch": 3,
+   "guide_sha256": "e754fdbd75816f8b7edddec78c18749871d50a714fd9c16309670f178222105c",
+   "prompt_sha256": "eaa4f3645ba79621dcfd21f77fa5bc7e754ba3f4ab3695d0cd7f43b20be08cfc"
+  },
+  "09-bedroom3-opposite.png": {
+   "batch": 3,
+   "guide_sha256": "0d85b9b93f5bad07a0de440a677d1d4f71f6055e4da1537f3bca76a2c0ef8948",
+   "prompt_sha256": "7fe2b46b50c757e7e5b739f368b65e1139506441514f3edeb6135b988447e24b"
+  },
+  "09-bedroom3-detail.png": {
+   "batch": 3,
+   "guide_sha256": "452b1bb0c29d4b3e36d803b3caa3de9f9be4106b5c2438798a5949c31387ba27",
+   "prompt_sha256": "b4961b6151240c7a2a995a92f5958ecb1b6ecd5d0546d79da95ca409f10b8c56"
+  },
+  "10-study-wide.png": {
+   "batch": 4,
+   "guide_sha256": "5825d860e8a8e83e46562367e6efaf9ad55263bd3c963886c5431b9159c29f16",
+   "prompt_sha256": "17a13fe1fd34443aaf2206676363b0a9e6c4651eb5eb5893fad1703955bd9c62"
+  },
+  "10-study-storage.png": {
+   "batch": 4,
+   "guide_sha256": "8bbff5bfc07a333378567ec47da4b0d6749726cbf85cd4c10076d5cbbbf19a7f",
+   "prompt_sha256": "2dccb244944731e044db5b9d4f305d91d4e686decba56a8004f2d7f328c601e4"
+  },
+  "03-stair-tv-wide.png": {
+   "batch": 4,
+   "guide_sha256": "b89929663a9fb25aa636f1cdb343b3c6afd6f99c1b4b1072a9d6fc27a556c20e",
+   "prompt_sha256": "842b1c7003f53b6ef03b8d0c0fe3c2588de239514f7a01e81f89b8e6c63e628b",
+   "status": "placed"
+  },
+  "04-storage-wide.png": {
+   "batch": 4,
+   "guide_sha256": "ee1dc08fa21bfdebe97f02471d217c30f8d8f8f383084d6467de82ae854766ee",
+   "prompt_sha256": "28c83951cbfc789e33a8608b61ae8640d629b6161629d5406df62da25bbbf2fc",
+   "status": "placed"
+  },
+  "05-wash-wide.png": {
+   "batch": 4,
+   "guide_sha256": "f86fe83a787f1a34432064c2080705f2f716d7d46981faeb0f70d4b5c874540a",
+   "prompt_sha256": "0d00ac56e67e2cce04b222a7f37eb475abba123c81db5ea3fdbe0695e3946e90",
+   "status": "placed"
+  },
+  "11-bathroom1-wide.png": {
+   "batch": 5,
+   "guide_sha256": "002fcbe46f1be29d0c226641901658126454233dada8cad5ea4e55375c672abb",
+   "prompt_sha256": "b3ac5f8cac2b16297eb8e3d0e252e40335518909a4515355b8c5cfc93ed68dd2"
+  },
+  "12-bathroom2-wide.png": {
+   "batch": 5,
+   "guide_sha256": "411531f20d6e3ba18110afca80c70e42b5b0eed4a898daa672321115a91359d6",
+   "prompt_sha256": "3fdea912b13762d2a7cbae5b276e44d6eb1889980aab759aaf2d9bbfaeeeb930"
+  },
+  "13-bathroom3-wide.png": {
+   "batch": 5,
+   "guide_sha256": "d44c869d113593ee48d46a9427ecebe0800ebe22855e7e223922153fbcd2ed65",
+   "prompt_sha256": "a4a09abcd43be4fe50412bf022760e02f104c3d48686724e7cf4c22442436820"
+  },
+  "14-balcony-wide.png": {
+   "batch": 6,
+   "guide_sha256": "4e74bbb365bd8f1fe2c19386e8e0cfca280a1d57b469c2ffaa35dccba4aa299d",
+   "prompt_sha256": "17cb4da15b10dc2cf3ef5d9efb1203e5800bcf89baa0a206bc27b9ad42fbcad3"
+  },
+  "17-front-gallery-wide.png": {
+   "batch": 6,
+   "guide_sha256": "6a2c2146173a2e99e750c95e581492eeaae9e0f5317adbd81ea1df7065925175",
+   "prompt_sha256": "e7a5e2faf03276ff30f16077fdba9cbf88c6e21ba89edadb2b74f6ca31b6964d"
+  },
+  "18-rear-gallery-wide.png": {
+   "batch": 6,
+   "guide_sha256": "fbc5903868720e3f66ad373aac5173e2d2be62bde678298cb5d05858a9f3176e",
+   "prompt_sha256": "84fce8f99e327415576d0ad73a15377b32abf16d5a007520acf0be84babd7626"
+  },
+  "15-terrace-evening-opposite.png": {
+   "batch": 6,
+   "guide_sha256": "cdb5dcac39ef38d4d867a380e2d6a38525490889fa2227f2b44cbb4fbf0c63d9",
+   "prompt_sha256": "f59a098ceb1b63747c4bdc874186995feaee21b05a5b4c1eaf8d16eb7a78b376"
+  }
+ }
+}

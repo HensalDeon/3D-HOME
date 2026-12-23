@@ -1,0 +1,29 @@
+Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.
+
+The attached image is an exact 3D render of the living room of a real house, looking to the dining place behind an open shelf. Turn it into a photorealistic early evening interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.
+
+MOST IMPORTANT: this is a SMALL room. Do NOT widen it. The open shelf stands between the sofa and the table and hides most of the dining table. It is NOT a wall: the warm light of the dining lamp glows softly through the cane panels and the open squares.
+
+THE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:
+- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.
+- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.
+- Metal, handles, window frames and horizontal window bars = matte charcoal black.
+- Fabric = oatmeal and ivory linen with a visible weave.
+- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.
+
+IN THIS PICTURE:
+- The tall open shelf between the sofa and the dining table = muted oak, on a low oak cabinet with small doors. It has 4 rows of 3 squares. EIGHT squares are CLOSED with a panel of natural woven cane webbing (the filled yellow squares in the render) and FOUR are OPEN right through. From the top:
+  Row 1 (top): open, CANE, open.
+  Row 2: CANE, open, CANE.
+  Row 3: CANE, CANE, CANE.
+  Row 4 (bottom): CANE, open, CANE.
+  Every closed square is filled with cane from edge to edge. Never leave one of them open. Put a few things only in the four open squares: one trailing green plant, two plain clay or ivory vases, a few books. Nothing stands in front of the cane.
+- The round ball = a woven cane globe lamp hanging over the dining table. It is switched on.
+- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.
+- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many as in the render: one bar on each step. The handrail is one joined line that turns the corner on two slim posts; no piece of it floats. The grey-green shapes under the stair are plain ivory plaster.
+- The TV wall under the stair = a muted oak panel, a slim black TV, open oak shelves and a long low cabinet with plain greige fronts, with a soft warm light strip under it.
+- The basin at the end = an oak cabinet with a pale stone top, a black tap, an oak-framed mirror and one small black wall light.
+
+LIGHT: early evening. Deep blue dusk outside the windows, and small warm lamps (2700 K) inside. The walls still look warm ivory in the lamp light, not orange. Clear detail in the shadows.
+
+No people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.

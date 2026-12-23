@@ -7,7 +7,7 @@ import fitout from './fitout-layout.json' with {type:'json'};
 import finishes from './finishes.json' with {type:'json'};
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
-import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingScreen,windowRoomSide} from './fitout-joinery.js';
+import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingDivider,windowRoomSide} from './fitout-joinery.js';
 import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE} from './geometry.js';
 export function createHouse(){
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
@@ -23,7 +23,7 @@ export function createHouse(){
  // R20 exterior and fit-out finishes from fitout-layout.json, which the drawings read too.
  Object.assign(materials,{wood:mat(fitout.exterior.timber,{roughness:.75},'timber'),grain:mat(fitout.exterior.timberGrain),pave:mat(fitout.exterior.paving,{roughness:.95},'paver'),
   rearDoor:mat(fitout.exterior.rearDoor,{roughness:.6}),louvre:mat(fitout.exterior.timber,{metalness:.2,roughness:.6}),
-  bathFloor:mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
+  bathFloor:mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),caneWeb:mat(fitout.living.divider.caneColour,{roughness:.85},'cane'),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
  materials.tile=materials.bathFloor;
  const bedAccents=Object.fromEntries(Object.entries(finishes.bedAccents).filter(([k])=>k!=='basis').map(([k,c])=>[k,mat(c,{roughness:.95},'fabric')]));
  const V=(x,h,y)=>new THREE.Vector3(x-3,h,4.85-y);
@@ -72,7 +72,7 @@ export function createHouse(){
   if(glass)box(g,Math.min(x0,x1)-.009,Math.min(y0,y1)-.009,Math.max(x0,x1)+.009,Math.max(y0,y1)+.009,z+.12,z+height-.04,materials.glass);
  }
  function opening(g,o,z,facade=false){
-  const {x,y,w,t,axis,sill,height,kind,swing,hinge}=o,h=z+sill;
+  const {x,y,w,t,axis,sill,height,kind,swing,hinge,flat}=o,h=z+sill;
   if(kind==='opening'||kind==='joinery')return;
   const isDoor=kind==='door'||kind==='pocket'||kind==='surface-slider',m=kind==='obscured'?materials.obscured:materials.glass;
   const frame=(start,end,low,high,material=materials.dark)=> axis==='h'?box(g,x+start,y+t*.35,x+end,y+t*.65,low,high,material):box(g,x+t*.35,y+start,x+t*.65,y+end,low,high,material);
@@ -93,11 +93,14 @@ export function createHouse(){
     const hx=axis==='h'?(hinge==='lo'?x:x+w):(swing>0?x+t:x),hy=axis==='h'?(swing>0?y+t:y):(hinge==='lo'?y:y+w);
     // R20: the rear work-area door is charcoal; the front door and internal leaves stay oak.
     const leaf=axis==='h'&&y>=8.2&&z<1?materials.rearDoor:materials.oak;
-    if(axis==='h')box(g,hx-.02,Math.min(hy,hy+swing*w),hx+.02,Math.max(hy,hy+swing*w),h,h+height-.035,leaf);
+    // 23 Dec 2026: a `flat` leaf folds back 180 degrees and is shown parked on the wall beside the opening.
+    if(flat){const far=hinge==='lo'?hx-w:hx+w;box(g,Math.min(hx,far),Math.min(hy+swing*.02,hy+swing*.06),Math.max(hx,far),Math.max(hy+swing*.02,hy+swing*.06),h,h+height-.035,leaf).name='folded door leaf';
+     const hand=hinge==='lo'?far+.06:far-.16;box(g,hand,Math.min(hy+swing*.06,hy+swing*.10),hand+.10,Math.max(hy+swing*.06,hy+swing*.10),h+1.0,h+1.025,materials.noir).name='folded door handle';}
+    else if(axis==='h')box(g,hx-.02,Math.min(hy,hy+swing*w),hx+.02,Math.max(hy,hy+swing*w),h,h+height-.035,leaf);
     else box(g,Math.min(hx,hx+swing*w),hy-.02,Math.max(hx,hx+swing*w),hy+.02,h,h+height-.035,leaf);
     const pts=[];const start=axis==='h'?(hinge==='lo'?0:Math.PI):(hinge==='lo'?Math.PI/2:-Math.PI/2);
     const end=axis==='h'?(swing>0?Math.PI/2:-Math.PI/2):(swing>0?0:Math.PI);
-    let delta=end-start;if(delta>Math.PI)delta-=2*Math.PI;if(delta< -Math.PI)delta+=2*Math.PI;
+    let delta=end-start;if(delta>Math.PI)delta-=2*Math.PI;if(delta< -Math.PI)delta+=2*Math.PI;if(flat)delta*=2;
     for(let i=0;i<=18;i++){const a=start+delta*i/18;pts.push([hx+Math.cos(a)*w,hy+Math.sin(a)*w,z+.016]);}line(g,pts,'#9aa68c',true);
    }
    return;
@@ -164,7 +167,7 @@ export function createHouse(){
  }
  function furniture(g,level,z){
   const f=new THREE.Group();g.add(f);furnitureGroups.push(f);
-  function chair(x,y,w=.45,face='y0',seat=materials.fabric){const start=f.children.length;soft(f,x-w/2,y-w/2,x+w/2,y+w/2,z+.34,z+.44,seat,seat===materials.oak?.012:.03);box(f,x-w/2,y+w/2-.065,x+w/2,y+w/2,z+.40,z+.80,materials.oak);for(const a of [-1,1])for(const b of [-1,1])rod(f,[x+a*(w/2-.045),y+b*(w/2-.045),z],[x+a*(w/2-.045),y+b*(w/2-.045),z+.35],.025,materials.oak);if(face!=='y0'){const g=new THREE.Group();g.name='Tailoring chair';g.position.copy(V(x,z,y));f.add(g);for(const o of f.children.slice(start,-1))g.attach(o);g.rotation.y=face==='x0'?-Math.PI/2:Math.PI/2;}}
+  function chair(x,y,w=.45,face='y0',seat=materials.fabric){const start=f.children.length;soft(f,x-w/2,y-w/2,x+w/2,y+w/2-.055,z+.34,z+.44,seat,seat===materials.oak?.012:.03);box(f,x-w/2,y+w/2-.065,x+w/2,y+w/2,z+.34,z+.80,materials.oak);for(const a of [-1,1])for(const b of [-1,1])rod(f,[x+a*(w/2-.045),y+b*(w/2-.045),z],[x+a*(w/2-.045),y+b*(w/2-.045),z+.35],.025,materials.oak);if(face!=='y0'){const g=new THREE.Group();g.name='Tailoring chair';g.position.copy(V(x,z,y));f.add(g);for(const o of f.children.slice(start,-1))g.attach(o);g.rotation.y=face==='x0'?-Math.PI/2:Math.PI/2;}}
   // R20 ensuite basin: wall-hung oak vanity, stone counter, under-counter bowl and a mirror cabinet,
   // all inside the published basin footprint. Kitchen and work-area sinks keep the plain basin.
   function vanity(x,y,w,d,axis){
@@ -195,7 +198,7 @@ export function createHouse(){
    if(c.op==='shower'){const[x0,y0,x1,y1]=a;box(f,x0,y0,x1,y1,z+.006,z+.04,materials.tile);
     // R20 recessed tiled niche on the back wall and a slim linear drain along the entry edge.
     const n=fitout.bathrooms.niche;box(f,x0+.3,y1-.006,x0+.3+n.width,y1,z+n.bottom,z+n.bottom+n.height,materials.beige);
-    box(f,x0+.05,y0+.03,x1-.05,y0+.07,z+.04,z+.044,materials.metal);box(f,x0+.6,y0-.015,x1,y0,z+.04,z+1.95,materials.glass);rod(f,[x0+.2,y1-.06,z+1],[x0+.2,y1-.06,z+2.05],.018,materials.metal).name='shower riser';rod(f,[x0+.2,y1-.06,z+2.05],[x0+.2,y1-.26,z+2.05],.025,materials.metal).name='shower arm';cylinder(f,x0+.2,y1-.26,z+2.01,z+2.05,.075,materials.metal).name='shower head';}
+    box(f,x0+.05,y0+.03,x1-.05,y0+.07,z+.04,z+.044,materials.metal);box(f,x0+.6,y0-.015,x1,y0,z+.04,z+1.95,materials.glass).name='shower glass';rod(f,[x0+.2,y1-.06,z+1],[x0+.2,y1-.06,z+2.05],.018,materials.metal).name='shower riser';rod(f,[x0+.2,y1-.06,z+2.05],[x0+.2,y1-.26,z+2.05],.025,materials.metal).name='shower arm';cylinder(f,x0+.2,y1-.26,z+2.01,z+2.05,.075,materials.metal).name='shower head';}
    if(c.op==='wc'){
     const[x,y,,projection,width]=a;
     if(projection){
@@ -222,10 +225,13 @@ export function createHouse(){
    addWindowDressing({parent:f,level,z,openings:openingsFor(level),rooms:rooms.filter(r=>r.level===level),storageBoxes,box,materials:{...materials,oak:pelmetOak}});
   }
   if(level==='ground'){
-   for(const b of [[.15,.22,3.1,.82],[2.5,.82,3.1,1.3],[3.25,8.5,4.4,8.95]]){box(f,...b,z,z+.84,materials.oak);box(f,...b,z+.84,z+.9,materials.stone);}
+   for(const b of [fitout.kitchen.base.main,[3.25,8.5,4.4,8.95]]){const kitchen=b===fitout.kitchen.base.main,lift=kitchen?.08:0;
+    // 23 Dec 2026: the kitchen base units stand on the same recessed charcoal plinth as the pantry.
+    if(kitchen)box(f,b[0],b[1],b[2],b[3]-.03,z,z+.08,materials.noir).name='kitchen base plinth';
+    box(f,...b,z+lift,z+.84,materials.oak);box(f,...b,z+.84,z+.9,materials.stone).name=kitchen?'sink run counter main':'';}
    box(f,.7,.29,1.32,.72,z+.905,z+.93,materials.dark);for(const x of [.86,1.16])cylinder(f,x,.49,z+.93,z+.94,.09,materials.metal);
    // R20: oak uppers, ivory loft bridge, end-wall pantry, housed fridge and inclined hood.
-   addKitchenJoinery({parent:f,z,box,materials});
+   addKitchenJoinery({parent:f,z,box,rod,materials});
    box(f,3.25,8.95,3.85,9.55,z,z+.86,materials.white);const drum=new THREE.Mesh(new THREE.CylinderGeometry(.20,.20,.02,24),materials.dark);drum.rotation.z=Math.PI/2;drum.position.copy(V(3.86,z+.43,9.25));f.add(drum);
    // Sofa: corner sofa with chaise, built in fitout-joinery.js from fitout-layout.json.
    // R14 joinery, under the lower flight. Geometry comes from under-stair-layout.json, which the
@@ -265,7 +271,7 @@ export function createHouse(){
    box(wash,b[2]-.11,b[1]+.04,b[2]-.05,b[1]+.10,z+fin.vanity.counter[1],z+fin.vanity.counter[1]+.14,materials.linen);
    // 15 Dec 2026: 1.50 m table for six between two benches, cane pendant, coffee table.
    addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});
-   addLivingScreen({parent:f,z,box,materials});
+   addLivingDivider({parent:f,z,box,materials});
    
   }else if(level==='first'){
    const work=new THREE.Group();work.name='Tailoring workbenches';f.add(work);
@@ -400,12 +406,17 @@ export function createHouse(){
    box(stairGroup,1.15,trimmerY-FIN,2.05,trimmerY,z+16*rise-FIN,z+17*rise-FIN,materials.stone);
    const lowerStart=3.2,lowerFirst=level==='ground'?6:4;
    rod(stairGroup,[1.07,lowerStart,z+lowerFirst*rise+.9],[1.07,lowerEnd,z+landingRiser*rise+.9],.019,materials.dark);
-   for(let i=0;i<(level==='ground'?6:8);i++)rod(stairGroup,[1.07,3.3+i*.25,z+(lowerFirst+i)*rise],[1.07,3.3+i*.25,z+(lowerFirst+i)*rise+.9],.012,materials.dark);
+   // 23 Dec 2026: each bar runs up to the sloping handrail; the tops had stopped 70 mm below it.
+   for(let i=0;i<(level==='ground'?6:8);i++){const y=3.3+i*.25,top=lowerFirst*rise+(landingRiser-lowerFirst)*rise*(y-lowerStart)/(lowerEnd-lowerStart)+.9;
+    rod(stairGroup,[1.07,y,z+(lowerFirst+i)*rise],[1.07,y,z+top],.012,materials.dark).name='lower flight bar';}
    if(level==='ground'){
     rod(stairGroup,[1.30,3.21,z+4*rise+.9],[1.05,3.21,z+5*rise+.9],.019,materials.dark);
+    // 23 Dec 2026: two corner posts carry this short rail; it hung in the air. The second one also meets the flight's rail.
+    rod(stairGroup,[1.30,3.21,z+4*rise],[1.30,3.21,z+4*rise+.9],.012,materials.dark).name='stair corner post';rod(stairGroup,[1.05,3.21,z+5*rise],[1.05,3.21,z+6*rise+.9],.012,materials.dark).name='stair corner post';
     rail(stairGroup,1.07,4.7,1.07,5.2,z+landingRiser*rise,.9);
    }
    if(level==='first')rod(stairGroup,[1.55,3.21,z+rise+.9],[1.05,3.21,z+3*rise+.9],.019,materials.dark);
+   if(level==='first'){rod(stairGroup,[1.55,3.21,z+rise],[1.55,3.21,z+rise+.9],.012,materials.dark).name='stair corner post';rod(stairGroup,[1.05,3.21,z+3*rise],[1.05,3.21,z+4*rise+.9],.012,materials.dark).name='stair corner post';}
    rod(stairGroup,[1.13,5.2,z+(landingRiser+1)*rise+.9],[1.13,trimmerY,z+3.9],.019,materials.dark);
    for(let i=0;i<upperCount;i++)rod(stairGroup,[1.13,5.07-i*.25,z+(landingRiser+1+i)*rise],[1.13,5.07-i*.25,z+(landingRiser+1+i)*rise+.9],.012,materials.dark);
    rail(stairGroup,1.06,5.2,1.14,5.2,z+landingRiser*rise,.9);

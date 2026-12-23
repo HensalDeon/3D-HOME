@@ -5,7 +5,7 @@ import * as THREE from 'three';
 // All dimensions are metres in plan coordinates; z is the level datum.
 const group=(parent,name)=>{const g=new THREE.Group();g.name=name;parent.add(g);return g;};
 
-export function addKitchenJoinery({parent,z,box,materials}){
+export function addKitchenJoinery({parent,z,box,rod,materials}){
  const k=layout.kitchen,g=group(parent,'R20 kitchen uppers, lofts, pantry, fridge housing and hood');
  for(const b of k.uppers.boxes)box(g,...b,z+k.uppers.bottom,z+k.uppers.top-.003,materials.oak).name='oak upper cupboard';
  // Warm concealed strip under the north (sink-wall) uppers only.
@@ -15,6 +15,14 @@ export function addKitchenJoinery({parent,z,box,materials}){
  box(g,p[0]+.03,p[1]+.02,p[2]-.03,p[3]-.02,z,z+.08,materials.noir).name='pantry plinth';
  box(g,...p,z+.08,z+k.pantry.top,materials.oak).name='shallow full-height pantry';
  const half=(p[1]+p[3])/2;box(g,p[2],half-.002,p[2]+.001,half+.002,z+.1,z+k.pantry.top-.02,materials.noir);
+ // 23 Dec 2026: the sink run goes on to an angled end that the opening door swings past, and a slim
+ // full-height cupboard fills the rest up to the passage wall (owner decision).
+ const kb=k.base,run=kb.sinkRun,prism=(pts,lo,hi,m,name)=>{const o=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(pts.map(([x,y])=>new THREE.Vector2(x-3,y))),{depth:hi-lo,bevelEnabled:false}),m);o.rotation.x=-Math.PI/2;o.position.set(0,z+lo,4.85);o.castShadow=o.receiveShadow=true;o.name=name;g.add(o);};
+ prism([[2.53,.79],[2.53,1.387],[2.912,1.69],[3.1,1.69],[3.1,.79]],0,.08,materials.noir,'sink run plinth');prism(run,.08,kb.top-kb.counter,materials.oak,'sink run base');prism(run,kb.top-kb.counter,kb.top,materials.stone,'sink run counter');
+ const sk=kb.sink,[tx,ty]=kb.tap;box(g,...sk,z+kb.top,z+kb.top+.003,materials.metal).name='kitchen sink rim';box(g,sk[0]+.02,sk[1]+.02,sk[2]-.02,sk[3]-.02,z+kb.top+.003,z+kb.top+.005,materials.dark).name='kitchen sink bowl';
+ rod(g,[tx,ty,z+kb.top],[tx,ty,z+kb.top+.30],.013,materials.metal).name='kitchen tap';rod(g,[tx,ty,z+kb.top+.30],[tx-.20,ty,z+kb.top+.30],.013,materials.metal).name='kitchen tap spout';
+ const su=k.slimUnit,sb=su.box;box(g,sb[0]+.03,sb[1],sb[2],sb[3],z,z+.08,materials.noir).name='slim cupboard plinth';box(g,...sb,z+.08,z+su.top,materials.oak).name='slim cupboard';
+ box(g,sb[0]-.012,sb[1]+.03,sb[0],sb[1]+.045,z+1.0,z+1.2,materials.noir).name='slim cupboard pull';
  // Fridge housing: two flush oak side panels to the loft, fridge standing in the niche between.
  const f=k.fridgeHousing.box,t=k.fridgeHousing.panel;
  for(const b of [[f[0],f[1],f[2],f[1]+t],[f[0],f[3]-t,f[2],f[3]]])box(g,...b,z,z+k.fridgeHousing.top,materials.oak).name='fridge housing side panel';
@@ -165,14 +173,22 @@ export function addWindowDressing({parent,level,z,openings,rooms,storageBoxes,bo
  return g;
 }
 
-// Rectangular oak slatted divider between the sofa and the dining table (accepted 25 Oct 2026).
-export function addLivingScreen({parent,z,box,materials}){
- const s=layout.living.screen,[x0,y0,x1,y1]=s.box,f=s.frame,g=group(parent,'Living/dining slatted screen');
- const top=z+s.height;
- for(const [a,b] of [[x0,x0+f],[x1-f,x1]])box(g,a,y0,b,y1,z,top,materials.oak).name='screen frame post';
- for(const [lo,hi] of [[z,z+f],[top-f,top]])box(g,x0,y0,x1,y1,lo,hi,materials.oak).name='screen frame rail';
- const [sw,sd]=s.slat,cy=(y0+y1)/2;
- for(let x=x0+f+s.gap;x+sw<=x1-f-s.gap+1e-9;x+=sw+s.gap)box(g,x,cy-sd/2,x+sw,cy+sd/2,z+f,top-f,materials.oak).name='screen slat';
+// 23 Dec 2026 (owner decision): open oak shelves with cane panels between the sofa and the dining table. Replaces the slatted screen of 25 Oct.
+export function addLivingDivider({parent,z,box,materials}){
+ const s=layout.living.divider,[x0,y0,x1,y1]=s.box,t=s.board,b=s.base,d=b.doors,g=group(parent,'Living/dining cane shelf divider');
+ box(g,x0+.03,y0+.03,x1,y1-.02,z,z+b.plinth,materials.noir).name='divider plinth';
+ box(g,x0,y0,x1,y1,z+b.plinth,z+b.top-b.worktop,materials.oak).name='divider cabinet';
+ box(g,x0-.01,y0-.01,x1,y1+.01,z+b.top-b.worktop,z+b.top,materials.oak).name='divider cabinet top';
+ // Narrow doors on the free part only; the sofa arm stands in front of the rest.
+ const w=(d.to-d.from)/d.count,lo=z+b.plinth+.012,hi=z+b.top-b.worktop-.012;
+ for(let i=0;i<d.count;i++)box(g,d.from+i*w+.003,y0-d.thickness,d.from+(i+1)*w-.003,y0,lo,hi,materials.oak).name='divider door';
+ for(let i=0;i<d.count;i+=2)box(g,d.from+(i+1)*w-.02,y0-d.thickness-.012,d.from+(i+1)*w+.02,y0-d.thickness,hi-.07,hi-.055,materials.noir).name='divider door pull';
+ // The free end is cut at an angle, so the end sofa seat sees the whole TV past it.
+ const e=s.endCut;for(const x of s.uprights)box(g,x,x===x0?e.backY:y0+.01,x+t,y1-.01,z+b.top,z+s.height,materials.oak).name='divider upright';
+ const plank=new THREE.Shape([[e.frontX,y0+.01],[x1,y0+.01],[x1,y1-.01],[x0,y1-.01],[x0,e.backY]].map(([x,y])=>new THREE.Vector2(x-3,y)));
+ for(const h of s.shelves){const o=new THREE.Mesh(new THREE.ExtrudeGeometry(plank,{depth:t,bevelEnabled:false}),materials.oak);o.rotation.x=-Math.PI/2;o.position.set(0,z+h,4.85);o.castShadow=o.receiveShadow=true;o.name='divider shelf';g.add(o);}
+ const ym=(y0+y1)/2,floor=[b.top,...s.shelves.slice(0,-1).map(h=>h+t)];
+ for(const [i,j] of s.cane)box(g,s.uprights[i]+t,ym-s.caneThickness/2,s.uprights[i+1],ym+s.caneThickness/2,z+floor[j],z+s.shelves[j],materials.caneWeb).name='divider cane panel';
  return g;
 }
 

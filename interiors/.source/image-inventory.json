@@ -34,26 +34,26 @@
   {
     "file": "03-stair-tv-wide.png",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
-    "sha256": "04b607f477069720e9631ec93f3cab3e426c948ec0c02a992db30fcffeb821ff"
+    "sha256": "b681e8bde133930337c1f9f76a4f9649b5be0f9798f0cef433f3731b7721c800"
   },
   {
     "file": "04-storage-wide.png",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
-    "sha256": "bde6597ba03b610cac4ebe888e623256fa5a2f16578f43c2d3a333b18891835a"
+    "sha256": "461096f566b1f0de12e5d93c909c3f8fce18ede9c3779db028c28efd026c8b2a"
   },
   {
     "file": "05-wash-wide.png",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
-    "sha256": "4cd1bac7847b1c843b35406d914d06d1dff1271c6c0eace82a35b35d0a024e2b"
+    "sha256": "852f97b3b45ac70d671a21c92b1485cb68df9bb7d0a6cc46d31b28493bf14ac5"
   },
   {
     "file": "06-kitchen-detail.png",
@@ -66,10 +66,10 @@
   {
     "file": "06-kitchen-opposite.png",
     "size": [
-      1536,
-      1024
+      1248,
+      832
     ],
-    "sha256": "38a665d3d9aae5901e5d5e8aa4dc2f23cac36126dff2c87ea9cce979b2599b99"
+    "sha256": "353b24221238302fd7cadac285cad08952399353e83a7e26d44c6edf8ce0edfd"
   },
   {
     "file": "06-kitchen-wide.png",
@@ -114,10 +114,10 @@
   {
     "file": "08-bedroom2-opposite.png",
     "size": [
-      1536,
-      1024
+      1248,
+      832
     ],
-    "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda"
+    "sha256": "73f3fdce08a6b49bb23f1c02262bdc67dbac84ffb1f09c6ed04a1af9433a3c33"
   },
   {
     "file": "08-bedroom2-wide.png",
@@ -154,10 +154,10 @@
   {
     "file": "10-passage-wide.png",
     "size": [
-      1451,
-      1084
+      1248,
+      832
     ],
-    "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414"
+    "sha256": "ab2ad794dd7ef836450d05d2d383072b23e6b1dfe812638bf93cddf4f0ac7530"
   },
   {
     "file": "10-study-storage.png",
@@ -210,17 +210,17 @@
   {
     "file": "15-terrace-wide.png",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
-    "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af"
+    "sha256": "cfa9f2d4b6441d8310fbfe2dbad996e38912a9ead1902abc02e297c1d6824992"
   },
   {
     "file": "15-terrace-evening.png",
-    "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+    "sha256": "2218bd919b8069475fd93cc1b3aab8ab2fa5e0460722791109d836ac33572c28",
     "size": [
-      1531,
-      1027
+      1248,
+      832
     ],
     "variant_of": "15-terrace-wide.png",
     "is_default": false

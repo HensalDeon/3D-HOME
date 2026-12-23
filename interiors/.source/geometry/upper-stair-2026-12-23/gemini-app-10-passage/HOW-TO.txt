@@ -1,0 +1,7 @@
+Photo: 10-passage-wide.png
+
+1. Open gemini.google.com and start a NEW chat.
+2. Attach only model-view.png from this folder. Do not attach the old photo.
+3. Paste everything in PROMPT.txt and send it.
+4. Download the picture at full size and save it in this folder as result.png.
+5. Tell Claude it is there. If you try again, save the next one as result-2.png.

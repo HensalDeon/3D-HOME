@@ -1,0 +1,17 @@
+Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.
+
+The attached image is an exact 3D render of the first-floor passage of a real, compact house in Kerala. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, and the same position, size and outline of every wall, door, window, step, guard and piece of furniture. Do not add, remove, move or resize anything architectural.
+
+MOST IMPORTANT: the passage is NARROW. Do NOT widen it. On the right, a stair starts with two low steps and a small square corner landing beside the study, then climbs along the right-hand wall towards the camera. Keep exactly the steps the render shows, going the same way.
+
+Turn the flat colours into real materials:
+- Walls and ceiling = warm ivory plaster. Floor = large matte sandy stone tiles.
+- Steps and landing = pale sandy stone. The grey underside of the stair = smooth ivory plaster.
+- The guard in front = slim black upright bars with a muted oak top rail. The black bars under the stair = the same slim black bars. The dark sloping rails = slim black handrails.
+- The black-striped rectangles = charcoal framed windows with horizontal charcoal grill bars and green trees outside. A woven blind may cover the top of the far one.
+- The far room = a small study: oak work tables with oak chairs, three small black sewing machines, thin oak wall shelves, and a tall plain ivory cabinet with short black pulls.
+- On the empty left wall, one tall oak-framed abstract print in clay, sage and sand.
+
+LIGHT: soft warm daylight from the windows.
+
+No people, no text, no logos. True material scale, natural colour, crisp straight verticals, a real camera photo.

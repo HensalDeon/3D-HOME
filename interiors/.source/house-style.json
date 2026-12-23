@@ -73,13 +73,13 @@
     {
       "file": "images/06-kitchen-opposite.png",
       "group": "Kitchen",
-      "role": "Only left-window oak reveal and horizontal bars added. Original single visible sash division/cropped opening retained; original hood/underside lights, fridge proportions/handles/housing, cupboards/niche/props, straight wall, counter/runner and camera visually retained. No pelmet/curtains.",
-      "sha256": "38a665d3d9aae5901e5d5e8aa4dc2f23cac36126dff2c87ea9cce979b2599b99",
+      "role": "Traced from a render of the model; every main outline lies on it. Hob under the window, slim charcoal hood, pantry doors and the fridge in its oak housing. The changed sink run and door are behind the camera.",
+      "sha256": "353b24221238302fd7cadac285cad08952399353e83a7e26d44c6edf8ce0edfd",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Reverse kitchen floor matched to pale sandy soft-matte stone, reducing veining and reflected fridge/window glare while keeping diffuse sunlight. Honed counters, hob/hood, oak storage/ivory lofts, open bay, fridge/housing, straight wall and runner visually retained.",
       "appliance_revision": "2026-10-24-user-selected-original",
       "appliance_role": "Exact original built-in imagegen output explicitly selected by the user in the attached image. Copied byte-for-byte, with no local compositing, door-proportion remapping, crop, resize or further generation. Supersedes the assistant-composited opposite view.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "one-look-2026-12-23"
     },
     {
       "file": "images/16-dining-wide.png",
@@ -134,12 +134,12 @@
     {
       "file": "images/08-bedroom2-opposite.png",
       "group": "Master bedroom",
-      "role": "Foreground wardrobe-side window/curtains removed; distant study has three tall panels, horizontal bars and original Roman blind without pelmet/drapery. Bedroom furniture, peg rail, passage and floor retained visually.",
-      "sha256": "3950a7f0039b6b1d1a5297edd78ba094b607aa653031653f58b35710f619bfda",
+      "role": "Traced from the model. Through the open door you see the passage, the straight black guard and the study window; the old return flight is gone. Wardrobe, sliding ensuite door and bed match the model. The peg rail, shirt, pillows and throw are staging. Small Gemini mark at the lower right.",
+      "sha256": "73f3fdce08a6b49bb23f1c02262bdc67dbac84ffb1f09c6ed04a1af9433a3c33",
       "revision": "R19",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Existing bedroom plank direction retained, with a paler, less saturated matte oak finish and reduced reflective glare. Planks stop at the bedroom threshold; passage retains sandy stone. Wardrobe, peg rail/shirt, bed, curtains, open entry door and distant tailoring view visually retained.",
-      "presentation_revision": "2026-11-07-window-pelmet-grill-and-door-edit"
+      "presentation_revision": "2026-12-23-upper-stair-gemini"
     },
     {
       "file": "images/09-bedroom3-wide.png",
@@ -188,12 +188,12 @@
     {
       "file": "images/10-passage-wide.png",
       "group": "Passage and gallery",
-      "role": "Continuous ivory stair wall above the passage, with the tall barred study window and Roman blind in the distance.",
-      "sha256": "10e83a83d7cec3815ac163b414cf1c9ba941f27a9fe9351ec957c2753c7a9414",
+      "role": "Traced from the model. Shows the new upper stair: two steps, the corner landing and the flight turning up the south wall, with slim black rails and the oak-topped guard along the open stairwell. The passage has its true 0.90 m width. The study window, its tables, chairs and tall cupboard sit where the model has them. The framed print, blind and machines are staging. Small Gemini mark at the lower right.",
+      "sha256": "ab2ad794dd7ef836450d05d2d383072b23e6b1dfe812638bf93cddf4f0ac7530",
       "revision": "R19",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Passage stone floor matched to the living matte appearance, without the prior bright reflective band. Fine paired grooves added to visible stone treads. Stair/guard geometry, oak rails, picture/light and distant study benches/chairs/machines/window visually retained.",
-      "presentation_revision": "2026-12-16-stair-window-interiors"
+      "presentation_revision": "2026-12-23-upper-stair-gemini"
     },
     {
       "file": "images/17-front-gallery-wide.png",
@@ -241,9 +241,9 @@
     {
       "file": "images/15-terrace-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Daylight terrace with the screened tank yard, taller rear guard and the later-phase pergola.",
-      "sha256": "45bd625fef2127a5352b8203d9519b18ddb9b412fdd790180ae2c3fe8b0ed2af",
-      "presentation_revision": "2026-12-18-terrace-water-yard"
+      "role": "Traced from the model. The stair-room door is shut, so the wrong steps behind it are gone. Two wall lights, tank-yard gate and screen, L bench, planters, higher guard and the later-phase pergola match the model. The chair, rug, string lights and plants are staging. Small Gemini mark at the lower right.",
+      "sha256": "cfa9f2d4b6441d8310fbfe2dbad996e38912a9ead1902abc02e297c1d6824992",
+      "presentation_revision": "2026-12-23-upper-stair-gemini"
     },
     {
       "file": "images/02-living-wide.png",
@@ -320,7 +320,8 @@
       1536,
       1024
     ],
-    "scope": "Rectangular oak screen placed at the shortened sofa arm and longer dining table. Furniture layout follows the 15 December design."
+    "scope": "Rectangular oak screen placed at the shortened sofa arm and longer dining table. Furniture layout follows the 15 December design.",
+    "superseded": "23 Dec 2026: replaced by the cane shelf divider (living.divider in model/src/fitout-layout.json). The photographs are being made again."
   },
   "window_reference": {
     "path": "images/07-bedroom1-wide.png",
@@ -416,7 +417,7 @@
       "design": "The terrace views show the screened 1,000 litre water-tank yard, a closed slatted access gate, the relocated planters and the higher guard beside the bench. The dusk views show the warm wall, bench and low-level lighting now included in the model and drawings. The daylight view shows the pergola for the later phase.",
       "image": "images/15-terrace-evening.png",
       "variant_of": "images/15-terrace-wide.png",
-      "sha256": "f83e5839f1fba72bc891c51f43a2d0713414ebe50175281c153342bf64e79b11",
+      "sha256": "2218bd919b8069475fd93cc1b3aab8ab2fa5e0460722791109d836ac33572c28",
       "prompt_key": "terrace_water_yard_generation_history",
       "status": "assistant-reviewed",
       "user_acceptance": "pending",

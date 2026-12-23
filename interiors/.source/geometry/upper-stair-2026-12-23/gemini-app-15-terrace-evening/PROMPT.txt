@@ -1,0 +1,21 @@
+Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.
+
+The attached image is an exact 3D render of the roof terrace of a real house in Kerala. Turn it into a photorealistic dusk photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, and the same position, size and outline of every wall, door, window, step, guard and piece of furniture. Do not add, remove, move or resize anything architectural.
+
+MOST IMPORTANT: the oak door at the left is CLOSED, flat in its opening, exactly as in the render. Do not open it. Do not show any stairs or room behind it.
+
+Turn the flat colours into real materials:
+- White wall and white roof edge = warm ivory-white render. The brown wall at the far left = upright natural honey-oak boards, with the edge of a small dark window.
+- The brown door = a plain closed honey-oak door in a slim frame, with a small black lever handle where the render shows it.
+- The two small black boxes on the wall = charcoal up-and-down wall lights. The low black boxes = small hooded floor lights.
+- The brown gate and screen behind the wall = upright honey-oak slats in a black frame, closed. Do not show any water tank.
+- The seat along the back = an L-shaped ivory bench with a slim cushion. The small table has a pale top on one black leg, with woven rope chairs where the render shows chairs.
+- The green balls in round pots = lush potted palms in pale stone pots. The green block at the right = agaves in a low ivory planter box.
+- Black bars = slim black railings, the same height as in the render, higher at the back than at the right.
+- Floor = large pale sandy stone tiles. A flat woven rug may lie under the table.
+- Outside = coconut palms and green trees below the sky.
+- There is NO pergola, roof or shade over the table. Only open sky.
+
+LIGHT: calm Kerala dusk, deep blue sky fading to soft pink near the horizon. The two wall lights shine warm up and down the wall, the low floor lights glow, and a warm hidden light runs under the front edge of the bench.
+
+No people, no text, no logos. True material scale, natural colour, crisp straight verticals, a real camera photo.

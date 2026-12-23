@@ -9,7 +9,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A3, landscape
 from reportlab.lib.units import mm
 from reportlab.lib.colors import HexColor, Color, white, black
-from make_plans import Plan
+from make_plans import Plan, GREY_FURN
 
 ROOT = Path(__file__).resolve().parent
 STORAGE = json.loads((ROOT.parents[2] / 'model/src/storage-layout.json').read_text())
@@ -372,19 +372,20 @@ def bedroom(p,floor):
 def ground(p):
  outer(p,'GF');stair(p,'GF');bedroom(p,'GF');bathroom(p,'GF')
  # SE kitchen with east-facing cook and separate sink on north counter.
- p.rect(.15,.22,3.1,.82);p.rect(2.5,.82,3.1,1.30)
+ kb=FITOUT['kitchen']['base'];p.rect(*kb['main'])
+ for a,b in zip(kb['sinkRun'],kb['sinkRun'][1:]):p.line(*a,*b,GREY_FURN,.4)
  p.rect(.70,.29,1.32,.72)
  for x in [.86,1.16]:p.circle(x,.49,.09)
  p.polyline([(1.01,1.20),(1.01,.80)],TEAL,.5,True)
  p.text(1.07,1.35,'FACE EAST',5,col=TEAL)
- p.basin(3.075,1.06,.40,.45,'x1')
+ p.rect(*kb['sink']);p.circle((kb['sink'][0]+kb['sink'][2])/2,(kb['sink'][1]+kb['sink'][3])/2,.05)
  kitchen_fitout(p)
  # Door moved off the living-facing wall onto the passage wall, so cooking odours
  # vent through the service corridor rather than straight into the sitting/dining room.
- # 23 Dec 2026: hinged on the north side (x = 2.90), as in photographs 06; the leaf parks beside the end of the
- # sink run. Hinged on the south side it left only 0.38 m between the open leaf and that counter end.
- p.door(2.10,2.15,.80,INTERNAL,'h',-1,'hi')
- label(p,1.78,1.83,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
+ # 23 Dec 2026, owner decision: hinged on the south side (x = 2.10) and folded back flat on the free wall
+ # beside it, so the sink run could grow to the passage wall (fitout kitchen.door, base and slimUnit).
+ p.door(2.10,2.15,.80,INTERNAL,'h',-1,'lo',flat=True)
+ label(p,1.78,1.68,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
  # Indicative store/wash nook in the tallest part of the void under the rising
  # flight, near the mid-landing; headroom tapers toward the ground-floor entry,
  # so treat as a study item pending a stair section check.
@@ -407,9 +408,12 @@ def ground(p):
  ct=FITOUT['living']['coffeeTable'];p.circle(*ct['centre'],ct['radius'])
  dn=FITOUT['dining'];p.rect(*dn['table']);p.rect(*dn['bench'])
  p.rect(*dn['roomBench'])
- # Slatted oak divider between sofa and dining (accepted 25 Oct 2026 photographs).
- scr=FITOUT['living']['screen']['box'];p.rect(*scr,INK,.4)
- for i in range(1,9):xx=scr[0]+i*(scr[2]-scr[0])/9;p.line(xx,scr[1],xx,scr[3],MUTED,.25)
+ # 23 Dec 2026: open oak shelves with cane panels between sofa and dining (owner decision), in
+ # place of the slatted screen. The middle line is the cane, the cross lines the uprights.
+ dv=FITOUT['living']['divider'];db=dv['box'];p.rect(*db,INK,.45);ym=(db[1]+db[3])/2
+ ec=dv['endCut'];p.line(ec['frontX'],db[1],db[0],ec['backY'],MUTED,.3)  # shelves cut back at the free end, for the TV sight line
+ for a,b in zip(dv['uprights'],dv['uprights'][1:]):p.line(a+dv['board'],ym,b,ym,MUTED,.3)
+ for u in dv['uprights'][1:-1]:p.line(u,db[1],u,db[3],MUTED,.3);p.line(u+dv['board'],db[1],u+dv['board'],db[3],MUTED,.3)
  label(p,4.62,5.70,'DINING','OPEN WITH LIVING')
  p.text(5.20,7.3,'REAR ROUTE 1.165',5.5,rot=90,col=MUTED)
  p.chair(4.65,.65,.45);p.chair(5.32,.65,.45)
@@ -436,6 +440,7 @@ def kitchen_fitout(p):
  k=FITOUT['kitchen'];pb=k['pantry']['box'];mid=(pb[1]+pb[3])/2
  p.rect(*pb);p.line(pb[0],mid,pb[2],mid,MUTED,.3)
  p.text(.33,1.16,'PANTRY 350',3.6,rot=90,col=TEAL)
+ p.rect(*k['slimUnit']['box']);p.text(3.02,1.935,'SLIM 200',3.2,rot=90,col=TEAL)
  f=k['fridgeHousing']['box'];t=k['fridgeHousing']['panel']
  p.rect(*f);p.rect(f[0],f[1]+t,f[2]-.02,f[3]-t,MUTED,.3);p.text(.47,1.8,'FR',6)
  for b in k['uppers']['boxes']:p.rect(*b,MUTED,.35,dash=[1.5,1.5])
@@ -872,6 +877,19 @@ def validate():
  wc=FITOUT['exterior']['workCanopy'];assert wc['box'][3]>=9.70+3*.28 and wc['box'][0]<=4.6 and wc['box'][2]>=5.7
  assert wc['top']-wc['thickness']-wc['drip']['height']>=2.2 and wc['box'][2]<=W
  wa=wc['wallAbove'];assert wa['top']==2.85 and abs(wa['box'][3]-wc['box'][1])<1e-9 and wa['box'][0]==3.25 and wa['box'][2]==5.78  # closes the opening, jamb to jamb
+ # 23 Dec 2026: the cane shelf divider stands between the sofa arm and the table, reaches the north
+ # wall, leaves the walkway beside the room-side bench free and keeps 0.70 m open to the ceiling.
+ dv=FITOUT['living']['divider'];db=dv['box'];sf=FITOUT['living']['sofa'];dn=FITOUT['dining']
+ assert sf['arm'][3]<db[1] and db[3]<dn['table'][1] and db[0]>=dn['roomBench'][0]+.1 and abs(db[2]-room_boxes('GF')['living'][2])<1e-6
+ assert dv['height']<=2.85-.7 and dv['base']['doors']['to']<=sf['arm'][0]
+ # 23 Dec 2026: the kitchen door folds back 180 degrees. Nothing stands inside its swing, and the wall it parks on is free.
+ k=FITOUT['kitchen'];hinge=(2.10,2.15)
+ def off(a,b):
+  dx,dy=b[0]-a[0],b[1]-a[1];u=max(0,min(1,((hinge[0]-a[0])*dx+(hinge[1]-a[1])*dy)/(dx*dx+dy*dy)));return ((a[0]+u*dx-hinge[0])**2+(a[1]+u*dy-hinge[1])**2)**.5
+ run=k['base']['sinkRun'];assert min(off(a,b) for a,b in zip(run,run[1:]))>=.83
+ for b in k['uppers']['boxes']+[k['slimUnit']['box'],k['pantry']['box'],k['fridgeHousing']['box']]:
+  x=max(b[0],min(hinge[0],b[2]));y=max(b[1],min(hinge[1],b[3]));assert ((x-hinge[0])**2+(y-hinge[1])**2)**.5>=.8-1e-9
+ assert k['fridgeHousing']['box'][2]<=2.10-.80-.45 and k['slimUnit']['box'][0]>=2.10+.80-1e-9
  # Frames project as sunshades, but leave most of each yard open.
  assert .3<=FITOUT['exterior']['facadeFrames']['projection']<=.75
  # R17 checks geometry at junctions, circulation and fixture clearances.

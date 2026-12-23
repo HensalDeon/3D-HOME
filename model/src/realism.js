@@ -84,6 +84,12 @@ function makeTextures(anisotropy){
   for(let i=0;i<128;i+=2){x.fillStyle=`rgba(90,75,55,${.04+r()*.05})`;x.fillRect(i,0,1,128);x.fillRect(0,i,128,1);}speckle(x,128,128,r,500,.08);
   tex.fabric={map:texture(c,[10,10],anisotropy)};
  }
+ { // Cane webbing of the living/dining divider: small open holes in a pale weave, about 15 mm apart.
+  const [c,x]=surface(128,128,'#f8f5ee');x.strokeStyle='rgba(120,90,50,.35)';x.lineWidth=2;
+  for(let i=0;i<128;i+=16){x.beginPath();x.moveTo(i,0);x.lineTo(i,128);x.moveTo(0,i);x.lineTo(128,i);x.stroke();}
+  x.fillStyle='rgba(70,50,28,.75)';for(const a of [32,96])for(const b of [32,96]){x.beginPath();x.arc(a,b,13,0,7);x.fill();}
+  tex.cane={map:texture(c,[1/.03,1/.03],anisotropy)};
+ }
  { // Lawn: dense small variation instead of a flat green board.
   const [c,x]=surface(256,256,'#f2f4ec'),r=random(20);mottle(x,256,256,r,90,22,.12);speckle(x,256,256,r,4000,.14);
   tex.grass={map:texture(c,[1/1.5,1/1.5],anisotropy)};

@@ -837,13 +837,25 @@ test('master balcony door opens outward and its leaf sweeps only the drying balc
  assert.ok(sweep[2]<fitout.rearScreen.box[0],'clear of the louvre screen');
 });
 
-test('living/dining slatted screen keeps the walkway, the window and the TV view clear',()=>{
- const sc=fitout.living.screen,d=fitout.dining;
- assert.ok(sc.box[0]>d.roomBench[2],'clear of the room-side bench and walkway');
- assert.ok(sc.box[3]<d.table[1]&&sc.box[1]>fitout.living.sofa.arm[3],'between sofa arm and table');
- const north=openingsFor('ground').find(o=>o.axis==='v'&&o.x>5&&o.kind==='window');
- assert.ok(north.x-sc.box[2]>=fitout.windows.clearZone,'stops short of the window wall');
- assert.ok(sc.height<2.85-.3,'gap below the ceiling');
+test('the cane shelf divider hides the diners, keeps the TV in view and leaves the ways open',()=>{
+ // 23 Dec 2026: owner decision. It replaces the slatted screen, which left about 65% of the diners in plain view.
+ const dv=fitout.living.divider,[x0,y0,x1,y1]=dv.box,d=fitout.dining,sf=fitout.living.sofa,ct=fitout.living.coffeeTable;
+ assert.ok(y1<d.table[1]&&y1<d.roomBench[1]&&y0>sf.arm[3],'between sofa arm and table');
+ assert.ok(x0>=d.roomBench[0],'clear of the walkway beside the room-side bench');near(x1,plan.dimensions.room_boxes_m['g-living'][2]);
+ const north=openingsFor('ground').find(o=>o.axis==='v'&&o.x>5&&o.kind==='window');assert.ok(y1<north.y,'beside the window, not in front of it');
+ assert.ok(dv.height<=2.85-.7,'open above');near(dv.shelves.at(-1)+dv.board,dv.height);
+ // Doors: only where the sofa does not stand in front, and an open leaf misses the coffee table.
+ const doors=dv.base.doors,leaf=(doors.to-doors.from)/doors.count;assert.ok(doors.to<=sf.arm[0]);
+ assert.ok(y0-doors.thickness-leaf>ct.centre[1]+ct.radius,'doors open clear of the coffee table');
+ assert.ok(dv.cane.length<=8,'at least four openings stay open, so it does not read as a wall');
+ const h=createHouse();h.root.updateMatrixWorld(true);const g=h.root.getObjectByName('Living/dining cane shelf divider');assert.ok(g&&!h.root.getObjectByName('Living/dining slatted screen'));
+ const z=LEVELS.ground,ray=new Raycaster(),blocked=(e,t)=>{const a=h.V(e[0],z+e[1],e[2]),b=h.V(t[0],z+t[1],t[2]).sub(a),L=b.length();ray.set(a,b.normalize());ray.far=L-.02;return ray.intersectObject(g,true).length>0;};
+ // Six seated diners, head to table, seen from three seated places.
+ const diners=[],tv=[];for(const x of [4.38,5.47])for(const y of [4.05,4.5,4.95])for(const dx of [-.16,-.08,0,.08,.16])for(const u of [.8,.9,1,1.1,1.2,1.27])if(u<1.05||Math.abs(dx)<.1)diners.push([x,u,y+dx]);
+ const s=revision.tv.screen;for(const y of [s.box[1],s.center,s.box[3]])for(const u of [s.bottom,s.centerHeight,s.top])tv.push([s.box[2]+.01,u,y]);
+ for(const [name,eye,most] of [['end seat',[5.45,1.10,3.1],.15],['middle seat',[5.45,1.10,2.43],.15],['chaise',[4.7,1.12,1.65],.15]]){
+  const seen=diners.filter(t=>!blocked(eye,t)).length/diners.length;assert.ok(seen<=most,`${name} sees ${Math.round(seen*100)}% of the diners`);
+  assert.ok(tv.every(t=>!blocked(eye,t)),`${name} sees the whole TV`);}
 });
 test('stair windows are clear of the flights, stacked and hooded',()=>{
  // 15 Dec 2026: no tread or landing beside a stair window may rise above its sill.
@@ -1123,9 +1135,9 @@ test('the guided tour walks every stop on foot in both looks, and walls, rails a
 
 // 23 Dec 2026: owner review of the sit-out corner against photograph 21, and of the kitchen door.
 // The ground frame's north leg stands straight in a charcoal planter on a white base beside the steps, the corner
-// pier between frame and jaali is charcoal (no white strip), and the kitchen door hinges on the north side as in
-// photographs 06, so the way into the kitchen is no longer pinched to 0.38 m by the open leaf.
-test('the sit-out corner matches photograph 21 and the kitchen door opens clear of the counter',async()=>{
+// pier between frame and jaali is charcoal (no white strip). The kitchen door was hinged on the north side then;
+// later the same day the owner moved it to the south side, folded back flat on the wall (next test).
+test('the sit-out corner matches photograph 21',()=>{
  const h=createHouse(),pl=fitout.exterior.sitoutPlanter,pier=fitout.exterior.sitoutScreen.pier,g=facadeProfiles.ground,end=g.segments.at(-1);
  assert.equal(end[0],'L','north leg ends straight, with no curl at its foot');near(end[1],g.segments.at(-2)[5]);
  assert.ok(end[2]<pl.top,'the leg ends inside the planter');
@@ -1138,13 +1150,35 @@ test('the sit-out corner matches photograph 21 and the kitchen door opens clear 
  assert.ok(skin.max.x+3<ENVELOPE.ground[2],'the north face stays white');
  // The new look has neither: its own block screen stands in that corner.
  const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('sit-out planter'),undefined);
- // Kitchen door: hinged at x = 2.90, the open leaf beside the sink-run end, and a walker can get past it.
+});
+
+// 23 Dec 2026: owner decision. The kitchen door hinges on the south side (x = 2.10) and folds back 180 degrees flat on
+// the wall beside it, so the sink run could grow to an angled end with a slim cupboard up to the passage wall.
+test('the kitchen door folds flat on the wall and the longer sink run stays clear of it',async()=>{
+ const h=createHouse(),k=fitout.kitchen,g=h.levels.ground;
  const d=openingsFor('ground').find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.y-2.15)<1e-6&&Math.abs(o.x-2.1)<1e-6);
- assert.ok(d);assert.equal(d.hinge,'hi');assert.equal(d.swing,-1);
+ assert.ok(d);assert.equal(d.hinge,'lo');assert.equal(d.swing,-1);assert.equal(d.flat,true);
+ // Parked leaf: against the wall, off the doorway, and nothing in the room behind or through it.
+ const leaf=planBounds(g.getObjectByName('folded door leaf'));near(leaf[3],2.10);near(leaf[0],1.30);assert.ok(leaf[4]<=2.15&&leaf[1]>=2.05,'flat on the wall');
+ for(const n of ['sink run base','sink run counter','kitchen sink rim','kitchen tap','slim cupboard'])assert.ok(g.getObjectByName(n),n);
+ // Every fitted piece stands outside the 0.80 m half circle the leaf sweeps, and the doorway itself is free.
+ const hinge=[2.10,2.15],gap=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],u=Math.max(0,Math.min(1,((hinge[0]-a[0])*dx+(hinge[1]-a[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(a[0]+u*dx-hinge[0],a[1]+u*dy-hinge[1]);};
+ const run=k.base.sinkRun;for(let i=1;i<run.length;i++)assert.ok(gap(run[i-1],run[i])>=.83,`counter edge ${i} is ${gap(run[i-1],run[i]).toFixed(3)} m from the hinge`);
+ for(const b of [k.slimUnit.box,k.pantry.box,k.fridgeHousing.box,...k.uppers.boxes])assert.ok(Math.hypot(Math.max(b[0],Math.min(hinge[0],b[2]))-hinge[0],Math.max(b[1],Math.min(hinge[1],b[3]))-hinge[1])>=.8-1e-6,`${b} is in the way of the door`);
+ assert.ok(k.slimUnit.box[0]>=d.x+d.w-1e-9,'the slim cupboard stands beside the doorway, not in it');
+ // The basin sits on the counter with a rim all round, and the run is longer than the 0.48 m it was.
+ const sk=k.base.sink;assert.ok(sk[0]>run[0][0]+.05&&sk[2]<3.1-.05&&sk[1]>.82&&sk[3]<run[1][1]);assert.ok(run[3][1]-.82>=.9-1e-9);
  const {createWalker,toWorld,toPlan}=await import('../src/walk.js');h.dimensions.visible=false;h.structuralFrame.visible=false;h.arrivalStair.visible=false;
  const w=createWalker(h.root,{skip:[h.dimensions,h.siteDimensions,h.roofDimensions,h.structuralFrame]});w.refresh();
- let p=w.settle(toWorld(2.5,2.7,LEVELS.ground));for(const [x,y] of [[2.5,2.0],[2.3,1.6],[1.6,1.15]]){p=w.toward(p,toWorld(x,y),10);}
+ let p=w.settle(toWorld(2.5,2.7,LEVELS.ground));for(const [x,y] of [[2.5,2.0],[2.2,1.5],[1.6,1.15]]){p=w.toward(p,toWorld(x,y),10);}
  const at=toPlan(p);assert.ok(Math.hypot(at.x-1.6,at.y-1.15)<.03,`walker reaches the middle of the kitchen (${JSON.stringify(at)})`);
+});
+
+// 23 Dec 2026: the short handrail round the stair corner hung in the air, and the picture tool copied it as a floating
+// bar. Two slim posts now carry it on each floor, standing on the steps.
+test('the corner handrail stands on posts',()=>{
+ const h=createHouse(),found=[];h.root.traverse(o=>{if(o.name==='stair corner post')found.push(new Box3().setFromObject(o));});
+ assert.equal(new Set(found.map(b=>b.min.toArray().map(v=>v.toFixed(3)).join())).size,4,'two on each floor (the first-floor flight is also kept as the arrival copy)');for(const b of found)assert.ok(b.max.y-b.min.y>.85,'post reaches from step to rail');
 });
 
 // 23 Dec 2026: owner check of the old look against photograph 19 (with 21 and 15-terrace-evening-opposite).

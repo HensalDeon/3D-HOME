@@ -6,6 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {createHouse} from '../src/house.js';
 import {applyExteriorV2,planBounds} from '../src/exterior-v2.js';
 import {openingsFor} from '../src/geometry.js';
+import fitout from '../src/fitout-layout.json' with {type:'json'};
 const opt=n=>{const i=process.argv.indexOf(n);return i<0?undefined:process.argv[i+1];};
 const out=opt('--out')??new URL('../../drawings/exterior-v2/.source/guides/views',import.meta.url).pathname;
 // eye and at are plan x, plan y, height; at sets the heading only. z is the height range seen at the distance of `at`.
@@ -27,7 +28,7 @@ const PHOTOS=[
  // Front gallery, 1.03 m wide. `props` are the loose things in photograph 17: runner and curtain. The bench, ledge and mirror are in the model since 23 Dec 2026.
  {id:'17-front-gallery-wide',eye:[3.12,2.12,FF+1.42],at:[5.83,1.75,FF+1.42],z:[FF-.5,FF+2.98],size:[1680,944],gallery:true,props:[
   [3.4,1.55,FF,5.2,2.15,FF+.01,'#c9ab7c'],[5.50,1.36,FF,5.80,1.42,FF+2.75,'#e6dccb']]},
- {id:'18-rear-gallery-wide',eye:[2.88,9.12,FF+1.5],at:[5.83,9.12,FF+1.5],z:[FF-.32,FF+3.22],near:.45,size:[1680,944]},
+ {id:'18-rear-gallery-wide',eye:[2.88,9.12,FF+1.5],at:[5.83,9.12,FF+1.5],z:[FF-.32,FF+3.22],near:.45,size:[1680,944],balcony:true},
 ];
 // 23 Dec 2026: old look cameras for photographs 21 and 01 at the house's true proportions (--v1 --view id). `shut` draws the
 // front door closed; `near` drops the road wall in front of the entrance. Kept apart so the earlier guides stay repeatable.
@@ -67,7 +68,7 @@ if(v1){const {root}=house,gone=[];root.remove(house.structuralFrame,house.dimens
 {const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));house.root.add(o);};
  add(-30,-30,-.3,30,-3,-.03,'#8d8f90');add(-30,-3,-.3,-2.72,40,-.03,'#a9b493');add(7.02,-3,-.3,30,40,-.03,'#a9b493');add(-2.72,13.82,-.3,7.02,40,-.03,'#a9b493');
  for(const [a,b] of [[7.02,16],[-16,-6.2]])add(a,-3,0,b,-2.85,1.3,'#ddd8cd');
- add(8.4,.5,0,16,10.5,3.1,'#e4e0d7');add(8.2,.3,3.1,16.2,10.7,3.35,'#cfcabf');add(-16,1,0,-7.2,11,3.1,'#e4e0d7');add(-16.2,.8,3.1,-7,11.2,3.35,'#cfcabf');}
+ const first=house.root.children.length;add(8.4,.5,0,16,10.5,3.1,'#e4e0d7');add(8.2,.3,3.1,16.2,10.7,3.35,'#cfcabf');add(-16,1,0,-7.2,11,3.1,'#e4e0d7');add(-16.2,.8,3.1,-7,11.2,3.35,'#cfcabf');for(const o of house.root.children.slice(first))o.name='neighbour house';}
 house.root.updateMatrixWorld(true);
 if(photos||PHOTOS.some(v=>v.id===opt('--view'))){const d=openingsFor('roof').find(o=>o.kind==='door'),leaves=[];
  house.levels.roof.traverse(o=>{if(!o.isMesh)return;const b=planBounds(o);if(b[0]>d.x+d.t-.06&&b[0]<d.x+d.t+.1&&b[3]-b[0]>.6&&b[4]-b[1]<.08&&b[5]-b[2]>1.8)leaves.push(o);});
@@ -86,6 +87,9 @@ if(v1&&TRUE.some(v=>v.garden&&v.id===opt('--view'))){const gone=[];
  for(const o of gone)o.parent.remove(o);
  const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));house.root.add(o);};
  for(const [a,b] of [[-2.7,-2.6],[6.9,7]]){add(a,13.8,0,b,20,1.45,'#ddd2c4');add(a-.02,13.8,1.45,b+.02,20,1.5,'#4a4d50');}house.root.updateMatrixWorld(true);}
+// 23 Dec 2026: the pergola is a later phase, so the evening terrace photographs leave it out (--no-pergola).
+if(process.argv.includes('--no-pergola')){const p=fitout.terrace.pergola.box,gone=[];house.levels.roof.traverse(o=>{if(!o.isMesh)return;const b=planBounds(o);
+ if(/^pergola/.test(o.name)||b[0]>=p[0]-.3&&b[1]>=p[1]-.3&&b[3]<=p[2]+.3&&b[4]<=p[3]+.3&&b[2]>RF+1.9)gone.push(o);});for(const o of gone)o.parent.remove(o);}
 const light=new Vector3(.35,.75,.55).normalize();
 await mkdir(out,{recursive:true});
 for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS,...TRUE].filter(v=>v.id===opt('--view')):VIEWS){
@@ -98,7 +102,8 @@ for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS,...TRUE].filter
  for(let i=0;i<w*hh;i++){rgb[i*3]=205;rgb[i*3+1]=222;rgb[i*3+2]=236;}
  let key=0;
  house.root.traverse(o=>{
-  if(!o.isMesh||o.material.transparent)return;if(view.hide){const b=planBounds(o);if(view.hide.test(o.name)||(b[4]<-1.7&&/^(jaali|rail)/.test(o.name)))return;}for(let p=o;p;p=p.parent)if(!p.visible)return;
+  // 23 Dec 2026: the rear balcony view leaves the neighbours out and draws the frosted vent glass solid, without the fan body that stands behind it in the room.
+  if(!o.isMesh||o.material.transparent&&!(view.balcony&&o.material===house.materials.obscured)||view.balcony&&/^(neighbour house|exhaust fan (housing|grille))$/.test(o.name))return;if(view.hide){const b=planBounds(o);if(view.hide.test(o.name)||(b[4]<-1.7&&/^(jaali|rail)/.test(o.name)))return;}for(let p=o;p;p=p.parent)if(!p.visible)return;
   const pos=o.geometry.attributes.position,ix=o.geometry.index?.array??Array.from({length:pos.count},(_,i)=>i),world=[],view3=[];
   for(let i=0;i<pos.count;i++){const p=new Vector3().fromBufferAttribute(pos,i).applyMatrix4(o.matrixWorld);world.push(p);view3.push(p.clone().applyMatrix4(cam.matrixWorldInverse));}
   key+=8;
@@ -107,13 +112,14 @@ for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS,...TRUE].filter
    const poly=[view3[ix[f]],view3[ix[f+1]],view3[ix[f+2]]],cl=[];
    for(let i=0;i<3;i++){const p=poly[i],q=poly[(i+1)%3],ip=p.z<-nr,iq=q.z<-nr;if(ip)cl.push(p);if(ip!==iq)cl.push(p.clone().lerp(q,(-nr-p.z)/(q.z-p.z)));}
    if(cl.length<3)continue;
-   const face=Math.abs(nrm.y)>.9?(nrm.y>0?1:2):Math.abs(nrm.x)>.9?(nrm.x>0?3:4):5,shade=.62+.38*Math.max(0,nrm.dot(light))+(face===2?-.05:0);
+   // 23 Dec 2026: the curved frames are one smooth piece, so no lines are traced across them.
+   const smooth=o.geometry.type==='ExtrudeGeometry',face=smooth?(Math.abs(nrm.z)>.9?6:5):Math.abs(nrm.y)>.9?(nrm.y>0?1:2):Math.abs(nrm.x)>.9?(nrm.x>0?3:4):5,shade=.62+.38*Math.max(0,nrm.dot(light))+(face===2?-.05:0);
    const c3=o.material.color.clone().multiplyScalar(shade).getHex(),R=c3>>16,G=c3>>8&255,B=c3&255;
    const pts=cl.map(v=>{const s=v.clone().applyMatrix4(proj);return [(s.x+1)*w/2,(1-s.y)*hh/2,-1/v.z];});
    for(let k=1;k<pts.length-1;k++){const [p,q,r]=[pts[0],pts[k],pts[k+1]],den=(q[1]-r[1])*(p[0]-r[0])+(r[0]-q[0])*(p[1]-r[1]);if(Math.abs(den)<1e-9)continue;
     const x0=Math.max(0,Math.floor(Math.min(p[0],q[0],r[0]))),x1=Math.min(w-1,Math.ceil(Math.max(p[0],q[0],r[0]))),y0=Math.max(0,Math.floor(Math.min(p[1],q[1],r[1]))),y1=Math.min(hh-1,Math.ceil(Math.max(p[1],q[1],r[1])));
     for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const u=((q[1]-r[1])*(x+.5-r[0])+(r[0]-q[0])*(y+.5-r[1]))/den,v=((r[1]-p[1])*(x+.5-r[0])+(p[0]-r[0])*(y+.5-r[1]))/den,s=1-u-v;if(u<0||v<0||s<0)continue;
-     const z=1/(u*p[2]+v*q[2]+s*r[2]),i=y*w+x;if(z>=depth[i]-1e-5)continue;depth[i]=z;id[i]=key+face;rgb[i*3]=R;rgb[i*3+1]=G;rgb[i*3+2]=B;}}
+     const z=1/(u*p[2]+v*q[2]+s*r[2]),i=y*w+x;if(z>=depth[i]-1e-5)continue;depth[i]=z;id[i]=(smooth?8e6+8*(o.material.id%1000):key)+face;rgb[i*3]=R;rgb[i*3+1]=G;rgb[i*3+2]=B;}}
   }});
  // The balcony glass, laid over what is behind it.
  const panes=[];house.root.traverse(o=>{if(o.userData.tint)panes.push(o);});

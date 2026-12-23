@@ -6,6 +6,14 @@
 - **Closed edges.** Bars beside the arrival floor (`guards.arrivalFloor`), a 1.10 m guard on the roof arrival (`guards.roofArrival`) and 20 mm stone plates at the slab cut.
 - **Both looks.** Plans, stair profile, framing plan and tour route updated; two new tests (63 in all). The corner landing's support and the slab edges are for the structural engineer. The old shape stays as level `baseline` for the historical option studies.
 
+**23 December 2026 cane shelf divider** (`living.divider` in `fitout-layout.json`, both looks). The owner wanted people at the table hidden from the living room, without something that looks like a wall, and chose this from three ideas. It replaces the slatted screen of 25 October.
+
+- **What it is.** Open muted-oak shelves on a low oak cabinet, 1.48 m long, 0.20 m deep and 2.145 m high, fixed to the north wall between the sofa arm and the table. Eight of the twelve openings have natural cane panels, four are open.
+- **What it does.** With empty shelves, 2 to 6% of six seated diners are in plain view from the sofa, against about 65% before. Standing inside the front door it is still about 44%, because the room-side bench is open to the walkway.
+- **Free end.** The shelves are cut at an angle there (`endCut`), so the end sofa seat still sees the whole TV.
+- **Doors.** Four narrow doors open clear of the coffee table; the part behind the sofa arm has a fixed panel.
+- **Tests.** Diners hidden, whole TV in view, walkway and window clear, doors clear, gap above. The joiner still has to detail the wall fixing. Plants, vases and books are staging.
+
 **23 December 2026 front gallery seat** (`fitout.gallerySeat`). The owner asked for the small sitting area in photograph 17 to be in the model: a wall-hung oak bench with a low back and cushion, an oak side ledge and a pebble-shaped mirror at the gallery's north end. It is built by `addGallerySeat()`, drawn on the first-floor plan, and shared by both looks. The gallery stays 0.82 m wide beside the ledge. Vase, lamp, loose cushions, throw, runner and curtain remain staging. One test (61 in all).
 
 **23 December 2026 wall above the rear work canopy** (`fitout.exterior.workCanopy.wallAbove`). The owner pointed out that wind could drive rain through the 0.45 m opening between the canopy and the slab, onto the back door, counter and washing machine. A 220 mm white wall now closes it across the full 2.53 m, from the canopy underside to the slab; the opening below stays 2.30 m high. Old look only. In the model, the rear elevation and `dimensions.json`. One test (60 in all).
@@ -23,6 +31,13 @@
 - **Front roof parapet** (`fitout.terrace.frontParapet`). The white front screen over the south 3.40 m stopped at +7.40 and the 1.10 m roof railing ran in front of it, so from the road it read as a picket fence. The screen is now itself the guard: a solid white parapet to +7.55 (1.10 m above the roof) with a 0.20 m charcoal coping and its two downlights under it, and the front railing starts at its north end (x = 3.40). Model, front elevation, roofline elevation and roof plan. On the roof plan it is drawn as a fill, because `extract_plan.py` turns roof `wall()` calls into full-height walls.
 - **Front wall lights** (`fitout.exterior.frontWallLights`). The two small charcoal up-and-down lights in photograph 19 are in the model and the front elevation: on the ground oak between the window and the door (x = 2.75) and on the first-floor oak strip right of the balcony frame (x = 5.80), both 1.65 m above their floor.
 - Both are old look only; the new look's drawings are unchanged pixel for pixel and its model drops the parts by name. One test (56 in all).
+
+**23 December 2026 kitchen door and sink run** (owner decision; supersedes the north-side hinge below).
+
+- The door hinges at x = 2.10 and folds back 180° flat on the passage wall, x = 1.30 to 2.10. It needs hinges that clear the frame and a magnetic holder.
+- The sink run grew from 0.48 m to 0.58 m at the front and 0.90 m at the wall. Its angled end stays at least 0.83 m from the hinge, for a 0.80 m leaf. A slim cupboard, 0.20 m deep and 0.43 m wide, takes the rest up to the passage wall.
+- The plan draws the parked leaf and the half-circle swing; `validate()` and a test check that nothing stands in it.
+- Also corrected in the model: posts under the short corner handrail, stair bars that stopped 70 mm short of the rail, wardrobe shelves that shared the outer face of the side panels, dark seams between doors, the chair backs and a plinth under the kitchen base units.
 
 **23 December 2026 sit-out corner and kitchen door** (owner review of a walk view against photograph 21).
 - **Corner pier.** The 0.22 m pier between the ground frame's north leg and the jaali was white render, so a white strip showed between them. Its sit-out face and front edge are now charcoal (`fitout.exterior.sitoutScreen.pier`), so the side reads as one charcoal wall from the frame back, as in photographs 01, 19 and 21. Its north face stays white.

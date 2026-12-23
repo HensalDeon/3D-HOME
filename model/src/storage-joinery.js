@@ -13,7 +13,9 @@ export function addStorageJoinery({parent,level,z,box,materials}){
    // One continuous right-angle carcass. No solid filler or shared internal end wall.
    const [front,side]=unit.segments;
    const [x0,y0,xj,yf]=front.box,[,,,y1]=side.box,x1=side.box[2];
-   const footprint=[[x0,y0,x1,yf],[xj,yf,x1,y1]];
+   // 23 Dec 2026: shelves and partitions stand inside the panels and behind the doors. They used to share the outer
+   // faces with them, which showed as broken oak strips on the ivory sides.
+   const footprint=[[x0+p,y0+p,x1-p,yf-p],[xj+p,yf-p,x1-p,y1-p]];
    for(const b of footprint){
     put(b,layout.plinth,layout.plinth+p,materials.oak,'base shelf');
     for(const h of [main-p,layout.loftTop-p])put(b,h,h+p,materials.oak,'top / loft shelf');
@@ -27,8 +29,8 @@ export function addStorageJoinery({parent,level,z,box,materials}){
    const span=a1-a0;
    // Panel-lined carcass, not a solid box; main shelves and loft cavity remain real voids.
    if(!corner){
-   put([x0,y0,x1,y1],layout.plinth,layout.plinth+p,materials.oak,'base shelf');
-   for(const h of [main-p,layout.loftTop-p])put([x0,y0,x1,y1],h,h+p,materials.oak,'top / loft shelf');
+   put([x0+p,y0+p,x1-p,y1-p],layout.plinth,layout.plinth+p,materials.oak,'base shelf');
+   for(const h of [main-p,layout.loftTop-p])put([x0+p,y0+p,x1-p,y1-p],h,h+p,materials.oak,'top / loft shelf');
    if(alongX){
     put([x0,y0,x0+p,y1],layout.plinth,layout.loftTop,materials.ivory,'end panel');
     put([x1-p,y0,x1,y1],layout.plinth,layout.loftTop,materials.ivory,'end panel');
@@ -42,7 +44,9 @@ export function addStorageJoinery({parent,level,z,box,materials}){
    const module=span/s.modules;
    for(let bay=0;bay<s.modules;bay++){
     const left=a0+module*bay,right=left+module;
-    if(bay){const b=alongX?[left-p/2,y0,x0+span*(bay/s.modules)+p/2,y1]:[x0,left-p/2,x1,left+p/2];put(b,layout.plinth,layout.loftTop,materials.oak,'internal partition');}
+    if(bay){const b=alongX?[left-p/2,y0+p,left+p/2,y1-p]:[x0+p,left-p/2,x1-p,left+p/2];put(b,layout.plinth,layout.loftTop,materials.oak,'internal partition');}
+    // 23 Dec 2026: a dark liner behind each gap, so the seams read as even shadow lines and not as glimpses of the shelves.
+    for(const at of bay?[left,left+module/2]:[left+module/2])put(alongX?[at-.006,y1-p,at+.006,y1-p+.003]:positive?[x1-p,at-.006,x1-p+.003,at+.006]:[x0+p-.003,at-.006,x0+p,at+.006],layout.plinth+.003,layout.loftTop-.003,materials.dark,'seam liner');
     // Two narrow leaves per bay reduce swing into the 625 mm bedside aisle.
     for(let leaf=0;leaf<2;leaf++){
      const a=left+leaf*module/2+.002,b=left+(leaf+1)*module/2-.002;

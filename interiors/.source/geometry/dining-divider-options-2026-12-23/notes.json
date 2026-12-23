@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-23",
+  "request": "Owner: a partial divider that hides people eating from the living room, does not look like a wall and is useful.",
+  "space": "Between the sofa arm (y = 3.50) and the table (y = 3.75), x = 4.30-5.80; 0.20 m deep at most.",
+  "diners_in_plain_view_percent": {
+    "columns": [
+      "sofa end seat",
+      "sofa middle seat",
+      "chaise",
+      "just inside front door"
+    ],
+    "now": [
+      65,
+      63,
+      73,
+      65
+    ],
+    "A ribbed glass": [
+      0,
+      0,
+      0,
+      47
+    ],
+    "B shelves and cane": [
+      2,
+      7,
+      15,
+      44
+    ],
+    "C angled fins": [
+      0,
+      0,
+      2,
+      77
+    ]
+  },
+  "tv_seen_from_sofa": "100 percent in all",
+  "status": "Owner chose B on 23 Dec 2026. Built with eight cane panels instead of seven and an angled free end; with empty shelves 2, 5, 6 and 44 percent of the diners are in plain view."
+}

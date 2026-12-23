@@ -1,16 +1,42 @@
 # Interior image register
 
-## Out of date: upper stair changed · 23 December 2026
+## Out of date: cane shelf divider and kitchen · 23 December 2026
 
-The stair to the roof now starts with two steps and a corner landing, for headroom on the ground stair.
+Open oak shelves with cane panels now stand between the sofa and the dining table, instead of the slatted screen.
 
 | View | What is out of date |
 |---|---|
-| [10-passage-wide.png](images/10-passage-wide.png) | Shows the old stair start and the longer return flight. |
-| [08-bedroom2-opposite.png](images/08-bedroom2-opposite.png) | Shows the old return flight through the open door. |
-| [15-terrace-wide.png](images/15-terrace-wide.png), [15-terrace-evening.png](images/15-terrace-evening.png) | Older fault: steps rise inside the open stair room, but the stair only goes down from the roof. |
+| [02-living-wide.png](images/02-living-wide.png), [02-living-evening.png](images/02-living-evening.png), [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png), [16-dining-wide.png](images/16-dining-wide.png) | Show the old slatted screen. |
+| [06-kitchen-wide.png](images/06-kitchen-wide.png), [06-kitchen-detail.png](images/06-kitchen-detail.png) | Show the door hinged on the other side, the shorter sink run and no slim cupboard. |
 
-Prompts for 10 and 08: [UPPER_STAIR_PROMPT.md](UPPER_STAIR_PROMPT.md). [Guides and audit](.source/geometry/upper-stair-2026-12-23/audit.json).
+## One look for every photo · in progress, 23 December 2026
+
+The owner wants every old look photo made with Gemini, all in the same look. The 23 that are left, including the six above, each have a folder with a model view and a prompt in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23); [HOW-TO.txt](.source/geometry/one-look-2026-12-23/HOW-TO.txt) gives the order. All prompts share one paragraph for materials and light. Several cameras moved, because the older photos drew the rooms larger than they are. [Audit](.source/geometry/one-look-2026-12-23/audit.json).
+
+### Placed so far
+
+The earlier photos are in Git (`416ea82`, `bc265a5` and `60e9ba6`).
+
+| View | Visual review |
+|---|---|
+| [03-stair-tv-wide.png](images/03-stair-tv-wide.png) | Matches its render. Retouched by hand: two posts added under the corner handrail, which the first model view had left hanging, and five extra thin bars taken out. |
+| [04-storage-wide.png](images/04-storage-wide.png) | Matches its render. Retouched by hand: the same two handrail posts added. |
+| [05-wash-wide.png](images/05-wash-wide.png) | Matches its render. |
+| [06-kitchen-opposite.png](images/06-kitchen-opposite.png) | Matches its render. The changed door and sink run are behind the camera. |
+
+Not placed: the first tries of 02-ground-floor-overview-wide and 02-living-evening left two cane panels open, the living view stretched the TV (a camera fault, now corrected), 02-living-wide was a second copy of the evening picture, and 06-kitchen-detail shows the old sink run. They are kept as `first-try.png` in their folders. Assistant visual review only; the owner has not recorded acceptance. [Prompts and hashes](.source/image-release.json) (`one_look_generation_history`).
+
+## Upper stair and terrace door, photos 10, 08 and 15 · 23 December 2026
+
+Made again by the owner in the Gemini web app, with only the model render attached. The earlier photos are in Git at `58b1c42`.
+
+| View | Visual review |
+|---|---|
+| [10-passage-wide.png](images/10-passage-wide.png) | Shows the new stair start: two steps, the corner landing and the flight along the south wall. The passage has its true width. |
+| [08-bedroom2-opposite.png](images/08-bedroom2-opposite.png) | The old return flight is gone from the open door; only the passage, its guard and the study window show. |
+| [15-terrace-wide.png](images/15-terrace-wide.png), [15-terrace-evening.png](images/15-terrace-evening.png) | The stair-room door is shut, so the wrong steps are gone. The daylight view shows the later-phase pergola; the evening view leaves it out. |
+
+Assistant visual review complete, by laying each photo over its render. The owner asked for the photos to be updated with these results on 23 Dec 2026. Each has the small Gemini mark at the lower right. [Prompts and hashes](.source/image-release.json) (`upper_stair_generation_history`). [Guides and audit](.source/geometry/upper-stair-2026-12-23/audit.json).
 
 ## Rear photos 20 and 22 in the blue dusk · 23 December 2026
 

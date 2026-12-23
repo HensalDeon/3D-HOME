@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "1ced804a929de5879cd7185d00fa0b0e556be063562a5357941898c8ca5c7885",
+  "source_sha256": "5b87b3f7c9c272bb7d0470e223a5a4d044a2d952fa7eab8aca05ff44212663a0",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -1105,12 +1105,50 @@
         "kwargs": {}
       },
       {
-        "op": "rect",
+        "op": "line",
         "args": [
           2.5,
           0.82,
+          2.5,
+          1.4,
+          "#727272",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          2.5,
+          1.4,
+          2.9,
+          1.72,
+          "#727272",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          2.9,
+          1.72,
           3.1,
-          1.3
+          1.72,
+          "#727272",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          3.1,
+          1.72,
+          3.1,
+          0.82,
+          "#727272",
+          0.4
         ],
         "kwargs": {}
       },
@@ -1174,13 +1212,21 @@
         }
       },
       {
-        "op": "basin",
+        "op": "rect",
         "args": [
-          3.075,
-          1.06,
-          0.4,
-          0.45,
-          "x1"
+          2.62,
+          0.86,
+          2.98,
+          1.28
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "circle",
+        "args": [
+          2.8,
+          1.07,
+          0.05
         ],
         "kwargs": {}
       },
@@ -1213,6 +1259,29 @@
           1.16,
           "PANTRY 350",
           3.6
+        ],
+        "kwargs": {
+          "rot": 90,
+          "col": "#197a77"
+        }
+      },
+      {
+        "op": "rect",
+        "args": [
+          2.9,
+          1.72,
+          3.1,
+          2.15
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "text",
+        "args": [
+          3.02,
+          1.935,
+          "SLIM 200",
+          3.2
         ],
         "kwargs": {
           "rot": 90,
@@ -1288,10 +1357,27 @@
       {
         "op": "rect",
         "args": [
+          2.9,
+          1.6,
+          3.1,
+          1.72,
+          "#60747c",
+          0.35
+        ],
+        "kwargs": {
+          "dash": [
+            1.5,
+            1.5
+          ]
+        }
+      },
+      {
+        "op": "rect",
+        "args": [
           2.75,
           0.22,
           3.1,
-          1.3,
+          1.6,
           "#60747c",
           0.35
         ],
@@ -1357,15 +1443,17 @@
           0.15,
           "h",
           -1,
-          "hi"
+          "lo"
         ],
-        "kwargs": {}
+        "kwargs": {
+          "flat": true
+        }
       },
       {
         "op": "label",
         "args": [
           1.78,
-          1.83,
+          1.68,
           "KITCHEN / SE",
           "2.950 x 1.930",
           7.2
@@ -1598,72 +1686,84 @@
       {
         "op": "rect",
         "args": [
-          4.6,
-          3.56,
-          5.5,
-          3.64,
+          4.3,
+          3.53,
+          5.78,
+          3.73,
           "#25343b",
-          0.4
+          0.45
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          4.699999999999999,
-          3.56,
-          4.699999999999999,
+          4.53,
+          3.53,
+          4.3,
           3.64,
           "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          4.8,
-          3.56,
-          4.8,
-          3.64,
+          4.325,
+          3.63,
+          4.72,
+          3.63,
           "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          4.8999999999999995,
-          3.56,
-          4.8999999999999995,
-          3.64,
+          4.745,
+          3.63,
+          5.2,
+          3.63,
           "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          5.0,
-          3.56,
-          5.0,
-          3.64,
+          5.2250000000000005,
+          3.63,
+          5.755,
+          3.63,
           "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          5.1,
-          3.56,
-          5.1,
-          3.64,
+          4.72,
+          3.53,
+          4.72,
+          3.73,
           "#60747c",
-          0.25
+          0.3
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          4.745,
+          3.53,
+          4.745,
+          3.73,
+          "#60747c",
+          0.3
         ],
         "kwargs": {}
       },
@@ -1671,35 +1771,23 @@
         "op": "line",
         "args": [
           5.2,
-          3.56,
+          3.53,
           5.2,
-          3.64,
+          3.73,
           "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
-          5.3,
-          3.56,
-          5.3,
-          3.64,
+          5.2250000000000005,
+          3.53,
+          5.2250000000000005,
+          3.73,
           "#60747c",
-          0.25
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.4,
-          3.56,
-          5.4,
-          3.64,
-          "#60747c",
-          0.25
+          0.3
         ],
         "kwargs": {}
       },
@@ -7485,10 +7573,16 @@
               0.57
             ],
             [
+              2.9,
+              1.6,
+              3.1,
+              1.72
+            ],
+            [
               2.75,
               0.22,
               3.1,
-              1.3
+              1.6
             ]
           ],
           "light": "warm concealed strip under the north uppers"
@@ -7520,7 +7614,13 @@
               2.75,
               0.22,
               3.1,
-              1.3
+              1.6
+            ],
+            [
+              2.9,
+              1.6,
+              3.1,
+              2.15
             ]
           ],
           "note": "Continuous loft row around the upper perimeter, bridging the east window above its +2.15 m head and continuing over the fridge housing. Tops at +2.50 m, 50 mm under the indicative beam soffit."
@@ -7585,7 +7685,70 @@
           "note": "Over the existing two-burner hob in front of the east window, rising into the loft bridge above the window head. Extract duct route through the external wall above the lintel TO BE COORDINATED."
         },
         "aisleM": 1.33,
-        "excluded": "The washable cotton runner, plants and accessories are staging."
+        "excluded": "The washable cotton runner, plants and accessories are staging.",
+        "door": {
+          "opening": [
+            2.1,
+            2.15
+          ],
+          "hinge": "south side, x = 2.10",
+          "opens": "180 degrees, flat against the kitchen side of the passage wall, x = 1.30-2.10",
+          "note": "23 Dec 2026, owner decision: hinged on the south side and folded right back on the free wall beside it, so no open leaf stands in front of the sink run. Needs hinges that clear the frame for a full 180 degree opening, and a magnetic holder on the wall. With the door folded back the fridge door (hinged on the wall side) opens to about 80 degrees; with the hinges on the pantry side it opens fully."
+        },
+        "base": {
+          "top": 0.9,
+          "counter": 0.06,
+          "main": [
+            0.15,
+            0.22,
+            3.1,
+            0.82
+          ],
+          "sinkRun": [
+            [
+              2.5,
+              0.82
+            ],
+            [
+              2.5,
+              1.4
+            ],
+            [
+              2.9,
+              1.72
+            ],
+            [
+              3.1,
+              1.72
+            ],
+            [
+              3.1,
+              0.82
+            ]
+          ],
+          "sink": [
+            2.62,
+            0.86,
+            2.98,
+            1.28
+          ],
+          "tap": [
+            3.04,
+            1.07
+          ],
+          "note": "23 Dec 2026: the sink run was 0.48 m long beyond the corner and is now 0.58 m at the front and 0.90 m at the wall. Its end is cut at an angle because the opening door swings past it; it stays at least 0.83 m from the door hinge, for a 0.80 m leaf. A square end up to the wall would block half of the doorway."
+        },
+        "slimUnit": {
+          "box": [
+            2.9,
+            1.72,
+            3.1,
+            2.15
+          ],
+          "top": 2.15,
+          "finish": "muted oak door, recessed charcoal pull, plinth matching the base units",
+          "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90)."
+        }
       },
       "dining": {
         "level": "ground",
@@ -7615,7 +7778,7 @@
         },
         "finish": "muted oak 1.50 x 0.80 m table for six: a full-length oak window bench and a matching backless oak room-side bench, three seats each, both with oatmeal cushions; woven cane globe pendant centred over the table (15 Dec 2026, replacing the 1.20 x 0.75 m table and two wishbone chairs of 25 Oct)",
         "clearToRearRouteM": 0.85,
-        "note": "15 Dec 2026, user decision: seat six every day and keep the slatted screen. The table ends at y = 5.25, leaving 0.85 m clear to the rear service route at y = 6.10. The room-side bench tucks under the table edge at x = 4.55, so x = 3.25-4.20 (0.95 m) stays open for the front-door route; seated diners still leave about 0.70 m plus the open strip beside the stair.",
+        "note": "15 Dec 2026, user decision: seat six every day. 23 Dec 2026: the slatted screen of that day is now the cane shelf divider (living.divider). The table ends at y = 5.25, leaving 0.85 m clear to the rear service route at y = 6.10. The room-side bench tucks under the table edge at x = 4.55, so x = 3.25-4.20 (0.95 m) stays open for the front-door route; seated diners still leave about 0.70 m plus the open strip beside the stair.",
         "roomBench": [
           4.2,
           3.75,
@@ -7676,22 +7839,81 @@
       },
       "living": {
         "level": "ground",
-        "screen": {
+        "divider": {
           "box": [
-            4.6,
-            3.56,
-            5.5,
-            3.64
+            4.3,
+            3.53,
+            5.78,
+            3.73
           ],
-          "height": 2.4,
-          "frame": 0.05,
-          "slat": [
-            0.03,
-            0.03
+          "height": 2.145,
+          "board": 0.025,
+          "base": {
+            "top": 0.62,
+            "plinth": 0.08,
+            "worktop": 0.03,
+            "doors": {
+              "from": 4.325,
+              "to": 5.105,
+              "count": 4,
+              "thickness": 0.018
+            }
+          },
+          "uprights": [
+            4.3,
+            4.72,
+            5.2,
+            5.755
           ],
-          "gap": 0.035,
-          "finish": "muted oak rectangular slatted divider: solid perimeter frame, thin vertical slats, straight top with a gap below the ceiling",
-          "note": "Accepted 25 Oct 2026 photographs. Stands between the sofa's far arm and the dining table, ends 0.28 m short of the north window wall and leaves the walkway beside the dining chairs open. Fixed to the floor and to a ceiling bracket; TO BE DETAILED with the joiner. 15 Dec 2026: moved 0.30 m towards the sofa with the shortened sofa run; same 0.06 m gap to the arm and 0.11 m to the table."
+          "shelves": [
+            1.0,
+            1.38,
+            1.75,
+            2.12
+          ],
+          "cane": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "caneThickness": 0.008,
+          "caneColour": "#d9bd8c",
+          "finish": "open muted-oak shelves on a low oak cabinet with a charcoal plinth; natural cane panels set in the middle of eight of the twelve openings, the other four open",
+          "note": "23 Dec 2026, owner decision: replaces the slatted screen, which left about two thirds of each diner in plain view. Three ideas were compared; the owner chose this one. It hides most of the table from the sofa, does not read as a wall (it stops 0.70 m below the ceiling, four openings stay open) and adds shelves and a cupboard. Cane cells are [column from the south end, row from the bottom]. The opening beside the sofa at eye level was open in the sketch and is closed here, because a third of the diners showed through it with nothing on the shelf. Fixed to the north wall at x = 5.78, so it needs no ceiling bracket. South end at x = 4.30, with the shelves cut at an angle there (endCut), so the end sofa seat still sees the whole TV. Only 0.20 m deep, so not for large dinner plates lying flat. The four cupboard doors are 0.20 m wide so they open clear of the coffee table; the part behind the sofa arm has a fixed panel. Plants, vases and books on the shelves are staging. Joiner to detail the wall fixing.",
+          "endCut": {
+            "frontX": 4.53,
+            "backY": 3.64,
+            "note": "The free end of the shelves is cut at an angle: the front edge starts at x = 4.53, the end post stands on the dining side from y = 3.64. The end sofa seat then sees the whole TV past it."
+          }
         },
         "coffeeTable": {
           "centre": [
