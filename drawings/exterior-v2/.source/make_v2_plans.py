@@ -541,6 +541,8 @@ def main():
     # The v1 balcony pier shrinks to the side wall, so the clear balcony width on the plan is the v2 one.
     house.FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box'][0] = X['sideWall']['x'][0]
     house.FITOUT['exterior']['balconyWallLight']['face'] = round(X['sideWall']['x'][0]-X['sideWall']['lining'], 3)
+    # 23 Dec 2026: the old look's charcoal planter under its frame leg is not part of this look; the block screen stands there.
+    house.FITOUT['exterior'].pop('sitoutPlanter', None)
     ex.update(groundFront=X['ledge']['x'], firstFront=X['eave']['x'], firstRear=X['eave']['x'])
     dims = validate()
     draw = {'02-ground': house.ground_sheet, '03-first': house.first_sheet, '06-under-stair': house.detail_sheet}

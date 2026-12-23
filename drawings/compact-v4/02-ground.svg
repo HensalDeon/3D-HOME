@@ -599,6 +599,15 @@
 <use data-text="E" xlink:href="#font_2_38" transform="matrix(0,-4.2,-4.2,-0,442.7201,671.43588)" fill="#60747c"/>
 <use data-text="E" xlink:href="#font_2_38" transform="matrix(0,-4.2,-4.2,-0,442.7201,668.63449)" fill="#60747c"/>
 <use data-text="N" xlink:href="#font_2_47" transform="matrix(0,-4.2,-4.2,-0,442.7201,665.83309)" fill="#60747c"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" d="M415.9198 96.63565H433.95845V127.55906H415.9198Z" fill="#42494d" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" d="M417.9814 98.69721H431.89695V125.4975H417.9814Z" fill="#8d9a6c" fill-rule="evenodd"/>
+<use data-text="P" xlink:href="#font_2_49" transform="matrix(0,-3.6,-3.6,-0,427.0007,738.09396)" fill="#ffffff"/>
+<use data-text="L" xlink:href="#font_2_45" transform="matrix(0,-3.6,-3.6,-0,427.0007,735.69277)" fill="#ffffff"/>
+<use data-text="A" xlink:href="#font_2_34" transform="matrix(0,-3.6,-3.6,-0,427.0007,733.69119)" fill="#ffffff"/>
+<use data-text="N" xlink:href="#font_2_47" transform="matrix(0,-3.6,-3.6,-0,427.0007,731.29)" fill="#ffffff"/>
+<use data-text="T" xlink:href="#font_2_53" transform="matrix(0,-3.6,-3.6,-0,427.0007,728.69076)" fill="#ffffff"/>
+<use data-text="E" xlink:href="#font_2_38" transform="matrix(0,-3.6,-3.6,-0,427.0007,726.49118)" fill="#ffffff"/>
+<use data-text="R" xlink:href="#font_2_51" transform="matrix(0,-3.6,-3.6,-0,427.0007,724.08999)" fill="#ffffff"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" d="M132.4553 246.0988H230.37943V441.94703H132.4553Z" fill="#f4f5f3" fill-rule="evenodd"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#25343b" d="M217.4946 246.0988H230.37935V292.48393H217.4946Z"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#25343b" d="M204.6099 246.0988H217.49465V292.48393H204.6099Z"/>
@@ -906,8 +915,8 @@
 <use data-text="E" xlink:href="#font_2_38" transform="matrix(3.4,0,0,-3.4,245.1121,662.7917)" fill="#60747c"/>
 <use data-text="R" xlink:href="#font_2_51" transform="matrix(3.4,0,0,-3.4,247.3799,662.7917)" fill="#60747c"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" d="M232.9563 238.3679H274.1875V246.09876H232.9563Z" fill="#ffffff" fill-rule="evenodd"/>
-<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M232.9563 238.3679V197.1367"/>
-<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".25" stroke-linecap="butt" stroke-dasharray="1,1" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M232.9563 197.1367C255.7277 197.1367 274.1875 215.5966 274.1875 238.3679"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M274.1875 238.3679V197.1367"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".25" stroke-linecap="butt" stroke-dasharray="1,1" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M232.9563 238.3679C232.9563 215.5966 251.4162 197.1367 274.1875 197.1367"/>
 <use data-text="K" xlink:href="#font_1_44" transform="matrix(7.2,0,0,-7.2,192.6607,613.82968)"/>
 <use data-text="I" xlink:href="#font_1_42" transform="matrix(7.2,0,0,-7.2,197.8591,613.82968)"/>
 <use data-text="T" xlink:href="#font_1_53" transform="matrix(7.2,0,0,-7.2,199.8607,613.82968)"/>

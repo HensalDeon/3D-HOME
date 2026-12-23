@@ -1452,15 +1452,6 @@
               [
                 "L",
                 5.9275,
-                1.1
-              ],
-              [
-                "C",
-                5.9275,
-                0.72,
-                5.9,
-                0.535,
-                5.8,
                 0.535
               ]
             ]
@@ -1504,7 +1495,8 @@
             ]
           }
         },
-        "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window."
+        "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window.",
+        "groundNote": "23 Dec 2026: the ground frame's north leg runs straight down into the sit-out planter (exterior.sitoutPlanter), as in photographs 01, 19 and 21. The short curl at its foot (to x = 5.80 at the sit-out floor) hung 0.46 m over the yard with nothing under it."
       },
       "workCanopy": {
         "date": "2026-12-17",
@@ -1561,7 +1553,32 @@
         ],
         "holesNote": "Square through-holes as [plan y, height above the ground floor] centres.",
         "finish": "charcoal-rendered perforated screen wall with square through-holes, matching the frames",
-        "note": "17 Dec 2026: the sit-out's north side was open in the drawings and model beside a 220 mm corner pier. Photographs 19, 21 and 01 show a charcoal perforated screen wall there, and the user asked for the open sides to be closed. It runs from the corner pier (y = 0.22) to the north wall (y = 1.20), outside the sit-out clear zone, so areas are unchanged. The first-floor balcony's north end above it becomes a solid wall (drawn in make_ensuite_plans.py outer()) in place of the glass side rail, as in photograph 14."
+        "note": "17 Dec 2026: the sit-out's north side was open in the drawings and model beside a 220 mm corner pier. Photographs 19, 21 and 01 show a charcoal perforated screen wall there, and the user asked for the open sides to be closed. It runs from the corner pier (y = 0.22) to the north wall (y = 1.20), outside the sit-out clear zone, so areas are unchanged. The first-floor balcony's north end above it becomes a solid wall (drawn in make_ensuite_plans.py outer()) in place of the glass side rail, as in photograph 14.",
+        "pier": {
+          "box": [
+            5.78,
+            0,
+            6.0,
+            0.22
+          ],
+          "finish": "charcoal render, the same as the screen",
+          "note": "23 Dec 2026: the 220 mm corner pier between the frame and the screen was plain white render, so a white strip showed between the jaali and the frame's north leg. Photographs 01, 19 and 21 show one charcoal side from the frame back to the house: its sit-out face and its front edge are now charcoal. Its north face stays white, with the north wall."
+        }
+      },
+      "sitoutPlanter": {
+        "date": "2026-12-23",
+        "box": [
+          5.65,
+          -0.6,
+          6.0,
+          0
+        ],
+        "base": 0.2,
+        "top": 0.6,
+        "soilInset": 0.04,
+        "soilDrop": 0.04,
+        "finish": "charcoal-rendered planter box on a white-rendered base; the planting in it is staging, not scheduled",
+        "note": "23 Dec 2026: photographs 01, 19 and 21 show a charcoal planter box on a white base beside the entrance steps, under the ground frame's north leg, which stands in it. It fills the frame's 0.60 m projection from the steps (x = 5.65) to the frame's outer face (x = 6.00), from the ground to 0.60 m. Outside the sit-out and the steps, so areas and the entry are unchanged."
       },
       "facadeFinish": {
         "date": "2026-12-18",

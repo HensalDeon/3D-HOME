@@ -459,6 +459,17 @@ export function createHouse(){
      // Shape u = plan y, v = height; rotated so its extrusion runs along plan x from x0 to x1.
      const m=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:x1-x0,bevelEnabled:false}),materials.dark);
      m.rotation.y=Math.PI/2;m.position.set(x0-3,0,4.85);m.name='sit-out jaali screen';m.castShadow=true;m.receiveShadow=true;facade.add(m);}
+    // 23 Dec 2026: the corner pier between the frame and the screen is charcoal on its sit-out face and front
+    // edge, so the side reads as one charcoal wall from the frame back (photographs 01, 19, 21). Its north face
+    // stays white with the north wall, so the skin stops 3 mm short of it.
+    {const [x0,y0,x1,y1]=fitout.exterior.sitoutScreen.pier.box;box(facade,x0-.003,y0-.003,x1-.003,y1,z,z+fitout.exterior.sitoutScreen.top,materials.dark).name='charcoal corner pier skin';}
+    // 23 Dec 2026: the charcoal planter on a white base beside the steps, which the frame's north leg stands in.
+    {const pl=fitout.exterior.sitoutPlanter,[x0,y0,x1,y1]=pl.box,i=pl.soilInset;
+     box(facade,x0,y0,x1,y1,0,pl.base,materials.wall).name='sit-out planter base';
+     box(facade,x0,y0,x1,y1,pl.base,pl.top,materials.dark).name='sit-out planter';
+     box(facade,x0+i,y0+i,x1-i,y1-i,pl.top-pl.soilDrop,pl.top+.002,materials.soil).name='sit-out planter soil';
+     // Staging only: one low plant, as the site shrubs are drawn.
+     const plant=new THREE.Mesh(new THREE.IcosahedronGeometry(.2,1),materials.green);plant.position.copy(V((x0+x1)/2-.02,pl.top+.1,(y0+y1)/2));plant.scale.set(.85,.75,1.25);plant.castShadow=true;plant.name='sit-out planter plant';facade.add(plant);}
     // Entry break in frame is kept clear by placing its sill above ground only outside the entry width.
    }else{
     facade.add(facadeBand('first',materials.dark));

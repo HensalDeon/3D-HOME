@@ -259,6 +259,11 @@ def outer(p,floor):
   for y,h in FITOUT['exterior']['sitoutScreen']['holes']:
    if h<1.5:p.fill_rect(sc[0]+.06,y-.08,sc[2]-.06,y+.08,white)
   p.text(6.17,(sc[1]+sc[3])/2,'JAALI SCREEN',4.2,rot=90,col=MUTED)
+  # 23 Dec 2026: the charcoal planter beside the steps that the frame's north leg stands in (photographs 01, 19, 21).
+  pl=FITOUT['exterior'].get('sitoutPlanter')
+  if pl:
+   a=pl['box'];p.fill_rect(*a,DARK);i=pl['soilInset'];p.fill_rect(a[0]+i,a[1]+i,a[2]-i,a[3]-i,HexColor('#8d9a6c'))
+   p.text((a[0]+a[2])/2+.04,(a[1]+a[3])/2,'PLANTER',3.6,rot=90,col=white)
 
 
 def stair(p,floor,show_passage=True,continue_to_roof=False,show_stair_passage=True):
@@ -365,7 +370,9 @@ def ground(p):
  kitchen_fitout(p)
  # Door moved off the living-facing wall onto the passage wall, so cooking odours
  # vent through the service corridor rather than straight into the sitting/dining room.
- p.door(2.10,2.15,.80,INTERNAL,'h',-1,'lo')
+ # 23 Dec 2026: hinged on the north side (x = 2.90), as in photographs 06; the leaf parks beside the end of the
+ # sink run. Hinged on the south side it left only 0.38 m between the open leaf and that counter end.
+ p.door(2.10,2.15,.80,INTERNAL,'h',-1,'hi')
  label(p,1.78,1.83,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
  # Indicative store/wash nook in the tallest part of the void under the rising
  # flight, near the mid-landing; headroom tapers toward the ground-floor entry,
@@ -672,7 +679,13 @@ def elevation(p,rear=False,labels=True):
    c=p.c;c.saveState();q=c.beginPath()
    for i,(x,z) in enumerate(pts):(q.lineTo if i else q.moveTo)(p.X(x),p.Y(z))
    q.close();c.clipPath(q,stroke=0,fill=0);timber(p,bi['oakFrom']-.4,st['bottom'],st['box'][0]+.01,st['top']);c.restoreState()
+  # 23 Dec 2026: the corner pier behind the frame's north leg is charcoal (fitout sitoutScreen.pier).
+  pb=FITOUT['exterior']['sitoutScreen']['pier']['box'];p.fill_rect(pb[0],.45,pb[2],.45+FITOUT['exterior']['sitoutScreen']['top'],DARK)
   frame_band(p,'ground');frame_band(p,'first')
+  # The planter the north leg stands in, drawn over the leg's foot and the end of the steps.
+  pl=FITOUT['exterior']['sitoutPlanter'];a=pl['box']
+  p.fill_rect(a[0],0,a[2],pl['base'],WALL);p.rect(a[0],0,a[2],pl['base'],LINE,.4);p.fill_rect(a[0],pl['base'],a[2],pl['top'],DARK)
+  rr(p,a[0]+.03,pl['top']-.03,a[2]-a[0]-.06,.26,.1,HexColor('#6f8a5a'))
  else:
   # Rear reference: open left balcony, short canopy downturn and tall right jamb.
   # The source image does NOT have a full-height charcoal frame at the left.

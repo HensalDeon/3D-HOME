@@ -253,7 +253,9 @@ test('L wardrobe matches existing depth/height and avoids door, window and bed',
 test('reference bands are open, asymmetric custom cubic ribbons inside façade width',()=>{
  for(const l of ['ground','first']){
   const p=facadeProfiles[l],pts=profilePoints(l),m=facadeBand(l,new MeshBasicMaterial());
-  assert.equal(p.width,.145);assert.ok(p.segments.filter(s=>s[0]==='C').length>=4);assert.ok(pts[0].distanceTo(pts.at(-1))>1);
+  assert.equal(p.width,.145);
+  // 23 Dec 2026: the ground frame's north leg runs straight into the sit-out planter, so that frame has three curves.
+  assert.ok(p.segments.filter(s=>s[0]==='C').length>=(l==='ground'?3:4));assert.ok(pts[0].distanceTo(pts.at(-1))>1);
   // 17 Dec 2026: the ground frame's legs run flush with the south and north faces, so the bound is
   // the house envelope rather than x = 0..6.
   m.geometry.computeBoundingBox();const b=m.geometry.boundingBox;assert.ok(b.min.x>=ENVELOPE[l].at(0)-1e-6&&b.max.x<=ENVELOPE[l][2]+1e-6);assert.ok(b.max.y<(l==='first'?6.45:3.30));
@@ -1076,4 +1078,30 @@ test('the guided tour walks every stop on foot in both looks, and walls, rails a
   }
   assert.ok(WALK.probes[0]>2*.1765&&WALK.probes[0]<.39,'the low feeler clears two stair risers but not the 0.39 m coffee table');
  }
+});
+
+// 23 Dec 2026: owner review of the sit-out corner against photograph 21, and of the kitchen door.
+// The ground frame's north leg stands straight in a charcoal planter on a white base beside the steps, the corner
+// pier between frame and jaali is charcoal (no white strip), and the kitchen door hinges on the north side as in
+// photographs 06, so the way into the kitchen is no longer pinched to 0.38 m by the open leaf.
+test('the sit-out corner matches photograph 21 and the kitchen door opens clear of the counter',async()=>{
+ const h=createHouse(),pl=fitout.exterior.sitoutPlanter,pier=fitout.exterior.sitoutScreen.pier,g=facadeProfiles.ground,end=g.segments.at(-1);
+ assert.equal(end[0],'L','north leg ends straight, with no curl at its foot');near(end[1],g.segments.at(-2)[5]);
+ assert.ok(end[2]<pl.top,'the leg ends inside the planter');
+ const xs=profilePoints('ground').map(v=>v.x);assert.ok(Math.max(...xs)+g.width/2<=pl.box[2]+1e-6&&Math.min(...profilePoints('ground').slice(-3).map(v=>v.x))-g.width/2>=pl.box[0],'the leg stands over the planter');
+ near(pl.box[1],-fitout.exterior.facadeFrames.projection);near(pl.box[3],0);
+ assert.ok(pl.box[0]>=5.65-1e-6,'clear of the entrance steps');assert.ok(pl.base>0&&pl.base<pl.top);
+ for(const n of ['sit-out planter','sit-out planter base','charcoal corner pier skin'])assert.ok(h.levels.ground.getObjectByName(n),n);
+ const skin=new Box3().setFromObject(h.levels.ground.getObjectByName('charcoal corner pier skin'));
+ assert.ok(skin.min.x+3<pier.box[0]&&4.85-skin.max.z<=0&&4.85-skin.min.z>=fitout.exterior.sitoutScreen.box[1]-1e-6,'charcoal from the frame to the jaali');
+ assert.ok(skin.max.x+3<ENVELOPE.ground[2],'the north face stays white');
+ // The new look has neither: its own block screen stands in that corner.
+ const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('sit-out planter'),undefined);
+ // Kitchen door: hinged at x = 2.90, the open leaf beside the sink-run end, and a walker can get past it.
+ const d=openingsFor('ground').find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.y-2.15)<1e-6&&Math.abs(o.x-2.1)<1e-6);
+ assert.ok(d);assert.equal(d.hinge,'hi');assert.equal(d.swing,-1);
+ const {createWalker,toWorld,toPlan}=await import('../src/walk.js');h.dimensions.visible=false;h.structuralFrame.visible=false;h.arrivalStair.visible=false;
+ const w=createWalker(h.root,{skip:[h.dimensions,h.siteDimensions,h.roofDimensions,h.structuralFrame]});w.refresh();
+ let p=w.settle(toWorld(2.5,2.7,LEVELS.ground));for(const [x,y] of [[2.5,2.0],[2.3,1.6],[1.6,1.15]]){p=w.toward(p,toWorld(x,y),10);}
+ const at=toPlan(p);assert.ok(Math.hypot(at.x-1.6,at.y-1.15)<.03,`walker reaches the middle of the kitchen (${JSON.stringify(at)})`);
 });
