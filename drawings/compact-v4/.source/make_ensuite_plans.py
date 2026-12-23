@@ -643,9 +643,12 @@ def elevation(p,rear=False,labels=True):
   timber(p,st['box'][0],st['bottom'],6,st['top'])
   # Elevated screen sits along the south wing, visible left at front and right at rear. At the front
   # it is warm-white render with downlights (25 Oct 2026); the rear screen stays oak.
-  p.fill_rect(.05,6.35,3.25,7.20,WALL)
-  for x in [.9,2.3]:p.line(x,7.13,x+.07,7.13,HexColor('#ffe2a1'),1.8)
-  p.fill_rect(0,7.2,3.4,7.40,DARK);p.fill_rect(.04,7.20,3.35,7.28,WALL)
+  # 23 Dec 2026 (fitout terrace.frontParapet): the screen is itself the 1.10 m guard, as in photographs 19
+  # and 21, with the downlights under its charcoal coping; the railing stands only north of it.
+  fp=FITOUT['terrace']['frontParapet'];cz=6.45+fp['top']-fp['coping']
+  p.fill_rect(.05,6.35,fp['x'][1]-.15,cz,WALL)
+  for x in fp['downlights']:p.line(x,cz-.04,x+.07,cz-.04,HexColor('#ffe2a1'),1.8)
+  p.fill_rect(0,cz,fp['x'][1],6.45+fp['top'],DARK);p.fill_rect(.04,cz,fp['x'][1]-.05,cz+fp['trim'],WALL)
   # 18 Dec 2026: the frames are drawn last from the shared profiles, over the finishes they stand on.
   go,gh=ff['groundOak'],ff['groundOakHeights']
   p.fill_rect(3.25,.45,5.85,3.16,HexColor('#ded8ce'))
@@ -686,6 +689,12 @@ def elevation(p,rear=False,labels=True):
   pl=FITOUT['exterior']['sitoutPlanter'];a=pl['box']
   p.fill_rect(a[0],0,a[2],pl['base'],WALL);p.rect(a[0],0,a[2],pl['base'],LINE,.4);p.fill_rect(a[0],pl['base'],a[2],pl['top'],DARK)
   rr(p,a[0]+.03,pl['top']-.03,a[2]-a[0]-.06,.26,.1,HexColor('#6f8a5a'))
+  # 23 Dec 2026 (fitout exterior.frontWallLights): the two charcoal wall lights on the front oak, photograph 19.
+  fl=FITOUT['exterior']['frontWallLights'];w,_,t=fl['size']
+  for l in fl['lights']:
+   z=(.45 if l['level']=='ground' else 3.45)+l['height']
+   p.fill_rect(l['x']-w/2,z-t/2,l['x']+w/2,z+t/2,DARK)
+   for s_ in (-1,1):p.line(l['x']-w/2+.01,z+s_*(t/2+.012),l['x']+w/2-.01,z+s_*(t/2+.012),HexColor('#ffe2a1'),1.2)
  else:
   # Rear reference: open left balcony, short canopy downturn and tall right jamb.
   # The source image does NOT have a full-height charcoal frame at the left.
@@ -737,7 +746,7 @@ def elevation(p,rear=False,labels=True):
   p.fill_rect(3.45,4.75,3.55,4.95,DARK)
  p.line(-.25,0,6.3,0,MUTED,.6)
  if labels:
-  for z,s in [(0,'GROUND'),(.45,'GF +0.45'),(3.45,'FF +3.45'),(6.45,'ROOF +6.45'),(7.40,'SCREEN +7.40')]:
+  for z,s in [(0,'GROUND'),(.45,'GF +0.45'),(3.45,'FF +3.45'),(6.45,'ROOF +6.45'),(7.40,'SCREEN +7.40') if rear else (7.55,'PARAPET +7.55')]:
    p.line(6.10,z,6.50,z,BLUE,.5);p.text(6.57,z-.07,s,6,col=BLUE,align='l')
   p.dims('x',-.65,0,[6],size=7)
   p.text(3,-1.15,'NORTH / LEFT' if rear else 'SOUTH / LEFT',5,align='r',col=MUTED)

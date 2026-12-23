@@ -1105,3 +1105,23 @@ test('the sit-out corner matches photograph 21 and the kitchen door opens clear 
  let p=w.settle(toWorld(2.5,2.7,LEVELS.ground));for(const [x,y] of [[2.5,2.0],[2.3,1.6],[1.6,1.15]]){p=w.toward(p,toWorld(x,y),10);}
  const at=toPlan(p);assert.ok(Math.hypot(at.x-1.6,at.y-1.15)<.03,`walker reaches the middle of the kitchen (${JSON.stringify(at)})`);
 });
+
+// 23 Dec 2026: owner check of the old look against photograph 19 (with 21 and 15-terrace-evening-opposite).
+// The front roof screen over the south 3.40 m is itself the 1.10 m guard, a solid white parapet with a charcoal
+// coping and downlights; the railing stands only north of it (it ran in front of the screen like a picket fence).
+// The two charcoal wall lights on the front oak, ground and first floor, are in the model. Both are old look only.
+test('the front roofline and wall lights match photograph 19 in the old look only',()=>{
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-5,`${a} != ${b}`),fp=fitout.terrace.frontParapet,L=fitout.exterior.frontWallLights,RF=LEVELS.roof,h=createHouse();h.root.updateMatrixWorld(true);
+ const coping=h.root.getObjectByName('front roof-level render band coping');assert.ok(coping);
+ const b=planBounds(coping);close(b[5],RF+fp.top);near(fp.top,fitout.terrace.guards.height);close(b[0],0);close(b[3],fp.x[1]);
+ const wall=planBounds(h.root.getObjectByName('front roof-level render band'));close(wall[2],RF);close(wall[5],RF+fp.top-fp.coping);
+ const front=[];h.root.getObjectByName('roof guards').traverse(o=>{if(o.isMesh){const q=planBounds(o);if(q[4]<.3&&q[1]<.2&&q[0]>.06)front.push(q);/* x > 0.06 leaves out the south run's corner posts */}});
+ assert.ok(front.length>5,'the front railing is still there');
+ assert.ok(front.every(q=>q[0]>=fp.x[1]-.03),'no railing in front of the parapet');
+ assert.ok(Math.min(...front.map(q=>q[0]))<fp.x[1]+.15,'the railing starts at the parapet end');
+ const lights=[];h.root.traverse(o=>{if(o.name==='front wall light')lights.push(planBounds(o));});
+ assert.equal(lights.length,L.lights.length);
+ for(const l of L.lights){const z=LEVELS[l.level]+l.height;assert.ok(lights.some(q=>Math.abs((q[0]+q[3])/2-l.x)<1e-5&&Math.abs((q[2]+q[5])/2-z)<1e-5&&q[4]<=0),`${l.level} light on the front face`);}
+ const v2=createHouse();applyExteriorV2(v2,{explorer:true});
+ for(const n of ['front wall light','front roof-level render band coping','front roof-level render band trim','front roof-level render band downlight'])assert.equal(v2.root.getObjectByName(n),undefined,n);
+});

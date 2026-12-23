@@ -29,7 +29,12 @@ def roof_plan(p):
  p.fill_rect(0,0,6,9.7,v4.PALE)
  p.rect(.15,.15,5.85,9.55,M,.5)
  # 1.10 m perimeter guard; symbol at edge does not specify structural thickness.
- for coords in [(0,0,6,0),(6,0,6,9.7),(6,9.7,0,9.7),(0,9.7,0,0)]:p.railing(*coords)
+ # 23 Dec 2026 (terrace.frontParapet, old look): the front's south 3.40 m is a solid 1.10 m white parapet,
+ # as in photographs 19 and 21, and the railing runs only north of it.
+ fp=v4.FITOUT['terrace'].get('frontParapet');px=fp['x'][1] if fp else 0
+ # Drawn as a fill, not p.wall(): extract_plan.py reads roof walls as full-height walls for the model.
+ if fp:p.fill_rect(0,fp['y'],px,fp['y']+fp['thickness'],v4.INK);p.text(px/2,.34,'SOLID PARAPET +1.10',4.2,col=M)
+ for coords in [(px,0,6,0),(6,0,6,9.7),(6,9.7,0,9.7),(0,9.7,0,0)]:p.railing(*coords)
  p.fill_rect(*HEAD,white)
  for r in [(0,2.15,.15,6.25),(2.05,2.15,2.2,6.25),(.15,2.15,2.05,2.3),(.15,6.1,2.05,6.25)]:p.wall(*r)
  v4.stair(p,'FF',False,show_stair_passage=False)

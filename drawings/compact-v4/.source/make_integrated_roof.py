@@ -48,9 +48,13 @@ def integrated_elevation(p, rear=False):
         p.rect(x-r, foot, x+r, foot+tank['height'], v4.BLUE, .5)
         p.text(x, 7.62, 'WATER TANK', 5, col=v4.BLUE)
     # Perimeter guard projects behind the retained foreground decorative screens.
-    p.line(0, GUARD, 6, GUARD, v4.DARK, .65)
-    for k in range(51):
-        x = k*.12
+    # 23 Dec 2026 (terrace.frontParapet): at the front the left 3.40 m is the solid parapet itself, so the
+    # railing starts at its end; seen from the rear that run is on the right.
+    px = terrace['frontParapet']['x'][1] if 'frontParapet' in terrace else 0
+    g0, g1 = (0, 6-px) if rear else (px, 6)
+    p.line(g0, GUARD, g1, GUARD, v4.DARK, .65)
+    for k in range(int(round((g1-g0)/.12))+1):
+        x = g0+k*.12
         p.line(x, RF, x, GUARD, v4.DARK, .28)
     # The guard is raised beside the rear bench and the corner planter.
     run = next(q for q in terrace['guards']['raisedRuns'] if q['side'] == 'rear')
@@ -60,7 +64,7 @@ def integrated_elevation(p, rear=False):
     for k in range(int((x1-x0)/.12)+1):
         p.line(x0+k*.12, RF, x0+k*.12, raised, v4.DARK, .28)
     v4.elevation(p, rear, False)
-    for z, name in [(RF, 'ROOF +6.45'), (SCREEN, 'SCREEN +7.40'), (GUARD, 'GUARD +7.55'), (RF+v4.FITOUT['terrace']['guards']['raised'], 'RAISED GUARD +8.00'), (TOP, 'CAP +9.00')]:
+    for z, name in [(RF, 'ROOF +6.45')]+([(SCREEN, 'SCREEN +7.40'), (GUARD, 'GUARD +7.55')] if rear or not px else [(GUARD, 'PARAPET AND GUARD +7.55')])+[(RF+v4.FITOUT['terrace']['guards']['raised'], 'RAISED GUARD +8.00'), (TOP, 'CAP +9.00')]:
         # Separate close screen/guard labels with leaders.
         label_z = 7.23 if z == SCREEN else 7.67 if z == GUARD else z
         p.polyline([(6.06, z), (6.25, z), (6.48, label_z)], v4.BLUE, .45)
@@ -105,9 +109,11 @@ def profile_sheet(c):
     p.fill_rect(2.15, TOP-.045, 6.25, TOP, v4.DARK)
     for x in [0, 9.55]:
         # Front screen is warm-white render; the rear screen stays oak.
-        if x: v4.timber(p, x, RF, x+.15, 7.20, True)
-        else: p.fill_rect(x, RF, x+.15, 7.20, v4.WALL)
-        p.fill_rect(x, 7.20, x+.15, SCREEN, v4.DARK)
+        # 23 Dec 2026: the front one is the 1.10 m parapet (terrace.frontParapet).
+        top = SCREEN if x or 'frontParapet' not in v4.FITOUT['terrace'] else GUARD
+        if x: v4.timber(p, x, RF, x+.15, top-.20, True)
+        else: p.fill_rect(x, RF, x+.15, top-.20, v4.WALL)
+        p.fill_rect(x, top-.20, x+.15, top, v4.DARK)
     p.line(0, GUARD, 9.70, GUARD, v4.MUTED, .6, dash=[2, 2])
     p.dims('x', 5.90, 0, [2.15, 4.10, 3.45], size=7)
     p.dims('y', 10.15, RF, [UNDER-RF], size=6, side=-1)
@@ -115,7 +121,7 @@ def profile_sheet(c):
     p.text(4.2, 7.65, '2.40 m clear above roof landing', 6, col=v4.MUTED)
     p.text(0, 5.5, 'FRONT', 6, True, col=v4.TEAL, align='l')
     p.text(9.70, 5.5, 'REAR', 6, True, col=v4.TEAL, align='r')
-    v4.para(c, 28, 152, 'The foreground screens stay at +7.40 m. The new cap is +9.00 m; the dashed guard top is +7.55 m. The long enclosure wall uses warm-white plaster. Screen thickness is diagrammatic; this is a massing profile, not a stair section.', 203, 8, 4.5)
+    v4.para(c, 28, 152, 'The front screen is the solid 1.10 m parapet at +7.55 m; the rear screen stays at +7.40 m. The new cap is +9.00 m; the dashed guard top is +7.55 m. The long enclosure wall uses warm-white plaster. Screen thickness is diagrammatic; this is a massing profile, not a stair section.', 203, 8, 4.5)
     v4.tx(c, 260, 234, 'ROOF EXIT / NORTH SIDE', 10, v4.TEAL, True)
     e = Plan(c, 263, 147, 1000/35)
     e.fill_rect(0, 0, 4.10, UNDER-RF, v4.WALL)

@@ -1,5 +1,10 @@
 # Interactive model source
 
+**23 December 2026 front roofline and wall lights** (owner check of the old look against photograph 19, with 21 and 15-terrace-evening-opposite).
+- **Front roof parapet** (`fitout.terrace.frontParapet`). The white front screen over the south 3.40 m stopped at +7.40 and the 1.10 m roof railing ran in front of it, so from the road it read as a picket fence. The screen is now itself the guard: a solid white parapet to +7.55 (1.10 m above the roof) with a 0.20 m charcoal coping and its two downlights under it, and the front railing starts at its north end (x = 3.40). Model, front elevation, roofline elevation and roof plan. On the roof plan it is drawn as a fill, because `extract_plan.py` turns roof `wall()` calls into full-height walls.
+- **Front wall lights** (`fitout.exterior.frontWallLights`). The two small charcoal up-and-down lights in photograph 19 are in the model and the front elevation: on the ground oak between the window and the door (x = 2.75) and on the first-floor oak strip right of the balcony frame (x = 5.80), both 1.65 m above their floor.
+- Both are old look only; the new look's drawings are unchanged pixel for pixel and its model drops the parts by name. One test (56 in all).
+
 **23 December 2026 sit-out corner and kitchen door** (owner review of a walk view against photograph 21).
 - **Corner pier.** The 0.22 m pier between the ground frame's north leg and the jaali was white render, so a white strip showed between them. Its sit-out face and front edge are now charcoal (`fitout.exterior.sitoutScreen.pier`), so the side reads as one charcoal wall from the frame back, as in photographs 01, 19 and 21. Its north face stays white.
 - **Frame foot and planter.** The north leg ended in a short curl at the sit-out floor, hanging 0.46 m over the yard. It now runs straight down into a charcoal planter on a white base beside the steps (`fitout.exterior.sitoutPlanter`, x = 5.65–6.00 under the 0.60 m frame, 0.20 m base, 0.60 m top), as in the photographs. Plan and front elevation show it; the new look leaves it out, since its block screen stands there.

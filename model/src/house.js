@@ -449,6 +449,10 @@ export function createHouse(){
      if(o.x+o.w<=x0||o.x>=x1)put(x0,x1,zlo,ztop);
      else{put(x0,o.x,zlo,ztop);put(o.x+o.w,x1,zlo,ztop);put(Math.max(x0,o.x),Math.min(x1,o.x+o.w),zlo,o.sill);put(Math.max(x0,o.x),Math.min(x1,o.x+o.w),o.sill+o.height,ztop);}
     }}
+   // 23 Dec 2026 (fitout.exterior.frontWallLights): the up-and-down wall lights on the front oak in photograph 19.
+   {const L=fitout.exterior.frontWallLights,[w,d,t]=L.size,face=-.012;
+    for(const l of L.lights.filter(l=>l.level===level)){const c=z+l.height;box(facade,l.x-w/2,face-d,l.x+w/2,face,c-t/2,c+t/2,materials.noir).name='front wall light';
+     for(const s of [-1,1])box(facade,l.x-w/2+.01,face-d+.01,l.x+w/2-.01,face-.01,c+s*t/2-.004,c+s*t/2+.004,materials.glow).name='front wall light glow';}}
    if(level==='ground'){
     facade.add(facadeBand('ground',materials.dark));
     for(const segment of [1,3]){const m=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(cornerOutside('ground',segment)),{depth:.002,bevelEnabled:false}),materials.dark);
@@ -520,7 +524,8 @@ export function createHouse(){
    const guards=fitout.terrace.guards,roofGuards=new THREE.Group();roofGuards.name='roof guards';g.add(roofGuards);
    for(const [side,at] of [['front',.025],['rear',9.675],['south',.025],['north',5.975]]){
     const along=side==='front'||side==='rear',end=along?5.975:9.675,runs=guards.raisedRuns.filter(r=>r.side===side).sort((a,b)=>a.from-b.from);
-    let from=.025;const run=(a,b,height)=>{if(b-a>1e-6)rail(roofGuards,...(along?[a,at,b,at]:[at,a,at,b]),z,height);};
+    // 23 Dec 2026: the front railing starts at the north end of the 1.10 m white parapet (terrace.frontParapet).
+    let from=side==='front'?fitout.terrace.frontParapet.x[1]:.025;const run=(a,b,height)=>{if(b-a>1e-6)rail(roofGuards,...(along?[a,at,b,at]:[at,a,at,b]),z,height);};
     for(const r of runs){run(from,r.from,guards.height);run(r.from,r.to,guards.raised);from=r.to;}
     run(from,end,guards.height);
    }
@@ -529,7 +534,12 @@ export function createHouse(){
    const roofFinish=new THREE.Group();g.add(roofFinish);facades.push({group:roofFinish,level});
    for(const y of [2.147,6.25])for(const b of [[0,.55,6.45,8.85],[1.45,2.2,6.45,8.85],[.55,1.45,6.45,7.95],[.55,1.45,8.4,8.85]])cladding(roofFinish,b[0],y,b[1],y+.003,b[2],b[3],true);
    // 25 Oct 2026: the front roof-level band is warm-white render; the rear band stays oak.
-   for(const [y,x1] of [[.025,3.4],[9.525,3.6]]){if(y<1)box(g,.05,y,x1-.05,y+.15,6.45,7.2,materials.wall).name='front roof-level render band';else cladding(g,.05,y,x1-.05,y+.15,6.45,7.2,true);box(g,0,y,x1,y+.15,7.2,7.4,materials.dark);box(g,.04,y-.003,x1-.04,y+.154,7.2,7.28,materials.wall);}
+   // 23 Dec 2026 (terrace.frontParapet): the front band is itself the 1.10 m guard, a solid white parapet with a
+   // charcoal coping and two downlights under it, as in photographs 19 and 21; the railing stands only north of it.
+   {const fp=fitout.terrace.frontParapet,y=fp.y,x1=fp.x[1],c=z+fp.top-fp.coping;
+    box(g,.05,y,x1-.05,y+fp.thickness,z,c,materials.wall).name='front roof-level render band';box(g,0,y,x1,y+fp.thickness,c,z+fp.top,materials.dark).name='front roof-level render band coping';box(g,.04,y-.003,x1-.04,y+fp.thickness+.004,c,c+fp.trim,materials.wall).name='front roof-level render band trim';
+    for(const x of fp.downlights)box(g,x-.035,y-.012,x+.035,y,c-.03,c,materials.glow).name='front roof-level render band downlight';}
+   {const y=9.525,x1=3.6;cladding(g,.05,y,x1-.05,y+.15,6.45,7.2,true);box(g,0,y,x1,y+.15,7.2,7.4,materials.dark);box(g,.04,y-.003,x1-.04,y+.154,7.2,7.28,materials.wall);}
    for(const pts of [[[1.75,6.95,6.47],[2.95,6.5,6.47]],[[3.45,8.9,6.47],[4.9,4.5,6.47]],[[3.5,4.7,6.47],[5.65,.55,6.47]],[[.8,1.7,6.47],[4.7,.55,6.47]]]){line(roofDimensions,pts,'#6799a0');const a=V(pts[0][0],pts[0][2],pts[0][1]),b=V(pts[1][0],pts[1][2],pts[1][1]);roofDimensions.add(new THREE.ArrowHelper(b.clone().sub(a).normalize(),a,a.distanceTo(b),'#6799a0',.17,.1));}
    // Space kept clear for a second tank.
    {const {centre:[cx,cy],diameter}=fitout.terrace.waterYard.reserve,r=diameter/2;line(g,[[cx-r,cy-r,z+.02],[cx+r,cy-r,z+.02],[cx+r,cy+r,z+.02],[cx-r,cy+r,z+.02],[cx-r,cy-r,z+.02]],'#8e9d80',true);}
