@@ -290,16 +290,16 @@
     {
       "file": "images/20-exterior-rear-backyard-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8",
-      "role": "Elevated rear view with a 0.20 m charcoal fascia over the right 70% of the balcony opening and a continuous honey-oak ceiling.",
-      "presentation_revision": "2026-12-19-rear-frame-second-pass"
+      "sha256": "1a34458c1df84f113547d5f3c25db8083a32903f1e76278b197f151c23bd9392",
+      "role": "The rear at its true width: three-panel tall windows, slim charcoal frame, oak wall with its light, solid ivory work canopy and compact lawn, at a blue dusk.",
+      "presentation_revision": "2026-12-23-rear-blue-dusk"
     },
     {
       "file": "images/22-exterior-rear-utility-wide.png",
       "group": "Entrance and outdoor rooms",
-      "sha256": "bea9e5a3e616cf36797dd8e332d5ba8484b4d0bb2bfccda4c1132ce1d27f8c41",
-      "role": "Raised rear corner view showing the master bedroom door and the clear floor of the drying balcony, the short charcoal curl, honey-oak ceiling, white work canopy and side path.",
-      "presentation_revision": "2026-12-19-rear-balcony-door"
+      "sha256": "a208cb86e0fd454c27cdaafad4994a8af3abb1be91593769cc2830a1ee231f08",
+      "role": "The rear corner: hooded tall north windows, drying balcony with the master's oak door, slim charcoal frame and work canopy, at a blue dusk.",
+      "presentation_revision": "2026-12-23-rear-blue-dusk"
     }
   ],
   "common_floor_reference": {

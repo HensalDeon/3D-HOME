@@ -544,7 +544,8 @@ def main():
     # 23 Dec 2026: the old look's charcoal planter under its frame leg is not part of this look; the block screen stands there.
     house.FITOUT['exterior'].pop('sitoutPlanter', None)
     # 23 Dec 2026: the solid front roof parapet and the front wall lights are old look only.
-    house.FITOUT['terrace'].pop('frontParapet', None); house.FITOUT['exterior'].pop('frontWallLights', None)
+    house.FITOUT['terrace'].pop('frontParapet', None); house.FITOUT['exterior'].pop('frontWallLights', None); house.FITOUT['exterior'].pop('rearWallLight', None)
+    house.FITOUT['exterior']['windowHoods']['walls'] = ['south']  # 23 Dec 2026: the north hoods are the old look's
     ex.update(groundFront=X['ledge']['x'], firstFront=X['eave']['x'], firstRear=X['eave']['x'])
     dims = validate()
     draw = {'02-ground': house.ground_sheet, '03-first': house.first_sheet, '06-under-stair': house.detail_sheet}

@@ -213,9 +213,11 @@ def outer(p,floor):
  for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF):
   p.window(west(floor) if wall=='west' else n,y,w,.15+g,'v')
   # 15 Dec 2026: charcoal hood over each south-wall window, dashed because it is overhead.
-  if wall=='west' and kind=='window':
-   hd=FITOUT['exterior']['windowHoods'];x0=west(floor)
-   p.rect(x0-hd['projection'],y-hd['overhang'],x0,y+w+hd['overhang'],DARK,.5,[2,1.5])
+  # 23 Dec 2026: and over the two tall north-wall windows.
+  hd=FITOUT['exterior']['windowHoods']
+  if kind=='window' and ('south' if wall=='west' else 'north') in hd['walls']:
+   x0=west(floor)-hd['projection'] if wall=='west' else W
+   p.rect(x0,y-hd['overhang'],x0+hd['projection'],y+w+hd['overhang'],DARK,.5,[2,1.5])
  # 17 Dec 2026: the projecting charcoal frames and the rear work canopy, dashed because they are overhead.
  fr=FITOUT['exterior']['facadeFrames'];pr=fr['projection'];ex=fr['planExtents']
  x0,x1=ex['groundFront' if floor=='GF' else 'firstFront'];p.rect(x0,-pr,x1,0,DARK,.5,[2,1.5])
@@ -764,7 +766,9 @@ def elevation(p,rear=False,labels=True):
   for i in range(3):p.fill_rect(.3-i*.05,.15*i,1.4+i*.05,.15*(i+1),HexColor('#c8c5bd'))
   # Warm wall lights on opaque cladding.
   # On the oak beside the master's tall rear window (7 Nov 2026), not on its glass.
-  p.fill_rect(3.45,4.75,3.55,4.95,DARK)
+  # 23 Dec 2026: from the shared fit-out (exterior.rearWallLight), at the height photographs 20 and 22 show.
+  rl=FITOUT['exterior']['rearWallLight'];w,_,t=rl['size'];z=3.45+rl['height'];p.fill_rect(6-rl['x']-w/2,z-t/2,6-rl['x']+w/2,z+t/2,DARK)
+  for s_ in (-1,1):p.line(6-rl['x']-w/2+.01,z+s_*(t/2+.012),6-rl['x']+w/2-.01,z+s_*(t/2+.012),HexColor('#ffe2a1'),1.2)
  p.line(-.25,0,6.3,0,MUTED,.6)
  if labels:
   for z,s in [(0,'GROUND'),(.45,'GF +0.45'),(3.45,'FF +3.45'),(6.45,'ROOF +6.45'),(7.40,'SCREEN +7.40') if rear else (7.55,'PARAPET +7.55')]:
@@ -829,7 +833,7 @@ def window_schedule():
     out.append({'floor':floor,'wall':wall,'position_m':x,'width_m':w,'height_m':h,'sill_m':sill,'head_m':round(sill+h,3),'kind':kind})
   for wall,y,w,sill,h,kind,room in side:
    row={'floor':floor,'wall':'south side' if wall=='west' else 'north side','position_m':y,'width_m':w,'height_m':h,'sill_m':sill,'head_m':round(sill+h,3),'kind':kind,'room':room}
-   if wall=='west' and kind=='window':row['hood_projection_m']=FITOUT['exterior']['windowHoods']['projection']
+   if kind=='window' and ('south' if wall=='west' else 'north') in FITOUT['exterior']['windowHoods']['walls']:row['hood_projection_m']=FITOUT['exterior']['windowHoods']['projection']
    out.append(row)
  return out
 

@@ -35,6 +35,10 @@ const PHOTOS=[
 const TRUE=[
  {id:'21-true-proportions',eye:[-3.6,-13.0,3.3],at:[1.9,.6,3.3],z:[-1.5,9.9],size:[1680,944],shut:true},
  {id:'01-true-proportions',eye:[4.15,-6.6,1.55],at:[4.15,0,1.55],z:[-.72,3.72],near:3.75,size:[1536,1024],shut:true},
+ // The rear, for a new dusk light. 20 is seen from above the back wall: `garden` leaves that wall and the
+ // shrub markers on the lawn out, and carries the side walls on past the picture's edge.
+ {id:'20-rear-dusk',eye:[2.2,21.5,5.6],at:[2.2,9.77,5.6],z:[-2.45,9.6],garden:true,size:[1680,944]},
+ {id:'22-rear-corner-dusk',eye:[8.6,17.4,4.9],at:[2.9,9.6,4.9],z:[-1.2,9.7],size:[1680,944]},
 ];
 const photos=process.argv.includes('--photos');
 // --v1 renders the original curved-frame exterior from the same cameras (19 Dec 2026, for photo 22). Doors are
@@ -78,6 +82,11 @@ if(v1&&TRUE.some(v=>v.shut&&v.id===opt('--view'))){const d=openingsFor('ground')
  if(!gone.length)throw Error('front door leaf');for(const o of gone)o.parent.remove(o);
  const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));house.root.add(o);};
  add(d.x+.03,d.y+.03,.45,d.x+d.w-.03,d.y+.075,.45+d.height-.03,'#b07a45');add(d.x+d.w-.13,d.y-.01,1.25,d.x+d.w-.10,d.y+.03,1.75,'#1c1e1f');house.root.updateMatrixWorld(true);}
+if(v1&&TRUE.some(v=>v.garden&&v.id===opt('--view'))){const gone=[];
+ house.root.traverse(o=>{if(!o.isMesh)return;const b=planBounds(o);if(b[1]>13.6&&b[4]<13.85&&b[3]-b[0]>9||b[1]>11.5&&b[4]<13.7&&b[5]<1.2&&o.geometry.type==='CylinderGeometry')gone.push(o);});
+ for(const o of gone)o.parent.remove(o);
+ const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));house.root.add(o);};
+ for(const [a,b] of [[-2.7,-2.6],[6.9,7]]){add(a,13.8,0,b,20,1.45,'#ddd2c4');add(a-.02,13.8,1.45,b+.02,20,1.5,'#4a4d50');}house.root.updateMatrixWorld(true);}
 const light=new Vector3(.35,.75,.55).normalize();
 await mkdir(out,{recursive:true});
 for(const one of photos?PHOTOS:opt('--view')?[...VIEWS,...PHOTOS,...TRUE].filter(v=>v.id===opt('--view')):VIEWS){

@@ -125,12 +125,13 @@ export function createHouse(){
   }
  }
  // 15 Dec 2026: charcoal hoods over the south-wall stair windows, from fitout.exterior.windowHoods.
+ // 23 Dec 2026: and over the two tall windows on the north wall.
  function windowHoods(g,level,z){
   const hd=fitout.exterior.windowHoods;
-  for(const o of openingsFor(level).filter(o=>o.kind==='window'&&o.axis==='v'&&o.x<1&&hd.walls.includes('south'))){
-   const out=o.x,y0=o.y-hd.overhang,y1=o.y+o.w+hd.overhang,b=z+o.sill+o.height+hd.gapAboveHead;
-   box(g,out-hd.projection,y0,out,y1,b,b+hd.thickness,materials.noir).name='window hood';
-   for(const [c0,c1] of [[y0,y0+hd.cheekThickness],[y1-hd.cheekThickness,y1]])box(g,out-hd.projection,c0,out,c1,b-hd.cheekHeight,b,materials.noir).name='window hood cheek';
+  for(const o of openingsFor(level).filter(o=>o.kind==='window'&&o.axis==='v'&&(o.x<1&&hd.walls.includes('south')||o.x>5&&hd.walls.includes('north')))){
+   const north=o.x>5,x0=north?o.x+o.t:o.x-hd.projection,x1=x0+hd.projection,y0=o.y-hd.overhang,y1=o.y+o.w+hd.overhang,b=z+o.sill+o.height+hd.gapAboveHead;
+   box(g,x0,y0,x1,y1,b,b+hd.thickness,materials.noir).name='window hood';
+   for(const [c0,c1] of [[y0,y0+hd.cheekThickness],[y1-hd.cheekThickness,y1]])box(g,x0,c0,x1,c1,b-hd.cheekHeight,b,materials.noir).name='window hood cheek';
   }
  }
  // 17 Dec 2026: a slim cantilevered canopy over the rear work area and its steps, from
@@ -516,6 +517,9 @@ export function createHouse(){
     for(const [a,b,lo,hi] of [[ENVELOPE.first[0],r.x,3.52,oakTop],[r.x+r.w,3.25,3.52,oakTop],[r.x,r.x+r.w,3.52,z+r.sill],[r.x,r.x+r.w,z+r.sill+r.height,oakTop]])
      if(hi-lo>.01)cladding(facade,a,ry,b,ry+.003,lo,hi);
     // 18 Dec 2026: a full oak ceiling over the drying balcony, as in photographs 18, 20 and 22.
+    // 23 Dec 2026 (fitout.exterior.rearWallLight): the up-and-down light on the rear oak in photographs 20 and 22.
+    {const l=fitout.exterior.rearWallLight,[w,d,t]=l.size,c=z+l.height,face=ry+.012;box(facade,l.x-w/2,face,l.x+w/2,face+d,c-t/2,c+t/2,materials.noir).name='rear wall light';
+     for(const s of [-1,1])box(facade,l.x-w/2+.01,face+.01,l.x+w/2-.01,face+d-.01,c+s*t/2-.004,c+s*t/2+.004,materials.glow).name='rear wall light glow';}
     {const c=fitout.exterior.rearBalconySoffit;box(facade,...c.box,z+c.bottom,z+c.top,materials.wood).name='rear balcony oak ceiling';
      // The oak carries on under the projecting frame, so only its slim front edge reads charcoal.
      const u=c.underFrame;box(facade,...u.box,z+c.bottom,z+c.bottom+u.thickness,materials.wood).name='oak under rear frame';}

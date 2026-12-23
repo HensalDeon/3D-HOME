@@ -1586,72 +1586,41 @@
     },
     "20-exterior-rear-backyard-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8",
-      "review": "The measured 22–23 px fascia follows the target within 4 px. The left curl starts at x = 496, ends at y = 227 and leaves the open end clear of charcoal. The screen reaches the oak ceiling, and the two existing downlight highlights stay at their source coordinates.",
-      "reviewed_at": "2026-12-19",
-      "revision": "2026-12-19-rear-frame-second-pass",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
-      "presentation_revision": "2026-12-19-rear-frame-second-pass",
-      "prompt_id": "2026-12-19-rear-frame-second-pass-20-exterior-rear-backyard-wide",
+      "sha256": "1a34458c1df84f113547d5f3c25db8083a32903f1e76278b197f151c23bd9392",
+      "review": "Traced from a render of the v1 model; every main outline lies on the model's. The house and both tall windows have their true width (the previous photo drew the house about 10%, the upper window about 15% and the lower one about 30% too wide). Three-panel windows with grill bars, the slim charcoal frame with its curl, the wall light on the oak, a solid ivory canopy with a charcoal line, upright oak boards on the roof and no water tank in view. The blue dusk matches photos 19, 21 and 01. Differences: the wall above the canopy is drawn closed, where the model leaves the work area open above it, which hides the tops of the back door and vent; the canopy's charcoal line sits a little above its bottom edge; no railing bars show in front of the roof's oak wall; the brick pit is drawn open. 1344 x 756; small Gemini mark at the lower right, on the neighbour's grass. Clothes, car, bins, plants and neighbouring houses are staging.",
+      "reviewed_at": "2026-12-23",
+      "revision": "2026-12-23-rear-blue-dusk",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "approved 2026-12-23 (owner: delete the Gemini folders and commit everything)",
+      "presentation_revision": "2026-12-23-rear-blue-dusk",
+      "prompt_id": "2026-12-23-rear-blue-dusk-20-exterior-rear-backyard-wide",
       "style_source": [
-        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
-        "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "The measured 22–23 px fascia follows the target within 4 px. The left curl starts at x = 496, ends at y = 227 and leaves the open end clear of charcoal. The screen reaches the oak ceiling, and the two existing downlight highlights stay at their source coordinates.",
+      "render_review": "Traced from a render of the v1 model; every main outline lies on the model's. The house and both tall windows have their true width (the previous photo drew the house about 10%, the upper window about 15% and the lower one about 30% too wide). Three-panel windows with grill bars, the slim charcoal frame with its curl, the wall light on the oak, a solid ivory canopy with a charcoal line, upright oak boards on the roof and no water tank in view. The blue dusk matches photos 19, 21 and 01. Differences: the wall above the canopy is drawn closed, where the model leaves the work area open above it, which hides the tops of the back door and vent; the canopy's charcoal line sits a little above its bottom edge; no railing bars show in front of the roof's oak wall; the brick pit is drawn open. 1344 x 756; small Gemini mark at the lower right, on the neighbour's grass. Clothes, car, bins, plants and neighbouring houses are staging.",
       "geometry_source": {
-        "source_photo": {
-          "path": "interiors/images/20-exterior-rear-backyard-wide.png",
-          "source_record": "slim_rear_frame_generation_history",
-          "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
-          "size": [
-            1677,
-            938
-          ]
-        },
-        "target": {
-          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-target.png",
-          "sha256": "6898d6754bc735813ccc16a0fdb31e6ff93f0464d8cb84c5e1578c69445dd012"
-        },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
-          "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986"
-        },
-        "audit": {
-          "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
-          "sha256": "e56d6c683c32498a389a2bdc4ac2d29e8cf08804905cf857b59fa26eefb23ed8"
-        },
-        "frame": {
-          "width": 0.2,
-          "widthNote": "Target for the photographs and drawn in these guides by a temporary override. The shared source model/src/fitout-layout.json still has 0.145 m; updating it waits for the owner.",
-          "projection": 0.6,
-          "planExtentX": [
-            0.13,
-            5.07
-          ],
-          "top": 6.36,
-          "curlBottom": 6.04,
-          "balconyOpeningX": [
-            3.25,
-            5.83
-          ],
-          "shareOfBalconyOpeningCovered": 0.705
-        },
+        "path": "interiors/.source/geometry/rear-blue-dusk-2026-12-23/20-model-view.png",
+        "sha256": "cebdfa56b20d0fe63c6dc20a215203e12347d688568c437a2f9c0b059e1d0d3f",
         "camera": {
           "planEye": [
-            2.314,
-            19.581,
-            3.784
+            2.2,
+            21.5,
+            5.6
           ],
-          "residual": "about 2-25 px"
+          "planAt": [
+            2.2,
+            9.77,
+            5.6
+          ],
+          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 20-rear-dusk"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "rear_frame_second_pass_generation_history",
+      "prompt_key": "rear_blue_dusk_generation_history",
       "superseded": {
         "path": "interiors/images/20-exterior-rear-backyard-wide.png",
-        "source_record": "slim_rear_frame_generation_history",
-        "sha256": "366909f14967794a916555e7a086a9ffe5fb4ff86a979174d536939648b471c3",
+        "git_commit": "65bcddc",
+        "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8",
         "size": [
           1677,
           938
@@ -1659,14 +1628,14 @@
       },
       "dimension_review": {
         "source": [
-          1677,
-          938
+          1680,
+          944
         ],
         "output": [
-          1677,
-          938
+          1344,
+          756
         ],
-        "processing": "Locally registered ImageGen edit composited on the original photograph."
+        "processing": "Gemini app PNG copied byte-for-byte."
       }
     },
     "21-exterior-south-parking-wide.png": {
@@ -1725,22 +1694,21 @@
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "bea9e5a3e616cf36797dd8e332d5ba8484b4d0bb2bfccda4c1132ce1d27f8c41",
-      "review": "New raised north-west corner camera, traced from a render of the v1 model. The master's oak door stands in the drying balcony's plain south side wall, with the 1.22 m deep floor clear in front of it. The charcoal frame starts part way along the balcony with a short curl. The side path with its stones is inside the boundary wall. The refuse bins are hidden behind that wall. Neighbouring houses are context only.",
-      "reviewed_at": "2026-12-19",
-      "revision": "2026-12-19-rear-balcony-door",
-      "method": "codex-cli-imagegen",
-      "user_approval": "accepted 2026-12-19",
-      "presentation_revision": "2026-12-19-rear-balcony-door",
-      "prompt_id": "2026-12-19-rear-balcony-door-22-exterior-rear-utility-wide",
+      "sha256": "a208cb86e0fd454c27cdaafad4994a8af3abb1be91593769cc2830a1ee231f08",
+      "review": "Traced from a render of the v1 model; every main outline lies on the model's. Shows the two tall north windows with their new charcoal hoods and side pieces, the oak louvre screen, the master's oak door on the 1.22 m deep drying balcony, the slim charcoal frame with its curl, the wall light on the oak, the work canopy with its steps, the wheel tracks and the compact lawn. The neighbour's ground is plain grass. The blue dusk matches the other exterior photos. Differences: Ensuite 3's small north vent is drawn as a lit clear pane without its fan, and the canopy's charcoal edge is deeper than the 30 mm drip line. 1344 x 756; small Gemini mark at the right, on the neighbour's grass. Clothes, plants and neighbouring houses are staging.",
+      "reviewed_at": "2026-12-23",
+      "revision": "2026-12-23-rear-blue-dusk",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app), two results joined",
+      "user_approval": "approved 2026-12-23 (owner: delete the Gemini folders and commit everything)",
+      "presentation_revision": "2026-12-23-rear-blue-dusk",
+      "prompt_id": "2026-12-23-rear-blue-dusk-22-exterior-rear-utility-wide",
       "style_source": [
-        "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-finishes-from-second-pass.png",
-        "interiors/images/20-exterior-rear-backyard-wide.png"
+        "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "New raised north-west corner camera, traced from a render of the v1 model. The master's oak door stands in the drying balcony's plain south side wall, with the 1.22 m deep floor clear in front of it. The charcoal frame starts part way along the balcony with a short curl. The side path with its stones is inside the boundary wall. The refuse bins are hidden behind that wall. Neighbouring houses are context only.",
+      "render_review": "Traced from a render of the v1 model; every main outline lies on the model's. Shows the two tall north windows with their new charcoal hoods and side pieces, the oak louvre screen, the master's oak door on the 1.22 m deep drying balcony, the slim charcoal frame with its curl, the wall light on the oak, the work canopy with its steps, the wheel tracks and the compact lawn. The neighbour's ground is plain grass. The blue dusk matches the other exterior photos. Differences: Ensuite 3's small north vent is drawn as a lit clear pane without its fan, and the canopy's charcoal edge is deeper than the 30 mm drip line. 1344 x 756; small Gemini mark at the right, on the neighbour's grass. Clothes, plants and neighbouring houses are staging.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-raised-corner.png",
-        "sha256": "29425d2e45647936fd306240dd488cdbb5fe4281df047bad6d3450550e1fd38d",
+        "path": "interiors/.source/geometry/rear-blue-dusk-2026-12-23/22-model-view.png",
+        "sha256": "1f00086bff33bca5000161aac3a47770304485a669a67ff0c4eeefa32343784a",
         "camera": {
           "planEye": [
             8.6,
@@ -1752,19 +1720,30 @@
             9.6,
             4.9
           ],
-          "command": "node scripts/exterior-v2-guides.mjs --v1 --view v2-22-rear-corner"
+          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 22-rear-corner-dusk"
         }
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "rear_balcony_door_generation_history",
+      "prompt_key": "rear_blue_dusk_generation_history",
       "superseded": {
         "path": "interiors/images/22-exterior-rear-utility-wide.png",
-        "git_commit": "4a8756d",
-        "sha256": "7384b0f6f2a5a86e03f2fb6880299179a70374abb972e8d84f77f930f6d21fdd",
+        "git_commit": "65bcddc",
+        "sha256": "bea9e5a3e616cf36797dd8e332d5ba8484b4d0bb2bfccda4c1132ce1d27f8c41",
         "size": [
-          1678,
-          937
+          1673,
+          940
         ]
+      },
+      "dimension_review": {
+        "source": [
+          1680,
+          944
+        ],
+        "output": [
+          1344,
+          756
+        ],
+        "processing": "The second Gemini app PNG, with the work canopy area taken from the first one at the same pixels."
       }
     },
     "10-study-storage.png": {
@@ -30796,7 +30775,7 @@
     }
   ],
   "geometry_cleanup_2026_12_23": {
-    "note": "23 Dec 2026, owner request: large in-between and duplicate pictures removed from interiors/.source/geometry to keep it small. Guides, audits and prompts stay. Each removed file is recoverable from Git as listed; paths above that name them refer to these. The gemini-app folder of photo 19 (its prompts are kept word for word in front_true_width_generation_history) and the unused Codex job photo19_jobs.py were removed later the same day; Git 37536d0 has them.",
+    "note": "23 Dec 2026, owner request: large in-between and duplicate pictures removed from interiors/.source/geometry to keep it small. Guides, audits and prompts stay. Each removed file is recoverable from Git as listed; paths above that name them refer to these. The gemini-app folder of photo 19 (its prompts are kept word for word in front_true_width_generation_history) and the unused Codex job photo19_jobs.py were removed later the same day; Git 37536d0 has them. The gemini-app-20 and gemini-app-22 folders of rear-blue-dusk-2026-12-23 were removed the same day with the owner's agreement; their prompts are kept word for word in rear_blue_dusk_generation_history. The unused results were never in Git.",
     "removed": [
       {
         "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-first-result.png",
@@ -30835,5 +30814,90 @@
         "why": "Exact copy of interiors/images/19-exterior-front-wide.png"
       }
     ]
-  }
+  },
+  "rear_blue_dusk_generation_history": [
+    {
+      "date": "2026-12-23",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "id": "2026-12-23-rear-blue-dusk-20-exterior-rear-backyard-wide-1",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the BACK of a real house, seen straight on from above the end of its small back garden. Turn it into a photorealistic dusk architecture photograph. TRACE IT EXACTLY: the same camera, height, angle, framing and perspective, and the same position, size and outline of the house and every wall, frame, window, door, balcony, railing, canopy, step, roof element and boundary wall. Do not add, remove, move or resize anything architectural.\n\nMOST IMPORTANT: this is a NARROW, TALL house. It must cover exactly the same part of the picture as in the render. The two big windows are clearly TALLER than they are wide; do NOT widen them. Do NOT widen the house or the garden. If in doubt, copy the render's outline.\n\nTurn the flat colours into real materials:\n- White and pale grey walls = warm ivory-white render.\n- Black curved band = one deep smooth matte charcoal frame that stands out from the wall. It starts with a short soft curl part way along the balcony, runs over the bedroom, turns down in a rounded corner and ends as a straight leg at the right. It has no left leg.\n- Brown wall round the upper window = natural honey-oak boards, horizontal, fine real grain. The small black square on it = one small charcoal up-and-down wall light, glowing warm.\n- The two big black-striped rectangles = charcoal framed windows in three panels, with horizontal charcoal grill bars, warm lit rooms and light linen curtains behind. Do not show the furniture shapes of the render.\n- First floor left = the open drying balcony: honey-oak board ceiling with two small warm downlights, a screen of upright honey-oak slats closing its left end, a slim black railing, two small high frosted windows on the back wall, the right one with a small black louvre, and a few plain clothes hanging on one rail where the render has coloured blocks.\n- Ground floor left = the open work area under a slim ivory canopy with a thin charcoal edge and two small warm lights under it: a plain charcoal back door, a pale stone counter with a small sink and tap where the render has the brown box, and a white front-loading washing machine where it has the white box. Pale stone steps, the same number as in the render.\n- Roof = slim black railings, a black open pergola frame at the left with nothing on top of it, round potted shrubs, a wall of upright honey-oak boards with a dark top edge at the right, and the small oak stair room behind it. There is no water tank to be seen.\n- Green blocks along the wall = a bed of lush tropical plants of the same height, with a few small warm garden lights.\n- Grey ground by the steps = warm mid-grey pavers, with one flat square inspection cover near the steps. The thin red line = a thin laterite brick edge. The green area in front = a plain neat lawn, empty.\n- Left side: a narrow path with pale stepping stones in dark pebbles, and two dark green lidded bins where the render has the two green boxes.\n- Right side: two paved wheel tracks with dark pebbles between them, the front of a parked dark grey hatchback partly hidden behind the house, and a low brick pit with a pale stone top where the render has the red box.\n- The long walls at both sides = ivory-white boundary walls with a dark coping. They run out of the bottom of the picture.\n- The big pale boxes = low white neighbouring houses with a few dark windows, on ordinary grass and shrubs. Behind everything, coconut palms and green trees, with a glimpse of the road.\n\nLIGHT AND LOOK: calm Kerala dusk, deep blue sky fading to soft pink near the horizon, no orange sunset clouds, warm interior and wall lights just on, true material scale, natural colour, crisp straight verticals, a real camera photo. No people, no text, no logos.\n",
+      "references": [
+        "interiors/.source/geometry/rear-blue-dusk-2026-12-23/20-model-view.png"
+      ],
+      "output_sha256": "672875085b6ab77cf56c5b8d5f3a1c3a9fc099c705993b63e6ce1395fd846b31",
+      "result": "not used: glass-like canopy, a thick bar across both tall windows, and a grid on the roof's oak wall"
+    },
+    {
+      "date": "2026-12-23",
+      "image": "20-exterior-rear-backyard-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "id": "2026-12-23-rear-blue-dusk-20-exterior-rear-backyard-wide",
+      "prompt": "Edit the picture you just made. Change ONLY these three things and keep everything else exactly the same: same camera, same framing, same house outline, same size and position of every window, door, wall, railing, plant and light.\n\n1. The flat canopy over the ground floor work area must be a SOLID ivory-white concrete slab with a thin charcoal line along its front edge, not glass or metal. Nothing shines through its top. Its two small lights are under it and cannot be seen from above; only their warm glow on the wall and floor below shows.\n2. The two big windows, upstairs and downstairs: remove the thick horizontal bar that cuts each window into an upper and a lower part. Each window is three tall panels from top to bottom, with only the thin horizontal charcoal grill bars.\n3. The wide wood wall on the roof is plain upright honey-oak boards, with the slim black railing in front of it. It has no horizontal lines or grid.\n\nDo not widen, move or add anything.\n",
+      "references": [
+        "follow-up in the same chat"
+      ],
+      "output_sha256": "1a34458c1df84f113547d5f3c25db8083a32903f1e76278b197f151c23bd9392",
+      "result": "placed as photo 20"
+    },
+    {
+      "date": "2026-12-23",
+      "image": "22-exterior-rear-utility-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "id": "2026-12-23-rear-blue-dusk-22-exterior-rear-utility-wide-1",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the BACK of a real house, seen from above its rear left corner. Turn it into a photorealistic dusk architecture photograph. TRACE IT EXACTLY: the same camera, height, angle, framing and perspective, and the same position, size and outline of the house and every wall, frame, window, door, balcony, railing, canopy, step, roof element and boundary wall. Do not add, remove, move or resize anything architectural.\n\nMOST IMPORTANT: this is a NARROW, TALL house. It must cover exactly the same part of the picture as in the render. The two big windows are clearly TALLER than they are wide; do NOT widen them. Do NOT widen the house, the side path or the garden. If in doubt, copy the render's outline.\n\nTurn the flat colours into real materials:\n- White and pale grey walls = warm ivory-white render.\n- Black curved band = one deep smooth matte charcoal frame that stands out from the wall. It starts with a short soft curl part way along the balcony, runs over the bedroom, turns down in a rounded corner and ends as a straight leg at the right. It has no left leg.\n- Brown wall round the upper window = natural honey-oak boards, horizontal, fine real grain. The small black square on it = one small charcoal up-and-down wall light, glowing warm.\n- The two big black-striped rectangles = charcoal framed windows in three panels, with horizontal charcoal grill bars, warm lit rooms and light linen curtains behind. Do not show the furniture shapes of the render.\n- First floor left = the open drying balcony: honey-oak board ceiling with two small warm downlights, a screen of upright honey-oak slats closing its left end, a slim black railing, two small high frosted windows on the back wall, the right one with a small black louvre, and a few plain clothes hanging on one rail where the render has coloured blocks. In the balcony's plain ivory right-hand side wall stands a closed full-height honey-oak door in a charcoal frame, exactly where the render shows it.\n- Ground floor left = the open work area under a slim ivory canopy with a thin charcoal edge and two small warm lights under it: a plain charcoal back door, a pale stone counter with a small sink and tap where the render has the brown box, and a white front-loading washing machine where it has the white box. Pale stone steps, the same number as in the render.\n- Roof = slim black railings, a black open pergola frame at the left with nothing on top of it, round potted shrubs, a wall of upright honey-oak boards with a dark top edge at the right, and the small oak stair room behind it. There is no water tank to be seen.\n- The long left side wall of the house = plain ivory-white render with only the small and tall charcoal windows the render shows. At its far end, the edge of a dark charcoal wall with small square openings.\n- Green blocks along the wall = a bed of lush tropical plants of the same height, with a few small warm garden lights.\n- Grey ground by the steps = warm mid-grey pavers. The thin red line = a thin laterite brick edge. The green strip in front = a plain neat lawn.\n- Between the left side wall and the boundary wall = a narrow path with pale stepping stones in dark pebbles.\n- Right side: two paved wheel tracks with dark pebbles between them, and the pale stone top of a low brick pit in the corner.\n- The long walls round the garden = ivory-white boundary walls with a dark coping, exactly where the render shows them.\n- The big pale boxes = low white neighbouring houses with a few dark windows, on ordinary grass and shrubs. No paths or paving on the neighbours' ground. Behind everything, coconut palms and green trees, with a glimpse of the road.\n\nLIGHT AND LOOK: calm Kerala dusk, deep blue sky fading to soft pink near the horizon, no orange sunset clouds, warm interior and wall lights just on, true material scale, natural colour, crisp straight verticals, a real camera photo. No people, no text, no logos.\n",
+      "references": [
+        "interiors/.source/geometry/rear-blue-dusk-2026-12-23/22-model-view.png (as first rendered, before the north hoods)"
+      ],
+      "output_sha256": "3db3d87c510cba32e6c1f49265c3769bd4972aae07c5f108b1fe81b65f76d066",
+      "result": "used only for the work canopy area: it drew a path on the neighbour's land, and hoods without side pieces"
+    },
+    {
+      "date": "2026-12-23",
+      "image": "22-exterior-rear-utility-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "id": "2026-12-23-rear-blue-dusk-22-exterior-rear-utility-wide-2",
+      "prompt": "Edit the picture you just made. Change ONLY these two things and keep everything else exactly the same: same camera, same framing, same house outline, same size and position of every window, door, wall, railing, plant and light.\n\n1. On the long white side wall of the house at the left, keep the two charcoal hoods above the two tall narrow windows, in the same place and the same length. Give each hood a thin flat charcoal side piece at both ends, hanging down a little beside the top of the window, so each hood looks like a slim box that is open at the front and underneath.\n2. At the bottom left, between the neighbour's house and our boundary wall, remove the stepping stones and dark pebbles, and the concrete ledge sticking out of the neighbour's wall. That ground belongs to the neighbour and is only ordinary grass with a few small shrubs.\n\nDo not widen, move or add anything else.\n",
+      "references": [
+        "follow-up in the same chat"
+      ],
+      "output_sha256": "943032a4e2a5d97fb193057b1fde093aed43d5efb0bbe1bd25912ebac2775dff",
+      "result": "hoods and neighbour's grass right, but it left out the work canopy"
+    },
+    {
+      "date": "2026-12-23",
+      "image": "22-exterior-rear-utility-wide.png",
+      "id": "2026-12-23-rear-blue-dusk-22-exterior-rear-utility-wide",
+      "mode": "local join of the two results (Pillow), no new generation",
+      "maskPolygonPx": [
+        [
+          456,
+          446
+        ],
+        [
+          716,
+          446
+        ],
+        [
+          716,
+          560
+        ],
+        [
+          700,
+          600
+        ],
+        [
+          640,
+          650
+        ],
+        [
+          456,
+          650
+        ]
+      ],
+      "featherPx": 4,
+      "output_sha256": "a208cb86e0fd454c27cdaafad4994a8af3abb1be91593769cc2830a1ee231f08",
+      "result": "placed as photo 22"
+    }
+  ]
 }

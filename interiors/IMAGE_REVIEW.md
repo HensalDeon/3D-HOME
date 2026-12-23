@@ -1,5 +1,18 @@
 # Interior image register
 
+## Rear photos 20 and 22 in the blue dusk · 23 December 2026
+
+The front photos have a blue dusk, so the owner remade the rear ones to match, in the Gemini web app with only the model render attached. The earlier photos are in Git at `65bcddc`.
+
+| View | Visual review |
+|---|---|
+| [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | Traced from a render of the v1 model; every main outline lies on the model's. The house and both tall windows have their true width (the previous photo drew the house about 10%, the upper window about 15% and the lower one about 30% too wide). Three-panel windows with grill bars, the slim charcoal frame with its curl, the wall light on the oak, a solid ivory canopy with a charcoal line, upright oak boards on the roof and no water tank in view. The blue dusk matches photos 19, 21 and 01. Differences: the wall above the canopy is drawn closed, where the model leaves the work area open above it, which hides the tops of the back door and vent; the canopy's charcoal line sits a little above its bottom edge; no railing bars show in front of the roof's oak wall; the brick pit is drawn open. 1344 × 756; small Gemini mark at the lower right, on the neighbour's grass. Clothes, car, bins, plants and neighbouring houses are staging. |
+| [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | Traced from a render of the v1 model; every main outline lies on the model's. Shows the two tall north windows with their new charcoal hoods and side pieces, the oak louvre screen, the master's oak door on the 1.22 m deep drying balcony, the slim charcoal frame with its curl, the wall light on the oak, the work canopy with its steps, the wheel tracks and the compact lawn. The neighbour's ground is plain grass. The blue dusk matches the other exterior photos. Differences: Ensuite 3's small north vent is drawn as a lit clear pane without its fan, and the canopy's charcoal edge is deeper than the 30 mm drip line. 1344 × 756; small Gemini mark at the right, on the neighbour's grass. Clothes, plants and neighbouring houses are staging. |
+
+Photo 22 joins two results of the same view: the second had the right hoods and grass but had lost the work canopy, so that area comes from the first.
+
+Assistant visual review complete, by laying each photo over its render. User acceptance: approved 23 Dec 2026; the owner confirmed that the canopy is needed. [Prompts and hashes](.source/image-release.json) (`rear_blue_dusk_generation_history`). [Guides and audit](.source/geometry/rear-blue-dusk-2026-12-23/audit.json).
+
 ## Front photo 19 at its true width · 23 December 2026
 
 The owner noticed that photo 19 makes the house look wider than the model, and asked for it to be made again. The earlier photo is in Git at `3461798`. Codex refused the run (account workspace deactivated, 402) and the `.env` Gemini key is free tier with no image allowance (429), so the owner ran the prompt in the free Gemini web app. The first try attached the old photos and copied their width; it was rejected. The second, in a new chat with only the model render attached, was accepted.

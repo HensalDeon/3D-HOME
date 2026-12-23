@@ -1,5 +1,9 @@
 # Interactive model source
 
+**23 December 2026 hoods on the north windows** (`fitout.exterior.windowHoods.walls`). Owner decision: the tall living/dining and Bedroom 3 windows on the north wall get the same 300 mm charcoal hoods as the south stair windows. They are 1.70 m long, dashed on the plans, and their lowest edge is 2.45 m above the path. Old look only; Ensuite 3's small vent has none. One test (59 in all).
+
+**23 December 2026 rear wall light** (`fitout.exterior.rearWallLight`). Photographs 20 and 22 and the rear elevation show an up-and-down light on the rear oak, but the model did not have it. It is now in the model at x = 2.60, 1.65 m above the first floor, and the elevation follows the same values (it was 0.25 m lower). Old look only. One test (58 in all).
+
 **23 December 2026 sit-out frame leg and side wall in one face** (owner review of the entrance view).
 - The ground frame's north leg was 0.145 m thick and the corner pier and pierced screen behind it 0.22 m, so the leg's inner face stood 75 mm back and the side read as two layers. Photographs 01 and 21 show one flat charcoal side. The pier holds conceptual column C1, so the leg comes in to x = 5.78 instead (`fitout.exterior.facadeFrames.groundReturn`), over the full 0.60 m projection, with one curve into the top band. The top band and the other legs stay 0.145 m.
 - Above the frame's rounded north corner an open slot showed the white sit-out wall. Charcoal now closes it up to the white floor line (`groundReturn.outsideCorner`), flush with the pier, like the frame's south corners.

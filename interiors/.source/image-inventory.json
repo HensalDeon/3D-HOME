@@ -270,10 +270,10 @@
   {
     "file": "20-exterior-rear-backyard-wide.png",
     "size": [
-      1677,
-      938
+      1344,
+      756
     ],
-    "sha256": "699e810bf24ffc9d9de52b2f434f593467cf923ad1166f3be47c7ca3885b69c8"
+    "sha256": "1a34458c1df84f113547d5f3c25db8083a32903f1e76278b197f151c23bd9392"
   },
   {
     "file": "21-exterior-south-parking-wide.png",
@@ -286,9 +286,9 @@
   {
     "file": "22-exterior-rear-utility-wide.png",
     "size": [
-      1673,
-      940
+      1344,
+      756
     ],
-    "sha256": "bea9e5a3e616cf36797dd8e332d5ba8484b4d0bb2bfccda4c1132ce1d27f8c41"
+    "sha256": "a208cb86e0fd454c27cdaafad4994a8af3abb1be91593769cc2830a1ee231f08"
   }
 ]

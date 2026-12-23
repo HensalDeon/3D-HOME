@@ -515,6 +515,7 @@
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M433.9585 328.5612V405.8697"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M422.6199 328.5612H433.9585"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M422.6199 405.8697H433.9585"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".5" stroke-linecap="butt" stroke-dasharray="2,1.5" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#42494d" d="M433.9585 323.4073H449.4202V411.02363H433.9585Z"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".5" stroke-linecap="butt" stroke-dasharray="2,1.5" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#42494d" d="M141.088 96.63565H433.95838V127.55906H141.088Z"/>
 <use data-text="F" xlink:href="#font_2_39" transform="matrix(4.4,0,0,-4.4,219.741,731.854)" fill="#60747c"/>
 <use data-text="R" xlink:href="#font_2_51" transform="matrix(4.4,0,0,-4.4,222.4294,731.854)" fill="#60747c"/>

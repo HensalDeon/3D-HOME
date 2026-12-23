@@ -840,7 +840,20 @@ test('stair windows are clear of the flights, stacked and hooded',()=>{
  }
  near(wins.ground.y,wins.first.y);near(wins.ground.w,wins.first.w);
  const h=createHouse();
- for(const level of ['ground','first']){let n=0;h.levels[level].traverse(o=>{if(o.name==='window hood')n++;});assert.equal(n,1,`${level} has one stair-window hood`);}
+ for(const level of ['ground','first']){let n=0;h.levels[level].traverse(o=>{if(o.name==='window hood')n++;});assert.equal(n,2,`${level} has a stair-window hood and a north hood`);}
+});
+test('the tall north windows have hoods in the old look only',()=>{
+ // 23 Dec 2026: owner decision. The same hood as the south side, clear of anyone on the north path.
+ const hd=fitout.exterior.windowHoods,h=createHouse();h.root.updateMatrixWorld(true);
+ for(const level of ['ground','first']){
+  const w=openingsFor(level).find(o=>o.kind==='window'&&o.axis==='v'&&o.x>5),found=[];
+  h.levels[level].traverse(o=>{if(/^window hood/.test(o.name)){const b=planBounds(o);if(b[0]>5)found.push([o.name,b]);}});
+  assert.equal(found.length,3,`${level}: one hood and two cheeks`);
+  const b=found.find(([n])=>n==='window hood')[1];
+  [w.x+w.t,w.y-hd.overhang,w.x+w.t+hd.projection,w.y+w.w+hd.overhang].forEach((v,i)=>assert.ok(Math.abs([b[0],b[1],b[3],b[4]][i]-v)<1e-5,`${level} hood edge ${i}`));
+  for(const [,c] of found)assert.ok(c[2]>=2.2,'head clearance over the north path');
+ }
+ const v=createHouse();applyExteriorV2(v);v.root.traverse(o=>assert.ok(!/^window hood/.test(o.name),'new look has no charcoal hoods'));
 });
 test('every ensuite has a matched high vent and an exhaust fan',()=>{
  // 15 Dec 2026: Ensuite 1's window matches the first-floor vents and sits under Ensuite 2's.
@@ -1147,4 +1160,12 @@ test('the sit-out frame leg and its charcoal side wall are one flat face',()=>{
  const ray=new Raycaster();for(const [x,z] of [[5.5,3.28],[5.65,3.25],[5.74,3.2]]){ray.set(new Vector3(x-3,z,8),new Vector3(0,0,-1));
   const hit=ray.intersectObject(h.levels.ground,true).find(v=>v.object.visible);assert.ok(hit&&4.85-hit.point.z<.01,`closed at x ${x}`);}
  const v2=createHouse();applyExteriorV2(v2,{explorer:true});for(const n of ['ground frame north return','charcoal above frame north corner'])assert.equal(v2.root.getObjectByName(n),undefined);
+});
+
+// 23 Dec 2026: the wall light on the rear oak is in photographs 20 and 22 and the rear elevation, and now in the model.
+test('the rear oak panel has its wall light in the old look only',()=>{
+ const l=fitout.exterior.rearWallLight,h=createHouse();h.root.updateMatrixWorld(true);const b=planBounds(h.root.getObjectByName('rear wall light')),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-5,`${a} != ${c}`);
+ close((b[0]+b[3])/2,l.x);close((b[2]+b[5])/2,LEVELS[l.level]+l.height);assert.ok(b[1]>=ENVELOPE.first[3]&&b[1]<ENVELOPE.first[3]+.02,'on the rear face');
+ const win=openingsFor('first').find(o=>o.axis==='h'&&o.y>9&&o.x<1&&o.kind==='window');assert.ok(win&&b[0]>win.x+win.w+.25&&b[3]<3.0,'on the oak, clear of the window and the balcony');
+ const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('rear wall light'),undefined);
 });

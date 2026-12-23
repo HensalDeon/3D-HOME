@@ -1052,7 +1052,9 @@
 <path transform="matrix(1,0,0,-1,0,841.8898)" d="M670.2649 170.0787H726.9578V177.80956H670.2649Z" fill="#c8c5bd" fill-rule="evenodd"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" d="M667.6879 177.8096H729.5347V185.54045H667.6879Z" fill="#c8c5bd" fill-rule="evenodd"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" d="M665.111 185.5404H732.11178V193.27126H665.111Z" fill="#c8c5bd" fill-rule="evenodd"/>
-<path transform="matrix(1,0,0,-1,0,841.8898)" d="M832.6127 414.889H837.7666V425.1968H832.6127Z" fill="#42494d" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" d="M827.9742 429.32H832.0973V436.53547H827.9742Z" fill="#42494d" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffe2a1" d="M828.4896 428.7015H831.582"/>
+<path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width="1.2" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffe2a1" d="M828.4896 437.1539H831.582"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#60747c" d="M641.9184 170.0787H979.4989"/>
 <path transform="matrix(1,0,0,-1,0,841.8898)" stroke-width=".45" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#457b9d" d="M967.1296 502.5054H976.922 988.7759"/>
 <use data-text="R" xlink:href="#font_2_51" transform="matrix(5.4,0,0,-5.4,991.3529,341.44599)" fill="#457b9d"/>

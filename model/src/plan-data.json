@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "e7a300466906851590345a4fd2b7edd813cac7ee8f3462075daeca134ca02687",
+  "source_sha256": "cf659f49e725b111bbb8507e3ec93cf3494a2eefb07aa9dfb6c5c909cd92aecd",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -296,6 +296,22 @@
           1.5,
           0.22,
           "v"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          6.0,
+          3.8,
+          6.3,
+          5.5,
+          "#42494d",
+          0.5,
+          [
+            2,
+            1.5
+          ]
         ],
         "kwargs": {}
       },
@@ -2423,6 +2439,22 @@
           1.5,
           0.17,
           "v"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          6.0,
+          3.4,
+          6.3,
+          5.1,
+          "#42494d",
+          0.5,
+          [
+            2,
+            1.5
+          ]
         ],
         "kwargs": {}
       },
@@ -5716,7 +5748,8 @@
         "sill_m": 0.45,
         "head_m": 2.2,
         "kind": "window",
-        "room": "g-living"
+        "room": "g-living",
+        "hood_projection_m": 0.3
       },
       {
         "floor": "FF",
@@ -5789,7 +5822,8 @@
         "sill_m": 0.3,
         "head_m": 2.2,
         "kind": "window",
-        "room": "f-child"
+        "room": "f-child",
+        "hood_projection_m": 0.3
       },
       {
         "floor": "FF",
@@ -6904,7 +6938,8 @@
         "windowHoods": {
           "date": "2026-12-15",
           "walls": [
-            "south"
+            "south",
+            "north"
           ],
           "projection": 0.3,
           "thickness": 0.06,
@@ -6912,8 +6947,8 @@
           "gapAboveHead": 0.05,
           "cheekHeight": 0.25,
           "cheekThickness": 0.03,
-          "finish": "slim matte charcoal powder-coated folded-steel hood over each south-wall stair window, with short side cheeks, matching the hoods in the accepted 21 photograph",
-          "note": "15 Dec 2026: the two stacked stair windows on the long south wall each get a 300 mm charcoal hood. It throws monsoon rain clear of the glass and gives the plain white wall the hooded windows already shown in the parking photograph. Fixing and drip detail to be coordinated with the fabricator."
+          "finish": "slim matte charcoal powder-coated folded-steel hood over each clear window on the two side walls, with short side cheeks, matching the hoods in the accepted 21 photograph",
+          "note": "15 Dec 2026: the two stacked stair windows on the long south wall each get a 300 mm charcoal hood. It throws monsoon rain clear of the glass and gives the plain white wall the hooded windows already shown in the parking photograph. Fixing and drip detail to be coordinated with the fabricator. 23 Dec 2026, owner decision: the two tall windows on the north side wall (living/dining and Bedroom 3) get the same hood, 1.70 m long. Old look only. The underside of the cheeks stays 2.45 m above the north path. The small fan vent of Ensuite 3 has none. Confirm the projection into the 1.00 m north setback with the permit."
         },
         "facadeFrames": {
           "date": "2026-12-17",
@@ -7342,6 +7377,20 @@
           ],
           "finish": "matte charcoal up-and-down wall light, warm 2700 K, the same fitting as the balcony wall light",
           "note": "23 Dec 2026, owner check against photograph 19: two front wall lights shown there (the ground one also in photograph 01) were not in the model or drawings. Heights are above each floor, x along the front face. Front elevation and model; old look only."
+        },
+        "rearWallLight": {
+          "date": "2026-12-23",
+          "size": [
+            0.08,
+            0.08,
+            0.14
+          ],
+          "x": 2.6,
+          "height": 1.65,
+          "level": "first",
+          "on": "rear oak panel, midway between the master's window and the drying balcony",
+          "finish": "matte charcoal up-and-down wall light, warm 2700 K, the same fitting as the front wall lights",
+          "note": "23 Dec 2026: photographs 20 and 22 and the rear elevation show this light, but the model did not have it. The elevation drew it 0.25 m lower and 0.10 m nearer the window than the photographs; both now follow the photographs. Height is above the first floor. Old look only."
         },
         "frontBalconySoffit": {
           "date": "2026-12-18",
