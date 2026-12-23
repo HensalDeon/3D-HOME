@@ -19,7 +19,7 @@
     "sitout_floor_to_parapet_top_m": 7.1,
     "true_width_to_height": 0.85,
     "previous_photo_width_to_height": 1.2,
-    "note": "Measured on the previous photograph 19 and on the model guide from the same camera: the photograph drew the front about 40% wider than the house. Photographs 21 (about a third wider at the front, the south side too shallow) and 01 (sit-out openings about 35% too wide for their height) were measured the same day and are not remade here."
+    "note": "Measured on the previous photograph 19 and on the model guide from the same camera: the photograph drew the front about 40% wider than the house."
   },
   "guide": {
     "file": "19-model-same-camera.png",
@@ -35,7 +35,7 @@
   },
   "note": "The guide includes the 23 Dec 2026 solid front roof parapet and the two front wall lights. The car, plants and neighbouring houses are blocks; the front door is drawn open in the guide and closed in the photograph.",
   "result": {
-    "file": "gemini-app/result-2-accepted.png",
+    "file": "interiors/images/19-exterior-front-wide.png",
     "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
     "size": [
       1344,
@@ -52,5 +52,61 @@
     ],
     "recoverFromGit": "04f2f27",
     "note": "Large in-between or duplicate pictures, removed to keep this folder small; see image-release.json geometry_cleanup_2026_12_23."
+  },
+  "otherPhotos": {
+    "date": "2026-12-23",
+    "status": "made in the Gemini web app and accepted by the owner on 23 Dec 2026; prompts in image-release.json front_true_width_generation_history",
+    "21-exterior-south-parking-wide.png": {
+      "finding": "Front about 15 to 22% too wide. Solved from 21 points read off the photograph, for camera distances of 11 to 18 m. No single camera fits the photograph (about 35 px mean error at true size), so its depth cannot be judged. An earlier estimate the same day, a third too wide with the side too shallow, was made by eye against a different camera and is withdrawn.",
+      "guide": "21-model-view.png",
+      "sha256": "0f4313b68c8c4f15553b0f5dfc63f4125e8cf1e7f38a09068a7f7f7916c6b6d5",
+      "planEye": [
+        -3.6,
+        -13.0,
+        3.3
+      ],
+      "planAt": [
+        1.9,
+        0.6,
+        3.3
+      ],
+      "command": "node scripts/exterior-v2-guides.mjs --v1 --view 21-true-proportions",
+      "previousPhoto": "interiors/images/21-exterior-south-parking-wide.png at Git 37536d0",
+      "result": {
+        "file": "interiors/images/21-exterior-south-parking-wide.png",
+        "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d",
+        "size": [
+          1344,
+          756
+        ]
+      }
+    },
+    "01-entrance-wide.png": {
+      "finding": "Sit-out window about 0.98 wide for every 1 tall against 0.72 in the schedule (1.05 x 1.45 m), about 35% too wide; front door about 0.47 against 0.41 (0.90 x 2.20 m), about 15% too wide.",
+      "guide": "01-model-view.png",
+      "sha256": "32a5c570196624bf38bda4f1b61be1a7918cf547b67aa14494f148295f8b5d38",
+      "planEye": [
+        4.15,
+        -6.6,
+        1.55
+      ],
+      "planAt": [
+        4.15,
+        0,
+        1.55
+      ],
+      "near": 3.75,
+      "command": "node scripts/exterior-v2-guides.mjs --v1 --view 01-true-proportions",
+      "previousPhoto": "interiors/images/01-entrance-wide.png at Git 37536d0",
+      "result": {
+        "file": "interiors/images/01-entrance-wide.png",
+        "sha256": "740e996ece4dcb477e30d0a3f4fc547fbd704347f5598d836acaba56f97eaa7b",
+        "size": [
+          1248,
+          832
+        ]
+      }
+    },
+    "note": "Both guides were rendered again the same day, after the owner saw that the frame leg stood back from the charcoal side wall and that a white slot was open above the frame corner (facadeFrames.groundReturn and its outsideCorner)."
   }
 }

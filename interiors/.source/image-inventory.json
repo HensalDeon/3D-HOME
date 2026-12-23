@@ -2,10 +2,10 @@
   {
     "file": "01-entrance-wide.png",
     "size": [
-      1490,
-      1055
+      1248,
+      832
     ],
-    "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3"
+    "sha256": "740e996ece4dcb477e30d0a3f4fc547fbd704347f5598d836acaba56f97eaa7b"
   },
   {
     "file": "02-ground-floor-overview-wide.png",
@@ -278,10 +278,10 @@
   {
     "file": "21-exterior-south-parking-wide.png",
     "size": [
-      1678,
-      937
+      1344,
+      756
     ],
-    "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a"
+    "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d"
   },
   {
     "file": "22-exterior-rear-utility-wide.png",

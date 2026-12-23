@@ -227,9 +227,9 @@
     {
       "file": "images/01-entrance-wide.png",
       "group": "Entrance and outdoor rooms",
-      "role": "Running-bond grey approach paving with charcoal borders, dark pebble drip edges and repeated agave, Bird of Paradise, Rhoeo and mondo planting.",
-      "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
-      "presentation_revision": "2026-12-15-exterior-landscape"
+      "role": "The entrance at its true proportions: slim oak door, tall grilled window, flush charcoal frame and side wall, stone steps and grey approach paving, at a blue dusk.",
+      "sha256": "740e996ece4dcb477e30d0a3f4fc547fbd704347f5598d836acaba56f97eaa7b",
+      "presentation_revision": "2026-12-23-front-true-width"
     },
     {
       "file": "images/14-balcony-wide.png",
@@ -282,10 +282,10 @@
     {
       "file": "images/21-exterior-south-parking-wide.png",
       "group": "Exterior",
-      "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
-      "role": "Stacked two-pane stair windows with individual charcoal hoods and irregular north-path stepping stones beside the well.",
+      "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d",
+      "role": "The front corner at the true proportions: narrow front, stacked stair windows with hoods, car strip and solid front roof parapet, at a blue dusk.",
       "cladding_revision": "2026-10-25-upper-right-strip-restored",
-      "presentation_revision": "2026-12-16-windows-vents-fans"
+      "presentation_revision": "2026-12-23-front-true-width"
     },
     {
       "file": "images/20-exterior-rear-backyard-wide.png",

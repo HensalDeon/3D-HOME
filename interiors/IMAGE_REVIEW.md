@@ -10,12 +10,16 @@ The owner noticed that photo 19 makes the house look wider than the model, and a
 
 Assistant visual review complete. User acceptance: approved 23 Dec 2026. [Prompts, references and hashes](.source/image-release.json) (`front_true_width_generation_history`). [Guide and audit](.source/geometry/front-true-width-2026-12-23/audit.json).
 
-Measured the same day and still drawn too wide, not remade yet:
+## Front photos 21 and 01 at their true proportions · 23 December 2026
 
-| View | Finding |
+Measured with photo 19 and also drawn too wide. The owner ran both in the Gemini web app, with only the model render attached. The earlier photos are in Git at `37536d0`. All three front photos now share the same blue dusk; the rear photos 20 and 22 keep their warmer dusk.
+
+| View | Visual review |
 |---|---|
-| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | Front face about a third too wide and the south side too shallow. |
-| [01-entrance-wide.png](images/01-entrance-wide.png) | The sit-out window and door are about 35% too wide for their height, so the sit-out reads wider than its 2.6 m. |
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | Traced from a render of the v1 model. Every outline lies on the model's: the front at its true width (the previous photo was about 15 to 22% too wide), stacked stair windows with hoods, the car in the 2.63 m strip, solid front roof parapet with the railing to its north and along the side, both balcony ceiling and wall lights, and the sit-out frame leg flush with the pierced charcoal wall. The paved lane that the previous photo showed on the neighbour's land is gone. Differences: the two small downlights under the front parapet's coping are missing, and two lights are drawn under the stair room's cap that are not in the design. 1344 × 756; small Gemini mark at the bottom right. Car, plants, chairs and garden lights are staging. |
+| [01-entrance-wide.png](images/01-entrance-wide.png) | Traced from a render of the v1 model. Every outline lies on the model's: the door (0.41 wide for every 1 tall) and the sit-out window (0.72) have their scheduled shapes; the previous photo drew the window about 35% and the door about 15% too wide. The frame leg and the pierced charcoal wall are one flat face, with the narrow planter beside the steps, three steps, the wall light on the oak and two ceiling lights. The chairs are drawn without arms. 1248 × 832; small Gemini mark at the right, beside the well. Chairs, mat, plants and garden lights are staging. |
+
+Assistant visual review complete, by laying each photo over its render. User acceptance: approved 23 Dec 2026. [Prompts, references and hashes](.source/image-release.json) (`front_true_width_generation_history`). [Guides and audit](.source/geometry/front-true-width-2026-12-23/audit.json).
 
 <!-- new-look -->
 ## New look photographs · 19 December 2026

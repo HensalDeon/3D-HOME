@@ -3,41 +3,42 @@
   "images": {
     "01-entrance-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
-      "review": "Compared with the frozen original entrance and reviewed front. The stone steps and landing, oak door, existing chairs, grille, lighting and planter outlines visually match. Running-bond pavers with charcoal borders and pebble edges stop at the bottom step.",
-      "reviewed_at": "2026-12-15",
-      "revision": "2026-12-15-exterior-landscape",
-      "method": "built-in-imagegen-precise-object-edit",
+      "sha256": "740e996ece4dcb477e30d0a3f4fc547fbd704347f5598d836acaba56f97eaa7b",
+      "review": "Traced from a render of the v1 model. Every outline lies on the model's: the door (0.41 wide for every 1 tall) and the sit-out window (0.72) have their scheduled shapes; the previous photo drew the window about 35% and the door about 15% too wide. The frame leg and the pierced charcoal wall are one flat face, with the narrow planter beside the steps, three steps, the wall light on the oak and two ceiling lights. The chairs are drawn without arms. 1248 x 832; small Gemini mark at the right, beside the well. Chairs, mat, plants and garden lights are staging.",
+      "reviewed_at": "2026-12-23",
+      "revision": "2026-12-23-front-true-width",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "approved 2026-12-23 (owner: check and replace the images)",
+      "presentation_revision": "2026-12-23-front-true-width",
+      "prompt_id": "2026-12-23-front-true-width-01-entrance-wide",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the v1 model. Every outline lies on the model's: the door (0.41 wide for every 1 tall) and the sit-out window (0.72) have their scheduled shapes; the previous photo drew the window about 35% and the door about 15% too wide. The frame leg and the pierced charcoal wall are one flat face, with the narrow planter beside the steps, three steps, the wall light on the oak and two ceiling lights. The chairs are drawn without arms. 1248 x 832; small Gemini mark at the right, beside the well. Chairs, mat, plants and garden lights are staging.",
       "geometry_source": {
-        "path": "interiors/images/01-entrance-wide.png",
-        "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
-        "size": [
-          1490,
-          1055
-        ],
-        "role": "Source photo fixes camera, elevation, site and built elements",
-        "site_reference": {
-          "path": "drawings/compact-v4/01-site.png",
-          "git_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-          "sha256": "a001c3c26129a39486b02f329190b281e9f8e8dffa1b083391731ab56d14127f",
-          "role": "Site arrangement and nominal landscape zones"
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/01-model-view.png",
+        "sha256": "32a5c570196624bf38bda4f1b61be1a7918cf547b67aa14494f148295f8b5d38",
+        "camera": {
+          "planEye": [
+            4.15,
+            -6.6,
+            1.55
+          ],
+          "planAt": [
+            4.15,
+            0,
+            1.55
+          ],
+          "near": 3.75,
+          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 01-true-proportions"
         }
       },
-      "style_source": [
-        "interiors/images/01-entrance-wide.png",
-        "/Users/hensaldeon/.codex/generated_images/01a12f5a-85d2-70d0-a24b-479e62a0abd9/exec-a83867c2-5346-4087-8d2f-a54f9dd81442.png"
-      ],
-      "user_approval": "pending",
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "exterior_landscape_generation_history",
-      "presentation_revision": "2026-12-15-exterior-landscape",
-      "prompt_id": "2026-12-15-exterior-landscape-01-entrance-wide",
-      "render_review": "Compared with the frozen original entrance and reviewed front. The stone steps and landing, oak door, existing chairs, grille, lighting and planter outlines visually match. Running-bond pavers with charcoal borders and pebble edges stop at the bottom step.",
+      "prompt_key": "front_true_width_generation_history",
       "superseded": {
-        "source_commit": "a256512a409310aae6f881f9fa274085c41ce51a",
-        "path_at_commit": "interiors/images/01-entrance-wide.png",
-        "sha256": "87ecf84d0c38c0da8e6468be3c1415c01308138b8fc94abac8e2a9ac66116283",
+        "path": "interiors/images/01-entrance-wide.png",
+        "git_commit": "37536d0",
+        "sha256": "c9fb0d0acd178be4592105b8a3f905271f875b732b1e6c328e6561bd416f12c3",
         "size": [
           1490,
           1055
@@ -45,14 +46,14 @@
       },
       "dimension_review": {
         "source": [
-          1490,
-          1055
+          1536,
+          1024
         ],
         "output": [
-          1490,
-          1055
+          1248,
+          832
         ],
-        "processing": "Selected native imagegen PNG copied byte-for-byte."
+        "processing": "Gemini app PNG copied byte-for-byte."
       }
     },
     "02-living-wide.png": {
@@ -1670,65 +1671,57 @@
     },
     "21-exterior-south-parking-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
-      "review": "Exactly two apertures are stacked on the white south wall, with portrait charcoal sashes and grills, and no leftover large original hood. The stepping stones and pebble ground by the well follow the straight front photograph. The gate, number, car, ribbon drive, facade and dusk are visually consistent with the source.",
-      "reviewed_at": "2026-12-16",
-      "revision": "2026-12-16-windows-vents-fans",
-      "method": "built-in-imagegen-precise-object-edit",
-      "user_approval": "pending",
+      "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d",
+      "review": "Traced from a render of the v1 model. Every outline lies on the model's: the front at its true width (the previous photo was about 15 to 22% too wide), stacked stair windows with hoods, the car in the 2.63 m strip, solid front roof parapet with the railing to its north and along the side, both balcony ceiling and wall lights, and the sit-out frame leg flush with the pierced charcoal wall. The paved lane that the previous photo showed on the neighbour's land is gone. Differences: the two small downlights under the front parapet's coping are missing, and two lights are drawn under the stair room's cap that are not in the design. 1344 x 756; small Gemini mark at the bottom right. Car, plants, chairs and garden lights are staging.",
+      "reviewed_at": "2026-12-23",
+      "revision": "2026-12-23-front-true-width",
+      "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
+      "user_approval": "approved 2026-12-23 (owner: check and replace the images)",
+      "presentation_revision": "2026-12-23-front-true-width",
+      "prompt_id": "2026-12-23-front-true-width-21-exterior-south-parking-wide",
+      "style_source": [
+        "described in the prompt only; no photograph was attached"
+      ],
+      "render_review": "Traced from a render of the v1 model. Every outline lies on the model's: the front at its true width (the previous photo was about 15 to 22% too wide), stacked stair windows with hoods, the car in the 2.63 m strip, solid front roof parapet with the railing to its north and along the side, both balcony ceiling and wall lights, and the sit-out frame leg flush with the pierced charcoal wall. The paved lane that the previous photo showed on the neighbour's land is gone. Differences: the two small downlights under the front parapet's coping are missing, and two lights are drawn under the stair room's cap that are not in the design. 1344 x 756; small Gemini mark at the bottom right. Car, plants, chairs and garden lights are staging.",
       "geometry_source": {
-        "photo": {
-          "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
-          "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
-          "size": [
-            1678,
-            937
-          ]
-        },
-        "model_audit": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae"
-        },
-        "placement_guide": {
-          "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
-          "git_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-          "sha256": "013eb4abe6df96bbed76274c51e6bfb663fe88882fa61c5bbaf643bcae350307",
-          "role": "Approximate model guide, opening position and proportion only"
+        "path": "interiors/.source/geometry/front-true-width-2026-12-23/21-model-view.png",
+        "sha256": "0f4313b68c8c4f15553b0f5dfc63f4125e8cf1e7f38a09068a7f7f7916c6b6d5",
+        "camera": {
+          "planEye": [
+            -3.6,
+            -13.0,
+            3.3
+          ],
+          "planAt": [
+            1.9,
+            0.6,
+            3.3
+          ],
+          "command": "node scripts/exterior-v2-guides.mjs --v1 --view 21-true-proportions"
         }
       },
-      "style_source": [
-        "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
-        "interiors/images/19-exterior-front-wide.png",
-        "interiors/images/01-entrance-wide.png"
-      ],
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "windows_vents_fans_generation_history",
-      "prompt_id": "2026-12-16-windows-vents-fans-21-exterior-south-parking-wide",
-      "presentation_revision": "2026-12-16-windows-vents-fans",
+      "prompt_key": "front_true_width_generation_history",
       "superseded": {
-        "source_commit": "a41428fe8a4bf306c0e6169a1b0c928b1a669af3",
-        "path_at_commit": "interiors/images/21-exterior-south-parking-wide.png",
-        "sha256": "1968957717701b45aaed268f787a8cf9bec1d5640ec0d8c79e8dda7ddb0efcde",
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "git_commit": "37536d0",
+        "sha256": "a471e2bba676e08046d4b54f4a27ad33e386b73cff1fd3594573d46f91c5a37a",
         "size": [
           1678,
           937
         ]
       },
-      "render_review": "Exactly two apertures are stacked on the white south wall, with portrait charcoal sashes and grills, and no leftover large original hood. The stepping stones and pebble ground by the well follow the straight front photograph. The gate, number, car, ribbon drive, facade and dusk are visually consistent with the source.",
       "dimension_review": {
         "source": [
-          1678,
-          937
+          1680,
+          944
         ],
         "output": [
-          1678,
-          937
+          1344,
+          756
         ],
-        "processing": "Native imagegen PNG copied directly."
-      },
-      "cladding_revision": "exterior-upper-right-strip-restored-2026-10-25"
+        "processing": "Gemini app PNG copied byte-for-byte."
+      }
     },
     "22-exterior-rear-utility-wide.png": {
       "status": "assistant-reviewed",
@@ -30692,7 +30685,7 @@
       "image": "19-exterior-front-wide.png",
       "mode": "codex-cli-imagegen gpt-6.1-sol",
       "result": "refused: 402 Payment Required, deactivated_workspace; no image",
-      "prompt_source": "interiors/.source/geometry/front-true-width-2026-12-23/photo19_jobs.py JOBS['photo19']"
+      "prompt_source": "interiors/.source/geometry/front-true-width-2026-12-23/photo19_jobs.py JOBS['photo19'] at Git 37536d0"
     },
     {
       "id": "2026-12-23-front-true-width-19-exterior-front-wide-api",
@@ -30746,7 +30739,7 @@
         }
       ],
       "output": {
-        "path": "interiors/.source/geometry/front-true-width-2026-12-23/gemini-app/result-2-accepted.png",
+        "path": "interiors/images/19-exterior-front-wide.png",
         "sha256": "d1e3fc0958c3699a0c35637e4d4707931e3f85129b27b7303d8610642b745167",
         "size": [
           1344,
@@ -30754,10 +30747,56 @@
         ]
       },
       "result": "accepted by the owner 2026-12-23; now images/19-exterior-front-wide.png"
+    },
+    {
+      "id": "2026-12-23-front-true-width-21-exterior-south-parking-wide",
+      "date": "2026-12-23",
+      "image": "21-exterior-south-parking-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 16:9, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a real house seen from the road, from its front left corner. Turn it into a photorealistic dusk architecture photograph. TRACE IT EXACTLY: the same camera, angle, framing and perspective, and the same position, size and outline of the house and every wall, frame, window, door, balcony, railing, roof wall, step, boundary wall and gate opening. Do not add, remove, move or resize anything architectural.\n\nMOST IMPORTANT: this is a NARROW, TALL house on a small plot. The house must cover exactly the same part of the picture as in the render, with the same corners, the same roof height and the same left and right edges. Do NOT widen the front, the windows, the sit-out or the balcony. Do NOT widen the car strip or the side path. If in doubt, copy the render's outline.\n\nTurn the flat colours into real materials:\n- Black walls and the two big curved bands = smooth matte charcoal render. The bands are deep frames with large rounded corners that stand out from the front wall.\n- Brown = natural honey-oak boards: horizontal on the ground floor panel, the strip right of the balcony and the balcony end wall and ceiling; vertical on the small roof stair room.\n- White and pale grey = warm ivory-white render. The long left side wall of the house is plain ivory-white, with only the two small charcoal grilled windows, one above the other, each under a flat charcoal hood.\n- The black-striped rectangles = charcoal framed windows with horizontal charcoal grill bars, with warm lit curtained rooms behind.\n- The small black squares = small charcoal up-and-down wall lights, glowing warm: one on the ground-floor oak right of the window, one on the balcony end wall.\n- Ground floor right: the sit-out with a closed honey-oak front door with a long black handle, a grilled window, two woven-cane armchairs with oatmeal cushions, small warm ceiling lights, and a dark charcoal wall with a few small square openings at its right side. Pale stone steps exactly as in the render. The right leg of the curved frame runs straight down beside the steps, with a low, narrow charcoal planter with a few leafy plants at its foot. The right leg of this frame and the charcoal side wall behind it are ONE continuous flat charcoal surface from the front edge back to the house wall: no step, no groove, no line and no change of colour between them.\n- First floor balcony: warm downlights in the oak ceiling, glass doors to a lit room, two cane chairs, a clear glass rail with a slim timber handrail.\n- Roof: a SOLID ivory-white wall on the left part of the front, with a thin charcoal top edge and two small warm downlights under it. Slim black railings stand on the right part of the front and along the side, exactly where the render shows them. The small oak stair room stands behind.\n- The white and black box at the left = a dark grey hatchback car, seen from behind, parked in the narrow strip between the house and the boundary wall, on two paved wheel tracks with dark pebbles between and beside them.\n- The low wall and posts in front = the ivory-white front boundary wall with a dark coping, with an opening for the car and a smaller opening with a slim charcoal gate for people. Put the house number 23 09 in dark numerals on the pier at the right of the smaller opening. The path to the steps is warm mid-grey pavers with charcoal edges.\n- Pale green areas and green blocks inside the wall = lush tropical planting with a few small warm garden lights. The round object at the right = a round stone-faced well.\n- Flat green outside the boundary walls = the neighbours' own ground with ordinary grass and shrubs. There is NO road, lane or paving on the left of the boundary wall. The big pale boxes = low white neighbouring houses with a few dark windows. Behind everything, coconut palms and green trees.\n\nLIGHT AND LOOK: calm Kerala dusk, deep blue sky fading to soft pink near the horizon, warm interior and wall lights just on, true material scale, natural colour, crisp straight verticals, a real camera photo. No people, no text other than the house number.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/front-true-width-2026-12-23/21-model-view.png",
+          "sha256": "0f4313b68c8c4f15553b0f5dfc63f4125e8cf1e7f38a09068a7f7f7916c6b6d5",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/21-exterior-south-parking-wide.png",
+        "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d",
+        "size": [
+          1344,
+          756
+        ]
+      },
+      "result": "accepted by the owner 2026-12-23"
+    },
+    {
+      "id": "2026-12-23-front-true-width-01-entrance-wide",
+      "date": "2026-12-23",
+      "image": "01-entrance-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the entrance of a real house, seen straight on. Turn it into a photorealistic dusk architecture photograph. TRACE IT EXACTLY: the same camera, framing and perspective, and the same position, size and outline of every wall, frame, window, door, step, planter and light. Do not add, remove, move or resize anything architectural.\n\nMOST IMPORTANT: this is a SMALL, NARROW entrance. The front door is tall and slim, and the window beside it is TALLER than it is wide, exactly as in the render. Do NOT widen the door, the window, the steps or the space between them. If in doubt, copy the render's outline.\n\nTurn the flat colours into real materials:\n- Black = smooth matte charcoal render. The big curved band across the top is a deep charcoal frame with a large rounded corner at the right; its right leg runs straight down beside the steps to a plain white base. The right leg of this frame and the charcoal side wall behind it are ONE continuous flat charcoal surface from the front edge back to the house wall: no step, no groove, no line and no change of colour between them. The dark wall inside the sit-out at the right has a few small square openings, as in the render.\n- Brown wall at the left = horizontal natural honey-oak boards with fine real grain.\n- The small black square on the oak = one small charcoal up-and-down wall light, glowing warm.\n- The door = a closed honey-oak front door in a slim charcoal frame with one long black vertical handle on its right side. A small coir mat may lie in front of it.\n- The black-striped rectangles = charcoal framed windows with horizontal charcoal grill bars. Behind them, warm lit rooms with light linen curtains; do not show the furniture and kitchen shapes of the render.\n- White = warm ivory-white render. The sit-out ceiling is plain ivory with two small warm downlights.\n- The two chairs = two woven-cane armchairs in natural wood with oatmeal cushions, the same size and place as in the render.\n- The floor and steps = pale sandy stone, with exactly the same number of steps as in the render.\n- The dark box with a green shape at the right = a low, narrow charcoal planter with a few slim leafy tropical plants.\n- Flat green on the ground = short lawn and low tropical planting with two small warm garden lights; keep plants low and clear of the door, the window, the steps and the frame. The round green block in front = one low leafy shrub.\n- The path to the steps = warm mid-grey pavers with thin charcoal edges.\n- At the far right, outside the frame = a narrow side path with pale stepping stones in dark pebbles, part of a round stone-faced well, the ivory boundary wall with a dark coping, and a low white neighbouring house.\n\nLIGHT AND LOOK: calm Kerala dusk, soft blue sky, warm ceiling and wall lights just on, true material scale, natural colour, crisp straight verticals, a real camera photo. No people, no text, no logos.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/front-true-width-2026-12-23/01-model-view.png",
+          "sha256": "32a5c570196624bf38bda4f1b61be1a7918cf547b67aa14494f148295f8b5d38",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/01-entrance-wide.png",
+        "sha256": "740e996ece4dcb477e30d0a3f4fc547fbd704347f5598d836acaba56f97eaa7b",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "accepted by the owner 2026-12-23"
     }
   ],
   "geometry_cleanup_2026_12_23": {
-    "note": "23 Dec 2026, owner request: large in-between and duplicate pictures removed from interiors/.source/geometry to keep it small. Guides, audits and prompts stay. Each removed file is recoverable from Git as listed; paths above that name them refer to these.",
+    "note": "23 Dec 2026, owner request: large in-between and duplicate pictures removed from interiors/.source/geometry to keep it small. Guides, audits and prompts stay. Each removed file is recoverable from Git as listed; paths above that name them refer to these. The gemini-app folder of photo 19 (its prompts are kept word for word in front_true_width_generation_history) and the unused Codex job photo19_jobs.py were removed later the same day; Git 37536d0 has them.",
     "removed": [
       {
         "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-first-result.png",
