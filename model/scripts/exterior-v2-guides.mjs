@@ -24,10 +24,9 @@ const PHOTOS=[
  {id:'14-balcony-wide',eye:[2.75,.62,FF+1.45],at:[5.78,.62,FF+1.45],z:[FF-.55,FF+2.95],near:.52,size:[1536,1024],v1:{z:[FF-.42,FF+3.08]}},
  {id:'15-terrace-wide',eye:[4.35,.25,RF+1.6],at:[3.0,6.5,RF+1.6],z:[RF-2.1,RF+3.7],size:[1536,1024]},
  {id:'15-terrace-evening-opposite',eye:[4.25,9.35,RF+1.6],at:[3.2,3.0,RF+1.6],z:[RF-2.3,RF+3.5],size:[1536,1024]},
- // Front gallery, 1.03 m wide. `props` are loose furniture from photograph 17, drawn to the real width: bench, ledge, mirror, runner, curtain.
+ // Front gallery, 1.03 m wide. `props` are the loose things in photograph 17: runner and curtain. The bench, ledge and mirror are in the model since 23 Dec 2026.
  {id:'17-front-gallery-wide',eye:[3.12,2.12,FF+1.42],at:[5.83,1.75,FF+1.42],z:[FF-.5,FF+2.98],size:[1680,944],gallery:true,props:[
-  [5.38,1.36,FF+.25,5.83,2.37,FF+.33,'#b39670'],[5.40,1.38,FF+.33,5.80,2.35,FF+.45,'#e0d8c8'],[5.80,1.36,FF+.45,5.83,2.37,FF+.72,'#b39670'],[4.75,2.17,FF+.62,5.38,2.375,FF+.76,'#b39670'],
-  [5.81,1.62,FF+1.02,5.83,2.18,FF+1.82,'#9fb0b4'],[3.4,1.55,FF,5.2,2.15,FF+.01,'#c9ab7c'],[5.50,1.36,FF,5.80,1.42,FF+2.75,'#e6dccb']]},
+  [3.4,1.55,FF,5.2,2.15,FF+.01,'#c9ab7c'],[5.50,1.36,FF,5.80,1.42,FF+2.75,'#e6dccb']]},
  {id:'18-rear-gallery-wide',eye:[2.88,9.12,FF+1.5],at:[5.83,9.12,FF+1.5],z:[FF-.32,FF+3.22],near:.45,size:[1680,944]},
 ];
 // 23 Dec 2026: old look cameras for photographs 21 and 01 at the house's true proportions (--v1 --view id). `shut` draws the

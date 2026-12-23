@@ -616,6 +616,18 @@ test('R18 Bedroom 3 has a continuous right-angle corner and no cosmetic ceiling 
  group.traverse(o=>{if(o.isMesh)assert.ok(!new Box3().setFromObject(o).containsPoint(cornerPoint),'corner has no solid filler or dividing end wall');});
 });
 
+test('the front gallery has its small seat, ledge and mirror, clear of both doors',()=>{
+ // 23 Dec 2026: owner decision. Photograph 17's sitting area is part of the design, not staging.
+ const s=fitout.gallerySeat,g=rooms.find(r=>r.id==='f-gallery').box,z=LEVELS.first,h=createHouse();h.root.updateMatrixWorld(true);
+ const find=n=>{const o=h.levels.first.getObjectByName(n);assert.ok(o,n);return planBounds(o);};
+ const bench=find('gallery bench'),ledge=find('gallery side ledge'),seat=find('gallery bench cushion'),mirror=find('gallery mirror'),frame=find('gallery mirror frame');find('gallery bench back');
+ for(const b of [bench,ledge,seat,mirror,frame])assert.ok(b[0]>=g[0]&&b[1]>=g[1]&&b[3]<=g[2]+1e-5&&b[4]<=g[3]+1e-5,'inside the gallery');
+ assert.ok(Math.abs(seat[5]-z-.45)<1e-5,'seat height');assert.ok(mirror[2]>z+s.backTop&&mirror[5]<z+2.1,'mirror above the back, at eye height');
+ assert.ok(mirror[0]<frame[0]+1e-5&&Math.abs(frame[3]-bench[3])<1e-5,'glass faces the room, frame on the end wall');
+ // Bedroom 3's door, the slider's south half and a 0.80 m way past the ledge stay free.
+ const door=openingsFor('first').find(o=>o.kind==='door'&&o.axis==='h'&&o.y>2&&o.y<3),slider=openingsFor('first').find(o=>o.axis==='h'&&o.x>3&&o.y<2);
+ assert.ok(ledge[0]>=door.x+door.w+.5);assert.ok(bench[0]>=slider.x+slider.w/2+.8);assert.ok(ledge[1]-g[1]>=.8);
+});
 test('R18 opens study to stairs, keeps the gallery boundary and fits the tailoring workspace',()=>{
  const strip=storage.study.removedPartition;
  assert.ok(!wallPieces('first').some(p=>overlaps(p.box,strip)),'study/stair partition is absent at every height');

@@ -60,6 +60,23 @@ export function addDiningAndLiving({parent,z,box,soft=box,cylinder,rod,materials
  return g;
 }
 
+// 23 Dec 2026: the small seat at the north end of the front gallery, from photograph 17 (owner decision).
+export function addGallerySeat({parent,z,box,soft=box,materials}){
+ const s=layout.gallerySeat,g=group(parent,'Front gallery seat and mirror');
+ box(g,...s.bench,z+s.benchZ[0],z+s.benchZ[1],materials.oak).name='gallery bench';
+ soft(g,...s.cushion,z+s.benchZ[1],z+s.seat,materials.fabric,.03).name='gallery bench cushion';
+ box(g,...s.back,z+s.benchZ[1],z+s.backTop,materials.oak).name='gallery bench back';
+ box(g,...s.ledge,z+s.ledgeZ[0],z+s.ledgeZ[1],materials.oak).name='gallery side ledge';
+ // Pebble outline, a little narrower at the top. Local x runs along the wall, local z into the wall.
+ const m=s.mirror,wall=s.bench[2],pebble=(w,h,depth,back,material,name)=>{
+  const shape=new THREE.Shape();for(let i=0;i<=48;i++){const t=i/48*Math.PI*2,r=c=>Math.sign(c)*Math.abs(c)**.8,v=h/2*r(Math.sin(t)),u=w/2*(r(Math.cos(t))*(1-.09*Math.sin(t))+.05*Math.sin(t)*Math.cos(t/2)**2)/1.06;i?shape.lineTo(-u,v):shape.moveTo(-u,v);}
+  const o=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth,bevelEnabled:false}),material);
+  o.rotation.y=Math.PI/2;o.position.set(wall-back-depth-3,z+m.bottom+m.height/2,4.85-m.centreY);o.name=name;g.add(o);};
+ pebble(m.width,m.height,m.depth-.004,0,materials.dark,'gallery mirror frame');
+ pebble(m.width-2*m.frame,m.height-2*m.frame,.004,m.depth-.004,materials.mirror,'gallery mirror');
+ return g;
+}
+
 export function addRearScreen({parent,z,box,materials}){
  const s=layout.rearScreen,[x0,y0,x1,y1]=s.box,g=group(parent,'R20 north drying-balcony louvre screen');
  const [depth,thick]=s.blade,cx=(x0+x1)/2;

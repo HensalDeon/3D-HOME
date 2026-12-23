@@ -100,7 +100,7 @@ export const TOUR=[
  {room:'g-work',title:'Rear work area',text:'Past the service passage and out the rear door, under the slim white canopy.',path:[[2.6,6.6],[2.62,5.7],[5.2,5.7],[5.2,8.0],[5.2,9.1]],look:[5.0,12.5,.6]},
  {room:'g-stair',title:'Up the stairs',text:'Seventeen risers to the first floor. From the half landing the upper flight runs back east, past the stair window on the south wall.',path:[[5.2,7.0],[5.2,5.7],[2.65,5.7],[2.6,2.75],[1.6,2.75],[.6,2.75],[.6,4.9],[.6,5.65],[1.6,5.65]],look:[1.6,2.3,2.2]},
  {room:'f-study',title:'Study and family room',text:'Open to the passage, with the front window looking over the road.',path:[[1.6,4.3],[1.6,3.0],[2.65,3.0],[2.65,2.0]],look:[1.2,.6,1.2]},
- {room:'f-balcony',title:'Front balcony',text:'Out through the gallery and the sliding door, under the oak ceiling.',path:[[3.6,1.85],[3.8,1.85],[3.8,.6]],look:[5.6,.2,.95]},
+ {room:'f-balcony',title:'Front balcony',text:'Out through the gallery, past its small bench and mirror, and the sliding door, under the oak ceiling.',path:[[3.6,1.85],[3.8,1.85],[3.8,.6]],look:[5.6,.2,.95]},
  {room:'f-child',title:'Bedroom 3',text:'The north bedroom, entered from the gallery.',path:[[3.8,1.85],[3.75,2.9],[3.75,3.45]],look:[5.4,5.8,1.1]},
  {room:'f-master',title:'Master bedroom',text:'South-west, with its ensuite and a door to the rear drying balcony.',path:[[3.75,2.9],[3.75,1.85],[2.65,2.0],[2.65,5.7],[2.6,6.7],[2.6,7.1]],look:[.6,9.3,1.1]},
  {room:'f-drying',title:'Rear drying balcony',text:'Through the master bedroom side door, behind the louvre screen.',path:[[2.62,9.02],[3.7,9.02]],look:[5.6,9.45,1.0]},

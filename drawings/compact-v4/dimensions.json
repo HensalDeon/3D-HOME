@@ -2030,6 +2030,54 @@
       "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",
       "note": "Coffee table 0.40 m in front of the sofa; 0.72 m walkway kept beside it."
     },
+    "gallerySeat": {
+      "date": "2026-12-23",
+      "level": "first",
+      "bench": [
+        5.38,
+        1.36,
+        5.83,
+        2.365
+      ],
+      "benchZ": [
+        0.25,
+        0.33
+      ],
+      "cushion": [
+        5.4,
+        1.38,
+        5.8,
+        2.345
+      ],
+      "seat": 0.45,
+      "back": [
+        5.8,
+        1.36,
+        5.83,
+        2.365
+      ],
+      "backTop": 0.72,
+      "ledge": [
+        4.75,
+        2.17,
+        5.38,
+        2.375
+      ],
+      "ledgeZ": [
+        0.62,
+        0.76
+      ],
+      "mirror": {
+        "centreY": 1.9,
+        "width": 0.56,
+        "height": 0.8,
+        "bottom": 1.02,
+        "depth": 0.02,
+        "frame": 0.012
+      },
+      "finish": "wall-hung muted oak bench with a low oak back and an oatmeal cushion, a matching wall-hung oak side ledge, and an uneven pebble-shaped mirror in a thin dark bronze frame, as in photograph 17",
+      "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging."
+    },
     "bathrooms": {
       "vanity": "wall-hung oak vanity with two drawers, pale stone counter and slim rectangular under-counter basin, within the published basin footprint",
       "mirror": "mirror-fronted wall cabinet over the basin with a concealed warm light beneath",

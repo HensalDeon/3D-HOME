@@ -1,5 +1,7 @@
 # Interactive model source
 
+**23 December 2026 front gallery seat** (`fitout.gallerySeat`). The owner asked for the small sitting area in photograph 17 to be in the model: a wall-hung oak bench with a low back and cushion, an oak side ledge and a pebble-shaped mirror at the gallery's north end. It is built by `addGallerySeat()`, drawn on the first-floor plan, and shared by both looks. The gallery stays 0.82 m wide beside the ledge. Vase, lamp, loose cushions, throw, runner and curtain remain staging. One test (61 in all).
+
 **23 December 2026 wall above the rear work canopy** (`fitout.exterior.workCanopy.wallAbove`). The owner pointed out that wind could drive rain through the 0.45 m opening between the canopy and the slab, onto the back door, counter and washing machine. A 220 mm white wall now closes it across the full 2.53 m, from the canopy underside to the slab; the opening below stays 2.30 m high. Old look only. In the model, the rear elevation and `dimensions.json`. One test (60 in all).
 
 **23 December 2026 hoods on the north windows** (`fitout.exterior.windowHoods.walls`). Owner decision: the tall living/dining and Bedroom 3 windows on the north wall get the same 300 mm charcoal hoods as the south stair windows. They are 1.70 m long, dashed on the plans, and their lowest edge is 2.45 m above the path. Old look only; Ensuite 3's small vent has none. One test (59 in all).

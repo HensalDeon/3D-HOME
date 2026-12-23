@@ -71,7 +71,7 @@ The old photo 17 drew the 1.03 m wide front gallery more than twice too wide. Th
 
 | View | Visual review |
 |---|---|
-| [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. Bench, ledge, mirror, vase, lamp, runner, curtain and plant are staging and are not scheduled. |
+| [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled. |
 
 Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-gallery-true-width-2026-12-19/audit.json).
 

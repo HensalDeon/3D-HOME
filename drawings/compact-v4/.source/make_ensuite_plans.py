@@ -457,7 +457,11 @@ def first(p):
  p.text(4.97,4.7,'LIFT-UP BASE',4.2,rot=90,col=TEAL)
  label(p,4.5,3.62,'BED 3 / NORTH',clear_size(room_boxes('FF')['bedroom_north']))
  p.text(3.40,4.50,'HEAD SOUTH',5,rot=90,col=TEAL)
- p.text(4.95,1.9,'FRONT GALLERY',5.5,col=MUTED)
+ # 23 Dec 2026: the small seat, side ledge and mirror at the gallery's north end, as in photograph 17.
+ gs=FITOUT['gallerySeat'];p.rect(*gs['bench']);p.rect(*gs['cushion']);p.rect(*gs['ledge'])
+ m=gs['mirror'];p.fill_rect(gs['bench'][2]-.03,m['centreY']-m['width']/2,gs['bench'][2],m['centreY']+m['width']/2,TEAL)
+ p.text(5.63,1.86,'SEAT',4.2,rot=90,col=TEAL)
+ p.text(4.45,1.9,'FRONT GALLERY',5.5,col=MUTED)
  p.chair(4.30,.62,.42);p.chair(5.05,.62,.42)
  fo=room_boxes('FF')['front_outdoor'];p.text(4.4,.20,'FRONT BALCONY %.3f x %.3f'%(fo[2]-fo[0],fo[3]-fo[1]),6,True)
  # 19 Dec 2026: the up-and-down wall light on the balcony's end wall, as in photograph 14.
@@ -875,6 +879,10 @@ def validate():
  assert internal_walls('FF')['front_spine'][::2]==internal_walls('FF')['passage_spine'][::2]==internal_walls('FF')['rear_spine'][::2]
  # No fitted joinery may stand in front of a window (7 Nov 2026, after the R18 wardrobes were found
  # covering the first 0.50 m of both bedroom side windows). Full-height storage counts at any height.
+ # 23 Dec 2026: the gallery seat stays inside the gallery, clear of the Bedroom 3 door and the slider's opening half.
+ gs=FITOUT['gallerySeat'];gb=f['gallery'];sl=next(o for o in FRONT_FF if o[4]=='slider')
+ for b in (gs['bench'],gs['ledge']):assert gb[0]<=b[0] and gb[1]<=b[1] and b[2]<=gb[2]+1e-9 and b[3]<=gb[3]+1e-9 and b[0]>=4.15+.5
+ assert gs['bench'][0]>=sl[0]+sl[1]/2+.8 and gs['ledge'][1]-gb[1]>=.8
  for floor in ['GF','FF']:
   level='ground' if floor=='GF' else 'first';gr=grow(floor);zones=[]
   for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF):

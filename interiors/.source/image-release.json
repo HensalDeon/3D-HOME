@@ -1345,7 +1345,7 @@
     "17-front-gallery-wide.png": {
       "status": "assistant-reviewed",
       "sha256": "95e3089199ce923551b47a6c8325d91696c276927f5b51a609d4cbea2814361d",
-      "review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. Bench, ledge, mirror, vase, lamp, runner, curtain and plant are staging and are not scheduled.",
+      "review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled.",
       "reviewed_at": "2026-12-19",
       "revision": "2026-12-19-front-gallery-true-width",
       "method": "codex-cli-imagegen",
@@ -1356,7 +1356,7 @@
         "interiors/images/17-front-gallery-wide.png at Git 44335f4",
         "interiors/images/14-balcony-wide.png"
       ],
-      "render_review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. Bench, ledge, mirror, vase, lamp, runner, curtain and plant are staging and are not scheduled.",
+      "render_review": "New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled.",
       "geometry_source": {
         "path": "interiors/.source/geometry/front-gallery-true-width-2026-12-19/17-front-gallery-wide.png",
         "sha256": "4b5244c551f17689f810f214df736a5000770fe9c13c798e016b60cabdc80783",

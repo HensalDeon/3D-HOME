@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "f57726a831c55600284a24660261eceb9bf9cd7d975143b97474877ab60dd990",
+  "source_sha256": "5baba58f3f2016991722a50bb26617f242912cd93642a3d07660d4bb9d931ae6",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -3903,9 +3903,63 @@
         }
       },
       {
+        "op": "rect",
+        "args": [
+          5.38,
+          1.36,
+          5.83,
+          2.365
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          5.4,
+          1.38,
+          5.8,
+          2.345
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          4.75,
+          2.17,
+          5.38,
+          2.375
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "fill_rect",
+        "args": [
+          5.8,
+          1.6199999999999999,
+          5.83,
+          2.1799999999999997,
+          "#197a77"
+        ],
+        "kwargs": {}
+      },
+      {
         "op": "text",
         "args": [
-          4.95,
+          5.63,
+          1.86,
+          "SEAT",
+          4.2
+        ],
+        "kwargs": {
+          "rot": 90,
+          "col": "#197a77"
+        }
+      },
+      {
+        "op": "text",
+        "args": [
+          4.45,
           1.9,
           "FRONT GALLERY",
           5.5
@@ -7716,6 +7770,54 @@
         "lighting": "Evening scheme from the accepted 02-living-evening image: dimmable dining pendant, the TV-plinth strip and basin wall light on their own switches, and a switched socket in the window corner for the floor lamp. Ceiling downlights are a separate circuit so they can stay off. The mushroom lamps are cordless and rechargeable; no wiring. Electrical layout to be coordinated.",
         "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",
         "note": "Coffee table 0.40 m in front of the sofa; 0.72 m walkway kept beside it."
+      },
+      "gallerySeat": {
+        "date": "2026-12-23",
+        "level": "first",
+        "bench": [
+          5.38,
+          1.36,
+          5.83,
+          2.365
+        ],
+        "benchZ": [
+          0.25,
+          0.33
+        ],
+        "cushion": [
+          5.4,
+          1.38,
+          5.8,
+          2.345
+        ],
+        "seat": 0.45,
+        "back": [
+          5.8,
+          1.36,
+          5.83,
+          2.365
+        ],
+        "backTop": 0.72,
+        "ledge": [
+          4.75,
+          2.17,
+          5.38,
+          2.375
+        ],
+        "ledgeZ": [
+          0.62,
+          0.76
+        ],
+        "mirror": {
+          "centreY": 1.9,
+          "width": 0.56,
+          "height": 0.8,
+          "bottom": 1.02,
+          "depth": 0.02,
+          "frame": 0.012
+        },
+        "finish": "wall-hung muted oak bench with a low oak back and an oatmeal cushion, a matching wall-hung oak side ledge, and an uneven pebble-shaped mirror in a thin dark bronze frame, as in photograph 17",
+        "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging."
       },
       "bathrooms": {
         "vanity": "wall-hung oak vanity with two drawers, pale stone counter and slim rectangular under-counter basin, within the published basin footprint",

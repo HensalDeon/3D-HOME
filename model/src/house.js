@@ -7,7 +7,7 @@ import fitout from './fitout-layout.json' with {type:'json'};
 import finishes from './finishes.json' with {type:'json'};
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
-import {addKitchenJoinery,addDiningAndLiving,addRearScreen,addTerrace,addWindowDressing,addLivingScreen,windowRoomSide} from './fitout-joinery.js';
+import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingScreen,windowRoomSide} from './fitout-joinery.js';
 import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE} from './geometry.js';
 export function createHouse(){
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
@@ -283,6 +283,7 @@ export function createHouse(){
      box(machine,cx+.11,cy-.05,cx+.15,cy+.05,z+.82,z+.98,materials.metal);
     }
    }
+   addGallerySeat({parent:f,z,box,soft,materials});
    for(const y of [9.07,9.32])rod(f,[3.4,y,z+1.65],[5.6,y,z+1.65],.006,materials.metal);
   }else{
    // R20 terrace: pergola over B4/B5/C4/C5 (a later phase), L bench, table, planters, lights and tank yard.

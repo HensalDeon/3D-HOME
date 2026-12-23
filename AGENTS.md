@@ -25,14 +25,14 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `drawings/compact-v4/.source/make_ensuite_plans.py` | **The architecture source.** Window and door schedules (`FRONT_GF`, `REAR_GF`, `SIDE_GF` and their `FF` counterparts), room boxes, bathroom layouts, elevations, and `validate()` assertions. |
 | `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 12-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
 | `drawings/compact-v4/.source/under_stair_revision.py` | Sheet 03 text blocks and the under-stair revision. |
-| `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, windows (grills, pelmets, clear zone), window hoods, facade frame projection, rear work canopy, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
+| `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, front gallery seat, windows (grills, pelmets, clear zone), window hoods, facade frame projection, rear work canopy, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
 | `model/src/storage-layout.json`, `under-stair-layout.json`, `stair-passage-layout.json`, `structural-frame.json` | Other shared sources: wardrobes and lofts, the under-stair TV and basin, the first-floor stair passage, and the conceptual frame. |
 | `model/src/finishes.json` | Display palette and texture scales for the 3D model only. |
 | `model/src/house.js` | Builds the Three.js house (`createHouse()`). It **must stay Node-safe**, because the tests run it in Node. |
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (60 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (61 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both looks. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
@@ -52,7 +52,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 60/60 (or more if you add tests)
+npm test                                      # must be 61/61 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -133,6 +133,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Rear photos and frame, 19 Dec 2026:** after the new photo 22 (master's door and true depth on the drying balcony) the owner accepted the rear photos and asked for the plans and model to be the same as the pictures. The rear frame is now 0.20 m thick in the model and drawings; the front frames stay 0.145 m. The rear balcony ceiling and louvre screen dropped 0.055 m to 2.695 m above the first floor to meet it.
 
 - **Sit-out corner and kitchen door, 23 Dec 2026** (owner review against photograph 21): the 0.22 m corner pier between the ground frame and the jaali is charcoal (`sitoutScreen.pier`), the frame's north leg runs straight down into a charcoal planter on a white base beside the steps (`fitout.exterior.sitoutPlanter`, old look only), and the kitchen door hinges on the north side (x = 2.90), as photographs 06 show, so the open leaf no longer pinches the way in to 0.38 m.
+- **Front gallery seat, 23 Dec 2026** (owner decision): the wall-hung oak bench, side ledge and pebble mirror at the gallery's north end in photograph 17 are part of the design (`fitout.gallerySeat`), in the plan and model of both looks. The vase, lamp, cushions, throw, runner and curtain there stay staging.
 - **Wall above the rear work canopy, 23 Dec 2026** (owner decision): the 0.45 m opening between the canopy and the slab is closed with plain white wall, against wind-driven rain (`workCanopy.wallAbove`, old look only).
 - **North window hoods, 23 Dec 2026** (owner decision): the two tall windows on the north wall have the same 300 mm charcoal hoods as the south stair windows (`fitout.exterior.windowHoods.walls`, old look only).
 - **Rear wall light, 23 Dec 2026**: the light on the rear oak in photographs 20 and 22 is in the model and elevation (`fitout.exterior.rearWallLight`, old look only).
