@@ -56,9 +56,10 @@ const photos=[
  P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.30]}),
  P('16-dining-wide','ground',[3.35,5.8,1.5],[5.1,4.1],66,{rise:110}),
 ];
-// 24 Dec 2026: --set new-layout draws the second interior layout (dining-layout.js) for review.
-const layout=option('--set')==='new-layout'?NEW_LAYOUT:null;
-if(layout)views.splice(0,views.length,
+// 24 Dec 2026: --set new-layout draws the second interior layout (dining-layout.js) from its own cameras; --set photos --layout new
+// draws it from the photographs' cameras.
+const layout=option('--set')==='new-layout'||option('--layout')==='new'?NEW_LAYOUT:null;
+if(option('--set')==='new-layout')views.splice(0,views.length,
  P('new-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{rise:40,shut:[FRONT]}),
  P('new-tv-wall','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20}),
  P('new-dining-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),

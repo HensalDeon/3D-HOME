@@ -79,9 +79,19 @@ def poly(p,pts,fill=None,stroke=None,lw=.6):
  q.close();c.drawPath(q,fill=1 if fill else 0,stroke=1 if stroke else 0);c.restoreState()
 
 def fixtures(p,detail=False):
- old=L['oldSlopedStorageFootprint'];tc=L['tv']['screenCenter'];w=L['wash']
  # Dashed outline is the TV locating reference only, not an installed cabinet.
- p.rect(*old,h.MUTED,.4,dash=[1,2])
+ p.rect(*L['oldSlopedStorageFootprint'],h.MUTED,.4,dash=[1,2])
+ basin(p,detail);tv_unit(p,detail)
+ p.rect(2.05,5.2,2.2,6.1,h.TEAL,.6,dash=[2,2])
+ if detail:p.wall(.15,6.1,2.3,6.1+h.MAIN['GF'])
+ p.polyline(L['wash']['approach'],h.BLUE,.55,True)
+ if detail:unit_notes(p)
+
+def wash_divider(p):
+ dv=L['wash']['finish']['divider']['box'];p.fill_rect(*dv,OAK);p.rect(*dv,h.INK,.5)
+
+def basin(p,detail=False):
+ w=L['wash']
  # R15: the basin leaves the corner against the bedroom wall and continues the TV run in the same
  # band - same 0.35 m depth, the same face plane at x = 1.04, facing the same way. A full-height
  # oak fin at y = 5.45-5.48 divides the wet zone from the joinery. The mirror comes off the wall
@@ -89,12 +99,15 @@ def fixtures(p,detail=False):
  b=w['box'];cy=(b[1]+b[3])/2
  p.fill_rect(*b,BASIN);p.rect(*b,h.TEAL,.7);p.rect(b[0]+.04,b[1]+.05,b[2]-.03,b[3]-.05,h.TEAL,.4)
  p.text((b[0]+b[2])/2,cy,'BASIN',3.8 if detail else 3.3,rot=90,col=h.TEAL)
- dv=w['finish']['divider']['box'];p.fill_rect(*dv,OAK);p.rect(*dv,h.INK,.5)
+ wash_divider(p)
  p.rect(*w['standing'],h.TEAL,.6,dash=[2,2])
  my=w['mirror']['y'];mf=w['finish']['panelling']['box'][2]+.012
  p.line(mf,my[0],mf,my[1],h.GLASS,1.2)
  p.polyline([(w['faceX']+.06,cy),(w['faceX']+.42,cy)],h.TEAL,.7,True)
  p.text(w['faceX']+.86,cy,'BASIN FACES EAST',4.2 if detail else 3.6,True,rot=90,col=h.TEAL)
+
+def tv_unit(p,detail=False):
+ tc=L['tv']['screenCenter']
  # R14: the composition sits under the LOWER / WEST FLIGHT, not on the stair-side wall line. In
  # plan it is a 2.25 x 0.35 m low cabinet at x = 0.69-1.04 with its face on the flight edge, a
  # 30 mm oak backing 0.29 m behind that face, the screen surface-mounted on the backing, and -
@@ -110,19 +123,16 @@ def fixtures(p,detail=False):
  p.fill_rect(*t['box'],h.INK);p.text(t['box'][2]+.07,tc,'TV',5,rot=90,col=h.INK)
  # Direction of view: the unit faces east, across the stairwell and out through the opening.
  p.polyline([(t['faceX']+.06,tc),(t['faceX']+.42,tc)],h.BLUE,.7,True)
- # R9: basin archway (dashed = open, not a wall), reusing the old store-door position, no doors.
- p.rect(2.05,5.2,2.2,6.1,h.TEAL,.6,dash=[2,2])
- if detail:p.wall(.15,6.1,2.3,6.1+h.MAIN['GF'])
- p.polyline(w['approach'],h.BLUE,.55,True)
- if detail:
-  p.text(2.88,4.30,'SCREEN CL 4.64 / 43 in, FULL-MOTION MOUNT / FACES EAST THROUGH THE 2.00 m OPENING',4.2,rot=90,col=h.BLUE)
-  p.text(2.2,5.6,'ARCHWAY 0.90 / NO DOORS',3.6,rot=90,col=h.TEAL)
-  p.text(1.2,6.38,'BEDROOM WALL / STAIR-SIDE FACE y = 6.10',4,col=h.MUTED)
-  p.text(.60,4.30,'OAK BACKING 30 / TOP EDGE FOLLOWS THE MEASURED SOFFIT',3.2,rot=90,col=h.MUTED)
-  p.text(1.34,4.30,'LOW CABINET 2.25 x 0.35 / TOP +0.45 / FACE x = 1.04',3.6,rot=90,col=h.MUTED)
-  p.text(1.34,5.30,'END BAY, 2 SHELVES',2.9,rot=90,col=h.MUTED)
-  p.text(1.34,3.72,'CUBBY',2.9,rot=90,col=h.MUTED)
-  p.text(2.60,3.6,'NOTHING BUILT ON THE STAIR-SIDE WALL',3.6,rot=90,col=h.MUTED)
+
+def unit_notes(p):
+ p.text(2.88,4.30,'SCREEN CL 4.64 / 43 in, FULL-MOTION MOUNT / FACES EAST THROUGH THE 2.00 m OPENING',4.2,rot=90,col=h.BLUE)
+ p.text(2.2,5.6,'ARCHWAY 0.90 / NO DOORS',3.6,rot=90,col=h.TEAL)
+ p.text(1.2,6.38,'BEDROOM WALL / STAIR-SIDE FACE y = 6.10',4,col=h.MUTED)
+ p.text(.60,4.30,'OAK BACKING 30 / TOP EDGE FOLLOWS THE MEASURED SOFFIT',3.2,rot=90,col=h.MUTED)
+ p.text(1.34,4.30,'LOW CABINET 2.25 x 0.35 / TOP +0.45 / FACE x = 1.04',3.6,rot=90,col=h.MUTED)
+ p.text(1.34,5.30,'END BAY, 2 SHELVES',2.9,rot=90,col=h.MUTED)
+ p.text(1.34,3.72,'CUBBY',2.9,rot=90,col=h.MUTED)
+ p.text(2.60,3.6,'NOTHING BUILT ON THE STAIR-SIDE WALL',3.6,rot=90,col=h.MUTED)
 
 
 class GroundProxy:
@@ -211,10 +221,8 @@ def tv_section(q,U):
 def wash_section(q,U):
  """R15: the basin drawn in the same bay section as the joinery, because it is now in the same
  bay. U maps plan y to the section local horizontal axis, exactly as for tv_section."""
- w=L['wash'];fin=w['finish'];b=w['box'];dv=fin['divider']['box']
- # Full-height oak fin closing the joinery run and screening it from splash.
- q.fill_rect(U(dv[1]),0,U(dv[3]),fin['divider']['top'],OAK)
- q.rect(U(dv[1]),0,U(dv[3]),fin['divider']['top'],h.INK,.5)
+ w=L['wash'];fin=w['finish'];b=w['box']
+ divider_section(q,U)
  # The joinery backing panel, carried on behind the vanity to the bedroom wall.
  q.fill_rect(U(b[1]),0,U(b[3]),fin['panelling']['top'],OAK)
  q.rect(U(b[1]),0,U(b[3]),fin['panelling']['top'],h.INK,.35)
@@ -232,6 +240,12 @@ def wash_section(q,U):
  sc=fin['sconce'];q.fill_rect(U(sc['at'][1]-sc['radius']),sc['z'][0],U(sc['at'][1]+sc['radius']),sc['z'][1],h.INK)
  q.text((U(b[1])+U(b[3]))/2,mz[1]-.10,'MIRROR TOP +%.2f'%mz[1],2.9,col=h.TEAL)
  q.text((U(b[1])+U(b[3]))/2,va['counter'][1]+.20,'RIM +%.2f'%w['height'],3.0,col=h.TEAL)
+
+def divider_section(q,U):
+ # Full-height oak fin closing the joinery run and screening it from splash.
+ f=L['wash']['finish']['divider'];dv=f['box']
+ q.fill_rect(U(dv[1]),0,U(dv[3]),f['top'],OAK)
+ q.rect(U(dv[1]),0,U(dv[3]),f['top'],h.INK,.5)
 
 def bay_section(q):
  # Horizontal axis: distance from the stair-side face of the bedroom wall (plan y = 6.10 - d); west at left, looking south.

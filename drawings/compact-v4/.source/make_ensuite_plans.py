@@ -409,6 +409,28 @@ def ground(p):
  # so treat as a study item pending a stair section check.
  p.rect(.15,4.50,1.05,5.10,TEAL,.7,dash=[2,2])
  p.text(.60,4.80,'STORE/WASH - VERIFY HEADROOM',4,True,rot=90,col=TEAL)
+ living_dining(p)
+ p.text(5.20,7.3,'REAR ROUTE %.3f'%(room_boxes('GF')['service_passage'][2]-room_boxes('GF')['service_passage'][0]),5.5,rot=90,col=MUTED)
+ p.chair(4.65,.65,.45);p.chair(5.32,.65,.45)
+ label(p,4.23,.23,'SIT-OUT / 2.530 x 1.200')
+ p.steps(3.25,5.65,0,3,tread=.28)
+ p.polyline([(3.73,-.95),(3.73,.70)],TEAL,.7,True)
+ p.text(3.7,-1.15,'EAST ENTRY',6,True,col=TEAL)
+ # Rear covered wash-only area, no cooking hearth in NW.
+ p.rect(3.25,8.50,4.40,8.95)
+ p.basin(3.83,8.93,.60,.36,'y1')
+ p.rect(3.25,8.95,3.85,9.55);p.text(3.45,9.16,'WM',5.6)
+ label(p,4.8,9.28,'REAR WORK',clear_size(room_boxes('GF')['rear_outdoor']))
+ p.text(4.8,8.96,'WASH / PREP ONLY',5,col=TEAL)
+ p.steps(4.6,5.7,9.7,3,rise_dir=1,tread=.28)
+ p.polyline([(5.15,10.65),(5.15,9.90)],TEAL,.6,True)
+ p.text(4.55,10.63,'BACK YARD ACCESS',5.8,col=TEAL)
+ # Side windows aligned to the rooms, away from parked-car doors.
+ dimensions(p,'GF')
+
+
+# 24 Dec 2026: its own function, because the new layout set (drawings/new-layout) draws this room differently.
+def living_dining(p):
  # NE living and dining share the north bay; central walking route stays open.
  # Corner sofa with chaise (25 Oct 2026), shared with the 3D model; the NE prayer niche is removed.
  sf=FITOUT['living']['sofa'];c0,c1=sf['chaise'],sf['main']
@@ -433,24 +455,6 @@ def ground(p):
  for a,b in zip(dv['uprights'],dv['uprights'][1:]):p.line(a+dv['board'],ym,b,ym,MUTED,.3)
  for u in dv['uprights'][1:-1]:p.line(u,db[1],u,db[3],MUTED,.3);p.line(u+dv['board'],db[1],u+dv['board'],db[3],MUTED,.3)
  label(p,4.62,5.70,'DINING','OPEN WITH LIVING')
- p.text(5.20,7.3,'REAR ROUTE %.3f'%(room_boxes('GF')['service_passage'][2]-room_boxes('GF')['service_passage'][0]),5.5,rot=90,col=MUTED)
- p.chair(4.65,.65,.45);p.chair(5.32,.65,.45)
- label(p,4.23,.23,'SIT-OUT / 2.530 x 1.200')
- p.steps(3.25,5.65,0,3,tread=.28)
- p.polyline([(3.73,-.95),(3.73,.70)],TEAL,.7,True)
- p.text(3.7,-1.15,'EAST ENTRY',6,True,col=TEAL)
- # Rear covered wash-only area, no cooking hearth in NW.
- p.rect(3.25,8.50,4.40,8.95)
- p.basin(3.83,8.93,.60,.36,'y1')
- p.rect(3.25,8.95,3.85,9.55);p.text(3.45,9.16,'WM',5.6)
- label(p,4.8,9.28,'REAR WORK',clear_size(room_boxes('GF')['rear_outdoor']))
- p.text(4.8,8.96,'WASH / PREP ONLY',5,col=TEAL)
- p.steps(4.6,5.7,9.7,3,rise_dir=1,tread=.28)
- p.polyline([(5.15,10.65),(5.15,9.90)],TEAL,.6,True)
- p.text(4.55,10.63,'BACK YARD ACCESS',5.8,col=TEAL)
- # Side windows aligned to the rooms, away from parked-car doors.
- dimensions(p,'GF')
-
 
 def kitchen_fitout(p):
  # R20 kitchen joinery. Solid: floor-standing pantry and fridge housing. Dashed: wall uppers,

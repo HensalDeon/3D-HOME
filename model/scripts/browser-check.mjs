@@ -49,7 +49,7 @@ await page.locator('#cutaway').click();await page.waitForTimeout(1000);await pag
 await page.locator('[data-mode="exterior"]').click();await page.locator('[data-view="rear"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/rear.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]<0);
 await page.locator('[data-view="front"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/front.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]>0);
 // 24 Dec 2026: the current/new layout switch (it replaced the old/new look switch). Current first; the new layout has its
-// own room texts and says that the plans still show the current one; switching back restores the current one.
+// own room texts and sheets and PDF; switching back restores the current one.
 const layoutButton=name=>page.getByRole('button',{name,exact:true});
 await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);
 const currentGround=await page.locator('#viewport canvas').screenshot(),cameraBefore=await page.evaluate(()=>window.houseExplorer.audit.camera);assert.equal(await page.evaluate(()=>window.houseExplorer.state.layout),'current');
@@ -57,7 +57,10 @@ await layoutButton('New layout').click();await page.waitForTimeout(500);assert.e
 (await page.evaluate(()=>window.houseExplorer.audit.camera)).forEach((v,i)=>assert.ok(Math.abs(v-cameraBefore[i])<1e-6,'the camera stays put'));assert.notEqual(hash(await page.locator('#viewport canvas').screenshot()),hash(currentGround));
 await page.screenshot({path:'qa/new-layout.png'});
 await page.getByLabel('Select a room',{exact:true}).selectOption('g-media');assert.equal(await page.locator('#detail-name').textContent(),'Dining under the stair');
-await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),12);assert.match(await page.locator('#sheet-caption').textContent(),/still show the current layout/);await page.getByRole('button',{name:'Close plan library'}).click();
+await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),12);assert.match(await page.locator('#sheet-caption').textContent(),/dining under the stair/);
+for(let i=0;i<12;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
+const dl2=page.waitForEvent('download');await page.locator('#pdf-download').click();const newPdf=await dl2;assert.equal(newPdf.suggestedFilename(),'Hensal_New_Layout_Plans.pdf');assert.equal(hash(await readFile(await newPdf.path())),hash(await readFile('../drawings/new-layout/Hensal_New_Layout_Plans.pdf')));
+await page.getByRole('button',{name:'Close plan library'}).click();
 await page.locator('[data-view="top"]').click();await page.waitForTimeout(300);await page.screenshot({path:'qa/new-layout-top.png'});
 await layoutButton('Current layout').click();assert.notEqual(await page.locator('#detail-name').textContent(),'Dining under the stair');
 await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);assert.equal(hash(await page.locator('#viewport canvas').screenshot()),hash(currentGround),'the current layout comes back unchanged');

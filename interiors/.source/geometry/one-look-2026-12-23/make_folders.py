@@ -94,7 +94,7 @@ if __name__ == '__main__':
     for _, name, where, _ in JOBS:
         if where == X:
             extra = ['--no-pergola'] if name.startswith('15-') else []
-            subprocess.run(['node', 'scripts/exterior-v2-guides.mjs', '--v1', '--view', name, '--out', tmp] + extra, cwd=MODEL, check=True, stdout=subprocess.DEVNULL)
+            subprocess.run(['node', 'scripts/exterior-references.mjs', '--view', name, '--out', tmp] + extra, cwd=MODEL, check=True, stdout=subprocess.DEVNULL)
         elif name != '02-living-evening':
             subprocess.run(['sips', '-s', 'format', 'png', f'{tmp}/{name}.ppm', '--out', f'{tmp}/{name}.png'], check=True, stdout=subprocess.DEVNULL)
     shutil.copy(f'{tmp}/02-living-wide.png', f'{tmp}/02-living-evening.png')
@@ -112,6 +112,6 @@ if __name__ == '__main__':
     open(f'{HERE}/HOW-TO.txt', 'w').write('\n'.join(how))
     json.dump({'date': '2026-12-23', 'request': 'Owner: remake every remaining old look photograph with Gemini, all with one same look.',
         'method': 'Owner runs each PROMPT.txt in the free Gemini web app with only model-view.png attached. Every prompt shares the LOOK and light paragraphs of make_folders.py.',
-        'cameras': 'model/scripts/interior-references.mjs --set photos; model/scripts/exterior-v2-guides.mjs --v1 for 14, 15, 17 and 18',
+        'cameras': 'model/scripts/interior-references.mjs --set photos; model/scripts/exterior-references.mjs for 14, 15, 17 and 18',
         'layout_sha256': sha(f'{MODEL}/src/fitout-layout.json'), 'status': 'all placed' if len(DONE) == len(JOBS) else 'waiting for the owner', 'views': views}, open(f'{HERE}/audit.json', 'w'), indent=1)
     shutil.rmtree(tmp); print(len(JOBS), 'folders')

@@ -1309,3 +1309,10 @@ test('the two layouts label the same rooms in the same order',()=>{
  const a=createHouse().labels,b=createHouse({layout:NEW_LAYOUT}).labels;assert.deepEqual(b.map(l=>[l.type,l.level,l.room?.id]),a.map(l=>[l.type,l.level,l.room?.id]));
  assert.ok(b.some((l,i)=>l.text!==a[i].text));
 });
+test('the new layout drawings were built from the same numbers as the model',async()=>{
+ // 24 Dec 2026: the owner approved the layout and asked for its plans. drawings/new-layout must be rebuilt when dining-layout.json changes.
+ const {readFile}=await import('node:fs/promises'),d=JSON.parse(await readFile(new URL('../../drawings/new-layout/dimensions.json',import.meta.url),'utf8'));
+ for(const [k,v] of Object.entries(d.layout))assert.deepEqual(v,NEW_LAYOUT[k],k);
+ const o=NEW_LAYOUT.openings.ground[0],w=d.window_schedule.filter(w=>w.floor==='GF'&&w.wall==='south side');
+ assert.equal(w.length,2);assert.ok(w.some(w=>w.position_m===o.y&&w.width_m===o.w&&w.height_m===o.height&&w.sill_m===o.sill));
+});

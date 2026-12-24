@@ -5,6 +5,7 @@ import {NEW_LAYOUT} from './dining-layout.js';
 import {applyRealism} from './realism.js';
 import {rooms,LEVELS,plan} from './geometry.js';
 import assets from './assets.json';
+import assetsNew from './assets-new-layout.json';
 import revisionAssets from './revision-assets.json';
 import {revision} from './revision.js';
 import {createWalker,tourFor,TOUR_START,WALK,toWorld,toPlan,yawTo,forward} from './walk.js';
@@ -107,7 +108,7 @@ function apply(){
  needsRender=true;
 }
 const layoutText={current:{title:$('#layout-title').textContent,text:$('#layout-text').textContent,note:$('#sheet-note').textContent},
- new:{title:'New layout · Dining under the stair',text:'The table for six moves under the stair, beside a small new south window. The TV goes on the wall of the ground-floor bathroom, so the living room is only for sitting. The washbasin, walls, doors and stair stay where they are.',note:'Model only · the plans still show the current layout'}};
+ new:{title:'New layout · Dining under the stair',text:'The table for six moves under the stair, beside a small new south window. The TV goes on the wall of the ground-floor bathroom, so the living room is only for sitting. The washbasin, walls, doors and stair stay where they are.',note:'12-sheet new layout set · 24 Dec 2026'}};
 function setLayout(layout){
  if(layout===state.layout)return;
  const selected=state.selected;clearSelection();house.root.visible=false;
@@ -115,7 +116,7 @@ function setLayout(layout){
  $$('[data-layout]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.layout===layout));
  $('#layout-title').textContent=layoutText[layout].title;$('#layout-text').textContent=layoutText[layout].text;$('#sheet-note').textContent=layoutText[layout].note;
  labelElements.forEach((item,i)=>{item.label=house.labels[i];item.el.firstChild.textContent=item.label.text;item.el.querySelector('small').textContent=item.label.detail;});
- apply();
+ fillLibrary();apply();
  if(!walk)return;
  walk.walker=makeWalker();walk.arrivals=null;
  // The other layout may have furniture on this spot: go to the tour stop, or to the nearest clear one.
@@ -142,11 +143,14 @@ renderer.domElement.addEventListener('pointerup',e=>{
 });
 viewport.addEventListener('keydown',e=>{if(e.target!==viewport||walk)return;const d=.5;if(e.key==='ArrowLeft')controls.target.x-=d;else if(e.key==='ArrowRight')controls.target.x+=d;else if(e.key==='ArrowUp')controls.target.z-=d;else if(e.key==='ArrowDown')controls.target.z+=d;else if(e.key.toLowerCase()==='r')setCamera();else return;e.preventDefault();needsRender=true;});
 const sheetTitles=['Cover & drawing index','Site & parking','Ground floor','First floor','Roof plan','Front & rear elevations','Stair geometry & Vastu','Stair section & headroom','Conceptual structural framing','Roof setbacks & exit','Historical style references','Current exterior appearance'];
-const libraryNote='Coordinated set · R6 conceptual RCC stair on 03/07/08, R7 framing on 09, R9 riser shift on 03/07, R14 under-stair joinery, lower-flight bay, on 03/07, R20 fit-out on 03/04/05/06/07/12';
+const libraries={current:{...assets,titles:sheetTitles,file:'Hensal_Complete_House_Plans.pdf',note:'Coordinated set · R6 conceptual RCC stair on 03/07/08, R7 framing on 09, R9 riser shift on 03/07, R14 under-stair joinery, lower-flight bay, on 03/07, R20 fit-out on 03/04/05/06/07/12'},
+ new:{...assetsNew,file:'Hensal_New_Layout_Plans.pdf',note:'New layout, dining under the stair · 03, 07 and 11 are its own sheets'}};
 let currentSheet=1;
-function showSheet(n){const {sheets}=assets,note=state.layout==='new'?'The plans still show the current layout, not the new one':libraryNote;currentSheet=n;$('#sheet-image').src=sheets[n-1];$('#sheet-image').alt=`Sheet ${n}: ${sheetTitles[n-1]}`;$('#sheet-caption').textContent=`Sheet ${String(n).padStart(2,'0')} / ${sheets.length} · ${sheetTitles[n-1]} · ${note}`;$$('#sheet-list button').forEach((b,i)=>b.classList.toggle('active',i===n-1));}
-$('#sheet-list').replaceChildren(...sheetTitles.map((title,i)=>{const b=document.createElement('button');b.textContent=`${String(i+1).padStart(2,'0')}  ${title}`;b.addEventListener('click',()=>showSheet(i+1));return b;}));
-$('#pdf-download').href=assets.pdf;$('#pdf-download').download='Hensal_Complete_House_Plans.pdf';
+function showSheet(n){const {sheets,titles,note}=libraries[state.layout];currentSheet=n;$('#sheet-image').src=sheets[n-1];$('#sheet-image').alt=`Sheet ${n}: ${titles[n-1]}`;$('#sheet-caption').textContent=`Sheet ${String(n).padStart(2,'0')} / ${sheets.length} · ${titles[n-1]} · ${note}`;$$('#sheet-list button').forEach((b,i)=>b.classList.toggle('active',i===n-1));}
+function fillLibrary(){const {titles,pdf,file}=libraries[state.layout];
+ $('#sheet-list').replaceChildren(...titles.map((title,i)=>{const b=document.createElement('button');b.textContent=`${String(i+1).padStart(2,'0')}  ${title}`;b.addEventListener('click',()=>showSheet(i+1));return b;}));
+ $('#pdf-download').href=pdf;$('#pdf-download').download=file;}
+fillLibrary();
 $('#stair-review').src=revisionAssets.stairReview;$('#facade-reference').src=revisionAssets.facadeReference;$('#revision-button').addEventListener('click',()=>$('#revision-dialog').showModal());
 function openLibrary(n){showSheet(n);$('#library').showModal();}
 $('#source-button').addEventListener('click',()=>openLibrary(currentSheet));$('#detail-source').addEventListener('click',()=>openLibrary(state.selected?.sheet??({ground:3,first:4,roof:5,exterior:6}[state.mode])));

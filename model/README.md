@@ -1,6 +1,6 @@
 # Interactive model source
 
-**24 December 2026 new layout beside the current one** (`src/dining-layout.json`, `src/dining-layout.js`). Owner idea, for review in the model only; the plans, PDF and photographs still show the current layout. The explorer's old/new look switch is now **Current layout / New layout**.
+**24 December 2026 new layout beside the current one** (`src/dining-layout.json`, `src/dining-layout.js`). Owner idea, approved the same day. Its plans and PDF are in [drawings/new-layout](../drawings/new-layout/README.md); the photographs still show the current layout. The explorer's old/new look switch is now **Current layout / New layout**, and the plan library shows the sheets and PDF of the chosen layout (`make_assets.py` writes `src/assets-new-layout.json`).
 
 - **Dining under the stair.** A 1.65 × 0.75 m table, a fixed bench for three on the wash side, a backless bench for two on the stair side and a stool that tucks in. The sixth bench place would be under the lowest part of the flight, so it is the stool instead. Nothing stands out past the stair opening.
 - **Headroom.** At least 1.80 m above the floor around every seat. The passage stays 0.78 m wide with the stool in use.
@@ -8,8 +8,8 @@
 - **Small south window.** 0.65 × 0.65 m, sill +1.00, under the stair slab, with the same charcoal hood. The structural engineer has to check it.
 - **TV wall.** A 55-inch screen on an oak panel with a low cabinet, on the 220 mm wall of Ensuite 1. An L sofa for five, two seats facing the TV.
 - **How it is built.** `createHouse({layout:NEW_LAYOUT})`; without a layout the house is the current one, unchanged. The tour has its own words and paths for the five stops that change (`tourFor()`), and switching while walking moves you to the nearest clear spot.
-- **Exterior v2 is out of the model** (owner decision): `exterior-v2.js`, `assets-v2.json` and `exterior-v2-guides.mjs` are in Git at `0eb559c`. `exterior-v2.json` stays because the v2 drawing script reads it. The standalone file went from 23 to 16 MB. The dated notes below that mention the new look or both looks are history.
-- **Tests** (70 in all). Five new ones cover what must not move, the seats and basin, the window, the living room and the labels; the window and tour tests now run on both layouts.
+- **Exterior v2 is gone** (owner decision): its model builder is in Git at `0eb559c`, its drawings, photos and data at `c60b032`. The dated notes below that mention the new look or both looks are history. `scripts/exterior-references.mjs` keeps the outside photograph cameras.
+- **Tests** (71 in all). Six new ones cover what must not move, the seats and basin, the window, the living room, the labels, and that the drawings use the model's numbers; the window and tour tests now run on both layouts.
 
 **24 December 2026 wall thicknesses from the builder's plan** (`wallThickness` in `fitout-layout.json`, both looks). Owner decision: take only the thicknesses from the builder's own plan; its room sizes, dining layout and longer kitchen wall are not used.
 

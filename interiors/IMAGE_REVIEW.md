@@ -1,5 +1,21 @@
 # Interior image register
 
+## Photos the new layout puts out of date · 24 December 2026
+
+The owner approved the new layout ([plans](../drawings/new-layout/README.md)). Every photo's camera was drawn in both layouts and compared. These ten change; all others stay valid.
+
+| Photo | What changes |
+|---|---|
+| 02-living-wide, 02-living-evening, 02-ground-floor-overview-wide | No cane shelf divider; TV on the bathroom wall, new sofa, dining under the stair |
+| 03-stair-tv-wide, 04-storage-wide | Dining and a low cupboard under the stair instead of the TV unit; small south window |
+| 05-wash-wide | Same basin, now beside the oak and cane panel and the dining bench |
+| 16-dining-wide | The dining is no longer here; needs a new camera under the stair |
+| 06-kitchen-wide | The view through the open door shows the sofa and window, not the divider |
+| 21-exterior-south-parking-wide | One more small window with its hood on the south wall |
+| 07-bedroom1-opposite | Small: a corner of the table and stool shows through the bedroom door |
+
+In 01 and 19 the only difference is behind the sit-out window's curtain, so they stay.
+
 ## Wall thicknesses changed in the model · 24 December 2026
 
 The walls now follow the builder's thicknesses ([details](../model/README.md)). Inside faces moved by 10 to 100 mm and the furniture moved with them. No opening, fitting or finish was added or removed, so no photo needs to be remade. The rooms where walls moved most are the kitchen (06), Bedroom 1 (07) and Ensuite 1 (11); draw a fresh model view before any later edit of these.
@@ -96,27 +112,6 @@ Measured with photo 19 and also drawn too wide. The owner ran both in the Gemini
 | [01-entrance-wide.png](images/01-entrance-wide.png) | Traced from a render of the v1 model. Every outline lies on the model's: the door (0.41 wide for every 1 tall) and the sit-out window (0.72) have their scheduled shapes; the previous photo drew the window about 35% and the door about 15% too wide. The frame leg and the pierced charcoal wall are one flat face, with the narrow planter beside the steps, three steps, the wall light on the oak and two ceiling lights. The chairs are drawn without arms. 1248 × 832; small Gemini mark at the right, beside the well. Chairs, mat, plants and garden lights are staging. |
 
 Assistant visual review complete, by laying each photo over its render. User acceptance: approved 23 Dec 2026. [Prompts, references and hashes](.source/image-release.json) (`front_true_width_generation_history`). [Guides and audit](.source/geometry/front-true-width-2026-12-23/audit.json).
-
-<!-- new-look -->
-## New look photographs · 19 December 2026
-
-The owner asked for the photos that show the outside to be made again for the Laterite and lime exterior, in their own folder. The old look photos stay as they are. Each is traced from a render of the new look model. The four outside views are in `drawings/exterior-v2/images`.
-
-| View | Visual review |
-|---|---|
-| [01-entrance-wide.png](images/new-look/01-entrance-wide.png) | Laterite wall, teak door, five-hole block wall on its plinth and three steps sit where the model has them. |
-| [14-balcony-wide.png](images/new-look/14-balcony-wide.png) | Straight glass rail, closed wood-lined end wall and the block screen beyond it. No curved frame. The wall light on the end wall, as in the old look photo, was added to the plans and model the same day. |
-| [15-terrace-wide.png](images/new-look/15-terrace-wide.png) | Finned stair room under one flat slab, shut door, open sky over the seating (the pergola is not part of the new look). |
-| [15-terrace-evening.png](images/new-look/15-terrace-evening.png) | The same terrace at dusk, made from the daylight photo. |
-| [15-terrace-evening-opposite.png](images/new-look/15-terrace-evening-opposite.png) | Looking back to the front: rail, plain parapet, fins, gate and frosted window match the model. |
-| [17-front-gallery-wide.png](images/new-look/17-front-gallery-wide.png) | Drawn at the true 1.03 m gallery width; the old photo shows it more than twice as wide. Straight rail and the block screen outside the glass. No curved frame. The bench, ledge and mirror are in the plan and model since 23 Dec 2026; the runner and curtain are staging. |
-| [18-rear-gallery-wide.png](images/new-look/18-rear-gallery-wide.png) | Straight rail, upright fins at the end, two high vents with the exhaust louvre. No charcoal frame. |
-
-Photo 17 (front gallery) was added after the first six, also at the owner's request. The other room photos show only planting or a little railing.
-
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Guides and prompts](.source/geometry/new-look-2026-12-19/new_look_jobs.py).
-
-<!-- /new-look -->
 
 ## Front balcony with the oak ceiling, photo 14 · 19 December 2026
 
