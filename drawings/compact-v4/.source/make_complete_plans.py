@@ -14,12 +14,13 @@ import make_roof_study as roof
 import make_integrated_roof as integrated
 import structural_framing as framing
 import under_stair_revision as revision
+import ground_lights
 
 SOURCE = Path(__file__).resolve().parent
 OUT = SOURCE.parent
 PDF = OUT/'Hensal_Complete_House_Plans.pdf'
 PAGE_NUMBER = 0
-TOTAL = 12
+TOTAL = 13
 
 
 def base(c, ignored_number, title, subtitle):
@@ -71,10 +72,11 @@ def cover(c):
         ('10', 'Roof setbacks and exit elevation'),
         ('11', 'Original style references / context'),
         ('12', 'Current exterior appearance'),
+        ('13', 'Ground floor lights / LED profile lines'),
     ]
     for i, (n, label) in enumerate(entries):
-        house.tx(c, 262, 224-i*8, n, 8, house.TEAL, True)
-        house.tx(c, 274, 224-i*8, label, 8, house.INK)
+        house.tx(c, 262, 224-i*7.5, n, 8, house.TEAL, True)
+        house.tx(c, 274, 224-i*7.5, label, 8, house.INK)
     house.para(c, 262, 126, 'Print on A3 at 100% / actual size. Each drawing states its scale. Do not scale the photographs or the developed stair diagram horizontally.', 134, 8, 4.5)
     house.para(c, 262, 113, 'This set replaces the separate compact-v4 and integrated-roof review PDFs. The current design includes full stairs to the roof and one conceptual structural framing option. 24 Dec 2026: wall thicknesses follow the builder plan. Connected wall faces are flush; 400 mm wardrobe lofts and lift-up bed bases keep bedroom footprints. R19 opens the first-floor stair side below its retained overhead band with vertical guards and oak rails. R20 coordinates the accepted interior images: oak wardrobe doors with ivory lofts, kitchen uppers and pantry, ensuite vanities, dining set, terrace pergola and honey-oak exterior timber. Stair clearances and the 900 mm first-floor passage are retained. The R15 under-stair composition stands in the coordinated R10 wall opening - cut to +2.10 m, plastered header retained above; a full-height removal is not assumed.', 134, 8, 4.5)
     house.block(c, 25, 82, 'COORDINATED DESIGN BASIS', f'Outside and main inside walls: 220 mm ground, 180 mm first. Ensuite rear walls 180 mm, light partitions 120 mm, all including plaster. Ground floor: {house.GF_AREA:.2f} m2 / {house.GF_SQFT:.1f} sq ft. First floor: {house.FF_AREA:.2f} m2 / {house.FF_SQFT:.1f} sq ft. Roof enclosure: {roof.HEAD_AREA:.2f} m2 / {roof.HEAD_AREA/.09290304:.1f} sq ft additional. Conservative total: {house.GF_AREA+house.FF_AREA+roof.HEAD_AREA:.2f} m2 / {(house.GF_AREA+house.FF_AREA+roof.HEAD_AREA)/.09290304:,.1f} sq ft. Roof landing +6.45 m; stair cover +9.00 m. Rear balcony entry is on the master-bedroom side wall, with two toilet vents facing the rear.', 218)
@@ -95,6 +97,9 @@ def exterior(c):
     base(c, 12, 'Current exterior / full roof access', 'PHOTOREALISTIC APPEARANCE STUDY / NOT TO SCALE / DIMENSIONED PLANS AND ELEVATIONS GOVERN')
     exterior_pair(c, 25, 50, 184)
     house.para(c, 25, 36, 'Presentation photographs 19 and 20. One honey-oak timber tone, oak front door, charcoal rear door and charcoal frames projecting 0.60 m: 145 mm thick at the front, 200 mm at the rear. The rear frame stands 0.15 m in from the south corner. The photographs are generated pictures: where they differ from sheet 06 in thickness or position, sheet 06 governs.', 370, 8, 4.4)
+
+
+def lights(c): ground_lights.sheet(c, 'current', base)
 
 
 def main():
@@ -119,6 +124,7 @@ def main():
         ('10-roof-setbacks', 'Roof setbacks and exit', integrated.profile_sheet),
         ('06-reference-comparison', 'Original style references', references),
         ('07-exterior-concept', 'Current exterior appearance', exterior),
+        ('12-ground-lights', 'Ground floor lights', lights),
     ]
     c = canvas.Canvas(str(PDF), pagesize=house.PAGE, pageCompression=1)
     c.setTitle('Hensal - Complete House Plans with Full Roof Access')
@@ -136,7 +142,7 @@ def main():
             (OUT/f'{slug}.svg').write_text(pg.get_svg_image())
     sections = ''.join('<section id="'+slug+'"><h2>'+str(i)+'. '+title+'</h2><img alt="'+title+'" src="data:image/png;base64,'+base64.b64encode((OUT/f'{slug}.png').read_bytes()).decode()+'"></section>' for i, (slug, title, _) in enumerate(sheets, 1))
     nav = ''.join('<a href="#'+slug+'">'+str(i)+'. '+title+'</a>' for i, (slug, title, _) in enumerate(sheets, 1))
-    (OUT/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Complete house plans</title><style>*{box-sizing:border-box}body{margin:0;background:#edf0eb;color:#25343b;font:16px system-ui}header,main{max-width:1450px;margin:auto;padding:24px}h1{font-size:34px;letter-spacing:-.03em}p{line-height:1.6;max-width:1050px}h2{font-size:19px;color:#197a77}section{margin-bottom:32px;scroll-margin-top:20px}img{display:block;width:100%;box-shadow:0 4px 24px #25343b18}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}a{color:#197a77}nav a{padding:8px 12px;border:1px solid #b8c6c0;border-radius:20px;text-decoration:none;font-size:13px}.download{display:inline-block;background:#197a77;color:white;border-radius:8px;padding:12px 18px;text-decoration:none}a:focus-visible{outline:3px solid #b87f33;outline-offset:3px}@media(max-width:600px){header,main{padding:16px}h1{font-size:27px}}</style><header><h1>Complete house plans + full roof access</h1><p>One coordinated, 12-sheet A3 package for your architect and builder. Site, ground and first floors, three ensuites, full roof stairs, roof plan, elevations, setbacks and the current exterior image.</p><a class="download" href="Hensal_Complete_House_Plans.pdf" download="Hensal_Complete_House_Plans.pdf">Download the complete PDF</a><p>Ground: 638.34 sq ft. First: 631.54 sq ft. Main floors: 1,269.88 sq ft. Roof enclosure: 101.20 sq ft additional; total including roof: 1,371.08 sq ft. Main walls: 220 mm ground, 180 mm first; light partitions 120 mm, including plaster. Design review set; professional construction detailing remains required.</p><nav aria-label="Drawing sheets">'+nav+'</nav></header><main>'+sections+'</main></html>')
+    (OUT/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Complete house plans</title><style>*{box-sizing:border-box}body{margin:0;background:#edf0eb;color:#25343b;font:16px system-ui}header,main{max-width:1450px;margin:auto;padding:24px}h1{font-size:34px;letter-spacing:-.03em}p{line-height:1.6;max-width:1050px}h2{font-size:19px;color:#197a77}section{margin-bottom:32px;scroll-margin-top:20px}img{display:block;width:100%;box-shadow:0 4px 24px #25343b18}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}a{color:#197a77}nav a{padding:8px 12px;border:1px solid #b8c6c0;border-radius:20px;text-decoration:none;font-size:13px}.download{display:inline-block;background:#197a77;color:white;border-radius:8px;padding:12px 18px;text-decoration:none}a:focus-visible{outline:3px solid #b87f33;outline-offset:3px}@media(max-width:600px){header,main{padding:16px}h1{font-size:27px}}</style><header><h1>Complete house plans + full roof access</h1><p>One coordinated, 13-sheet A3 package for your architect and builder. Site, ground and first floors, three ensuites, full roof stairs, roof plan, elevations, setbacks and the current exterior image.</p><a class="download" href="Hensal_Complete_House_Plans.pdf" download="Hensal_Complete_House_Plans.pdf">Download the complete PDF</a><p>Ground: 638.34 sq ft. First: 631.54 sq ft. Main floors: 1,269.88 sq ft. Roof enclosure: 101.20 sq ft additional; total including roof: 1,371.08 sq ft. Main walls: 220 mm ground, 180 mm first; light partitions 120 mm, including plaster. Design review set; professional construction detailing remains required.</p><nav aria-label="Drawing sheets">'+nav+'</nav></header><main>'+sections+'</main></html>')
     # The desktop HTML preview serves a single file; embed the PDF for downloads.
     gallery = OUT/'index.html'
     pdf_data = base64.b64encode(PDF.read_bytes()).decode()

@@ -22,12 +22,13 @@ import make_integrated_roof as integrated
 import make_complete_plans as current
 import structural_framing as framing
 import under_stair_revision as revision
+import ground_lights
 
 N = json.loads((ROOT/'model/src/dining-layout.json').read_text())
 D, SCREEN, CUP, TV, SOFA, TABLE2 = N['dining'], N['washScreen'], N['cupboard'], N['tvWall'], N['sofa'], N['coffeeTable']
 WIN = N['openings']['ground'][0]
 PDF = OUT/'Hensal_New_Layout_Plans.pdf'
-TOTAL, PAGE_NUMBER = 12, 0
+TOTAL, PAGE_NUMBER = 13, 0
 INK, MUTED, TEAL, BLUE, DARK, WALL = house.INK, house.MUTED, house.TEAL, house.BLUE, house.DARK, house.WALL
 OAK, OAKLIGHT, SEAT, CANE = HexColor('#c9a77c'), HexColor('#e3cfaf'), HexColor('#ece5d8'), HexColor('#dcc08a')
 GF, FF, RF = .45, 3.45, 6.45
@@ -275,13 +276,16 @@ def south_sheet(c):
     ]: y = house.block(c, 268, y, title, body, 132)
 
 
+def lights(c): ground_lights.sheet(c, 'new', base, Quiet)
+
+
 def cover(c):
     base(c, 1, 'Complete house plans / dining under the stair', 'A3 COORDINATED DESIGN REVIEW SET / THREE BEDROOMS, THREE ENSUITES / SAME WALLS, STAIR AND OUTSIDE AS THE CURRENT LAYOUT / ONE NEW SOUTH WINDOW')
     current.exterior_pair(c, 20, 112, 112)
     house.tx(c, 262, 235, 'DRAWING INDEX', 11, TEAL, True)
     for i, (_, label, _) in enumerate(SHEETS):
-        house.tx(c, 262, 224-i*8, f'{i+1:02d}', 8, TEAL, True); house.tx(c, 274, 224-i*8, label, 8, INK)
-    house.para(c, 262, 122, 'Print on A3 at 100% / actual size. Each drawing states its scale. Sheets 03, 07 and 11 are new for this layout; the others are the same design as in the current set.', 134, 8, 4.5)
+        house.tx(c, 262, 224-i*7.5, f'{i+1:02d}', 8, TEAL, True); house.tx(c, 274, 224-i*7.5, label, 8, INK)
+    house.para(c, 262, 122, 'Print on A3 at 100% / actual size. Each drawing states its scale. Sheets 03, 07, 11 and 13 are drawn for this layout; the others are the same design as in the current set.', 134, 8, 4.5)
     y = house.block(c, 262, 103, 'FOR ARCHITECT / BUILDER REVIEW', 'Dimensioned drawings govern over the photographs. The stair and frame are conceptual: sizes, supports, the new window lintel and reinforcement are to be designed by the structural engineer.', 134)
     house.block(c, 262, y, 'STILL OPEN', 'Engineer: the new window beside the stair, the upper stair landing and the heavier walls. Plumber and electrician: the pipes behind the TV wall.', 134)
     y = house.block(c, 25, 97, 'WHAT CHANGES INSIDE', 'The dining for six moves under the stair. A 55-inch TV goes on the wall of Ensuite 1, and the living room gets an L sofa for five. The wash basin does not move; a cane panel separates it from the table. The old TV unit under the stair, the north dining benches and the shelf divider go.', 222)
@@ -301,6 +305,7 @@ SHEETS = [
     ('09-roof-setbacks', 'Roof setbacks and exit', integrated.profile_sheet),
     ('10-south-elevation', 'South elevation / new window', south_sheet),
     ('11-exterior', 'Exterior appearance', current.exterior),
+    ('12-ground-lights', 'Ground floor lights / LED profile lines', lights),
 ]
 
 

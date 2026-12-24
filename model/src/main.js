@@ -108,7 +108,7 @@ function apply(){
  needsRender=true;
 }
 const layoutText={current:{title:$('#layout-title').textContent,text:$('#layout-text').textContent,note:$('#sheet-note').textContent},
- new:{title:'New layout · Dining under the stair',text:'The table for six moves under the stair, beside a small new south window. The TV goes on the wall of the ground-floor bathroom, so the living room is only for sitting. The washbasin, walls, doors and stair stay where they are.',note:'12-sheet new layout set · 24 Dec 2026'}};
+ new:{title:'New layout · Dining under the stair',text:'The table for six moves under the stair, beside a small new south window. The TV goes on the wall of the ground-floor bathroom, so the living room is only for sitting. The washbasin, walls, doors and stair stay where they are.',note:'13-sheet new layout set · 24 Dec 2026'}};
 function setLayout(layout){
  if(layout===state.layout)return;
  const selected=state.selected;clearSelection();house.root.visible=false;
@@ -142,9 +142,9 @@ renderer.domElement.addEventListener('pointerup',e=>{
  const hits=ray.intersectObjects(house.pickables.filter(m=>m.parent.visible));if(hits.length&&state.mode!=='exterior')selectRoom(hits[0].object.userData.room);
 });
 viewport.addEventListener('keydown',e=>{if(e.target!==viewport||walk)return;const d=.5;if(e.key==='ArrowLeft')controls.target.x-=d;else if(e.key==='ArrowRight')controls.target.x+=d;else if(e.key==='ArrowUp')controls.target.z-=d;else if(e.key==='ArrowDown')controls.target.z+=d;else if(e.key.toLowerCase()==='r')setCamera();else return;e.preventDefault();needsRender=true;});
-const sheetTitles=['Cover & drawing index','Site & parking','Ground floor','First floor','Roof plan','Front & rear elevations','Stair geometry & Vastu','Stair section & headroom','Conceptual structural framing','Roof setbacks & exit','Historical style references','Current exterior appearance'];
+const sheetTitles=['Cover & drawing index','Site & parking','Ground floor','First floor','Roof plan','Front & rear elevations','Stair geometry & Vastu','Stair section & headroom','Conceptual structural framing','Roof setbacks & exit','Historical style references','Current exterior appearance','Ground floor lights'];
 const libraries={current:{...assets,titles:sheetTitles,file:'Hensal_Complete_House_Plans.pdf',note:'Coordinated set · R6 conceptual RCC stair on 03/07/08, R7 framing on 09, R9 riser shift on 03/07, R14 under-stair joinery, lower-flight bay, on 03/07, R20 fit-out on 03/04/05/06/07/12'},
- new:{...assetsNew,file:'Hensal_New_Layout_Plans.pdf',note:'New layout, dining under the stair · 03, 07 and 11 are its own sheets'}};
+ new:{...assetsNew,file:'Hensal_New_Layout_Plans.pdf',note:'New layout, dining under the stair · 03, 07, 11 and 13 are its own sheets'}};
 let currentSheet=1;
 function showSheet(n){const {sheets,titles,note}=libraries[state.layout];currentSheet=n;$('#sheet-image').src=sheets[n-1];$('#sheet-image').alt=`Sheet ${n}: ${titles[n-1]}`;$('#sheet-caption').textContent=`Sheet ${String(n).padStart(2,'0')} / ${sheets.length} · ${titles[n-1]} · ${note}`;$$('#sheet-list button').forEach((b,i)=>b.classList.toggle('active',i===n-1));}
 function fillLibrary(){const {titles,pdf,file}=libraries[state.layout];

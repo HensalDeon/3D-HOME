@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "276632a9febfc87b4f38e0c1a22b094f83f1376789286388d619a39fd585be69",
+  "source_sha256": "b52a6efc447e549cc3ecdfd81b2e69c96a45dd7cd315777c03cd047e0699b522",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -6901,7 +6901,7 @@
     "roof_cover_top_m": 9.0,
     "roof_clear_landing_height_m": 2.4,
     "roof_access": "full south stair from first floor",
-    "drawing_count": 12,
+    "drawing_count": 13,
     "revision": "R20",
     "stair_landing_support": {
       "box_m": [

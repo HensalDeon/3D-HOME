@@ -23,13 +23,14 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | Path | What it is |
 |---|---|
 | `drawings/compact-v4/.source/make_ensuite_plans.py` | **The architecture source.** Window and door schedules (`FRONT_GF`, `REAR_GF`, `SIDE_GF` and their `FF` counterparts), room boxes, bathroom layouts, elevations, and `validate()` assertions. |
-| `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 12-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
+| `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 13-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
+| `drawings/compact-v4/.source/ground_lights.py`, `ground-lights.json` | Sheet 13 of both sets (24 Dec 2026, owner request): LED profile light lines on the ground floor ceiling, for quotes. One version per layout. Not in the 3D model or photos. |
 | `drawings/compact-v4/.source/under_stair_revision.py` | Sheet 03 text blocks and the under-stair revision. |
 | `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, front gallery seat, windows (grills, pelmets, clear zone), window hoods, facade frame projection, rear work canopy, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
 | `model/src/storage-layout.json`, `under-stair-layout.json`, `stair-passage-layout.json`, `structural-frame.json` | Other shared sources: wardrobes and lofts, the under-stair TV and basin, the first-floor stair passage, and the conceptual frame. |
 | `model/src/finishes.json` | Display palette and texture scales for the 3D model only. |
 | `model/src/house.js` | Builds the Three.js house (`createHouse()`). It **must stay Node-safe**, because the tests run it in Node. |
-| `drawings/new-layout/` | **Plans of the approved new layout** (24 Dec 2026): `Hensal_New_Layout_Plans.pdf` and 12 sheets, built by `.source/make_new_layout_plans.py`, which draws sheets 01, 03, 07 and 11 itself and reuses the compact-v4 code for the rest. |
+| `drawings/new-layout/` | **Plans of the approved new layout** (24 Dec 2026): `Hensal_New_Layout_Plans.pdf` and 13 sheets, built by `.source/make_new_layout_plans.py`, which draws sheets 01, 03, 07 and 11 itself and reuses the compact-v4 code for the rest. |
 | `model/src/dining-layout.json`, `dining-layout.js` | **The new layout** (approved 24 Dec 2026): every number of the dining under the stair, read by its drawings and the model, and its model builders. `createHouse({layout:NEW_LAYOUT})` builds it. |
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
@@ -49,15 +50,15 @@ Each step embeds the output of the one before it, so running them out of order s
 
 ```sh
 cd drawings/compact-v4/.source && /usr/bin/python3 make_complete_plans.py   # sheets, PDF, index.html, dimensions.json; runs validate()
-/usr/bin/python3 ../../new-layout/.source/make_new_layout_plans.py          # the new layout's 12 sheets and PDF
+/usr/bin/python3 ../../new-layout/.source/make_new_layout_plans.py          # the new layout's 13 sheets and PDF
 cd ../../../model
 /usr/bin/python3 scripts/extract_plan.py      # plan-data.json (includes the PDF sha256)
-/usr/bin/python3 scripts/make_assets.py       # src/assets.json and assets-new-layout.json (each 12 sheets and a PDF)
+/usr/bin/python3 scripts/make_assets.py       # src/assets.json and assets-new-layout.json (each 13 sheets and a PDF)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
 npm test                                      # must be 72/72 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
-  node scripts/browser-check.mjs              # 12 sheets and exact PDF of each layout, modes, exports, zero JS errors
+  node scripts/browser-check.mjs              # 13 sheets and exact PDF of each layout, modes, exports, zero JS errors
 ```
 
 **Environment and its traps:**

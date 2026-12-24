@@ -34,7 +34,7 @@ await page.getByLabel('Select a room',{exact:true}).selectOption('g-bath');
 assert.equal(await page.locator('#detail-name').textContent(),'Ensuite 1');
 await page.locator('#detail-source').click();
 assert.equal(await page.locator('#sheet-image').getAttribute('alt'),'Sheet 3: Ground floor');
-for(let i=0;i<12;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
+for(let i=0;i<13;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
 const dl=page.waitForEvent('download');await page.locator('#pdf-download').click();const downloaded=await dl;await downloaded.saveAs('qa/downloaded-plan.pdf');
 const hash=b=>createHash('sha256').update(b).digest('hex');assert.equal(hash(await readFile('qa/downloaded-plan.pdf')),hash(await readFile('../drawings/compact-v4/Hensal_Complete_House_Plans.pdf')));
 await unlink('qa/downloaded-plan.pdf');
@@ -57,8 +57,9 @@ await layoutButton('New layout').click();await page.waitForTimeout(500);assert.e
 (await page.evaluate(()=>window.houseExplorer.audit.camera)).forEach((v,i)=>assert.ok(Math.abs(v-cameraBefore[i])<1e-6,'the camera stays put'));assert.notEqual(hash(await page.locator('#viewport canvas').screenshot()),hash(currentGround));
 await page.screenshot({path:'qa/new-layout.png'});
 await page.getByLabel('Select a room',{exact:true}).selectOption('g-media');assert.equal(await page.locator('#detail-name').textContent(),'Dining under the stair');
-await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),12);assert.match(await page.locator('#sheet-caption').textContent(),/dining under the stair/);
-for(let i=0;i<12;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
+await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),13);// 24 Dec 2026: sheet 13, ground floor lights
+assert.match(await page.locator('#sheet-caption').textContent(),/dining under the stair/);
+for(let i=0;i<13;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
 const dl2=page.waitForEvent('download');await page.locator('#pdf-download').click();const newPdf=await dl2;assert.equal(newPdf.suggestedFilename(),'Hensal_New_Layout_Plans.pdf');assert.equal(hash(await readFile(await newPdf.path())),hash(await readFile('../drawings/new-layout/Hensal_New_Layout_Plans.pdf')));
 await page.getByRole('button',{name:'Close plan library'}).click();
 await page.locator('[data-view="top"]').click();await page.waitForTimeout(300);await page.screenshot({path:'qa/new-layout-top.png'});
@@ -86,5 +87,5 @@ await page.locator('#walk').click();await page.waitForTimeout(600);const padStar
 await page.mouse.move(pad.x+pad.width/2,pad.y+pad.height/2);await page.mouse.down();await page.waitForTimeout(1000);await page.mouse.up();assert.ok((await walkState()).at.y>padStart.at.y+.5,'the phone pad walks');
 await page.screenshot({path:'qa/mobile-walk.png'});await page.locator('#walk-exit').click();await page.waitForTimeout(200);
 await page.getByLabel('Model assumptions',{exact:true}).click();assert.ok(await page.getByText('Visual assumptions',{exact:true}).isVisible());await page.keyboard.press('Escape');
-assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 12 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, current/new layout switch, walk inside and the guided tour, exports, source notes, responsive layout, zero external requests and zero JS errors.');
+assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 13 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, current/new layout switch, walk inside and the guided tour, exports, source notes, responsive layout, zero external requests and zero JS errors.');
 await browser.close();
