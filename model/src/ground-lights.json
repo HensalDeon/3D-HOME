@@ -1,8 +1,9 @@
 {
  "date": "2026-12-24",
- "status": "24 Dec 2026, owner request: the lighting sheet (13) is part of both complete plan files. The lines are for quotes and are not in the 3D model.",
- "note": "Surface-mounted aluminium LED profile lines on the plain concrete ceiling, no gypsum and no grooves. Plan metres, x north, y west; ceiling 2.85 m above the ground floor. 'new' is the approved layout with the dining under the stair (drawings/new-layout); 'current' is the earlier layout in this folder.",
+ "status": "24 Dec 2026, owner request: the lighting sheet (13) is part of both complete plan files. Later the same day the owner asked for the lines in the 3D model too, which reads this file.",
+ "note": "Surface-mounted aluminium LED profile lines on the plain concrete ceiling, no gypsum and no grooves. Plan metres, x north, y west; ceiling 2.85 m above the ground floor. 'new' is the approved layout with the dining under the stair (drawings/new-layout); 'current' is the earlier one (drawings/compact-v4). The profile size is a typical one, to be chosen with the supplier.",
  "ceiling": 2.85,
+ "profile": {"width": 0.03, "depth": 0.02},
  "new": {
   "lines": [
    {"id": "L1", "room": "living", "where": "Living, side near the stair", "from": [3.87, 2.05], "to": [3.87, 5.05], "kelvin": 3000, "wattsPerMetre": 12},

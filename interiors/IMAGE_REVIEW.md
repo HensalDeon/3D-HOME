@@ -1,5 +1,9 @@
 # Interior image register
 
+## LED light lines not in the photos yet · 24 December 2026
+
+The owner asked for the LED profile lines of drawing sheet 13 in the 3D model. Checked against each photo's camera, five photos would show them and do not: 02-living-wide, 02-living-evening, 02-ground-floor-overview-wide, 04-storage-wide and, only at the top edge, 06-kitchen-opposite. Everything else in them is still right. They stay in use until the owner decides whether to remake them; no prompts are written yet.
+
 ## Photos changed for the new layout · complete, 24 December 2026
 
 The owner approved the new layout ([plans](../drawings/new-layout/README.md)). Every photo's camera was drawn in both layouts and compared. These ten change; all others stay valid. The folders are in [new-layout-2026-12-24](.source/geometry/new-layout-2026-12-24/HOW-TO.txt). Two cameras are new, because the old ones would nearly repeat 02-living-wide and 03: 02-ground-floor-overview-wide looks back to the sofa, front door and kitchen, and 04-storage-wide shows the TV wall.

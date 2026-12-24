@@ -22,7 +22,7 @@ This folder contains the published **R19** architectural review set. R14 moved t
 
 ## Retained deliverables
 
-- `Hensal_Complete_House_Plans.pdf`: combined 13-sheet A3 review package. Sheet 13 (24 December 2026) shows the LED profile lines on the ground floor ceiling, for quotes; its positions are in `.source/ground-lights.json`.
+- `Hensal_Complete_House_Plans.pdf`: combined 13-sheet A3 review package. Sheet 13 (24 December 2026) shows the LED profile lines on the ground floor ceiling, for quotes; its positions are in `model/src/ground-lights.json`.
 - `index.html`: self-contained plan gallery with PDF download.
 - `interactive-3d.html`: published offline house explorer.
 - Numbered PNG/SVG exports: the individual sheets used by the gallery and model.

@@ -87,6 +87,8 @@ function apply(){
  }
  floor.receiveShadow=!isFloor;house.site.visible=state.site&&!isFloor;house.dimensions.visible=state.dimensions;house.structuralFrame.visible=state.structure;house.siteDimensions.visible=!isFloor&&state.site;house.roofDimensions.visible=state.mode==='exterior'||state.mode==='roof';house.roofDimensions.position.y=off.roof;house.arrivalStair.visible=state.mode==='roof';
  for(const g of house.furnitureGroups)g.visible=state.furniture;
+ // 24 Dec 2026: the LED lines hang on the ceiling, so they go with it when the walls are cut down.
+ house.ceilingLights.visible=!state.explode&&state.wallHeight>=2.8;
  for(const {group,level} of house.facades)group.visible=!isFloor&&!state.cutaway&&!state.explode&&state.wallHeight>=2.8;
  for(const {material,level} of house.wallMaterials){material.clippingPlanes=[...(state.wallHeight<2.85?[horizontalPlanes[level]]:[]),...(state.cutaway?[cutPlane]:[])];material.clipShadows=true;}
  // Interior cutaway removes the east half of the upper slabs and roof furniture too.

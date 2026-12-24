@@ -1,6 +1,7 @@
 """Sheet 13 of both plan sets: LED profile lines on the ground floor ceiling, for quotes (24 Dec 2026, owner request).
 
-Positions and lengths come from ground-lights.json: 'new' for drawings/new-layout, 'current' for this folder."""
+Positions and lengths come from model/src/ground-lights.json, which the 3D model reads too: 'new' for drawings/new-layout,
+'current' for this folder."""
 from math import ceil, hypot
 from pathlib import Path
 import json
@@ -10,7 +11,7 @@ import make_ensuite_plans as house
 import under_stair_revision as revision
 
 HERE = Path(__file__).resolve().parent
-DATA = json.loads((HERE/'ground-lights.json').read_text())
+DATA = json.loads((HERE.parents[2]/'model/src/ground-lights.json').read_text())
 WARM, COOL, EDGE, WIRE, CANE = (HexColor(h) for h in ('#ffb000', '#35b6e6', '#5a3d00', '#b3261e', '#dcc08a'))
 INK, Plan, FT = house.INK, house.Plan, 3.28084
 # Where each plan's room names and size lines go, clear of the light lines.

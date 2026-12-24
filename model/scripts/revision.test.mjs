@@ -1316,3 +1316,23 @@ test('the new layout drawings were built from the same numbers as the model',asy
  const o=NEW_LAYOUT.openings.ground[0],w=d.window_schedule.filter(w=>w.floor==='GF'&&w.wall==='south side');
  assert.equal(w.length,2);assert.ok(w.some(w=>w.position_m===o.y&&w.width_m===o.w&&w.height_m===o.height&&w.sill_m===o.sill));
 });
+test('the LED profile lines sit flat on the ceiling, clear of cupboards and lamps, in both layouts',async()=>{
+ // 24 Dec 2026, owner request: the lines of drawing sheet 13 are in the model. Both read ground-lights.json.
+ const {default:lights}=await import('../src/ground-lights.json',{with:{type:'json'}});
+ for(const [key,layout,total] of [['new',NEW_LAYOUT,7.8],['current',null,6.3]]){
+  const h=createHouse({layout});h.root.updateMatrixWorld(true);const own=new Set(),others=[];h.ceilingLights.traverse(o=>own.add(o));
+  h.root.traverse(o=>{if(o.isMesh&&o.visible&&!own.has(o)){o.material=new MeshBasicMaterial({side:2});others.push(o);}});
+  let sum=0;const z=LEVELS.ground;
+  for(const l of lights[key].lines){
+   const body=h.ceilingLights.getObjectByName('LED profile '+l.id),glow=h.ceilingLights.getObjectByName('LED light '+l.id),b=new Box3().setFromObject(body),g=new Box3().setFromObject(glow);
+   const length=Math.hypot(l.to[0]-l.from[0],l.to[1]-l.from[1]);sum+=length;
+   assert.ok(Math.abs(b.max.y-(z+lights.ceiling))<1e-6&&g.min.y<b.min.y,key+l.id+' hangs from the ceiling, light side down');
+   assert.ok(Math.abs(Math.max(b.max.x-b.min.x,b.max.z-b.min.z)-length)<1e-6,key+l.id+' length');
+   // Off-centre steps, so no ray runs exactly through the joint between two slab pieces (y = 2.30).
+   for(let i=0;i<40;i++){const t=(i+.37)/40,x=l.from[0]+(l.to[0]-l.from[0])*t,y=l.from[1]+(l.to[1]-l.from[1])*t;
+    const hit=new Raycaster(h.V(x,z+2.2,y),new Vector3(0,1,0)).intersectObjects(others,false)[0];
+    assert.ok(hit&&Math.abs(hit.point.y-(z+lights.ceiling))<.002,`${key} ${l.id}: something under the ceiling at ${x.toFixed(2)}, ${y.toFixed(2)}`);}
+  }
+  near(+sum.toFixed(6),total);
+ }
+});

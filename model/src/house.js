@@ -9,11 +9,12 @@ import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
 import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingDivider,windowRoomSide} from './fitout-joinery.js';
 import {addDiningUnderStair,addLivingWithTvWall} from './dining-layout.js';
+import {addCeilingLights} from './ceiling-lights.js';
 import {plan,LEVELS,rooms as planRooms,openingsFor as planOpenings,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
 // `layout` builds a second interior on the same walls, stair and outside (24 Dec 2026, dining-layout.js).
 export function createHouse({layout=null}={}){
  const openingsFor=level=>planOpenings(level,layout),rooms=layout?planRooms.map(r=>layout.rooms[r.id]?{...r,...layout.rooms[r.id]}:r):planRooms;
- const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
+ const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);let ceilingLights;const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
  // `finish` tags a material for the browser-only textures in realism.js. Material.clone() copies
  // userData, so the per-level wall, aperture and cutaway clones keep their tag.
  const mat=(color,extra={},finish)=>{const m=new THREE.MeshStandardMaterial({color,roughness:.8,...extra});if(finish)m.userData.finish=finish;return m;};
@@ -22,7 +23,8 @@ export function createHouse({layout=null}={}){
  const materials={wall:mat(C.wall,{roughness:.92},'plaster'),stone:mat(C.stone,{roughness:.55},'stone'),concrete:mat('#b7bab2',{roughness:.95}),dark:mat(C.dark,{roughness:.7}),wood:mat('#956b49'),oak:mat(C.oak,{roughness:.62},'oak'),fabric:mat(C.fabric,{roughness:.95},'fabric'),linen:mat(C.linen,{roughness:.95},'fabric'),beige:mat(C.beige),green:mat('#738e76'),tile:mat('#dce8e2'),glass:mat(C.glass,{transparent:true,opacity:.2,roughness:.04,metalness:0,depthWrite:false,side:THREE.DoubleSide}),obscured:mat('#d9e1de',{transparent:true,opacity:.8,roughness:.45}),metal:mat(C.metal,{metalness:.75,roughness:.32}),soil:mat('#a3ad8d'),grass:mat('#b5c1a0',{roughness:1},'grass'),pave:mat('#d9dbc9'),water:mat('#809f98'),white:mat('#f5f3e8',{roughness:.35}),mirror:mat(C.mirror,{metalness:.9,roughness:.05}),
   // R12 reference palette: medium-tone oak for the panel/shelves/nook, warm beige fronts, near
   // black for the screen, balustrade and plumbing, and a warm emissive for the concealed strips.
-  ivory:mat('#e7dece',{roughness:.85}),noir:mat('#1e2220',{roughness:.55}),glow:mat('#f7e3bd',{emissive:'#f0c07a',emissiveIntensity:.95,roughness:.6})};
+  ivory:mat('#e7dece',{roughness:.85}),noir:mat('#1e2220',{roughness:.55}),glow:mat('#f7e3bd',{emissive:'#f0c07a',emissiveIntensity:.95,roughness:.6}),
+  aluminium:mat('#d4d5d1',{metalness:.35,roughness:.45}),ledWarm:mat('#fff0d2',{emissive:'#ffdf9e',emissiveIntensity:1.1,roughness:.6}),ledNeutral:mat('#fbfbf6',{emissive:'#f1f3ee',emissiveIntensity:1.1,roughness:.6})};
  // R20 exterior and fit-out finishes from fitout-layout.json, which the drawings read too.
  Object.assign(materials,{wood:mat(fitout.exterior.timber,{roughness:.75},'timber'),grain:mat(fitout.exterior.timberGrain),pave:mat(fitout.exterior.paving,{roughness:.95},'paver'),
   rearDoor:mat(fitout.exterior.rearDoor,{roughness:.6}),louvre:mat(fitout.exterior.timber,{metalness:.2,roughness:.6}),
@@ -277,6 +279,7 @@ export function createHouse({layout=null}={}){
    // 15 Dec 2026: 1.50 m table for six between two benches, cane pendant, coffee table.
    if(layout)addLivingWithTvWall({parent:f,z,box,soft,cylinder,materials});
    else{addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});addLivingDivider({parent:f,z,box,materials});}
+   ceilingLights=addCeilingLights({parent:g,z,box,layout,materials});
   }else if(level==='first'){
    const work=new THREE.Group();work.name='Tailoring workbenches';f.add(work);
    for(const shelf of storage.study.shelves)for(const height of [1.35,1.65])box(work,...shelf,z+height,z+height+.025,materials.oak);
@@ -636,5 +639,5 @@ export function createHouse({layout=null}={}){
  dim([-.07,-1.05,.06],[6,-1.05,.06],'6.07 m','Ground width (220 mm walls)');dim([6.4,0,.08],[6.4,9.77,.08],'9.77 m','Ground depth (220 mm walls)');dim([-2.7,8,.05],[-.07,8,.05],'2.63 m','South parking strip');dim([6,7,.05],[7,7,.05],'1.00 m','North path');dim([2,-3,.05],[2,0,.05],'3.00 m','Front yard');dim([4,9.77,.06],[4,13.8,.06],'4.03 m','Rear garden');
  dim([-.35,0,6.55],[-.35,ROOF_HEAD[1],6.55],'2.12 m','Front roof setback','roof');dim([-.35,ROOF_HEAD[3],6.55],[-.35,9.7,6.55],'3.42 m','Rear roof setback','roof');
  label('Well','Indicative position',6.5,-1.7,.75,null,'dimension');label('Septic reserve','Indicative position',6.5,10.8,.25,null,'dimension');label('East · private road','3.60 m nominal',2,-5,.1,null,'dimension');label('Compact parking','2.50 × 5.00 m · turning unverified',-1.4,6.3,.1,null,'dimension');
- return {root,levels,pickables,labels,wallMaterials,furnitureGroups,facades,dimensions,siteDimensions,roofDimensions,arrivalStair,structuralFrame,site,materials,V,counts:{walls:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,wallPieces(l).length])),openings:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,openingsFor(l).length]))}};
+ return {root,levels,pickables,labels,wallMaterials,furnitureGroups,facades,ceilingLights,dimensions,siteDimensions,roofDimensions,arrivalStair,structuralFrame,site,materials,V,counts:{walls:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,wallPieces(l).length])),openings:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,openingsFor(l).length]))}};
 }

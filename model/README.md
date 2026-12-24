@@ -9,6 +9,7 @@
 - **TV wall.** A 55-inch screen on an oak panel with a low cabinet, on the 220 mm wall of Ensuite 1. An L sofa for five, two seats facing the TV.
 - **How it is built.** `createHouse({layout:NEW_LAYOUT})`; without a layout the house is the current one, unchanged. The tour has its own words and paths for the five stops that change (`tourFor()`), and switching while walking moves you to the nearest clear spot.
 - **Exterior v2 is gone** (owner decision): its model builder is in Git at `0eb559c`, its drawings, photos and data at `c60b032`. The dated notes below that mention the new look or both looks are history. `scripts/exterior-references.mjs` keeps the outside photograph cameras.
+- **LED profile lines** (both layouts, `src/ground-lights.json`, `src/ceiling-lights.js`). Owner request, the same day: the ceiling lines of drawing sheet 13, 7.80 m here and 6.30 m in the current layout. They show in the walk, the tour and whenever the walls are at full height, and hide with the ceiling. They glow but cast no light. The passage light of sheet 13 is not modelled.
 - **Basin tap** (both layouts). It is 0.13 m high instead of 0.34 m (`wash.finish.tap` in `under-stair-layout.json`). The taller one ran up behind the mirror, so only its tip showed, as a floating black dot, and photograph 04 copied it.
 - **Tests** (72 in all). Seven new ones cover what must not move, the seats and basin, the window, the living room, the labels, that the drawings use the model's numbers, and the basin tap; the window and tour tests now run on both layouts.
 

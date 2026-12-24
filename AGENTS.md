@@ -24,7 +24,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 |---|---|
 | `drawings/compact-v4/.source/make_ensuite_plans.py` | **The architecture source.** Window and door schedules (`FRONT_GF`, `REAR_GF`, `SIDE_GF` and their `FF` counterparts), room boxes, bathroom layouts, elevations, and `validate()` assertions. |
 | `drawings/compact-v4/.source/make_complete_plans.py` | Builds the 13-sheet set: PNG/SVG sheets, `Hensal_Complete_House_Plans.pdf`, `index.html` gallery, `dimensions.json`. |
-| `drawings/compact-v4/.source/ground_lights.py`, `ground-lights.json` | Sheet 13 of both sets (24 Dec 2026, owner request): LED profile light lines on the ground floor ceiling, for quotes. One version per layout. Not in the 3D model or photos. |
+| `model/src/ground-lights.json`, `ceiling-lights.js` | LED profile light lines on the ground floor ceiling, one version per layout (24 Dec 2026, owner request). Sheet 13 of both sets (`drawings/compact-v4/.source/ground_lights.py`) and the model read the same file. They hide when the walls are cut down. The photos do not show them. |
 | `drawings/compact-v4/.source/under_stair_revision.py` | Sheet 03 text blocks and the under-stair revision. |
 | `model/src/fitout-layout.json` | **Shared fit-out source**, read by both the drawings (`FITOUT`) and the model: kitchen, dining, sofa, screen, front gallery seat, windows (grills, pelmets, clear zone), window hoods, facade frame projection, rear work canopy, bathrooms (vanity, niche, exhaust fans), terrace, exterior timber zones and paving. |
 | `model/src/storage-layout.json`, `under-stair-layout.json`, `stair-passage-layout.json`, `structural-frame.json` | Other shared sources: wardrobes and lofts, the under-stair TV and basin, the first-floor stair passage, and the conceptual frame. |
@@ -35,7 +35,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `assets-new-layout.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (72 tests): geometry, wall thicknesses, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (73 tests): geometry, wall thicknesses, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both layouts. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the current/new layout switch. It is generated, and it embeds the sheets and PDF of both layouts. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
@@ -56,7 +56,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and assets-new-layout.json (each 13 sheets and a PDF)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 72/72 (or more if you add tests)
+npm test                                      # must be 73/73 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 13 sheets and exact PDF of each layout, modes, exports, zero JS errors
 ```
@@ -158,7 +158,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 24 Dec 2026)
 
-No photos are waiting. The ten photos that the new layout changes were placed on 24 Dec 2026 ([IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)): nine made with Gemini, and photo 21 edited by hand to add the small window. The owner said yes to 21; acceptance of the other nine is not recorded. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
+No photos are waiting to be placed. Five photos do not show the LED light lines added to the model on 24 Dec 2026 (listed at the top of [IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)); the owner has not decided whether to remake them. The ten photos that the new layout changes were placed on 24 Dec 2026 ([IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)): nine made with Gemini, and photo 21 edited by hand to add the small window. The owner said yes to 21; acceptance of the other nine is not recorded. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
 
 For any new photo, use the same route and the shared look paragraph in `interiors/.source/geometry/one-look-2026-12-23/make_folders.py`: check `model-view.png` at full size before handing a folder over, check the result against it, retouch small faults by hand, then place it with `interiors/.source/place_gemini_results.py` and delete the copy left in its folder (keep Gemini's own picture only when the photo was retouched).
 
