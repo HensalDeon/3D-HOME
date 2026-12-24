@@ -3,8 +3,8 @@
 24 Dec 2026: the folders and prompts of the dining under the stair were moved in here from their own folder, so every
 photograph has one guide folder. 21-exterior-south-parking-wide has no prompt: its small window was added by hand.
 
-Later that day the ceiling got its LED profile lines (model/src/ground-lights.json). Four photographs show them and are
-waiting to be made again: LED_PHOTOS. Their folders keep Gemini's earlier picture as before-light-lines.png until then.
+Later that day the ceiling got its LED profile lines (model/src/ground-lights.json). Four photographs show them and were
+made again and placed the same day: 02 x3 and 04.
 
 Run from anywhere: /usr/bin/python3 make_folders.py. It renders the guides from the current model first.
 Never touches a picture that is already in a folder. Photos in DONE are placed; their folders are left alone.
@@ -112,8 +112,7 @@ JOBS = [  # batch, photo, renderer, prompt
  (6, '18-rear-gallery-wide', X, prompt('daylight photograph', 'the small rear drying balcony of a real house', 'this balcony is NARROW, 1.2 metres wide. Do NOT widen it.', "- The upright brown strips at the end = a screen of honey-oak slats. The ceiling = honey-oak boards. The wall = ivory-white render.\n- The two black windows at the right are high bathroom windows with white frosted glass; nothing shows through them. The near one has a small matte black louvred fan cover.\n- The dark shape at the top left = the underside of a charcoal sunshade frame.\n- The railing = slim black bars. A few light clothes hang to dry from a slim black rail under the ceiling, in front of the slats.\n- The floor = matte sandy stone tiles. Behind the railing, green treetops and coconut palms.", DAY, '16:9')),
  (6, '15-terrace-evening-opposite', X, prompt('dusk photograph', 'the roof terrace of a real house, seen from its seat to the front', 'the terrace is small and OPEN to the sky: no pergola, no roof, no string lights. The door in the white stair room is closed.', "- The stair room = ivory-white render on its long side and honey-oak boards on its short side, with a plain white flat roof edge. The two black boxes on it = charcoal up-and-down wall lights, switched on. The small black box low on the wall = a low light, switched on.\n- The screen at the right = honey-oak slats in a black frame. The railing = slim black bars.\n- The round green shapes = leafy areca palms in big round ivory pots.\n- The table = pale oak top; the chair = woven cane with an oatmeal cushion. The floor = matte sandy stone tiles.\n- Behind the railing, dark coconut palms. No buildings.", DUSK_OUT)),
 ]
-LED_PHOTOS = {'02-living-wide', '02-living-evening', '02-ground-floor-overview-wide', '04-storage-wide'}
-DONE = {j[1] for j in JOBS} - LED_PHOTOS  # placed; take a name out to make that folder again
+DONE = {j[1] for j in JOBS}  # all placed by 24 Dec 2026; take a name out to make that folder again
 
 if __name__ == '__main__':
     tmp = tempfile.mkdtemp()

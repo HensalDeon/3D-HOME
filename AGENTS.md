@@ -155,9 +155,9 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 24 Dec 2026)
 
-**Four photos are waiting for the owner to make in Gemini**, so that they show the LED light lines: 02-living-wide, 02-living-evening, 02-ground-floor-overview-wide and 04-storage-wide. The folders, prompts and `HOW-TO.txt` are in `interiors/.source/geometry/one-look-2026-12-23/`. When a result is in, check it against its `model-view.png` (exactly two lines, one stair bar per step, charcoal porch and hood outside), retouch small faults by hand, place it, then delete `before-light-lines.png` and the finished how-to. No other photo shows the lines, apart from a hair-thin piece in 06-kitchen-wide.
+No photos are waiting. The four photos that show the LED light lines (02-living-wide, 02-living-evening, 02-ground-floor-overview-wide and 04-storage-wide) were made again, placed and accepted by the owner on 24 Dec 2026. No other photo shows the lines, apart from a hair-thin piece in 06-kitchen-wide that is left out on purpose.
 
-The ten photos of the dining under the stair were placed on 24 Dec 2026 ([IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)): nine made with Gemini, and photo 21 edited by hand to add the small window. The owner said yes to 21; acceptance of the other nine is not recorded. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
+The ten photos of the dining under the stair were placed on 24 Dec 2026 ([IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)): nine made with Gemini, and photo 21 edited by hand to add the small window. The owner said yes to 21 and to the four light line versions; acceptance of the other five is not recorded. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
 
 For any new photo, use the same route and the shared look paragraph in `interiors/.source/geometry/one-look-2026-12-23/make_folders.py`: check `model-view.png` at full size before handing a folder over, check the result against it, retouch small faults by hand, then place it with `interiors/.source/place_gemini_results.py` and delete the copy left in its folder (keep Gemini's own picture only when the photo was retouched).
 

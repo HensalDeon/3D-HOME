@@ -8,23 +8,26 @@
   "dining-layout.json": "678128c651ba81a79be80146a3926934739ca53ed70012cb1e8000f98e39023f",
   "ground-lights.json": "d2e3d49008f34a5a5ddf663a564327f9a08814994e1aa65646f9ec7927c354f4"
  },
- "status": "4 waiting for the owner",
+ "status": "all placed",
  "replaced": "24 Dec 2026: the ten views of the new layout (02 x3, 03, 04, 05, 06-kitchen-wide, 07-bedroom1-opposite, 16 and 21) took the place of the earlier ones here. The earlier nine folders are in Git at 36b21a4.",
  "views": {
   "02-living-wide.png": {
    "guide_sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
    "prompt_sha256": "f287ad04c96f60cc544db8c4981a77088ea615c7ac82618d1fa022be65fd91b4",
-   "status": "waiting for the owner"
+   "status": "placed",
+   "made_for": "light-lines-2026-12-24"
   },
   "02-living-evening.png": {
    "guide_sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
    "prompt_sha256": "11cd4240f8dfeeb3add5d34a16bb760fe7bce0daf9d35dca2aa4900f178a294d",
-   "status": "waiting for the owner"
+   "status": "placed",
+   "made_for": "light-lines-2026-12-24"
   },
   "02-ground-floor-overview-wide.png": {
    "guide_sha256": "5bd31f93ea947a9ab9ac84c5f47e115afcc0b329c6da0292340e0d8c00d66078",
    "prompt_sha256": "2e5d34bd8b7d4a55fb3c9a80abe23ad4321761a01dee7b176f986c7810f0e6f1",
-   "status": "waiting for the owner"
+   "status": "placed",
+   "made_for": "light-lines-2026-12-24"
   },
   "16-dining-wide.png": {
    "guide_sha256": "7b3999de0119d93177c76b5e989446698fc2016de1cf26124a26baff5bb59766",
@@ -119,7 +122,8 @@
   "04-storage-wide.png": {
    "guide_sha256": "e65e4907c995dc2bd1659631b33a80e9f48b57fea799f5cfd6059b40556ec3a6",
    "prompt_sha256": "ca90824255162dccfd0ffc74e01094d96867e4a7e834474a0cc830201716d223",
-   "status": "waiting for the owner"
+   "status": "placed",
+   "made_for": "light-lines-2026-12-24"
   },
   "05-wash-wide.png": {
    "guide_sha256": "6e8e026f1e2ba4685dbe4e25143f77ebc736f7ceda9cfb0414990729e308d157",

@@ -1,12 +1,17 @@
 # Interior image register
 
-## LED light lines, four photos waiting for Gemini · 24 December 2026
+## LED light lines · complete, 24 December 2026
 
-The owner wants the LED profile lines of drawing sheet 13 in the photographs. Every inside camera was drawn with and without the lines, and four photographs need new pictures: **02-living-wide, 02-living-evening, 02-ground-floor-overview-wide and 04-storage-wide**. Everything else in them is still right, and they stay in use until the new ones are placed.
+The owner wanted the LED profile lines of drawing sheet 13 in the photographs. Every inside camera was drawn with and without the lines, and four photographs were made again with Gemini, checked against their renders, and accepted by the owner. Three were retouched by hand ([retouch.py](.source/geometry/one-look-2026-12-23/retouch.py)); Gemini's own pictures of those are kept as `image.png` in their folders. The earlier photographs are in Git at `cbeab3d`.
 
-Their folders are ready in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23): a new `model-view.png` with the lines, a new `PROMPT.txt`, and the list in [HOW-TO.txt](.source/geometry/one-look-2026-12-23/HOW-TO.txt). Gemini's earlier pictures are kept there as `before-light-lines.png` until the new ones are in.
+| View | Visual review |
+|---|---|
+| [02-living-wide.png](images/02-living-wide.png) | Matches its render. The living room in daylight with the two LED light lines on the ceiling, dining for six under the stair and the 55-inch TV on the bathroom wall. Retouched by hand after the run: an extra curtain on the bare right wall taken out, and the front stair post ends on its own step. |
+| [02-living-evening.png](images/02-living-evening.png) | Matches its render. The same view after dark, lit by the two LED light lines and the cane lamp over the table. No retouching. |
+| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matches its render. Looking back to the L sofa with five seats, both living windows, the front door and the kitchen, with the two LED light lines on the ceiling. Retouched by hand after the run: the porch screen and sunshade outside, drawn pale grey, are charcoal. |
+| [04-storage-wide.png](images/04-storage-wide.png) | Matches its render. The TV wall with its oak panel and three-front cabinet, and the ends of the two LED light lines. Retouched by hand after the run: the sunshade outside the window, drawn pale grey, is charcoal. The door closer on the rear door is staging. |
 
-06-kitchen-opposite was on the first list by mistake: at its camera the kitchen line ends just above the picture. In 06-kitchen-wide only a hair-thin piece of one line shows through the doorway, so it stays too.
+06-kitchen-opposite stays: at its camera the kitchen line ends just above the picture. In 06-kitchen-wide only a hair-thin piece of one line would show through the doorway, so it stays too.
 
 ## Photos of the dining under the stair · complete, 24 December 2026
 
@@ -26,15 +31,11 @@ In 01 and 19 the only difference is behind the sit-out window's curtain, so they
 
 ### Placed, 24 December 2026
 
-All ten are in. The earlier photos are in Git at `d7f123d`. Six were retouched by hand ([retouch.py](.source/geometry/one-look-2026-12-23/retouch.py)); Gemini's own pictures of 05-wash-wide and 07-bedroom1-opposite are kept as `image.png` in their folders, and those of the other four as `before-light-lines.png`. Photo 21 needed no Gemini run and has the owner's yes.
+All ten are in. The earlier photos are in Git at `d7f123d`. Six were retouched by hand ([retouch.py](.source/geometry/one-look-2026-12-23/retouch.py)); Gemini's own pictures of 05-wash-wide and 07-bedroom1-opposite are kept as `image.png` in their folders. Four of the ten were made again later the same day with the light lines and are listed above. Photo 21 needed no Gemini run and has the owner's yes.
 
 | View | Visual review |
 |---|---|
-| [02-living-wide.png](images/02-living-wide.png) | Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out. |
-| [02-living-evening.png](images/02-living-evening.png) | Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step. |
-| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal. |
 | [03-stair-tv-wide.png](images/03-stair-tv-wide.png) | Matches its render. The dining under the stair from the front: table, long bench with its back, short bench, stool, low cupboard, small south window, cane panel and basin. No retouching. |
-| [04-storage-wide.png](images/04-storage-wide.png) | Matches its render. New camera: the TV wall with its oak panel and three-front cabinet, beside the bedroom door. Retouched by hand after the run: a white mark and a dark dot taken off the walls. The door closer on the rear door is staging. |
 | [05-wash-wide.png](images/05-wash-wide.png) | Matches its render. The basin in its old place, now with its short tap, beside the oak and cane panel and the bench back. Retouched by hand after the run: a door line taken off the plain side of the low cupboard. The towel is staging. |
 | [16-dining-wide.png](images/16-dining-wide.png) | Matches its render. The dining seen from beside the stair, with the cane lamp, small south window, low cupboard and Bedroom 1 through its door. No retouching. |
 | [06-kitchen-wide.png](images/06-kitchen-wide.png) | Matches its render. The kitchen as before; the open door now shows the sofa, round table and living window. No retouching. The bolster on the sofa is staging. |

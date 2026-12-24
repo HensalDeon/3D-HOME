@@ -248,28 +248,28 @@
     {
       "file": "images/02-living-wide.png",
       "group": "Living",
-      "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
-      "role": "Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out.",
+      "sha256": "f721fd885dbce56ce6739b6718d4cfa7043aac8761f77ec1c332d7ef45cacf6f",
+      "role": "Matches its render. The living room in daylight with the two LED light lines on the ceiling, dining for six under the stair and the 55-inch TV on the bathroom wall. Retouched by hand after the run: an extra curtain on the bare right wall taken out, and the front stair post ends on its own step.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "new-layout-2026-12-24"
+      "presentation_revision": "light-lines-2026-12-24"
     },
     {
       "file": "images/02-ground-floor-overview-wide.png",
       "group": "Living",
-      "sha256": "208ac9cbc4f0523a2d72e923d9c8ff3a765bd3a86a7ae4a11b57b3eb32ce2b0e",
-      "role": "Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal.",
+      "sha256": "ec3a6832dec871501917fb4ea4461b240a33a4f19035158f5c879da7385e4eda",
+      "role": "Matches its render. Looking back to the L sofa with five seats, both living windows, the front door and the kitchen, with the two LED light lines on the ceiling. Retouched by hand after the run: the porch screen and sunshade outside, drawn pale grey, are charcoal.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "new-layout-2026-12-24"
+      "presentation_revision": "light-lines-2026-12-24"
     },
     {
       "file": "images/02-living-evening.png",
       "group": "Living",
-      "sha256": "2abcfd02c3abb4df46ecf58b9bb8a7838f0d6a251f733250882348c473b26891",
-      "role": "Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step.",
+      "sha256": "be32d76c39192345a4c3374af421accd0cb97a254a874413440690ab498d20a0",
+      "role": "Matches its render. The same view after dark, lit by the two LED light lines and the cane lamp over the table. No retouching.",
       "styling_revision": "2026-10-25-video-inspired-styling",
       "variant_of": "images/02-living-wide.png",
       "role_scope": "Evening lighting example; daytime kitchen/detail remain house material authorities.",
-      "presentation_revision": "new-layout-2026-12-24"
+      "presentation_revision": "light-lines-2026-12-24"
     },
     {
       "file": "images/19-exterior-front-wide.png",
@@ -315,7 +315,7 @@
   },
   "living_slatted_screen_reference": {
     "path": "images/02-living-wide.png",
-    "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
+    "sha256": "f721fd885dbce56ce6739b6718d4cfa7043aac8761f77ec1c332d7ef45cacf6f",
     "size": [
       1536,
       1024

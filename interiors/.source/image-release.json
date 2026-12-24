@@ -58,34 +58,32 @@
     },
     "02-living-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
-      "review": "Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out.",
+      "sha256": "f721fd885dbce56ce6739b6718d4cfa7043aac8761f77ec1c332d7ef45cacf6f",
+      "review": "Matches its render. The living room in daylight with the two LED light lines on the ceiling, dining for six under the stair and the 55-inch TV on the bathroom wall. Retouched by hand after the run: an extra curtain on the bare right wall taken out, and the front stair post ends on its own step.",
       "reviewed_at": "2026-12-24",
-      "revision": "new-layout-2026-12-24",
+      "revision": "light-lines-2026-12-24",
       "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
-      "user_approval": "The owner supplied the picture for checking on 24 Dec 2026; no separate acceptance recorded",
-      "presentation_revision": "new-layout-2026-12-24",
-      "prompt_id": "new-layout-2026-12-24-02-living-wide",
+      "user_approval": "Accepted by the owner on 24 Dec 2026, after seeing the check and the hand fixes",
+      "presentation_revision": "light-lines-2026-12-24",
+      "prompt_id": "light-lines-2026-12-24-02-living-wide",
       "style_source": [
         "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out.",
+      "render_review": "Matches its render. The living room in daylight with the two LED light lines on the ceiling, dining for six under the stair and the 55-inch TV on the bathroom wall. Retouched by hand after the run: an extra curtain on the bare right wall taken out, and the front stair post ends on its own step.",
       "geometry_source": {
         "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
-        "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
-        "camera": "model/scripts/interior-references.mjs --set new-layout",
-        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
-        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
+        "sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "new_layout_generation_history",
+      "prompt_key": "light_lines_generation_history",
       "superseded": {
         "path": "interiors/images/02-living-wide.png",
-        "git_commit": "e8e8050",
-        "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
+        "git_commit": "36b21a4",
+        "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
         "size": [
-          2496,
-          1664
+          1248,
+          832
         ]
       },
       "dimension_review": {
@@ -142,31 +140,29 @@
     },
     "04-storage-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "f50f4867760ba1bfc3deaa6e67956be76ed8c2f0f19755415c710e8e39302ea7",
-      "review": "Matches its render. New camera: the TV wall with its oak panel and three-front cabinet, beside the bedroom door. Retouched by hand after the run: a white mark and a dark dot taken off the walls. The door closer on the rear door is staging.",
+      "sha256": "6c8b1647eee3955ed3a1e3bae943219121f2643c5d2b93092ddd3448d286910f",
+      "review": "Matches its render. The TV wall with its oak panel and three-front cabinet, and the ends of the two LED light lines. Retouched by hand after the run: the sunshade outside the window, drawn pale grey, is charcoal. The door closer on the rear door is staging.",
       "reviewed_at": "2026-12-24",
-      "revision": "new-layout-2026-12-24",
+      "revision": "light-lines-2026-12-24",
       "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
-      "user_approval": "The owner supplied the picture for checking on 24 Dec 2026; no separate acceptance recorded",
-      "presentation_revision": "new-layout-2026-12-24",
-      "prompt_id": "new-layout-2026-12-24-04-storage-wide",
+      "user_approval": "Accepted by the owner on 24 Dec 2026, after seeing the check and the hand fixes",
+      "presentation_revision": "light-lines-2026-12-24",
+      "prompt_id": "light-lines-2026-12-24-04-storage-wide",
       "style_source": [
         "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Matches its render. New camera: the TV wall with its oak panel and three-front cabinet, beside the bedroom door. Retouched by hand after the run: a white mark and a dark dot taken off the walls. The door closer on the rear door is staging.",
+      "render_review": "Matches its render. The TV wall with its oak panel and three-front cabinet, and the ends of the two LED light lines. Retouched by hand after the run: the sunshade outside the window, drawn pale grey, is charcoal. The door closer on the rear door is staging.",
       "geometry_source": {
         "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
-        "sha256": "6791c7fef1b21e881083ca0cec530eda1e3fb47201266187723607732d1349ce",
-        "camera": "model/scripts/interior-references.mjs --set new-layout",
-        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
-        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
+        "sha256": "e65e4907c995dc2bd1659631b33a80e9f48b57fea799f5cfd6059b40556ec3a6",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "new_layout_generation_history",
+      "prompt_key": "light_lines_generation_history",
       "superseded": {
         "path": "interiors/images/04-storage-wide.png",
-        "git_commit": "4901743",
-        "sha256": "461096f566b1f0de12e5d93c909c3f8fce18ede9c3779db028c28efd026c8b2a",
+        "git_commit": "36b21a4",
+        "sha256": "f50f4867760ba1bfc3deaa6e67956be76ed8c2f0f19755415c710e8e39302ea7",
         "size": [
           1248,
           832
@@ -1087,31 +1083,29 @@
     },
     "02-ground-floor-overview-wide.png": {
       "status": "assistant-reviewed",
-      "sha256": "208ac9cbc4f0523a2d72e923d9c8ff3a765bd3a86a7ae4a11b57b3eb32ce2b0e",
-      "review": "Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal.",
+      "sha256": "ec3a6832dec871501917fb4ea4461b240a33a4f19035158f5c879da7385e4eda",
+      "review": "Matches its render. Looking back to the L sofa with five seats, both living windows, the front door and the kitchen, with the two LED light lines on the ceiling. Retouched by hand after the run: the porch screen and sunshade outside, drawn pale grey, are charcoal.",
       "reviewed_at": "2026-12-24",
-      "revision": "new-layout-2026-12-24",
+      "revision": "light-lines-2026-12-24",
       "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
-      "user_approval": "The owner supplied the picture for checking on 24 Dec 2026; no separate acceptance recorded",
-      "presentation_revision": "new-layout-2026-12-24",
-      "prompt_id": "new-layout-2026-12-24-02-ground-floor-overview-wide",
+      "user_approval": "Accepted by the owner on 24 Dec 2026, after seeing the check and the hand fixes",
+      "presentation_revision": "light-lines-2026-12-24",
+      "prompt_id": "light-lines-2026-12-24-02-ground-floor-overview-wide",
       "style_source": [
         "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal.",
+      "render_review": "Matches its render. Looking back to the L sofa with five seats, both living windows, the front door and the kitchen, with the two LED light lines on the ceiling. Retouched by hand after the run: the porch screen and sunshade outside, drawn pale grey, are charcoal.",
       "geometry_source": {
         "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
-        "sha256": "10e2234fced9391ccd0bddcd86d7d85061ea1ac7b28426960ce7235096f27893",
-        "camera": "model/scripts/interior-references.mjs --set new-layout",
-        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
-        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
+        "sha256": "5bd31f93ea947a9ab9ac84c5f47e115afcc0b329c6da0292340e0d8c00d66078",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "new_layout_generation_history",
+      "prompt_key": "light_lines_generation_history",
       "superseded": {
         "path": "interiors/images/02-ground-floor-overview-wide.png",
-        "git_commit": "e8e8050",
-        "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc",
+        "git_commit": "36b21a4",
+        "sha256": "208ac9cbc4f0523a2d72e923d9c8ff3a765bd3a86a7ae4a11b57b3eb32ce2b0e",
         "size": [
           1248,
           832
@@ -1415,34 +1409,32 @@
     },
     "02-living-evening.png": {
       "status": "assistant-reviewed",
-      "sha256": "2abcfd02c3abb4df46ecf58b9bb8a7838f0d6a251f733250882348c473b26891",
-      "review": "Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step.",
+      "sha256": "be32d76c39192345a4c3374af421accd0cb97a254a874413440690ab498d20a0",
+      "review": "Matches its render. The same view after dark, lit by the two LED light lines and the cane lamp over the table. No retouching.",
       "reviewed_at": "2026-12-24",
-      "revision": "new-layout-2026-12-24",
+      "revision": "light-lines-2026-12-24",
       "method": "gemini-app-imagegen (run by the owner in the Gemini web app)",
-      "user_approval": "The owner supplied the picture for checking on 24 Dec 2026; no separate acceptance recorded",
-      "presentation_revision": "new-layout-2026-12-24",
-      "prompt_id": "new-layout-2026-12-24-02-living-evening",
+      "user_approval": "Accepted by the owner on 24 Dec 2026, after seeing the check and the hand fixes",
+      "presentation_revision": "light-lines-2026-12-24",
+      "prompt_id": "light-lines-2026-12-24-02-living-evening",
       "style_source": [
         "described in the prompt only; no photograph was attached"
       ],
-      "render_review": "Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step.",
+      "render_review": "Matches its render. The same view after dark, lit by the two LED light lines and the cane lamp over the table. No retouching.",
       "geometry_source": {
         "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
-        "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
-        "camera": "model/scripts/interior-references.mjs --set new-layout",
-        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
-        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
+        "sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+        "camera": "model/scripts/interior-references.mjs --set photos"
       },
       "prompt_file": ".source/image-release.json",
-      "prompt_key": "new_layout_generation_history",
+      "prompt_key": "light_lines_generation_history",
       "superseded": {
         "path": "interiors/images/02-living-evening.png",
-        "git_commit": "e8e8050",
-        "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
+        "git_commit": "36b21a4",
+        "sha256": "2abcfd02c3abb4df46ecf58b9bb8a7838f0d6a251f733250882348c473b26891",
         "size": [
-          2496,
-          1664
+          1248,
+          832
         ]
       },
       "dimension_review": {
@@ -32451,6 +32443,135 @@
         "sha256": "60d44dccee87c3a8bd12468f84ea0cd8d8b5107970c8903c7a5f0590bb05460c",
         "recover_from_git": "6d64d9b:model/src/tv-joinery-preview.js",
         "why": "Only used by the earlier layout or the layout switch"
+      }
+    ]
+  },
+  "light_lines_generation_history": [
+    {
+      "id": "light-lines-2026-12-24-02-living-wide",
+      "date": "2026-12-24",
+      "image": "02-living-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, with a dining place under the stair and a TV on the wall. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The dining place is UNDER THE STAIR at the left. The middle of the living room is open floor: put nothing on it except the round table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TWO long thin cream strips on the ceiling = two slim straight LED light lines: a thin pale silver aluminium profile (this one metal is NOT black) with a frosted white cover, only 3 centimetres wide, fixed ON the flat plaster ceiling and SWITCHED ON with a soft, even, warm white glow (3000 K). Exactly TWO, with the same place, length, angle and end points as in the render. Do not join them, bend them, make them longer or make them wider. The ceiling stays one flat plain plaster surface: NO false ceiling, NO groove, NO cove, NO spotlights and no other ceiling lights.\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- Count the stair bars: the corner has two upright posts, and then there is only ONE upright bar on each step, never two.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. The two ceiling light lines are on, with only a gentle glow on the ceiling beside them; the daylight stays stronger.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
+          "sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-living-wide.png",
+        "sha256": "f721fd885dbce56ce6739b6718d4cfa7043aac8761f77ec1c332d7ef45cacf6f",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "light-lines-2026-12-24-02-living-evening",
+      "date": "2026-12-24",
+      "image": "02-living-evening.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, with a dining place under the stair and a TV on the wall. Turn it into a photorealistic early evening interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The dining place is UNDER THE STAIR at the left. The middle of the living room is open floor: put nothing on it except the round table. The cane lamp over the table is switched on.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TWO long thin cream strips on the ceiling = two slim straight LED light lines: a thin pale silver aluminium profile (this one metal is NOT black) with a frosted white cover, only 3 centimetres wide, fixed ON the flat plaster ceiling and SWITCHED ON with a soft, even, warm white glow (3000 K). Exactly TWO, with the same place, length, angle and end points as in the render. Do not join them, bend them, make them longer or make them wider. The ceiling stays one flat plain plaster surface: NO false ceiling, NO groove, NO cove, NO spotlights and no other ceiling lights.\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- Count the stair bars: the corner has two upright posts, and then there is only ONE upright bar on each step, never two.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n\nLIGHT: early evening. Deep blue dusk outside the windows, and small warm lamps (2700 K) inside. The walls still look warm ivory in the lamp light, not orange. Clear detail in the shadows. The two ceiling light lines are on and give most of the light in the room: soft, even and warm white, not orange and not glaring.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
+          "sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-living-evening.png",
+        "sha256": "be32d76c39192345a4c3374af421accd0cb97a254a874413440690ab498d20a0",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "light-lines-2026-12-24-02-ground-floor-overview-wide",
+      "date": "2026-12-24",
+      "image": "02-ground-floor-overview-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, looking back to the sofa, the front door and the kitchen door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The sofa is ONE L-shaped corner sofa with FIVE seat cushions: three along the wall with the big window and two under the small window, exactly as in the render.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TWO long thin cream strips on the ceiling = two slim straight LED light lines: a thin pale silver aluminium profile (this one metal is NOT black) with a frosted white cover, only 3 centimetres wide, fixed ON the flat plaster ceiling and SWITCHED ON with a soft, even, warm white glow (3000 K). Exactly TWO, with the same place, length, angle and end points as in the render. Do not join them, bend them, make them longer or make them wider. The ceiling stays one flat plain plaster surface: NO false ceiling, NO groove, NO cove, NO spotlights and no other ceiling lights.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The closed door = plain muted oak with a black lever handle, in a slim black frame. It is the front door.\n- Through the open doorway at the right you see a little of the kitchen: muted oak cupboards, a pale stone worktop and a window with black bars.\n- Both living room windows have thin black horizontal bars and an oak lining. The oak boxes above them hide curtain tracks: hang plain oatmeal linen curtains, open, only where there is wall for them.\n- The dark shape outside the small window = a smooth charcoal wall of the porch, with a few small square holes.\n- The black shape at the top of the big window, outside = a small charcoal sunshade. Everything outside that is black in the render stays dark charcoal, never pale grey.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. The two ceiling light lines are on, with only a gentle glow on the ceiling beside them; the daylight stays stronger.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
+          "sha256": "5bd31f93ea947a9ab9ac84c5f47e115afcc0b329c6da0292340e0d8c00d66078",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/02-ground-floor-overview-wide.png",
+        "sha256": "ec3a6832dec871501917fb4ea4461b240a33a4f19035158f5c879da7385e4eda",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    },
+    {
+      "id": "light-lines-2026-12-24-04-storage-wide",
+      "date": "2026-12-24",
+      "image": "04-storage-wide.png",
+      "mode": "Gemini web app, run by the owner",
+      "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the TV wall of a small living room, with a dining place under the stair at the left. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Copy the size of the TV, the oak panel and the three cabinet fronts exactly. Do not make the TV bigger. The floor in the middle is empty: no rug, no low table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TWO long thin cream strips on the ceiling = two slim straight LED light lines: a thin pale silver aluminium profile (this one metal is NOT black) with a frosted white cover, only 3 centimetres wide, fixed ON the flat plaster ceiling and SWITCHED ON with a soft, even, warm white glow (3000 K). Exactly TWO, with the same place, length, angle and end points as in the render. Do not join them, bend them, make them longer or make them wider. The ceiling stays one flat plain plaster surface: NO false ceiling, NO groove, NO cove, NO spotlights and no other ceiling lights.\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- At the left edge you see only a part of the dining place: the end of a muted oak table, one square oak stool, a fixed oak bench with a back and a thin oatmeal cushion, and the end of a short oak bench without a back. NO chairs.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The grey-green shapes at the top left = the underside of the stair, plain ivory plaster like the walls.\n- At the right front = the end of an oatmeal linen sofa with one ivory seat cushion.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n- The black shape at the top of the big window, outside = a small charcoal sunshade. Everything outside that is black in the render stays dark charcoal, never pale grey.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. The two ceiling light lines are on, with only a gentle glow on the ceiling beside them; the daylight stays stronger.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
+      "references": [
+        {
+          "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
+          "sha256": "e65e4907c995dc2bd1659631b33a80e9f48b57fea799f5cfd6059b40556ec3a6",
+          "role": "The only attachment: geometry; materials and light described in words"
+        }
+      ],
+      "output": {
+        "path": "interiors/images/04-storage-wide.png",
+        "sha256": "6c8b1647eee3955ed3a1e3bae943219121f2643c5d2b93092ddd3448d286910f",
+        "size": [
+          1248,
+          832
+        ]
+      },
+      "result": "placed 2026-12-24"
+    }
+  ],
+  "light_lines_cleanup_2026_12_24": {
+    "note": "24 Dec 2026, owner approved: leftovers of the four light line photographs removed.",
+    "removed": [
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/before-light-lines.png",
+        "sha256": "3cc65ab16163fd7ff45016bf000d8284ce3867c7138c03025f355beb0f4cca1a",
+        "recover_from_git": "cbeab3d:interiors/.source/geometry/one-look-2026-12-23/02-living-wide/before-light-lines.png",
+        "why": "Gemini's earlier picture, before the ceiling light lines"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/before-light-lines.png",
+        "sha256": "ec761c9fe356730a707db3dd5ff36c89583c86809ed9c28d7d18d120a75cff57",
+        "recover_from_git": "cbeab3d:interiors/.source/geometry/one-look-2026-12-23/02-living-evening/before-light-lines.png",
+        "why": "Gemini's earlier picture, before the ceiling light lines"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/before-light-lines.png",
+        "sha256": "84472e0b99c7ba644422f34d9491f1728dfafc3c2afbee3cb3a48ceb7e0cbd6e",
+        "recover_from_git": "cbeab3d:interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/before-light-lines.png",
+        "why": "Gemini's earlier picture, before the ceiling light lines"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/before-light-lines.png",
+        "sha256": "c79647139e82b788e045f362a57b47e5e10bece7ec0ce3d33a2ed532c315d828",
+        "recover_from_git": "cbeab3d:interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/before-light-lines.png",
+        "why": "Gemini's earlier picture, before the ceiling light lines"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/HOW-TO.txt",
+        "sha256": "6ec4a105248f6da5486d3c6b27b9b49895641d14118393bd0dbbdc435e97c54e",
+        "recover_from_git": "cbeab3d:interiors/.source/geometry/one-look-2026-12-23/HOW-TO.txt",
+        "why": "All its photographs are placed"
       }
     ]
   }
