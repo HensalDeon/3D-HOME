@@ -151,7 +151,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 ## Known open items
 
 - **For the specialists:** structural design (the frame is conceptual, and the thicker walls of 24 Dec 2026 are heavier), the suspended corner landing and slab cut of the upper stair, the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, the small south window beside the stair and the TV fixings on the Ensuite 1 pipe wall, and the fridge width (at most 0.60 m).
-- **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
+- **Low-budget first stage, keep** (owner decision, 24 Dec 2026): the eight `-v2` bedroom images show how the bedrooms can start if the bed cots do not fit the budget at first: a mattress on a low slatted base with a rug, two-tone paint, mirrors and ledges. Do not delete them. They are an idea, not a second design: they stay out of the plans and the 3D model, and are not remade in the one look unless the owner asks. Their colours are warmer and the rooms look larger than they are. The two-tone paint is still undecided.
 
 ## Pending work (as of 24 Dec 2026)
 

@@ -32120,6 +32120,24 @@
         "sha256": "d1840219ffc3e15e86c083a11fede106029da0204c271763b2e75812771ca121",
         "recover_from_git": "b3ca4f7:model/references/revision-interior.png",
         "why": "Early screenshot of the 3D model; nothing uses it"
+      },
+      {
+        "path": "drawings/compact-v4/.source/cleanup-record.json",
+        "sha256": "4432cc597cebb699b76df38f1c9d42ba3bd796fcde792b85580c585ac91c2694",
+        "recover_from_git": "08aa1c7:drawings/compact-v4/.source/cleanup-record.json",
+        "why": "September list of files moved to the Trash; nothing reads it"
+      },
+      {
+        "path": "interiors/.source/removed-images.json",
+        "sha256": "206c867b7843f9760ea046c1cff9c4b4fd0016a64bbf518073ed57851c900cb2",
+        "recover_from_git": "08aa1c7:interiors/.source/removed-images.json",
+        "why": "September list of pictures moved to the Trash; nothing reads it"
+      },
+      {
+        "path": "drawings/compact-v4/.source/exterior-render-prompt.txt",
+        "sha256": "c972edc10ed01d34f1fc1d701d9bd179c401c873c959a281b4301e9873911aa6",
+        "recover_from_git": "08aa1c7:drawings/compact-v4/.source/exterior-render-prompt.txt",
+        "why": "September picture prompt for an earlier exterior; nothing reads it"
       }
     ]
   },

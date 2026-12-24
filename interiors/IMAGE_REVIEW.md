@@ -13,6 +13,14 @@ The owner wanted the LED profile lines of drawing sheet 13 in the photographs. E
 
 06-kitchen-opposite stays: at its camera the kitchen line ends just above the picture. In 06-kitchen-wide only a hair-thin piece of one line would show through the doorway, so it stays too.
 
+## Bedrooms without cots, the low-budget first stage · 24 December 2026
+
+The owner may not be able to buy the bed cots at first, and decided to keep these eight December pictures as the idea for that stage: [07-bedroom1-wide-v2](images/07-bedroom1-wide-v2.png), [07-bedroom1-opposite-v2](images/07-bedroom1-opposite-v2.png), [07-bedroom1-detail-v2](images/07-bedroom1-detail-v2.png), [08-bedroom2-wide-v2](images/08-bedroom2-wide-v2.png), [08-bedroom2-opposite-v2](images/08-bedroom2-opposite-v2.png), [08-bedroom2-detail-v2](images/08-bedroom2-detail-v2.png), [09-bedroom3-wide-v2](images/09-bedroom3-wide-v2.png), [09-bedroom3-opposite-v2](images/09-bedroom3-opposite-v2.png). They show a mattress on a low slatted base with a rug. They are not in the plans or the 3D model, and they are not remade in the one look. Use them for the idea, not for colours or sizes.
+
+- Keep the mattress off the floor on a slatted base, so that it can dry underneath.
+- The planned beds have storage inside, so there is less storage until they are bought.
+- Keep the planned reading light and switch positions, so nothing moves when the beds come.
+
 ## Photos of the dining under the stair · complete, 24 December 2026
 
 The owner approved this layout and later the same day made it the only one ([plans](../drawings/compact-v4/README.md)). Every photo's camera was drawn in both layouts and compared. These ten changed; all others stayed valid. Their guides are in the same folder as all the others, [one-look-2026-12-23](.source/geometry/one-look-2026-12-23). Two cameras are new, because the old ones would nearly repeat 02-living-wide and 03: 02-ground-floor-overview-wide looks back to the sofa, front door and kitchen, and 04-storage-wide shows the TV wall.
