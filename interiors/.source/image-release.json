@@ -31333,7 +31333,7 @@
     }
   ],
   "project_cleanup_2026_12_24": {
-    "note": "24 Dec 2026, owner request: files that no current photograph, drawing, model or test uses were removed. Every one is in Git at the commit given. The owner reference pictures, the original plans, the family study picture and the -v2 bedroom variants stay.",
+    "note": "24 Dec 2026, owner request: files that no current photograph, drawing, model or test uses were removed. Every one is in Git at the commit given. Three old reference pictures were removed at the owner request the same day. The window and video reference pictures, the original plans, the family study picture and the -v2 bedroom variants stay.",
     "removed": [
       {
         "path": "interiors/.source/geometry/02-ground-floor-overview-wide.png",
@@ -32102,6 +32102,24 @@
         "sha256": "7b42bb19dfc03a5a2342aeea1c0e7e75d2da1a33b09f913cf33fdd938cc106ed",
         "recover_from_git": "36b21a4:model/qa/R15-wash.png",
         "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "interiors/.source/style-reference.png",
+        "sha256": "3e5e9de8d3902e23d9b976bbc00f6252d4cdd9ac1a6f797965e6d538479714bb",
+        "recover_from_git": "b3ca4f7:interiors/.source/style-reference.png",
+        "why": "Old stair and TV wall style picture; only the removed September job lists used it"
+      },
+      {
+        "path": "model/references/revision-facade.png",
+        "sha256": "d04f537ebf25fb6d2055e3f59bd0c13fe5794dbc4d1a9e531f2e665b4900b761",
+        "recover_from_git": "b3ca4f7:model/references/revision-facade.png",
+        "why": "Early screenshot of the 3D model; nothing uses it"
+      },
+      {
+        "path": "model/references/revision-interior.png",
+        "sha256": "d1840219ffc3e15e86c083a11fede106029da0204c271763b2e75812771ca121",
+        "recover_from_git": "b3ca4f7:model/references/revision-interior.png",
+        "why": "Early screenshot of the 3D model; nothing uses it"
       }
     ]
   }
