@@ -17,6 +17,8 @@ STAIR_PASSAGE = json.loads((ROOT.parents[2] / 'model/src/stair-passage-layout.js
 UNDER_STAIR = json.loads((ROOT.parents[2] / 'model/src/under-stair-layout.json').read_text())
 # R20 fit-out and exterior finishes, shared with the 3D model.
 FITOUT = json.loads((ROOT.parents[2] / 'model/src/fitout-layout.json').read_text())
+# Living room and the dining under the stair (24 Dec 2026), shared with the 3D model.
+LIVING = json.loads((ROOT.parents[2] / 'model/src/dining-layout.json').read_text())
 OUT = ROOT / 'compact-v4'
 PAGE = landscape(A3)
 INK=HexColor('#25343b'); MUTED=HexColor('#60747c'); TEAL=HexColor('#197a77')
@@ -135,7 +137,7 @@ def clear_size(box):return f'{box[2]-box[0]:.3f} x {box[3]-box[1]:.3f}'
 # Opening tuples: (x, width, sill above finished floor, height, kind).
 FRONT_GF=[(.60,1.70,1.00,1.15,'window'),(3.28,.90,0,2.20,'door'),(4.55,1.05,.75,1.45,'window')]
 # 7 Nov 2026 (user reference photos): tall three-panel windows, 1.50 m wide, sill +0.30 m, head +2.20 m,
-# for the bedrooms and the study; the living/dining feature window sits at the dining-bench height.
+# for the bedrooms and the study; the living room feature window has its sill at +0.45 m.
 TALL_W,TALL_SILL,TALL_H=1.50,.30,1.90
 FRONT_FF=[(.75,TALL_W,TALL_SILL,TALL_H,'window'),(3.45,2.05,0,2.20,'slider')]
 # Bedroom 1 rear opening enlarged at the user's request (9 October 2026).
@@ -148,13 +150,15 @@ REAR_FF=[(.50,TALL_W,TALL_SILL,TALL_H,'window'),(3.50,.65,1.65,.50,'obscured'),(
 # 7 Nov 2026: the bedroom side windows beside the wardrobes are removed on both floors (they stood
 # partly behind the wardrobes). Bedroom 1 keeps its rear window, now tall; the master's window moves to
 # the rear wall. Bedroom 3's north window becomes tall. The living/dining north window becomes the
-# tall feature window, centred on the dining table with its sill at the 0.45 m bench seat.
+# tall feature window, sill +0.45 m.
 # 15 Dec 2026: at y = 4.10 both stair windows sat behind the flight along the south wall (treads at
 # +1.59..+1.94 m on the ground floor, crossing a +1.00 m sill). They move to y = 2.35..3.15, over the
 # ground-floor first landing (+0.88 m) and the clear foot of the first-floor flight, stacked, 0.80 m
 # wide between column A3 and the next flight, with a charcoal hood over each.
 STAIR_WIN_Y,STAIR_WIN_W=2.35,.80
-SIDE_GF=[('west',STAIR_WIN_Y,STAIR_WIN_W,1.00,1.20,'window','g-stair'),
+# 24 Dec 2026, owner decision: a small south window, 0.65 x 0.65 m, beside the dining table under the stair.
+DINING_WIN=('west',4.70,.65,1.00,.65,'window','g-media')
+SIDE_GF=[('west',STAIR_WIN_Y,STAIR_WIN_W,1.00,1.20,'window','g-stair'),DINING_WIN,
          ('north',3.90,TALL_W,.45,1.75,'window','g-living')]
 SIDE_FF=[('west',STAIR_WIN_Y,STAIR_WIN_W,1.00,1.20,'window','f-stair'),
          ('north',3.50,TALL_W,TALL_SILL,TALL_H,'window','f-child'),('north',7.00,.55,1.65,.50,'obscured','f-bath3')]
@@ -404,12 +408,7 @@ def ground(p):
  # 24 Dec 2026: the opening starts at x = 2.05 (was 2.10), because the thicker central wall takes 70 mm.
  p.door(*FITOUT['kitchen']['door']['opening'],.80,MAIN['GF'],'h',-1,'lo',flat=True)
  label(p,1.86,1.62,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
- # Indicative store/wash nook in the tallest part of the void under the rising
- # flight, near the mid-landing; headroom tapers toward the ground-floor entry,
- # so treat as a study item pending a stair section check.
- p.rect(.15,4.50,1.05,5.10,TEAL,.7,dash=[2,2])
- p.text(.60,4.80,'STORE/WASH - VERIFY HEADROOM',4,True,rot=90,col=TEAL)
- living_dining(p)
+ living(p)
  p.text(5.20,7.3,'REAR ROUTE %.3f'%(room_boxes('GF')['service_passage'][2]-room_boxes('GF')['service_passage'][0]),5.5,rot=90,col=MUTED)
  p.chair(4.65,.65,.45);p.chair(5.32,.65,.45)
  label(p,4.23,.23,'SIT-OUT / 2.530 x 1.200')
@@ -429,32 +428,34 @@ def ground(p):
  dimensions(p,'GF')
 
 
-# 24 Dec 2026: its own function, because the new layout set (drawings/new-layout) draws this room differently.
-def living_dining(p):
- # NE living and dining share the north bay; central walking route stays open.
- # Corner sofa with chaise (25 Oct 2026), shared with the 3D model; the NE prayer niche is removed.
- sf=FITOUT['living']['sofa'];c0,c1=sf['chaise'],sf['main']
- outline=[(c0[2],c0[1]),(c1[2],c1[3]),(c1[0],c1[3]),(c1[0],c0[3]),(c0[0],c0[3]),(c0[0],c0[1])]
- for a,b in zip(outline,outline[1:]+outline[:1]):p.line(*a,*b,INK,.35)
- p.line(sf['back'][0],sf['back'][1],sf['back'][0],sf['back'][3],MUTED,.3)
- p.line(c1[0],sf['arm'][1],c1[2],sf['arm'][1],MUTED,.3)
- p.line(c1[0],c0[3],sf['back'][0],c0[3],MUTED,.3)
- # Cushion split between the two main-run seats, derived so it stays centred when the sofa changes.
- y=(c1[1]+sf['arm'][1])/2;p.line(c1[0],y,sf['back'][0],y,MUTED,.3)
- p.rect(3.2,3.4,3.43,4.4);p.text(3.32,3.9,'TV',5,rot=90)
- label(p,3.75,2.25,'LIVING / NE')
- # R20: round coffee table. 15 Dec 2026: 1.50 x 0.80 m dining table for six between a window bench
- # and a room-side bench; the north sofa run is 0.30 m shorter to make the room.
- ct=FITOUT['living']['coffeeTable'];p.circle(*ct['centre'],ct['radius'])
- dn=FITOUT['dining'];p.rect(*dn['table']);p.rect(*dn['bench'])
- p.rect(*dn['roomBench'])
- # 23 Dec 2026: open oak shelves with cane panels between sofa and dining (owner decision), in
- # place of the slatted screen. The middle line is the cane, the cross lines the uprights.
- dv=FITOUT['living']['divider'];db=dv['box'];p.rect(*db,INK,.45);ym=(db[1]+db[3])/2
- ec=dv['endCut'];p.line(ec['frontX'],db[1],db[0],ec['backY'],MUTED,.3)  # shelves cut back at the free end, for the TV sight line
- for a,b in zip(dv['uprights'],dv['uprights'][1:]):p.line(a+dv['board'],ym,b,ym,MUTED,.3)
- for u in dv['uprights'][1:-1]:p.line(u,db[1],u,db[3],MUTED,.3);p.line(u+dv['board'],db[1],u+dv['board'],db[3],MUTED,.3)
- label(p,4.62,5.70,'DINING','OPEN WITH LIVING')
+OAK, OAKLIGHT = HexColor('#c9a77c'), HexColor('#e3cfaf')
+
+
+def solid(p, b, col, lw=.45, stroke=None):
+    p.fill_rect(*b, col); p.rect(*b, stroke or INK, lw)
+
+
+def living(p):
+    """L sofa for five, coffee table and the TV wall on Ensuite 1; the dining is under the stair."""
+    SOFA, TABLE2, TV = LIVING['sofa'], LIVING['coffeeTable'], LIVING['tvWall']
+    f, s = SOFA['front'], SOFA['side']
+    outline = [(f[0], f[1]), (s[2], f[1]), (s[2], s[3]), (s[0], s[3]), (s[0], f[3]), (f[0], f[3])]
+    for a, b in zip(outline, outline[1:]+outline[:1]): p.line(*a, *b, INK, .4)
+    fb, sb, fa, sa = SOFA['frontBack'], SOFA['sideBack'], SOFA['frontArm'], SOFA['sideArm']
+    p.line(fa[2], fb[3], sb[0], fb[3], MUTED, .3); p.line(sb[0], fb[3], sb[0], sa[1], MUTED, .3)
+    p.line(fa[2], fa[1], fa[2], fa[3], MUTED, .3); p.line(sa[0], sa[1], sa[2], sa[1], MUTED, .3)
+    n = SOFA['frontSeats']; w = (sb[0]-fa[2])/n
+    for i in range(1, n): p.line(fa[2]+i*w, fb[3], fa[2]+i*w, f[3], MUTED, .3)
+    p.line(s[0], f[3], sb[0], f[3], MUTED, .3)
+    n = SOFA['sideSeats']; w = (sa[1]-s[1])/n
+    for i in range(1, n): p.line(s[0], s[1]+i*w, sb[0], s[1]+i*w, MUTED, .3)
+    p.circle(*TABLE2['centre'], TABLE2['radius'])
+    solid(p, TV['cabinet'], OAKLIGHT); p.fill_rect(*TV['panel'], OAK); p.fill_rect(*TV['screen'], INK)
+    cx = (TV['screen'][0]+TV['screen'][2])/2
+    p.text(cx, TV['cabinet'][1]+.09, 'TV 55 in', 4.6, col=INK)
+    p.polyline([(cx, TV['cabinet'][1]-.08), (cx, TV['cabinet'][1]-.50)], BLUE, .6, True)
+    label(p, 4.30, 4.62, 'LIVING / NE', '2.530 x 4.680')
+
 
 def kitchen_fitout(p):
  # R20 kitchen joinery. Solid: floor-standing pantry and fridge housing. Dashed: wall uppers,
@@ -577,20 +578,6 @@ def site(c):
  y=block(c,180,y,'SOURCE PLOT IS SLIGHTLY SKEWED','The 4-cent plot sketch gives 9.70 m frontage/rear and side lengths 16.82 / 16.84 m, with 1.62 are stated area. This study uses a nominal 9.70 x 16.80 m rectangle. The separate old site plan has different geometry; a measured boundary overlay is needed before fixing yard clearances.',213)
  y=block(c,180,y,'WALKWAY AND BUILDING EDGES','Keep the north path free of equipment and the south parking strip free of projecting fins or drains. Yard widths shown are nominal wall-to-boundary distances, not guaranteed finished clear widths. Front and rear steps sit in the yards.',213)
  y=block(c,180,y,'INDICATIVE WELL AND SEPTIC POSITIONS','A well/borewell is marked in the northeast corner and a septic tank in the northwest corner, about 12.5 m apart along the plot depth. KPBR 2019 Rule 75 requires at least 7.5 m between any well and a septic tank or soak pit, plus 1.2 m from boundaries; this does not clear reliably across the 9.7 m width, only along the 16.8 m depth. Confirm exact points, and check for any neighbouring well within 7.5 m, with the panchayat engineer.',213)
-
-
-def ground_sheet(c):
- base(c,2,'Ground floor / bedroom with ensuite','DIMENSIONED PLAN  /  1:55 AT A3  /  EAST AT BOTTOM, NORTH TO THE RIGHT')
- p=Plan(c,44,45,1000/55)
- ground(p)
- compass(Plan(c,0,0,10),23.4,22.1)
- y=231
- y=block(c,246,y,'638.3 AND 631.5 SQ FT, INCLUDING THE WORK AREA','The 220 mm ground walls make that floor 6.07 x 9.77 m / 638.3 sq ft; the 180 mm first-floor walls make that one 6.03 x 9.73 m / 631.5 sq ft. Both include the front sit-out and the rear work area. Neither is added beyond the floor-area limit.',149)
- y=block(c,246,y,'SOUTH STAIR / NE KEPT LIGHT','The stair is in the south band. The main entrance and living room occupy the east/northeast. A corner sofa fills the northeast corner of the living room.',149)
- y=block(c,246,y,'SE KITCHEN / SW BEDROOM','The hob faces east. The ground bedroom occupies the southwest, with the bed head to the south. Cooking remains in the kitchen; the rear work area has a sink and washing machine, with no second stove.',149)
- y=block(c,246,y,'A CONTINUOUS REAR ROUTE','The 1.185 m north-side internal passage leads from dining to the rear work area. It does not pass through the bedroom or its bathroom. The bedroom entrance is separately reached from the level passage beside the stair.',149)
- y=block(c,246,y,'PRIVATE ATTACHED BATHROOM','Ensuite 1 opens directly from Bedroom 1 through a sliding door. Its clear size is 1.225 x 2.000 m, with WC, basin and shower. There is no shared-bathroom entrance. All three bedrooms in this house have their own bathroom.',149)
- y=block(c,246,y,'DRAWING CONVENTIONS','Dark: walls. Fine lines: furniture. Dashed arcs: door swings. Blue: dimensions. Main walls are 220 mm on the ground floor and 180 mm on the first; light partitions are 120 mm, all including plaster; this is a concept for an engineered frame, not a load-bearing masonry design.',149)
 
 
 def first_sheet(c):
@@ -820,51 +807,6 @@ def elevation(p,rear=False,labels=True):
   p.text(3.2,-1.15,'SOUTH / RIGHT' if rear else 'NORTH / RIGHT',5,align='l',col=MUTED)
 
 
-def elevations_sheet(c):
- base(c,4,'Front and rear / one coordinated house','COLOURED ORTHOGRAPHIC ELEVATIONS  /  1:50 AT A3  /  OPENINGS TRACK THE FLOOR PLANS')
- tx(c,30,236,'EAST / FRONT',11,TEAL,True);tx(c,232,236,'WEST / REAR',11,TEAL,True)
- elevation(Plan(c,30,77,20),False)
- elevation(Plan(c,232,77,20),True)
- para(c,30,41,'Front: left stacked windows, right sit-out and balcony, rounded charcoal frames, timber soffits and a raised south-wing roof screen.',160,8,4.3)
- para(c,232,41,'Rear upper floor follows the reference: open left balcony, short rounded canopy return, timber right wall and raised screen. Two toilet vents replace the rear-facing door; master entry is on the side. Ground service openings retain the plan positions.',165,8,4.3)
-
-
-def detail_sheet(c):
- base(c,5,'Stair geometry and Vastu review','REVIEW NOTES  /  STAIR PLAN 1:35 AT A3')
- tx(c,25,235,'SOUTH STAIR / CLOCKWISE ASCENT',11,TEAL,True)
- p=Plan(c,23,110-2.3*(1000/35),1000/35);stair(p,'GF',False)
- p.dims('x',6.35,.15,[.90,.10,.90],size=7)
- p.dims('y',2.5,2.3,[.90,2.0,.90],size=7,side=-1)
- tx(c,25,95,'17 risers x 176.47 mm = 3.00 m',9,INK,True)
- tx(c,25,88,'Flights: 9 risers + 8 risers; treads 250 mm.',8,MUTED)
- tx(c,25,82,'Clear flights / mid-landing: 900 mm.',8,MUTED)
- tx(c,25,76,'900 mm ground entry landing; 1,150 mm upper landing.',8,MUTED)
- para(c,25,66,'Count is the designed number of risers, including the top-floor rise. Equal risers govern; do not change them on site to alter the traditional step count.',140,8,4.5)
- para(c,25,43,'The south stair continues from first floor to roof. Keep the upward flight accessible and verify clear headroom along both storeys, including stair thickness and beams. See sheet 08 for the developed profile.',140,8,4.5)
- y=235
- y=block(c,181,y,'VASTU PRINCIPLES APPLIED','East/northeast entrance and living, kept open and light; southeast kitchen with east-facing cook; south stair rising clockwise; southwest principal bedrooms with heads south; north child\'s bedroom; three private bathrooms in the northwest/west band, with no toilet over a bedroom or the kitchen.',215)
- y=block(c,181,y,'WHY THE REAR WORK AREA HAS NO STOVE','Its northwest location is used for washing, laundry and preparation. Keeping the principal cooking fire southeast avoids adding another fire zone at the rear merely to reproduce the reference\'s outdoor hearth.',215)
- y=block(c,181,y,'WHAT IS NOT CLAIMED','This is a layout following the stated directional Vastu preferences, not a certificate of universal Vastu compliance. Exact compass bearing, entrance pada, site slope, well/septic locations and the chosen Kerala Vastu tradition remain to be checked. The plot sketch supports east-facing access but not an accurate surveyed azimuth.',215)
- y=block(c,181,y,'STRUCTURE AND PERMIT REVIEW','The old load-bearing scheme is not carried over. Allow for an engineered RCC frame, particularly the front recesses and balcony frames. Verify current local rules, room dimensions, daylight, setbacks, parking access and fire/escape requirements with the local architect. No current permit compliance is asserted.',215)
- tx(c,181,y,'REFERENCE BASIS',10,TEAL,True);y-=7
- for title,url in SOURCES:
-  tx(c,181,y,title,8,BLUE);c.linkURL(url,(181*mm,(y-1)*mm,390*mm,(y+3)*mm),relative=0)
-  y-=7
- para(c,181,y-2,'Vastu sources describe traditional design preferences. They are used here for spatial choices, not as evidence of health or prosperity effects.',215,8,4.5)
-
-
-def references_sheet(c):
- base(c,6,'Reference fidelity / what was translated','YOUR PROVIDED IMAGES, COMPARED WITH THE COMPACT ELEVATIONS  /  DIAGRAMS NOT TO SCALE')
- tx(c,25,234,'FRONT REFERENCE',10,TEAL,True);tx(c,231,234,'REAR REFERENCE / UPPER OPENINGS UPDATED',10,TEAL,True)
- c.drawImage(str(ROOT.parent/'frontview.jpeg'),25*mm,78*mm,width=104*mm,height=151*mm,preserveAspectRatio=True,anchor='c')
- c.drawImage(str(ROOT.parent/'rearview-updated.png'),231*mm,78*mm,width=104*mm,height=151*mm,preserveAspectRatio=True,anchor='c')
- elevation(Plan(c,140,120,10.5),False,False)
- elevation(Plan(c,343,120,9),True,False)
- tx(c,141,106,'COMPACT FRONT',8,TEAL,True);tx(c,343,106,'COMPACT REAR',8,TEAL,True)
- para(c,25,65,'Kept: stacked left windows; right recessed porch and balcony; charcoal rounded frames; warm timber accents; glass railing; raised roof screen on the left. The upper left room is a study, so the SE kitchen below does not force an SE bedroom.',177,8,4.5)
- para(c,231,65,'Upper reference revised: old door replaced by two toilet vents; balcony entry is on its side. The vector retains the short curved canopy return, open left balcony and timber screen. The photo keeps the original ground floor; the coordinated plan/vector governs the revised ground service openings and wash-only use.',173,8,4.5)
-
-
 def window_schedule():
  """Every window and glazed door on both floors, with its size, sill, head and room."""
  out=[]
@@ -901,11 +843,6 @@ def validate():
  wc=FITOUT['exterior']['workCanopy'];assert wc['box'][3]>=9.70+3*.28 and wc['box'][0]<=4.6 and wc['box'][2]>=5.7
  assert wc['top']-wc['thickness']-wc['drip']['height']>=2.2 and wc['box'][2]<=W
  wa=wc['wallAbove'];assert wa['top']==2.85 and abs(wa['box'][3]-wc['box'][1])<1e-9 and wa['box'][0]==3.25 and wa['box'][2]==5.78  # closes the opening, jamb to jamb
- # 23 Dec 2026: the cane shelf divider stands between the sofa arm and the table, reaches the north
- # wall, leaves the walkway beside the room-side bench free and keeps 0.70 m open to the ceiling.
- dv=FITOUT['living']['divider'];db=dv['box'];sf=FITOUT['living']['sofa'];dn=FITOUT['dining']
- assert sf['arm'][3]<db[1] and db[3]<dn['table'][1] and db[0]>=dn['roomBench'][0]+.1 and abs(db[2]-room_boxes('GF')['living'][2])<1e-6
- assert dv['height']<=2.85-.7 and dv['base']['doors']['to']<=sf['arm'][0]
  # 23 Dec 2026: the kitchen door folds back 180 degrees. Nothing stands inside its swing, and the wall it parks on is free.
  k=FITOUT['kitchen'];hinge=tuple(k['door']['opening']);assert hinge[1]==KITCHEN_BACK[0]
  def off(a,b):
@@ -921,7 +858,7 @@ def validate():
  area=lambda b:round((b[2]-b[0])*(b[3]-b[1]),6)
  assert abs(f['passage'][2]-f['passage'][0]-.9)<1e-9
  for floor in ['GF','FF']:
-  w=internal_walls(floor);assert w['stair_side']==[2.05,2.3,2.2,6.1]  # exact: sheet 03 matches this box to leave the TV opening out
+  w=internal_walls(floor);assert w['stair_side']==[2.05,2.3,2.2,6.1]  # exact: sheet 03 matches this box to leave the wide opening out
   assert w['bedroom_front'][1::2]==w['ensuite_front'][1::2]
   want={'stair_side':STAIR_SIDE,'ensuite_divider':SLIM,'north_bedroom_front':SLIM,'ensuite_rear':REAR_WALL}
   for role,box in w.items():assert abs(min(box[2]-box[0],box[3]-box[1])-want.get(role,MAIN[floor]))<1e-9,role
@@ -1005,39 +942,3 @@ def validate():
          'assumed_car_body_m':[1.75,4.2],'parking_stall_m':[2.5,5.0],
          'parking_access_verified':False,'survey_setout_verified':False,'vastu_certified':False,
          'vastu_orientation_basis':'drawing compass confirmed correct by user; directional room arrangement retained'}
-
-
-def exterior_sheet(c):
- base(c,7,'Exterior concept / reference-led appearance','PHOTOREALISTIC STUDY  /  NOT TO SCALE  /  DIMENSIONED PLANS GOVERN')
- c.drawImage(str(OUT/'exterior-concept.png'),50*mm,43*mm,width=320*mm,height=200*mm,preserveAspectRatio=True,anchor='c')
- para(c,25,34,'Reference materials and curved frames are retained. Rear service openings adapt to three private ensuites; the rear balcony has a master-bedroom side entrance. The generated image illustrates appearance, not exact construction dimensions.',370,8,4.3)
-
-
-def gallery():
- import base64
- pages=[('07-exterior-concept','Exterior'),('02-ground','Ground floor'),('03-first','First floor'),('04-elevations','Elevations'),('01-site','Site + parking'),('05-stair-vastu','Stair + Vastu'),('06-reference-comparison','References')]
- buttons=''.join(f'<button role="tab" aria-selected="{str(i==0).lower()}" data-target="{slug}" aria-controls="{slug}" id="tab-{slug}">{name}</button>' for i,(slug,name) in enumerate(pages))
- panels=''.join(f'<section role="tabpanel" id="{slug}" aria-labelledby="tab-{slug}" '+('' if i==0 else 'hidden')+'><img alt="'+name+' drawing sheet" src="data:image/png;base64,'+base64.b64encode((OUT/f'{slug}.png').read_bytes()).decode()+'"></section>' for i,(slug,name) in enumerate(pages))
- html='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Three ensuites v4</title><style>*{box-sizing:border-box}body{margin:0;background:#edf0eb;color:#25343b;font:15px system-ui,sans-serif}header{max-width:1450px;margin:auto;padding:30px 28px 20px}small{color:#197a77;letter-spacing:.15em;font-weight:700}h1{font-size:34px;letter-spacing:-.04em;margin:10px 0}p{line-height:1.6;max-width:1100px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}button{border:1px solid #b8c6c0;border-radius:30px;padding:11px 18px;color:#25343b;background:transparent;cursor:pointer;font:inherit}button[aria-selected=true]{background:#197a77;color:white;border-color:#197a77}button:focus-visible{outline:3px solid #ca9b56;outline-offset:3px}main{max-width:1450px;margin:0 auto;padding:0 18px 24px}img{width:100%;display:block;background:white;box-shadow:0 6px 28px #25343b14}footer{max-width:1450px;margin:auto;padding:0 28px 30px;color:#60747c;font-size:13px}@media(max-width:600px){header{padding:20px 16px}h1{font-size:26px}button{font-size:13px;padding:9px 12px}main{padding:0 6px 20px}}</style><header><small>HENSAL / COMPACT VARIANT V4</small><h1>Three bedrooms. Three attached bathrooms.</h1><p>Ground 638.34 sq ft; first 631.54 sq ft, including the covered outdoor spaces. The rear work area has independent access; the drying balcony is private to the master bedroom. South staircase, southeast kitchen and side parking retained.</p><nav role="tablist" aria-label="Drawing sheets">'''+buttons+'''</nav></header><main>'''+panels+'''</main><footer>Exterior appearance follows your references, with service-opening changes for the ensuites. Concept for review: measured boundaries, vehicle entry, detailed Vastu and structural design remain to be verified. Use the A3 PDF for drawing scales.</footer><script>const tabs=[...document.querySelectorAll('[role=tab]')];function activate(t){tabs.forEach(b=>b.setAttribute('aria-selected',String(b===t)));document.querySelectorAll('[role=tabpanel]').forEach(p=>p.hidden=p.id!==t.dataset.target)}tabs.forEach((t,i)=>{t.onclick=()=>activate(t);t.onkeydown=e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;else return;e.preventDefault();activate(tabs[j]);tabs[j].focus()}});</script></html>'''
- (OUT/'index.html').write_text(html)
-
-
-def main():
- data=validate()
- pdf=OUT/'Hensal_Compact_630_v4.pdf'
- c=canvas.Canvas(str(pdf),pagesize=PAGE)
- c.setTitle('Hensal - Compact plans - v4');c.setAuthor('Hensal residence design study')
- for fn in [site,ground_sheet,first_sheet,elevations_sheet,detail_sheet,references_sheet,exterior_sheet]:fn(c);c.showPage()
- c.save()
- import pymupdf
- doc=pymupdf.open(pdf)
- names=['01-site','02-ground','03-first','04-elevations','05-stair-vastu','06-reference-comparison','07-exterior-concept']
- for page,name in zip(doc,names):
-  page.get_pixmap(matrix=pymupdf.Matrix(1.3,1.3),alpha=False).save(OUT/f'{name}.png')
-  (OUT/f'{name}.svg').write_text(page.get_svg_image())
- (OUT/'dimensions.json').write_text(json.dumps(data,indent=2)+'\n')
- gallery()
- print(pdf)
- print(json.dumps(data,indent=2))
-
-if __name__=='__main__':main()

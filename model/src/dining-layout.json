@@ -1,12 +1,9 @@
 {
  "id": "dining-under-stair",
  "date": "2026-12-24",
- "status": "APPROVED BY THE OWNER, 24 DEC 2026. The model and drawings/new-layout both read this file. The photographs show this layout.",
- "note": "24 Dec 2026, owner idea and decision (option C of a study kept in Git at c60b032): the dining moves into the under-stair bay, the TV moves to the wall of Ensuite 1 and the washbasin stays where it is. Six seats: three on the wash side, two on the stair side and one stool at the open end; the sixth bench place would be under the lowest part of the flight, where only about 1.2 m is clear. Walls, doors, stair and the outside stay as they are, except one small new south window. Plan metres, x north, y west; heights above the ground floor.",
- "openings": {
-  "ground": [{"x": -0.07, "y": 4.7, "w": 0.65, "t": 0.22, "axis": "v", "sill": 1.0, "height": 0.65, "kind": "window", "assumed": false, "swing": 1, "hinge": "lo", "box": [-0.07, 4.7, 0.15, 5.35]}]
- },
- "openingNote": "Small south window beside the table, 0.65 x 0.65 m, under the stair slab, with the same charcoal hood as the other south windows. Lintel, stair bearing on this wall and the opening itself to be checked by the structural engineer.",
+ "status": "APPROVED BY THE OWNER, 24 DEC 2026, and the only layout since the same day. The drawings and the 3D model both read this file, and the photographs show it.",
+ "note": "24 Dec 2026, owner idea and decision: the dining is under the stair, the TV is on the wall of Ensuite 1 and the washbasin stays where it was. Six seats: three on the wash side, two on the stair side and one stool at the open end; a sixth bench place would be under the lowest part of the flight, where only about 1.2 m is clear. The earlier layout (TV under the stair, dining beside the sofa) was removed at the owner's request and is in Git at 6d64d9b. Plan metres, x north, y west; heights above the ground floor.",
+ "windowNote": "The small south window beside the table, 0.65 x 0.65 m, is DINING_WIN in the drawing source make_ensuite_plans.py. It is under the stair slab, with the same charcoal hood as the other south windows. Lintel, stair bearing on this wall and the opening itself to be checked by the structural engineer.",
  "dining": {
   "table": [0.45, 4.33, 2.1, 5.08], "tableTop": 0.75,
   "farBench": [0.15, 5.03, 2.05, 5.41], "nearBench": [1.15, 4.0, 2.1, 4.33], "stool": [1.78, 4.53, 2.13, 4.88], "stoolInUse": [2.12, 4.53, 2.47, 4.88], "seatHeight": 0.45,
@@ -16,7 +13,7 @@
  },
  "washScreen": {
   "tall": [0.15, 5.42, 1.15, 5.48], "tallTop": 1.888, "solidTo": 0.72, "splashTop": 1.1, "frame": 0.04,
-  "low": [1.15, 5.41, 2.05, 5.45], "lowTop": 0.95,
+  "low": [1.15, 5.41, 2.05, 5.45], "lowTop": 0.95, "caneColour": "#d9bd8c",
   "note": "Neat separation of the wash area: oak behind the basin line, then a cane panel above a solid oak splash part, then only a low bench back, so 0.65 m stays open beside the user."
  },
  "cupboard": {"x": [0.17, 1.03], "y": [3.22, 3.96], "bottom": 0.08, "gapUnderStair": 0.06, "doors": 2, "door": 0.018, "note": "Low cupboard under the lowest part of the flight, with a sloping top."},
@@ -33,17 +30,5 @@
   "base": 0.12, "seat": 0.47, "cushionTop": 0.57, "frontSeats": 2, "sideSeats": 3,
   "note": "Two seats face the TV; their back stays under the +0.75 m sill of the front window. The side run ends just before the north window."
  },
- "coffeeTable": {"centre": [4.22, 3.0], "radius": 0.375, "top": 0.4},
- "rooms": {
-  "g-living": {"name": "Living", "description": "The whole room is for living now: an L sofa with five seats, two of them facing the 55-inch TV on the Ensuite 1 wall, and open floor where the table stood. The dining is under the stair, through the wide opening on the south side."},
-  "g-media": {"name": "Dining under the stair", "box": [0.15, 4.0, 2.2, 5.41], "dimensions": "1.65 × 0.75 m table · seats six", "description": "Three seats on the wash side with 1.95 m above the floor, two on the stair side beside the low flight, and a stool at the open end. A small new south window gives daylight. The table does not stand out past the stair opening."},
-  "g-wash": {"name": "Washbasin beside the dining", "dimensions": "0.62 m basin · 0.65 m wide space", "description": "The basin, mirror and pipes stay exactly where they were. A cane panel with a solid splash part separates it from the table, and then only a low bench back, so 0.65 m stays open beside the user."}
- },
- "tour": {
-  "Living and dining": {"title": "Living room", "text": "The L sofa now has the whole room, and two seats face the 55-inch TV on the bathroom wall. The dining table is under the stair on the left.", "look": [3.85, 6.1, 0.9]},
-  "Dining for six": {"text": "Under the stair: three seats on the wash side, two on the stair side and a stool at the open end. The washbasin stays behind the cane panel, and a small new window gives daylight.", "path": [[3.45, 2.6], [3.3, 4.95]], "look": [0.9, 4.8, 0.95], "sizeOf": "g-media"},
-  "Kitchen": {"path": [[2.6, 2.75], [2.5, 2.05], [2.3, 1.6]]},
-  "Rear work area": {"path": [[2.6, 6.6], [2.62, 5.4], [5.2, 5.4], [5.2, 8.0], [5.2, 9.1]]},
-  "Up the stairs": {"path": [[5.2, 7.0], [5.2, 5.4], [2.65, 5.4], [2.6, 2.75], [1.6, 2.75], [0.6, 2.75], [0.6, 4.9], [0.6, 5.65], [1.6, 5.65]]}
- }
+ "coffeeTable": {"centre": [4.22, 3.0], "radius": 0.375, "top": 0.4}
 }

@@ -1,12 +1,16 @@
 # Interior image register
 
-## LED light lines not in the photos yet · 24 December 2026
+## LED light lines, four photos waiting for Gemini · 24 December 2026
 
-The owner asked for the LED profile lines of drawing sheet 13 in the 3D model. Checked against each photo's camera, five photos would show them and do not: 02-living-wide, 02-living-evening, 02-ground-floor-overview-wide, 04-storage-wide and, only at the top edge, 06-kitchen-opposite. Everything else in them is still right. They stay in use until the owner decides whether to remake them; no prompts are written yet.
+The owner wants the LED profile lines of drawing sheet 13 in the photographs. Every inside camera was drawn with and without the lines, and four photographs need new pictures: **02-living-wide, 02-living-evening, 02-ground-floor-overview-wide and 04-storage-wide**. Everything else in them is still right, and they stay in use until the new ones are placed.
 
-## Photos changed for the new layout · complete, 24 December 2026
+Their folders are ready in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23): a new `model-view.png` with the lines, a new `PROMPT.txt`, and the list in [HOW-TO.txt](.source/geometry/one-look-2026-12-23/HOW-TO.txt). Gemini's earlier pictures are kept there as `before-light-lines.png` until the new ones are in.
 
-The owner approved the new layout ([plans](../drawings/new-layout/README.md)). Every photo's camera was drawn in both layouts and compared. These ten change; all others stay valid. The folders are in [new-layout-2026-12-24](.source/geometry/new-layout-2026-12-24/HOW-TO.txt). Two cameras are new, because the old ones would nearly repeat 02-living-wide and 03: 02-ground-floor-overview-wide looks back to the sofa, front door and kitchen, and 04-storage-wide shows the TV wall.
+06-kitchen-opposite was on the first list by mistake: at its camera the kitchen line ends just above the picture. In 06-kitchen-wide only a hair-thin piece of one line shows through the doorway, so it stays too.
+
+## Photos of the dining under the stair · complete, 24 December 2026
+
+The owner approved this layout and later the same day made it the only one ([plans](../drawings/compact-v4/README.md)). Every photo's camera was drawn in both layouts and compared. These ten changed; all others stayed valid. Their guides are in the same folder as all the others, [one-look-2026-12-23](.source/geometry/one-look-2026-12-23). Two cameras are new, because the old ones would nearly repeat 02-living-wide and 03: 02-ground-floor-overview-wide looks back to the sofa, front door and kitchen, and 04-storage-wide shows the TV wall.
 
 | Photo | What changes |
 |---|---|
@@ -22,7 +26,7 @@ In 01 and 19 the only difference is behind the sit-out window's curtain, so they
 
 ### Placed, 24 December 2026
 
-All ten are in. The earlier photos are in Git at `d7f123d`. Six were retouched by hand ([retouch.py](.source/geometry/new-layout-2026-12-24/retouch.py)); Gemini's own pictures of those six are kept as `image.png` in their folders. Photo 21 needed no Gemini run and has the owner's yes.
+All ten are in. The earlier photos are in Git at `d7f123d`. Six were retouched by hand ([retouch.py](.source/geometry/one-look-2026-12-23/retouch.py)); Gemini's own pictures of 05-wash-wide and 07-bedroom1-opposite are kept as `image.png` in their folders, and those of the other four as `before-light-lines.png`. Photo 21 needed no Gemini run and has the owner's yes.
 
 | View | Visual review |
 |---|---|
@@ -47,17 +51,12 @@ The owner wanted every old look photo made with Gemini, all in the same look. Al
 
 ### 24 December 2026
 
-The earlier photos are in Git at `4901743`. Several were retouched by hand; Gemini's own pictures of the five of those that are still in use are kept as `image.png` in their folders. The folders of the nine photos that the new layout replaced were removed on 24 December 2026 and are in Git at `36b21a4`.
+The earlier photos are in Git at `4901743`. Several were retouched by hand; Gemini's own pictures of the five of those that are still in use are kept as `image.png` in their folders. The nine photos that the dining under the stair replaced are listed above, not here.
 
 | View | Visual review |
 |---|---|
-| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matches its render. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box. |
-| [02-living-evening.png](images/02-living-evening.png) | Matches its render. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread. |
-| [02-living-wide.png](images/02-living-wide.png) | Matches its render. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane. |
 | [06-kitchen-detail.png](images/06-kitchen-detail.png) | Matches its render. Angled counter end, sink, slim cupboard and lit stone splashback. Retouched by hand after the run: the wall cupboards were taken up to their full height and drawn as two doors, as in the wide view. |
-| [06-kitchen-wide.png](images/06-kitchen-wide.png) | Matches its render. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway. |
 | [07-bedroom1-detail.png](images/07-bedroom1-detail.png) | Matches its render. Headboard, pillows and the window corner. The wall lamp and picture are staging. |
-| [07-bedroom1-opposite.png](images/07-bedroom1-opposite.png) | Matches its render. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging. |
 | [07-bedroom1-wide.png](images/07-bedroom1-wide.png) | Matches its render. Six-door wardrobe with lofts, bed, oak pelmet and three-panel window. The sliding door edge at the far left is drawn as plain wall. |
 | [08-bedroom2-detail.png](images/08-bedroom2-detail.png) | Matches its render. Headboard, pillows and the window corner. The wall lamp is staging. |
 | [08-bedroom2-wide.png](images/08-bedroom2-wide.png) | Matches its render. Bed, oak pelmet, three-panel window and the way to the study. Retouched by hand after the run: an invented awning outside the window was replaced with garden; the charcoal frame leg stays. |
@@ -71,7 +70,6 @@ The earlier photos are in Git at `4901743`. Several were retouched by hand; Gemi
 | [13-bathroom3-wide.png](images/13-bathroom3-wide.png) | Matches its render. Dusty clay accent wall, niche, clear glass panel, the fan only in the north vent, WC, vanity and mirror cabinet. |
 | [14-balcony-wide.png](images/14-balcony-wide.png) | Matches its render. Oak ceiling and end wall, curved charcoal frame, small wall light, glass rail with an oak handrail, and the gallery seat and mirror through the glass. |
 | [15-terrace-evening-opposite.png](images/15-terrace-evening-opposite.png) | Matches its render. Shut stair-room door, two up-and-down wall lights, low hooded light, tank-yard gate and railings. The later-phase pergola is left out. |
-| [16-dining-wide.png](images/16-dining-wide.png) | Matches its render. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white. |
 | [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | Matches its render. Wall-hung oak bench, side ledge and mirror at the true gallery width, with the balcony beyond. Retouched by hand after the run: the boards of the balcony end wall, drawn upright, now run level as in photographs 14 and 19. |
 | [18-rear-gallery-wide.png](images/18-rear-gallery-wide.png) | Matches its render. Drying balcony with its oak ceiling, slatted screen, railing and two high vents. The louvre shows in place of the exhaust fan. The clothes are staging. |
 
@@ -273,12 +271,6 @@ The five exterior views show warm mid-grey concrete paving with charcoal borders
 
 Assistant visual review complete. User acceptance pending. [Exact prompts, references and output hashes](.source/image-release.json).
 
-## Dining for six · 15 December 2026
-
-The design now seats six every day. The dining table is 1.50 × 0.80 m, with a full-length window bench and a matching backless room-side bench, three seats each. The two wishbone chairs are gone. To make room without losing the slatted screen, the sofa's run along the north wall is 0.30 m shorter, and the screen has moved 0.30 m towards it. The chaise is narrowed from 0.80 to 0.66 m to match the depth of the main run. The 0.85 m walkway to the rear work area is unchanged, and the front-door route widens to 0.95 m. Drawings, `dimensions.json`, the 3D model and its tests carry the change through `model/src/fitout-layout.json`.
-
-Reviewed views are [living wide](images/02-living-wide.png), [living evening](images/02-living-evening.png), [ground-floor overview](images/02-ground-floor-overview-wide.png) and [dining](images/16-dining-wide.png). The four photographs now show the planned 1.50 × 0.80 m muted oak table with two full-length oatmeal-cushioned benches, the shorter main sofa run, a narrower chaise where visible and the straight oak screen between the table and sofa. The cane pendant follows the longer table. The evening view keeps blue dusk and warm practical lights. The overview and dining close-up exports were each adjusted by one pixel in width to match the source canvases. The plans and fit-out model govern dimensions and clearances. Assistant visual review complete. User acceptance pending. [Prompts, input roles and image hashes](.source/image-release.json).
-
 ## Ensuite accent walls · 15 December 2026
 
 Each ensuite picks up the accent colour of its paired bedroom. Use pale grey-sage in Bathroom 1, soft olive-grey in Bathroom 2 and dusty clay in Bathroom 3. Run the narrow satin ceramic tiles in a vertical stack from floor to ceiling on the shower end wall and continue the finish inside the existing niche. Pair a teak duckboard with waffle cotton on the existing towel hooks. Bathroom 1 shows one sage and one oatmeal towel. Bathrooms 2 and 3 each show one accent towel on the hook visible in the source. The images are visual guides for tile sampling.
@@ -365,23 +357,6 @@ Rejected candidates and targeted corrections are recorded: distant study drapery
 Twenty native canvases retain their exact source size. Four have a one-pixel native dimension difference: overview 1672×941→1671×941, dining 1531×1027→1532×1027, kitchen detail 1495×1052→1494×1053, rear20 1676×938→1677×938. Original full compositions were compared visually. Nominal window dimensions, bar spacing and door clearances are visual intent; generated edits do not guarantee pixel-identical preservation. Assistant review complete; user acceptance pending.
 
 The 10 excluded photographs and every model/drawing file remain unchanged relative to the initial working tree, including existing uncommitted work. No revision folder or duplicate final PNG was added. All original24targets and the frozen palette are recoverable from Git `b09fbd9a80060f678f4de053719e05d907443d28`. Exact user/generation prompts, ordered source roles/hashes, camera references, corrections and final hashes are under `window_pelmet_grill_generation_history` and `window_pelmet_grill_decision` in [the release manifest](.source/image-release.json).
-
-## Rectangular oak slatted screen · 25 October 2026
-
-The four committed living/dining photographs receive one straight rectangular muted-oak divider between the sofa far arm and the near end of the dining table. The user's attached portrait governs the perimeter frame and thin evenly spaced slats. The selected daylight living edit was reviewed first and supplied for all three other views. The central walkway remains open, the dining set is visible through the slats, and the screen stops before the window-side curtain. The wider views show clearance below the ceiling; the dining close-up naturally crops the screen's top. Evening retains blue dusk and warm practical lighting with downlights off.
-
-| Saved image | Screen review |
-|---|---|
-| [02-living-wide.png](images/02-living-wide.png) | Straight rectangular muted-oak perimeter frame with thin evenly spaced vertical slats added beyond the sofa far arm, between sofa and dining table. Clear gap below ceiling; window curtain remains to the right, dining visible through slats and centre walkway open. Reviewed first as the screen consistency reference. Source stair, TV/basin joinery, furniture, accessories, matte floor and daylight composition visually retained. |
-| [02-living-evening.png](images/02-living-evening.png) | Matching rectangular framed oak slatted screen added between sofa and dining table using the reviewed daylight living reference. Warm cane-pendant glow shows through the slats. Blue dusk window, ceiling downlights off, practical lamps, furniture, textiles, decor and evening camera visually retained. |
-| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matching rectangular framed oak screen added between the right sofa far arm and near dining-table end, shown from the overview camera. Clear gap below ceiling and open circulation beside the dining chairs. Both sofas, coffee table, stool/books, stair, TV/basin joinery, openings, dining/artwork, curtains and matte floor visually retained. |
-| [16-dining-wide.png](images/16-dining-wide.png) | Same rectangular slatted oak screen shown obliquely at the right near end of the table, between table and cropped sofa arm; top naturally falls outside this close framing. Original two wishbone chairs, cushioned bench, vase/branches, smoked bowl, cane pendant, artwork, door/window/curtains and matte floor visually retained. |
-
-The initial daylight candidate was too broad/high and was refined before use. The first overview candidate lacked the ceiling gap and was replaced. The abandoned curved-screen concept was never saved into the project. All four targets were taken from Git `242a0bfd8eee9951a6b15a3d56ab3d515fb926ff`, rather than earlier generated attempts.
-
-Selected native built-in imagegen PNGs are saved directly without local compositing, recolouring, resizing or cropping. Living day/evening and overview retain their source canvas sizes; dining's native output is 1531 × 1027 rather than 1532 × 1027. Source camera and unrelated contents were compared visually. Generated presentations do not guarantee pixel-identical preservation or establish measured joinery dimensions. Assistant review is complete; user acceptance is pending.
-
-The other 30 photographs, both kitchen references, user-selected kitchen opposite, model and drawing files remain unchanged. Exact user/generation prompts, input roles/local hashes, reference handling, rejected attempts and output hashes are under `rectangular_slatted_screen_generation_history` and `rectangular_slatted_screen_decision` in [the release manifest](.source/image-release.json). The original user upload has no exposed filesystem path/hash; its screen style is carried in the reviewed daylight reference.
 
 ## Upper front-right timber strip restored · 25 October 2026
 

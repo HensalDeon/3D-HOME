@@ -1,0 +1,30 @@
+Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.
+
+The attached image is an exact 3D render of the living room of a real house, with a dining place under the stair and a TV on the wall. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.
+
+MOST IMPORTANT: this is a SMALL room. Do NOT widen it. The dining place is UNDER THE STAIR at the left. The middle of the living room is open floor: put nothing on it except the round table.
+
+THE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:
+- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.
+- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.
+- Metal, handles, window frames and horizontal window bars = matte charcoal black.
+- Fabric = oatmeal and ivory linen with a visible weave.
+- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.
+
+IN THIS PICTURE:
+- The TWO long thin cream strips on the ceiling = two slim straight LED light lines: a thin pale silver aluminium profile (this one metal is NOT black) with a frosted white cover, only 3 centimetres wide, fixed ON the flat plaster ceiling and SWITCHED ON with a soft, even, warm white glow (3000 K). Exactly TWO, with the same place, length, angle and end points as in the render. Do not join them, bend them, make them longer or make them wider. The ceiling stays one flat plain plaster surface: NO false ceiling, NO groove, NO cove, NO spotlights and no other ceiling lights.
+- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.
+- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.
+- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.
+- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.
+- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.
+- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.
+- Count the stair bars: the corner has two upright posts, and then there is only ONE upright bar on each step, never two.
+- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.
+- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.
+- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.
+- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.
+
+LIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants. The two ceiling light lines are on, with only a gentle glow on the ceiling beside them; the daylight stays stronger.
+
+No people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.

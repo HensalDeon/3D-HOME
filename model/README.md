@@ -1,17 +1,17 @@
 # Interactive model source
 
-**24 December 2026 new layout beside the current one** (`src/dining-layout.json`, `src/dining-layout.js`). Owner idea, approved the same day. Its plans and PDF are in [drawings/new-layout](../drawings/new-layout/README.md); the photographs show it since 24 December too. The explorer's old/new look switch is now **Current layout / New layout**, and the plan library shows the sheets and PDF of the chosen layout (`make_assets.py` writes `src/assets-new-layout.json`).
+**24 December 2026: one layout, the dining under the stair** (`src/dining-layout.json`, `src/dining-layout.js`). Owner idea and decision. It first stood beside the earlier layout behind a switch; the same day the owner chose it and asked for the earlier one to be removed. The switch, the earlier TV unit, dining and cane shelf divider, their tests and the second drawing set are gone, and in Git at `6d64d9b`. Before and after the removal the approved house was compared mesh by mesh: nothing in it changed.
 
 - **Dining under the stair.** A 1.65 × 0.75 m table, a fixed bench for three on the wash side, a backless bench for two on the stair side and a stool that tucks in. The sixth bench place would be under the lowest part of the flight, so it is the stool instead. Nothing stands out past the stair opening.
 - **Headroom.** At least 1.80 m above the floor around every seat. The passage stays 0.78 m wide with the stool in use.
 - **Washbasin.** Unchanged and in the same place. An oak and cane panel, then a low bench back, separate it from the table; 0.65 m stays open beside the user.
 - **Small south window.** 0.65 × 0.65 m, sill +1.00, under the stair slab, with the same charcoal hood. The structural engineer has to check it.
 - **TV wall.** A 55-inch screen on an oak panel with a low cabinet, on the 220 mm wall of Ensuite 1. An L sofa for five, two seats facing the TV.
-- **How it is built.** `createHouse({layout:NEW_LAYOUT})`; without a layout the house is the current one, unchanged. The tour has its own words and paths for the five stops that change (`tourFor()`), and switching while walking moves you to the nearest clear spot.
+- **How it is built.** `createHouse()` takes no options. The small window is in the drawing schedule (`SIDE_GF`), and the rest comes from `dining-layout.json`. The tour has one route of 14 stops.
 - **Exterior v2 is gone** (owner decision): its model builder is in Git at `0eb559c`, its drawings, photos and data at `c60b032`. The dated notes below that mention the new look or both looks are history. `scripts/exterior-references.mjs` keeps the outside photograph cameras.
-- **LED profile lines** (both layouts, `src/ground-lights.json`, `src/ceiling-lights.js`). Owner request, the same day: the ceiling lines of drawing sheet 13, 7.80 m here and 6.30 m in the current layout. They show in the walk, the tour and whenever the walls are at full height, and hide with the ceiling. They glow but cast no light. The passage light of sheet 13 is not modelled.
-- **Basin tap** (both layouts). It is 0.13 m high instead of 0.34 m (`wash.finish.tap` in `under-stair-layout.json`). The taller one ran up behind the mirror, so only its tip showed, as a floating black dot, and photograph 04 copied it.
-- **Tests** (72 in all). Seven new ones cover what must not move, the seats and basin, the window, the living room, the labels, that the drawings use the model's numbers, and the basin tap; the window and tour tests now run on both layouts.
+- **LED profile lines** (`src/ground-lights.json`, `src/ceiling-lights.js`). Owner request, the same day: the 7.80 m of ceiling lines on drawing sheet 13. They show in the walk, the tour and whenever the walls are at full height, and hide with the ceiling. They glow but cast no light. The passage light of sheet 13 is not modelled.
+- **Basin tap.** It is 0.13 m high instead of 0.34 m (`wash.finish.tap` in `under-stair-layout.json`). The taller one ran up behind the mirror, so only its tip showed, as a floating black dot, and photograph 04 copied it.
+- **Tests** (64 in all). They cover what must not move, the seats and basin, the small window, the living room, the labels, that the drawings use the model's numbers, and the basin tap.
 
 **24 December 2026 wall thicknesses from the builder's plan** (`wallThickness` in `fitout-layout.json`, both looks). Owner decision: take only the thicknesses from the builder's own plan; its room sizes, dining layout and longer kitchen wall are not used.
 
@@ -38,14 +38,6 @@
 - **Headroom, measured on the meshes.** Ground stair at least 2.27 m, first-floor stair at least 2.32 m (published values: 2.26 m and 2.32 m). The ground stair, TV bay and basin did not move.
 - **Closed edges.** Bars beside the arrival floor (`guards.arrivalFloor`), a 1.10 m guard on the roof arrival (`guards.roofArrival`) and 20 mm stone plates at the slab cut.
 - **Both looks.** Plans, stair profile, framing plan and tour route updated; two new tests (63 in all). The corner landing's support and the slab edges are for the structural engineer. The old shape stays as level `baseline` for the historical option studies.
-
-**23 December 2026 cane shelf divider** (`living.divider` in `fitout-layout.json`, both looks). The owner wanted people at the table hidden from the living room, without something that looks like a wall, and chose this from three ideas. It replaces the slatted screen of 25 October.
-
-- **What it is.** Open muted-oak shelves on a low oak cabinet, 1.48 m long, 0.20 m deep and 2.145 m high, fixed to the north wall between the sofa arm and the table. Eight of the twelve openings have natural cane panels, four are open.
-- **What it does.** With empty shelves, 2 to 6% of six seated diners are in plain view from the sofa, against about 65% before. Standing inside the front door it is still about 44%, because the room-side bench is open to the walkway.
-- **Free end.** The shelves are cut at an angle there (`endCut`), so the end sofa seat still sees the whole TV.
-- **Doors.** Four narrow doors open clear of the coffee table; the part behind the sofa arm has a fixed panel.
-- **Tests.** Diners hidden, whole TV in view, walkway and window clear, doors clear, gap above. The joiner still has to detail the wall fixing. Plants, vases and books are staging.
 
 **23 December 2026 front gallery seat** (`fitout.gallerySeat`). The owner asked for the small sitting area in photograph 17 to be in the model: a wall-hung oak bench with a low back and cushion, an oak side ledge and a pebble-shaped mirror at the gallery's north end. It is built by `addGallerySeat()`, drawn on the first-floor plan, and shared by both looks. The gallery stays 0.82 m wide beside the ledge. Vase, lamp, loose cushions, throw, runner and curtain remain staging. One test (61 in all).
 
@@ -142,8 +134,6 @@
 - **Exhaust fans.** `fitout.bathrooms.exhaustFans` gives each ensuite a 200 mm fan centred in its vent; Ensuite 3's is in the north vent. The fans are modelled in `exhaustFans()`, marked EF on the plans and drawn as circles on the rear elevation.
 - **Tests.** No tread may rise above a stair-window sill, the two stair windows must stack, each floor has one hood, the ensuite vents must match and stack, and every ensuite has a fan on its own wall.
 
-**15 December 2026 dining for six.** `fitout-layout.json` now holds a 1.50 × 0.80 m table with two 1.50 m benches (`dining.bench` under the window, `dining.roomBench` on the room side; `dining.chairs` is removed), a north sofa run ending at y = 3.50 instead of 3.80, a chaise narrowed from 0.80 to 0.66 m to match the main run's depth, and the slatted screen at y = 3.56–3.64. The rear-route clearance (0.85 m) and the TV sight lines from every sofa seat are unchanged and still tested.
-
 **15 December 2026 finish and realism pass.** Display colours now follow the style reference palette through `src/finishes.json` (walls, stone, oak, upholstery, charcoal, floors, per-bedroom throw accents); exterior timber, doors, paving and the ensuite floor still come from `fitout-layout.json`. Bedrooms show the accepted light-oak wood-look planks (8 and 24 Oct decisions) and common areas the matte 600 × 1200 mm stone-look tile. `src/realism.js` runs in the browser only, after `createHouse()`: it adds three's locally generated room environment for soft fill light and reflections, and draws small seeded canvas textures (oak grain, cladding, plaster, stone, tile and plank joints, pavers, fabric, lawn) mapped in metres, with floors aligned in world space. Materials opt in through `userData.finish`; the textures only modulate the material colour, so the JSON files stay the colour authority, and the Node tests never touch a canvas. Upholstery, bedding and seat pads use rounded boxes with unchanged footprints and heights. Window pelmets take a per-level oak clone registered with the wall materials, so the wall-height cut hides them instead of leaving them floating in the floor views. The ground plane is shadow-only so it always matches the page background. Ambient occlusion was considered and left out: it needs a post-processing pipeline that slows phones and complicates cutaway, clipping and image export for little gain at this scale.
 
 R20 (23 October 2026) coordinates the accepted interior and exterior photographs into the model. `src/fitout-layout.json` is the shared source for the kitchen uppers, ivory loft bridge, inclined hood, 350 mm end-wall pantry and oak fridge housing; the rectangular dining table, two chairs and window bench; the round coffee table; ensuite vanity, niche and floor finishes; the terrace pergola, bench, raised guard and planters; the drying-balcony louvre screen; and the exterior timber, door and paving colours. `src/fitout-joinery.js` builds them. On 7 November 2026 the bedrooms, study and living/dining got tall three-panel windows (1.50 x 1.90 m from +0.30 m; living/dining sill +0.45 m), the bedroom windows beside the wardrobes were removed and the master's moved to the rear wall; side windows now read their sill and height from the shared `SIDE_GF` / `SIDE_FF` schedule, windows gain oak linings, charcoal grill bars and room-dependent oak pelmets, the accepted living/dining slatted screen is modelled, and a test fails if any furniture or joinery stands in front of a window (two reviewed exceptions: the kitchen hood and shower fittings under the high ensuite vents). Tall windows render as three-panel sliders (two mullions, tested), matching the drawings' panel rule. The master's balcony door at x 3.10, y 8.60 swings outward (`swing +1`, hinge at the railing end) and a test keeps its sweep on the drying balcony, clear of the bedroom and the louvre screen; the ensuites keep surface sliders. Wardrobes take oak main doors with ivory lofts from `storage-layout.json`, and the under-stair basin takes its under-counter bowl, oak-framed mirror, sconce and towel hook from `under-stair-layout.json`; the stair-soffit light strip is removed. Loose decor in the photographs (art, rugs, lamps, curtains, plants, peg rails, accessories) is staging only and is not modelled. Walls, openings, stairs, frame and areas are unchanged. Tests in `scripts/revision.test.mjs` check the new clearances, supports and shared data.
@@ -162,13 +152,13 @@ Gross covered areas are **638.34 sq ft ground + 631.54 sq ft first = 1,269.88 sq
 
 These are compact single-user clearances. The [NKBA planning guide](https://media.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf) recommends larger fixture-front space (762 mm); this layout provides 675 mm at the WCs and is not full NKBA or universal-access compliance. A [540 mm compact WC example](https://www.uk.roca.com/products/vitreous-china-wall-hung-rimless-wc-34647L..0?sku=A34647L000) shows the intended fixture class, not a selected product. Verify the complete installed projection, carrier/cistern and tile build-up without consuming the published clearances. No structural member has been reduced to conceal a projection: grid B/pier finishes and the revised rear cross-beam need engineering coordination. Directions and the exterior envelope are preserved; complete Vastu compliance is not certified.
 
-The model displays the published R14 TV joinery beneath the lower stair flight. `src/tv-joinery-preview.js` builds the cabinet, screen and backing from `src/under-stair-layout.json` — the same file the drawing scripts read — and samples the backing profile against the existing stair meshes, throwing if the measured soffit departs from the published `tv.panelTopProfile` by more than 5 mm. `src/house.js` assembles the house and, at R15, the basin that continues that same run: `revision.wash` is read from the identical file, and the vanity, backing, mirror and dividing fin sit on the joinery's own depth and face plane rather than in the old corner against the bedroom wall.
+`src/house.js` assembles the house. The washbasin under the stair landing is read from `src/under-stair-layout.json`, and the dining, cane panel, TV wall and sofa from `src/dining-layout.json`, the same files the drawing scripts read.
 
 `slopedSlab()` builds each inclined waist as an extruded prism with a **vertical** depth and **vertical** end faces. It was previously a rotated box, which silently turned the 208 mm waist zone into a 255 mm vertical drop and overran the foot of each flight by 0.13 m in plan; the modelled soffit was 67 mm below the drawn one everywhere. Modelled and canonical soffits now agree to 0.7 mm on all four flights.
 
 ## Deliverables and drawing scope
 
-The current [image register](../interiors/IMAGE_REVIEW.md) links the canonical photographs. The standalone explorer, combined PDF, `dimensions.json`, `src/storage-layout.json`, `src/under-stair-layout.json` and `src/stair-passage-layout.json` hold the coordinated R19 design. Duplicate interior review pages have been removed.
+The current [image register](../interiors/IMAGE_REVIEW.md) links the canonical photographs. The standalone explorer, combined PDF, `dimensions.json`, `src/storage-layout.json`, `src/under-stair-layout.json` and `src/stair-passage-layout.json` hold the coordinated design. Duplicate interior review pages have been removed.
 
 Rebuild order matters, because each artefact embeds the previous one: build the drawings first (`drawings/compact-v4/.source/make_complete_plans.py`), then `scripts/extract_plan.py`, `scripts/make_assets.py`, `scripts/revision-review.mjs`, then `npm run build`.
 
@@ -180,24 +170,23 @@ Use Node 22 or newer. From this directory:
 npm ci
 npm run dev
 npm test
-node --test scripts/r14-preview.test.mjs
 ```
 
 Check for an existing server before starting Vite on its default port 5173. Use another port if occupied.
 
-`npm test` covers PDF traceability, wall apertures, the finished wall thicknesses, the 900 mm passage, room and furniture clearances, retained roof architecture and stair geometry. The R19 test verifies the upper opening, overhead band, drop guards and clear passage against the built meshes. The dedicated R14 test checks the shallow footprint, access separation and backing clearance; the R15 test checks that the basin holds the joinery's depth, face plane and orientation, that the fin closes the run, and that the clear height is uniform. [revisions/README.md](revisions/README.md) documents the three baseline fixtures required by those tests.
+`npm test` covers PDF traceability, wall apertures, the finished wall thicknesses, the 900 mm passage, room and furniture clearances, retained roof architecture and stair geometry. The R19 test verifies the upper opening, overhead band, drop guards and clear passage against the built meshes. Further tests check the dining under the stair, the basin beside it, the TV wall and the walk route. [revisions/README.md](revisions/README.md) documents the three baseline fixtures required by those tests.
 
 ## Interior references and photographs
 
-`src/storage-layout.json` controls wardrobe footprints, paired fronts, lofts and bed cavities. `src/storage-joinery.js` builds the cupboard panels; `src/under-stair-layout.json` controls the stair and TV/basin composition. These source files are required for rebuilding the model and drawings.
+`src/storage-layout.json` controls wardrobe footprints, paired fronts, lofts and bed cavities. `src/storage-joinery.js` builds the cupboard panels; `src/under-stair-layout.json` controls the stair and the basin. These source files are required for rebuilding the model and drawings.
 
 Generate an actual-model geometry reference without creating revision folders:
 
 ```sh
-node scripts/interior-references.mjs --view 08-bedroom2-opposite --output /tmp/hensal-interior-references
+node scripts/interior-references.mjs --set photos --output /tmp/hensal-interior-references
 ```
 
-Omit `--view` to export all six configured cameras. The projector writes PPMs and a camera/source-hash audit; convert the native renders to PNG when needed. These flat geometry views are references, not final photographs. The browser geometry renderer `scripts/r14-reference-render.mjs` remains available for the living/stair cameras and accepts `DEV_SERVER` and `PLAYWRIGHT_CHROMIUM_EXECUTABLE`.
+`--set photos` draws the camera of every inside photograph; `--view <id>` draws one. The projector writes PPMs and a camera/source-hash audit; convert the native renders to PNG when needed. These flat geometry views are references, not final photographs.
 
 Finished images use built-in imagegen with the original kitchen wide/detail as style references. Read [the style brief](../interiors/STYLE_REFERENCE.md) first. Review geometry and finishes, then update the canonical image, `image-release.json`, `image-inventory.json` and image register. Exact R18/R19 prompts, source roles, hashes and camera records are consolidated in `interiors/.source/image-release.json`; superseded source pixels remain recoverable from Git commits `0333b6d` and `65c5704`. Rebuild the live style board with `python interiors/.source/build_style_reference.py` from the repository root.
 
@@ -217,7 +206,7 @@ npm run build
 
 `extract_plan.py` refreshes plan data from the drawing sources. `make_assets.py` embeds the current sheet images and PDF. `revision-review.mjs` refreshes the embedded stair detail and façade reference. `npm run build` creates the Vite output and the standalone explorer. Run the drawing sources first: each artefact embeds the previous one, so the sheets must be rebuilt before `extract_plan.py` refreshes the PDF hash that `browser-check.mjs` asserts against.
 
-`node scripts/browser-check.mjs` verifies the standalone explorer. `node scripts/under-stair-visual-check.mjs` renders the `qa/R15-under-stair-*` views and needs a dev server; it honours `DEV_SERVER` if port 5173 is already taken.
+`node scripts/browser-check.mjs` verifies the standalone explorer.
 
 ## Retained source and limits
 

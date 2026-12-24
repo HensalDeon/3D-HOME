@@ -1,11 +1,10 @@
-// 24 Dec 2026, owner decision: a second interior layout, shown beside the current one. The dining goes under the
-// stair, the TV on the Ensuite 1 wall, and the washbasin stays. Every number is read from dining-layout.json.
-// Node-safe, like house.js. createHouse({layout:NEW_LAYOUT}) builds it; without a layout the house is the current one.
+// 24 Dec 2026, owner decision: the dining is under the stair, the TV on the Ensuite 1 wall, and the washbasin beside
+// the dining. Every number is read from dining-layout.json, which the drawings read too. Node-safe, like house.js.
 import * as THREE from 'three';
 import data from './dining-layout.json' with {type:'json'};
 import {stairSoffit} from './geometry.js';
 
-export const NEW_LAYOUT=data;
+export const LIVING_LAYOUT=data;
 const group=(parent,name)=>{const g=new THREE.Group();g.name=name;parent.add(g);return g;};
 
 export function addDiningUnderStair({parent,z,box,soft,cylinder,rod,profilePrism,materials}){

@@ -8,7 +8,7 @@
   "finish": 0.02,
   "indicative": true,
   "status": "TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER",
-  "note": "STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R9 RE-DISTRIBUTED RISERS BETWEEN THE STARTER AND THE UPPER RETURN FLIGHT ON THE GROUND-TO-FIRST STAIR ONLY; THE FIRST-TO-ROOF STAIR IS UNCHANGED. R10 CHANGES NO RISER, FLIGHT, LANDING OR SUPPORT: IT ONLY BUILDS THE TV UNIT INTO THE UNDER-STAIR VOLUME AND CUTS THE 150 MM FINISHED STAIR-SIDE PARTITION AWAY BELOW +2.10 m BETWEEN y = 3.20 AND y = 5.20, RETAINING IT ABOVE AS A PLASTERED HEADER TO THE 2.85 m SLAB SOFFIT. THAT HEADED OPENING IS THE COORDINATED CONDITION AND IS WHAT SHEET 11 AND structural-frame.json ARE DRAWN TO. A FULL-HEIGHT REMOVAL WITH NO HEADER IS NOT ASSUMED AND MUST NOT BE INFERRED: IT WOULD HAVE TO BE SEPARATELY VERIFIED STRUCTURALLY AND ARCHITECTURALLY BEFORE IT COULD BE DRAWN. THE PARTITION IS NOT ASSUMED LOAD-BEARING AND THE STAIR-SIDE TRIMMER ZONE ALREADY SPANS THE WALL LINE AT THE SLAB, BUT THE OPENING MUST STILL BE CONFIRMED WITH THE REST OF THE STAIR SUPPORT SYSTEM. 23 DEC 2026: THE FIRST-TO-ROOF STAIR IS RE-DISTRIBUTED (3 + 9 + 4-PLUS-ARRIVAL, SEE roofStair); THE GROUND-TO-FIRST STAIR IS UNCHANGED.",
+  "note": "STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R9 RE-DISTRIBUTED RISERS BETWEEN THE STARTER AND THE UPPER RETURN FLIGHT ON THE GROUND-TO-FIRST STAIR ONLY; THE FIRST-TO-ROOF STAIR IS UNCHANGED. R10 CHANGES NO RISER, FLIGHT, LANDING OR SUPPORT: IT ONLY CUTS THE 150 MM FINISHED STAIR-SIDE PARTITION AWAY BELOW +2.10 m BETWEEN y = 3.20 AND y = 5.20, RETAINING IT ABOVE AS A PLASTERED HEADER TO THE 2.85 m SLAB SOFFIT. THAT HEADED OPENING IS THE COORDINATED CONDITION AND IS WHAT SHEET 11 AND structural-frame.json ARE DRAWN TO. A FULL-HEIGHT REMOVAL WITH NO HEADER IS NOT ASSUMED AND MUST NOT BE INFERRED: IT WOULD HAVE TO BE SEPARATELY VERIFIED STRUCTURALLY AND ARCHITECTURALLY BEFORE IT COULD BE DRAWN. THE PARTITION IS NOT ASSUMED LOAD-BEARING AND THE STAIR-SIDE TRIMMER ZONE ALREADY SPANS THE WALL LINE AT THE SLAB, BUT THE OPENING MUST STILL BE CONFIRMED WITH THE REST OF THE STAIR SUPPORT SYSTEM. 23 DEC 2026: THE FIRST-TO-ROOF STAIR IS RE-DISTRIBUTED (3 + 9 + 4-PLUS-ARRIVAL, SEE roofStair); THE GROUND-TO-FIRST STAIR IS UNCHANGED.",
   "supports": [
    "starter landing at +0.882 m (riser 5) bears on plinth fill / ground slab",
    "south external wall (220 mm ground, 180 mm first) at the x = 0.15 inner face, along both flights",
@@ -55,7 +55,6 @@
   "finishNote": "The 20 mm stone stair finish is included in the construction zone: the finished walking levels are fixed, so the structural steps and the waist sit below them. Soffit plaster or render is additional and to be confirmed.",
   "waistTopPlane": "Top of the waist slab is the line through the steps internal corners, one riser below the nosing line, so the construction depth at each nosing is one riser plus the waist.",
   "r9Note": "R9 moves 3 risers from the ground-to-first upper return flight into the starter flight, using the floor that was previously open beside the first 2 starter risers (inside the stair's own footprint, not on the kitchen/living/bedroom circulation route). The intermediate landing rises from riser 9 to riser 12 (+0.529 m), so the store/wash zone underneath it goes from ~1.42 m to ~1.95 m clear. The upper flight shortens from 7 to 4 risers at the same 250 mm going, so its run shrinks from 1.75 m to 1.00 m; the freed 0.75 m becomes extra first-floor landing/gallery floor, and the floor-slab trimmer moves from y = 3.45 to y = 4.2. West-flight tread positions are unchanged; only their riser numbers (and so their absolute height) shift up by 3.",
-  "r10Note": "R10 leaves the R9 stair untouched - same 17 risers, same 5 + 7 + 4-plus-arrival split, same landing, trimmer and beam zones - and only occupies the volume under it. The TV unit is built into the band between the stair entry (y = 3.20) and the basin user's standing zone (y = 5.15), with the joinery face running the last 50 mm on to the archway jamb at y = 5.20, from the upper-flight well line (x = 1.15) to the living face of the stair-side partition (x = 2.15). The 100 mm partition over that span is cut away BELOW +2.10 m and retained above as a plastered header to the 2.85 m slab soffit; it is a partition, never assumed load-bearing, and the stair-side trimmer zone already runs the full length of the wall at the first-floor slab and carries the first-floor wall and the header over it. Because the wall stands from +2.10 m to the slab, the east side of the upper flight is enclosed by it over the whole walking zone (tread tops +2.29 to +2.82 m) and no balustrade is required on that edge. The joinery face tapers down to +2.10 / +1.85 / +1.50 along its length and the carcass is only 0.45 m deep behind it, leaving the back 0.45 m of the zone open and the wall line open above each lower bay, so the stair is read from the living side instead of being masked. R10 also corrects an R9 bookkeeping gap: the first-floor slab opening now stops at y = 4.20, matching the arrival landing R9 extended to that line, so the TV unit has a real 2.85 m slab soffit over its north bays instead of a hole.",
   "r12Note": "R12 changes no riser, flight, landing, trimmer, beam zone or support condition, and it does not change what is done to the 100 mm stair-side partition either: the coordinated R10 condition is held, so the wall is cut away below +2.10 m over y = 3.20-5.20 and retained above as a plastered header to the 2.85 m slab soffit. Only what stands inside that opening changes: the R10 three-bay stepped wedge is withdrawn and replaced by a raking backing panel, a long low cabinet, floating shelves and open boxes, none of which touch the structure. The withdrawn R10b proposal to take the wall out full height with no header is NOT carried into R12; it was never coordinated with sheet 11 or structural-frame.json, both of which have always shown the retained header, and it would need separate structural and architectural verification before it could be drawn. Nothing is built under the lower/west flight.",
   "walkingLineHeadroom": {
    "benchmark": 2.2,
@@ -123,7 +122,7 @@
   ],
   "route": "SOUTH \u2192 WEST \u2192 EAST",
   "kitchenDepth": 2.05,
-  "r9Change": "Starter grows from 2 to 5 risers, using the ~0.75 m of floor between the old riser 1 and the TV/closing-panel wall (x = 1.30-2.05, y = 2.30-3.20), inside the stair's own footprint. West flight keeps its R2 tread positions, now numbered risers 6-12. Upper return flight shortens from 7 to 4 risers (13-16) over the same 250 mm going, ending at the new trimmer y = 4.2 instead of y = 3.45. First-to-roof stair (2 + 7 + 8) is untouched."
+  "r9Change": "Starter grows from 2 to 5 risers, using the ~0.75 m of floor between the old riser 1 and the stair-side wall (x = 1.30-2.05, y = 2.30-3.20), inside the stair's own footprint. West flight keeps its R2 tread positions, now numbered risers 6-12. Upper return flight shortens from 7 to 4 risers (13-16) over the same 250 mm going, ending at the new trimmer y = 4.2 instead of y = 3.45. First-to-roof stair (2 + 7 + 8) is untouched."
  },
  "roofStair": {
   "starterRisers": 3,
@@ -161,342 +160,40 @@
   "note": "23 Dec 2026, owner decision, for headroom on the ground stair. First-to-roof stair: two steps up from the arrival floor, a corner landing at riser 3, eight treads west over y = 3.20-5.20, the half landing at riser 12, four treads back and the roof arrival at y = 4.20 (was 9 + 8 risers with the arrival at y = 3.45). 17 equal risers, 250 mm treads and 0.90 m flights as before. slabCut is the part of the first-floor slab left out under the corner landing and second step; 20 mm stone plates close its two open edges."
  },
  "bedroomWallFace": 6.1,
- "tv": {
-  "revision": "R14",
-  "concept": "R14 moves the fitted TV joinery out of the stair-side wall line and into the volume under the LOWER / WEST FLIGHT, where the raking soffit is and where the space was previously dead. The unit is 2.25 x 0.35 m at x = 0.69-1.04, y = 3.20-5.45, facing EAST across the stairwell and seen from the living room through the retained 2.00 m headed opening. A 30 mm oak backing at x = 0.72-0.75 follows the ACTUAL underside of the lower flight, held 60 mm clear the whole way: it rises with the flight from +0.569 m at y = 3.23 to +1.691 m at y = 4.82, then steps to the flat landing soffit line at +1.888 m and runs level to y = 5.45. A 43-inch screen sits in the taller portion; an open cubby sits at the stair end (moved there in R20 to match the photographs) and a two-shelf end bay closes the run at the nook end. Nothing is built against the stair-side wall any more.",
-  "supersedes": "R13 (and R12) joinery on the stair-side wall line at x = 1.80-2.15. Withdrawn; none of its coordinates are carried forward. All R12 architecture - stair, landings, trimmer, supports, the headed wall opening and the complete washbasin nook - is unchanged.",
-  "under": "lower/west flight",
-  "zone": [
-   0.69,
-   3.2,
-   1.04,
-   5.45
-  ],
-  "unit": [
-   0.69,
-   3.2,
-   1.04,
-   5.45
-  ],
-  "unitLength": 2.25,
-  "unitDepth": 0.35,
-  "face": "E",
-  "faceX": 1.04,
-  "faceLength": 2.25,
-  "panel": [
-   0.72,
-   3.23,
-   0.75,
-   5.45
-  ],
-  "panelThickness": 0.03,
-  "panelFaceX": 0.75,
-  "panelBottom": 0.42,
-  "panelSoffitGap": 0.06,
-  "panelTopProfile": [
-   [
-    3.23,
-    0.6354
-   ],
-   [
-    4.7,
-    1.6724
-   ],
-   [
-    4.7,
-    1.8876
-   ],
-   [
-    5.45,
-    1.8876
-   ]
-  ],
-  "panelTopAt": {
-   "3.23": 0.6354,
-   "3.50": 0.826,
-   "4.00": 1.179,
-   "4.50": 1.5319,
-   "4.70": 1.6731,
-   "5.00": 1.8876,
-   "5.45": 1.8876
-  },
-  "panelProfileNote": "The top edge is not an invented line: it is the underside of the flight above, less the 60 mm clearance. It rises at the lower flight's own 12/17 pitch from +0.635 m at y = 3.23 to +1.673 m at the foot of the flight (y = 4.70), then steps to the flat 12R landing soffit and runs level at +1.888 m to y = 5.45. One profile now serves both: the 3D model measures the built stair meshes by upward raycast on every build and throws if the measured surface departs from this published polyline by more than 5 mm, and the drawn sections set out from the same line. The 67 mm model/drawing disagreement reported at R14 is resolved - it came from slopedSlab() treating the 208 mm waist zone as a perpendicular thickness rather than a vertical depth, and from its rotated box overrunning the foot of the flight in plan. Both are corrected in house.js; no drawn dimension or stated clear height changed as a result.",
-  "cabinet": {
-   "box": [
-    0.69,
-    3.2,
-    1.04,
-    5.45
-   ],
-   "depth": 0.35,
-   "length": 2.25,
-   "top": 0.45,
-   "plinth": 0.095,
-   "plinthBottom": 0.01,
-   "plinthSetback": 0.065,
-   "plinthEndSetback": 0.045,
-   "fronts": 4,
-   "frontWidth": 0.5625,
-   "reveal": 0.004,
-   "frontZ": [
-    0.105,
-    0.426
-   ],
-   "finish": "warm beige matt fronts on an oak carcass, recessed dark plinth with a concealed warm strip washing the floor",
-   "note": "The long low base cabinet, run the full 2.25 m from the stair entry to the nook end. Front face at x = 1.04, just clear of the lower flight's east edge at x = 1.05 and its balustrade at x = 1.07, so the unit reads as fitted under the flight rather than standing in front of it."
-  },
+ "wallOpening": {
   "box": [
-   0.75,
-   4.16,
-   0.86,
-   5.12
+   2.05,
+   3.2,
+   2.2,
+   5.2
   ],
-  "screen": {
-   "box": [
-    0.75,
-    4.16,
-    0.86,
-    5.12
-   ],
-   "diagonalInches": 43,
-   "width": 0.96,
-   "height": 0.54,
-   "bottom": 0.6,
-   "top": 1.14,
-   "center": 4.64,
-   "centerHeight": 0.87,
-   "mount": {
-    "type": "full-motion articulating wall mount (extend, swivel, tilt)",
-    "vesa": "to suit the selected 43-inch TV, typically 200 x 200",
-    "stowedFace_x": 0.86,
-    "extendMax_m": 0.4,
-    "swivelMax_deg": 30,
-    "tilt_deg": [
-     -12,
-     3
-    ],
-    "fixing": "Do not hang it from the 30 mm oak backing alone. Bolt a steel or 18 mm plywood mounting plate behind the backing to the floor slab and the west external wall (or the RCC waist above). TO BE DESIGNED with the joiner for the TV weight plus arm leverage.",
-    "use": "Stowed flat, the screen sits inside the joinery face at x = 1.04. Pull it out at least 0.25 m, clear of the end-bay shelf fronts at x = 1.02, before swivelling up to about 25 degrees toward the sofa; it already faces the dining table when flat. Tilt down for the chaise. Set the swivel stops so it cannot swing into the end-bay shelves, and push it back flat after viewing so it never stands in the basin standing zone or the stair entry. Run power and HDMI through a flexible cable sleeve behind the backing."
-   },
-   "note": "43-inch face, 0.96 x 0.54 m, in the taller portion of the raking bay. Centreline y = 4.64 m, centre +0.87 m. The tight point is its low end: 85 mm clear between the screen top and the backing edge at y = 4.16. R20 (25 Oct 2026): same 43-inch screen, now on a full-motion mount; stowed, its face is at x = 0.86.",
-   "panelDepth": 0.04
-  },
-  "screenBottom": 0.6,
-  "screenTop": 1.14,
-  "screenCenter": 4.64,
-  "shelves": [
-   {
-    "id": "shelf-low",
-    "y": [
-     3.48,
-     3.95
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "top": 0.78,
-    "thickness": 0.018,
-    "name": "open oak cubby at the stair end, matching the accepted photographs; 0.21 m clear of the screen so it no longer hides its corner from the sofa or chaise"
-   },
-   {
-    "id": "shelf-end-low",
-    "y": [
-     5.14,
-     5.45
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "top": 0.79,
-    "thickness": 0.018,
-    "name": "lower shelf of the end bay at the nook end"
-   },
-   {
-    "id": "shelf-end-high",
-    "y": [
-     5.14,
-     5.45
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "top": 1.13,
-    "thickness": 0.018,
-    "name": "upper shelf of the end bay at the nook end"
-   }
-  ],
-  "dividers": [
-   {
-    "id": "divider-low-shelf",
-    "y": [
-     3.932,
-     3.95
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "z": [
-     0.45,
-     0.78
-    ]
-   },
-   {
-    "id": "divider-end-bay",
-    "y": [
-     5.14,
-     5.158
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "z": [
-     0.45,
-     1.13
-    ]
-   },
-   {
-    "id": "end-panel",
-    "y": [
-     5.432,
-     5.45
-    ],
-    "x": [
-     0.75,
-     1.02
-    ],
-    "z": [
-     0.45,
-     1.13
-    ]
-   }
-  ],
-  "endBay": [
-   5.14,
-   5.45
-  ],
-  "shelfDepthX": [
-   0.75,
-   1.02
-  ],
-  "cubbies": [],
-  "joinery": {
-   "panelThickness": 0.03,
-   "boardThickness": 0.018,
-   "liningDepth": 0.12,
-   "cabinetTop": 0.45,
-   "backingFace": 0.75,
-   "materials": "Natural oak backing, lining and shelf boards; warm beige matt fronts; warm-white plaster; black screen and fittings.",
-   "note": "30 mm backing, 350 mm cabinet, 18 mm shelf boards and a 120 mm top lining that follows the same measured soffit profile. Nothing runs full height and nothing is fixed to the stair-side wall."
-  },
-  "lighting": {
-   "plinth": {
-    "box": [
-     0.98,
-     3.23,
-     1.005,
-     5.42
-    ],
-    "z": [
-     0.084,
-     0.093
-    ],
-    "colorTemp_K": 2700,
-    "note": "concealed warm strip in the recessed plinth, washing the floor"
-   },
-   "screenBacklight": {
-    "colorTemp_K": 3000,
-    "note": "concealed warm strip behind the screen"
-   },
-   "r20Note": "R20 removes the concealed strip that followed the stair soffit along the top lining. The plinth strip under the cabinet is the only joinery light."
-  },
-  "projection": {
-   "intoPassage": 0,
-   "intoFlightFootprint": 0,
-   "faceToFlightEdge": 0.01,
-   "faceToBalustrade": 0.03,
-   "note": "The unit is wholly inside the lower flight's own footprint: face at x = 1.04 against the flight edge at x = 1.05 and the balustrade line at x = 1.07. The living connection remains open; the 0.90 m basin access is retained."
-  },
-  "storage": {
-   "footprint_m2": 0.7875,
-   "volume_m3": 0.265,
-   "openDisplay_m3": 0.05,
-   "note": "Approximate usable capacity: 0.265 m3 enclosed in the 2.25 x 0.35 m base cabinet plus about 0.05 m3 of open display on the low shelf and the two-shelf end bay. More than R13's 0.20 m3, but still far short of the 3.5 m3 under-landing store R9 deleted; additional storage must be found elsewhere in the house."
-  },
-  "clearances": {
-   "backingGap": 0.06,
-   "overScreenAtLowEnd": 0.1519,
-   "overCabinetAtLowEnd": 0.2243,
-   "panelTopAtStairEntry": 0.6354,
-   "panelTopAtLanding": 1.8876,
-   "openingHead": 2.1,
-   "note": "The 60 mm gap between the backing edge and the flight underside is held over the whole run and is verified by raycast against the built stair on every model build, not by projecting a line. Tightest point over the screen is 152 mm, at y = 4.16. The +2.10 m opening head in the stair-side wall and the plastered header above it are retained and unchanged."
-  },
-  "viewing": {
-   "from": "living room, through the 2.00 m headed opening at x = 2.05-2.20",
-   "screenToOpening_m": 1.25,
-   "screenToLivingFace_m": 1.4,
-   "note": "The screen faces east across the stairwell. The upper flight (x = 1.15-2.05, y = 4.20-5.20) passes overhead at a soffit of 1.91-2.62 m, well clear of the 1.14 m screen top, and both balustrades start above 1.6 m, so the sightline from the living floor is open.",
-   "fromSofa": {
-    "distance_m": [
-     4.75,
-     5.42
-    ],
-    "offAxis_deg": {
-     "seatNearestTV": 15,
-     "middleSeat": 21,
-     "seatByChaise": 26,
-     "chaise": 32
-    },
-    "note": "Measured in the model from a 1.10 m seated eye height to all four screen corners: every seat, including the chaise, sees the whole screen now that the cubby sits at the stair end (tested on every build). Choose an IPS or OLED panel for the side seats; pull the mount out and swivel it about 20-25 degrees toward the sofa for films."
-   }
-  },
-  "referenceDeviations": [
-   "The reference shows one long flight running floor to ceiling, so its under-stair triangle reaches the floor. This is a dog-leg stair. R14 uses the flight that actually gives that triangle - the lower/west flight, y = 3.20-4.70 - instead of the 4-riser upper return, so the composition now sits under a real 1.5 m rake rather than a short high one.",
-   "The joinery is no longer on the stair-side wall line. It faces EAST across the stairwell and is seen from the living room through the retained 2.00 m headed opening, about 1.40 m away, rather than being mounted on the wall that forms that opening.",
-   "The stair-side partition is still not removed full height. The coordinated R10 condition - cut away to +2.10 m, plastered header retained above to the 2.85 m slab - is held, and has not been separately verified for full-height removal. The header conceals the upper flight above +2.10 m.",
-   "Enclosed storage is 0.265 m3 (see storage.note)."
-  ],
-  "wallOpening": {
+  "height": 2.1,
+  "headerTop": 2.85,
+  "header": {
    "box": [
     2.05,
     3.2,
     2.2,
     5.2
    ],
-   "height": 2.1,
-   "headerTop": 2.85,
-   "header": {
-    "box": [
-     2.05,
-     3.2,
-     2.2,
-     5.2
-    ],
-    "z": [
-     2.1,
-     2.85
-    ],
-    "thickness": 0.15,
-    "note": "RETAINED PLASTERED HEADER - 0.75 m deep over a 2.00 m span, hung off the stair-side trimmer zone that already runs the full length of this wall line at the first-floor slab. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
-   },
-   "note": "The 150 mm finished stair-side partition is cut away over this 2.00 m span from floor level to +2.10 m only, and retained above as a plastered header to the 2.85 m slab soffit. This is the coordinated R10 condition, unchanged by R12 and matching sheet 11 and structural-frame.json. +2.10 m is the head the joinery and the open view need: every built element except the backing panel stops at or below it, and the raking waist soffit drops under it from y = 4.93 to the archway jamb, so the low end of the rake is seen from the living room. Taking the wall out full height with no header would show more of the flight but is NOT assumed here and must not be inferred - it requires separate structural and architectural verification. The partition is not assumed load-bearing and the stair-side trimmer zone already spans this wall line at the first-floor slab, but the opening must still be confirmed with the rest of the stair support system. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. R16 retains the stair face at x = 2.05 and expands the living face to x = 2.20; thickness includes plaster."
-  },
-  "balustrade": {
-   "x": 2.05,
-   "y": [
-    4.2,
-    5.2
+   "z": [
+    2.1,
+    2.85
    ],
-   "height": 0.9,
-   "required": false,
-   "note": "Not built under the coordinated R10 headed opening, and not drawn. With the partition retained from +2.10 m to the 2.85 m slab soffit, the east side of the upper flight is enclosed by that wall over its whole walking zone - tread tops run +2.29 to +2.82 m - so there is no open edge to guard. These coordinates are kept only as the guard that would become necessary if the full-height removal were ever separately verified and adopted: black vertical balusters 0.90 m high on the open east edge, y = 4.20-5.20."
+   "thickness": 0.15,
+   "note": "RETAINED PLASTERED HEADER - 0.75 m deep over a 2.00 m span, hung off the stair-side trimmer zone that already runs the full length of this wall line at the first-floor slab. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
   },
-  "panelNote": "The backing sits 0.29 m behind the cabinet front, so the cabinet top reads as a display ledge in front of the screen. It starts at +0.42 m, just under the cabinet top, and runs up to its measured raking edge."
+  "note": "The 150 mm finished stair-side partition is open over this 2.00 m span from floor level to +2.10 m only, and stands above as a plastered header to the 2.85 m slab soffit. This is the coordinated R10 condition, matching sheet 09 and structural-frame.json. Taking the wall out full height with no header is NOT assumed here and must not be inferred - it requires separate structural and architectural verification. The partition is not assumed load-bearing and the stair-side trimmer zone already spans this wall line at the first-floor slab, but the opening must still be confirmed with the rest of the stair support system. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. R16 retains the stair face at x = 2.05 and expands the living face to x = 2.20; thickness includes plaster."
+ },
+ "balustrade": {
+  "x": 2.05,
+  "y": [
+   4.2,
+   5.2
+  ],
+  "height": 0.9,
+  "required": false,
+  "note": "Not built under the coordinated R10 headed opening, and not drawn. With the partition retained from +2.10 m to the 2.85 m slab soffit, the east side of the upper flight is enclosed by that wall over its whole walking zone - tread tops run +2.29 to +2.82 m - so there is no open edge to guard. These coordinates are kept only as the guard that would become necessary if the full-height removal were ever separately verified and adopted: black vertical balusters 0.90 m high on the open east edge, y = 4.20-5.20."
  },
  "wash": {
   "revision": "R15",
@@ -507,15 +204,14 @@
    6.1
   ],
   "height": 0.86,
-  "under": "lower/west flight bay, continuing the TV run",
-  "concept": "R15 moves the washbasin out of the corner against the bedroom (west) wall and into the SAME BAND AS THE TV JOINERY, continuing that run past its end bay to the bedroom wall. The vanity is 0.62 x 0.35 m at x = 0.69-1.04, y = 5.48-6.10, on the same 0.35 m depth and the same face plane (x = 1.04) as the TV cabinet, and it FACES THE SAME WAY - east across the stairwell, out through the 0.90 m archway. A 30 mm oak backing at x = 0.72-0.75 continues the TV unit's backing behind it, carrying the oak-framed mirror. A full-height oak divider at y = 5.45-5.48 separates the wet zone from the joinery. The under-stair run now reads as one continuous 2.90 m fitted composition at a single depth instead of a 2.25 m run plus a separate corner fitting.",
-  "supersedes": "R9/R12 basin against the bedroom (west) wall at x = 1.55-2.05, y = 5.75-6.10, facing east along -y with the user facing the wall. Withdrawn; none of its coordinates are carried forward. The archway, the landing, the stair and every clear height are unchanged - only the fitting moves within the same room.",
+  "under": "the flat landing slab, beside the dining under the stair",
+  "concept": "The 0.62 x 0.35 m vanity stands at x = 0.69-1.04, y = 5.48-6.10 under the landing and faces EAST, out through the 0.90 m archway. A 30 mm oak backing at x = 0.72-0.75 carries the oak-framed mirror. 24 Dec 2026, owner decision: the basin stays exactly here; the cane panel of the dining (washScreen in dining-layout.json) separates it from the table.",
   "face": "E",
   "faceX": 1.04,
   "backX": 0.69,
   "length": 0.62,
   "depth": 0.35,
-  "userFaces": "the backing panel and mirror, looking the opposite way to the TV screen across the same bay",
+  "userFaces": "the backing panel and mirror",
   "counter": {
    "top": 0.86,
    "drawerBottom": 0.5
@@ -554,7 +250,7 @@
    "basinBack": 0,
    "basinFront": 0.35,
    "standingRear": 0.95,
-   "note": "measured out from the backing line at x = 0.69, the same way the R9 nook was dimensioned off the bedroom wall"
+   "note": "measured out from the backing line at x = 0.69"
   },
   "bedroomDoorLanding": [
    2.2,
@@ -567,14 +263,11 @@
    "standing": 1.95,
    "landingEdge": 1.91,
    "underLanding": 1.95,
-   "note": "The whole fitting and its standing zone are now under the flat 12R landing slab, soffit +1.9476 m, so the clear height is a uniform 1.95 m instead of the 1.91-1.95 m range the R9 position had - its standing zone reached the landing edge at y = 5.15. Still short of the 2.20 m benchmark used elsewhere in this set."
+   "note": "The whole fitting and its standing zone are under the flat 12R landing slab, soffit +1.9476 m, so the clear height is a uniform 1.95 m. Still short of the 2.20 m benchmark used elsewhere in this set."
   },
-  "servicesNote": "The basin no longer backs onto the bedroom cross-wall, so supply and waste run behind the 30 mm backing panel in the dead zone at x = 0.15-0.69 under the landing and turn into that same y = 6.10 wall at the end of the run - a 0.62 m horizontal leg. TO BE COORDINATED WITH THE PLUMBING DESIGN.",
-  "r9Note": "HISTORIC. R9 removed the R5/R6 mirror partition and moved the basin from under the sloped upper-flight soffit (y = 4.35-4.70) to the bedroom wall itself (y = 5.75-6.10), gaining a near-uniform 1.91-1.95 m under the landing raised to riser 12. The under-landing bifold store (2.6 m2 / 3.5 m3) was removed to make room for it and was never relocated. R15 keeps that headroom gain and that archway; it only moves the fitting within the same room.",
-  "r12Note": "HISTORIC. R12 changed nothing architectural in the nook and specified the interior treatment to the reference: oak panelled backdrop, floating oak vanity, white rectangular vessel basin, black tap, backlit vertical mirror, one warm downlight, black towel ring, minimal accessories. R15 carries every one of those elements across to the new position unchanged in size, material and rim height.",
-  "r15Note": "R15 moves the fitting only. The 0.90 m archway at y = 5.2-6.10 with no doors, the 12R landing over it, the landing beam zone in the bedroom cross-wall, the bedroom door landing, the stair, the TV joinery and the retained +2.10 m headed opening are all untouched. The rim stays at +0.86 m, the mirror stays 0.40 x 0.80 m at z = 1.00-1.80 and the standing zone stays 750 x 600 mm. What changes: you now walk in through the archway and the basin is square in front of you instead of 90 degrees to your right, and the corner it vacated - x = 1.25-2.05, y = 5.15-6.10 against the already-panelled wall - is free for the enclosed storage this design has been short of since R9 deleted the under-landing store.",
+  "servicesNote": "Supply and waste run behind the 30 mm backing panel in the dead zone at x = 0.15-0.69 under the landing and turn into that same y = 6.10 wall at the end of the run - a 0.62 m horizontal leg. TO BE COORDINATED WITH THE PLUMBING DESIGN.",
   "finish": {
-   "style": "warm Japandi, now continuous with the TV joinery rather than a separate composition: the same flat oak backing, the same face plane and the same 0.35 m depth, divided from it by a full-height oak fin so the wet zone reads as its own bay within one run",
+   "style": "warm Japandi: flat oak backing, floating oak vanity, pale stone counter",
    "panelling": {
     "box": [
      0.72,
@@ -584,18 +277,7 @@
     ],
     "top": 1.94,
     "material": "flat vertical-grain oak veneer, floor to the landing soffit",
-    "note": "the TV unit's 30 mm oak backing continued past the divider to the bedroom wall, stopping 8 mm under the 1.9476 m landing-slab soffit"
-   },
-   "divider": {
-    "box": [
-     0.69,
-     5.45,
-     1.04,
-     5.48
-    ],
-    "top": 1.94,
-    "material": "oak, full depth of the run",
-    "note": "full-height fin closing the TV run's end bay and screening the joinery from basin splash; stands where R14's end panel already closed the run at y = 5.45"
+    "note": "30 mm oak backing up to 8 mm under the 1.9476 m landing-slab soffit"
    },
    "vanity": {
     "box": [
@@ -614,7 +296,7 @@
     ],
     "float": 0.5,
     "material": "oak carcass with two push-open doors around the trap, light stone counter with an under-counter basin",
-    "note": "floating wooden vanity, 0.62 x 0.35 m, 0.50 m clear under it, face at x = 1.04 flush with the TV cabinet front; 0.12 m longer than the R9 unit because the bay runs to the wall"
+    "note": "floating wooden vanity, 0.62 x 0.35 m, 0.50 m clear under it, face at x = 1.04"
    },
    "bowl": {
     "box": [
@@ -692,15 +374,9 @@
     ],
     "z": 1.2,
     "finish": "matt black",
-    "on": "basin-side face of the oak fin, out of the living-room sightline; replaces the towel ring beside the run"
+    "on": "basin side of the oak and cane panel"
    }
   },
-  "r20Note": "R20 changes finishes only: under-counter basin, oak-framed mirror, one charcoal wall sconce and a towel hook on the fin. Box, rim, mirror outline, fin, standing zone, clear height and services are unchanged."
- },
- "oldSlopedStorageFootprint": [
-  0.2,
-  3.6,
-  1.02,
-  4.65
- ]
+  "r20Note": "R20: under-counter basin, oak-framed mirror, one charcoal wall sconce and a towel hook."
+ }
 }

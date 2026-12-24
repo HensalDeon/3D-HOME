@@ -2,40 +2,41 @@
  "date": "2026-12-23",
  "request": "Owner: remake every remaining old look photograph with Gemini, all with one same look.",
  "method": "Owner runs each PROMPT.txt in the free Gemini web app with only model-view.png attached. Every prompt shares the LOOK and light paragraphs of make_folders.py.",
- "cameras": "model/scripts/interior-references.mjs --set photos; model/scripts/exterior-v2-guides.mjs --v1 for 14, 15, 17 and 18",
- "layout_sha256": "9e47ec00f58d2d75effc3fc3a1aa3e2a893d7fa300a816b20081d7a21846ae7a",
- "status": "all placed",
- "replaced": "24 Dec 2026: the folders of the nine photographs that the new layout replaced (02 x3, 03, 04, 05, 06-kitchen-wide, 07-bedroom1-opposite, 16) were removed; in Git at 36b21a4.",
+ "cameras": "model/scripts/interior-references.mjs --set photos; model/scripts/exterior-references.mjs for 14, 15, 17, 18 and 21",
+ "layout_sha256": {
+  "fitout-layout.json": "16e5fc33569968cfcab69478140611714102b75ee12b76b7eb4347c807d17cf6",
+  "dining-layout.json": "678128c651ba81a79be80146a3926934739ca53ed70012cb1e8000f98e39023f",
+  "ground-lights.json": "d2e3d49008f34a5a5ddf663a564327f9a08814994e1aa65646f9ec7927c354f4"
+ },
+ "status": "4 waiting for the owner",
+ "replaced": "24 Dec 2026: the ten views of the new layout (02 x3, 03, 04, 05, 06-kitchen-wide, 07-bedroom1-opposite, 16 and 21) took the place of the earlier ones here. The earlier nine folders are in Git at 36b21a4.",
  "views": {
   "02-living-wide.png": {
-   "batch": 1,
-   "guide_sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
-   "prompt_sha256": "039ab0c9ac7dfa6c208f4f125f525e4098846ac66f2ce5c899841e18cdae878c",
-   "status": "placed"
+   "guide_sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+   "prompt_sha256": "f287ad04c96f60cc544db8c4981a77088ea615c7ac82618d1fa022be65fd91b4",
+   "status": "waiting for the owner"
   },
   "02-living-evening.png": {
-   "batch": 1,
-   "guide_sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
-   "prompt_sha256": "b1e13cb0f79769a193b5b71c22834fcbeba653cf7785fc2f814e8794e4fb92e0",
-   "status": "placed"
+   "guide_sha256": "c16317df24ce08578587fd8c7a268352afb538e73c01f21080b68ffdc956ca83",
+   "prompt_sha256": "11cd4240f8dfeeb3add5d34a16bb760fe7bce0daf9d35dca2aa4900f178a294d",
+   "status": "waiting for the owner"
   },
   "02-ground-floor-overview-wide.png": {
-   "batch": 1,
-   "guide_sha256": "6a57f2345390a35fa930994550fcac006a01f9fdffd167bab81b6d08a4c6d430",
-   "prompt_sha256": "95f989f2c58a14f08ba352d121a0d4e72ea7ac640b9e3ab5656559411db39e00",
-   "status": "placed"
+   "guide_sha256": "5bd31f93ea947a9ab9ac84c5f47e115afcc0b329c6da0292340e0d8c00d66078",
+   "prompt_sha256": "2e5d34bd8b7d4a55fb3c9a80abe23ad4321761a01dee7b176f986c7810f0e6f1",
+   "status": "waiting for the owner"
   },
   "16-dining-wide.png": {
-   "batch": 1,
-   "guide_sha256": "0cac61735596e5a0bccd43fa6ca8742919f4fb948e07e1cfabc75e457334d2ce",
-   "prompt_sha256": "5165437e44095395a0760857cafe7e46c3cc9041c0d3088f68146ab455c4dbcd",
-   "status": "placed"
+   "guide_sha256": "7b3999de0119d93177c76b5e989446698fc2016de1cf26124a26baff5bb59766",
+   "prompt_sha256": "3600314ad427fe3c43423c455996b4a32dd04780e7bee7283763ace5f4cd8ac7",
+   "status": "placed",
+   "made_for": "new-layout-2026-12-24"
   },
   "06-kitchen-wide.png": {
-   "batch": 2,
-   "guide_sha256": "e9db44c9468ceabb3009db8ef65f454a8314c90617f63249f5cf65ed4d3856ad",
-   "prompt_sha256": "51f2ad97ee041e73b6f2618a83c572a3786ab7268b12fb195aaaba2b4467947b",
-   "status": "placed"
+   "guide_sha256": "a0898226256390690b54d812e713e28bea9aa698935760ac2f618ce731e63949",
+   "prompt_sha256": "a060b0dc84f8a45d8b762fa51ba10b9adc1a7e13007ffe06fa583e046104a8c9",
+   "status": "placed",
+   "made_for": "new-layout-2026-12-24"
   },
   "06-kitchen-opposite.png": {
    "batch": 2,
@@ -56,10 +57,10 @@
    "status": "placed"
   },
   "07-bedroom1-opposite.png": {
-   "batch": 3,
-   "guide_sha256": "54e80d3506c4f61f3f5c4d6efe5bcfe31d42f8ce3719f5656737c1be6aa8007b",
-   "prompt_sha256": "6d385822addd73574d638903c27fa3b97f4dd7886dea9fed3b2b2c944cf8dfcd",
-   "status": "placed"
+   "guide_sha256": "8bef7493e315b7e60eebbff2d4969d0f5f1f4014beeed8e5ab237ad3c5347fff",
+   "prompt_sha256": "0180871e398de85f2eeba1c378026b4fd78e56c546cee671f5f21dc52906064a",
+   "status": "placed",
+   "made_for": "new-layout-2026-12-24"
   },
   "07-bedroom1-detail.png": {
    "batch": 3,
@@ -110,22 +111,21 @@
    "status": "placed"
   },
   "03-stair-tv-wide.png": {
-   "batch": 4,
-   "guide_sha256": "b89929663a9fb25aa636f1cdb343b3c6afd6f99c1b4b1072a9d6fc27a556c20e",
-   "prompt_sha256": "842b1c7003f53b6ef03b8d0c0fe3c2588de239514f7a01e81f89b8e6c63e628b",
-   "status": "placed"
+   "guide_sha256": "87ac518f0ec4ad75779b6ce0516f2b72b9e33f1e7e3a9d77df8aa8d80c561002",
+   "prompt_sha256": "3deb93c670d5a4ba1b18c4c250dedf6a16325a7d52d5ccbc534e16fe255ebe9f",
+   "status": "placed",
+   "made_for": "new-layout-2026-12-24"
   },
   "04-storage-wide.png": {
-   "batch": 4,
-   "guide_sha256": "ee1dc08fa21bfdebe97f02471d217c30f8d8f8f383084d6467de82ae854766ee",
-   "prompt_sha256": "28c83951cbfc789e33a8608b61ae8640d629b6161629d5406df62da25bbbf2fc",
-   "status": "placed"
+   "guide_sha256": "e65e4907c995dc2bd1659631b33a80e9f48b57fea799f5cfd6059b40556ec3a6",
+   "prompt_sha256": "ca90824255162dccfd0ffc74e01094d96867e4a7e834474a0cc830201716d223",
+   "status": "waiting for the owner"
   },
   "05-wash-wide.png": {
-   "batch": 4,
-   "guide_sha256": "f86fe83a787f1a34432064c2080705f2f716d7d46981faeb0f70d4b5c874540a",
-   "prompt_sha256": "0d00ac56e67e2cce04b222a7f37eb475abba123c81db5ea3fdbe0695e3946e90",
-   "status": "placed"
+   "guide_sha256": "6e8e026f1e2ba4685dbe4e25143f77ebc736f7ceda9cfb0414990729e308d157",
+   "prompt_sha256": "b1d3b2dfb5455cce2c42783d37bf8cf7c62f8bae2f3a3b4cb669985aefaacfc1",
+   "status": "placed",
+   "made_for": "new-layout-2026-12-24"
   },
   "11-bathroom1-wide.png": {
    "batch": 5,
@@ -168,6 +168,12 @@
    "guide_sha256": "cdb5dcac39ef38d4d867a380e2d6a38525490889fa2227f2b44cbb4fbf0c63d9",
    "prompt_sha256": "f59a098ceb1b63747c4bdc874186995feaee21b05a5b4c1eaf8d16eb7a78b376",
    "status": "placed"
+  },
+  "21-exterior-south-parking-wide.png": {
+   "status": "placed",
+   "method": "No Gemini run. The photograph's own hood and window, scaled to the outline in model-view.png, were added by hand as the new small window; nothing else changed.",
+   "picture_sha256": "7e2833771281387dd48dcadf34d4bca73d8ef9b5717aee0c8851f0049b5ab7ae",
+   "made_for": "new-layout-2026-12-24"
   }
  }
 }

@@ -1,4 +1,3 @@
-import {addTvJoineryPreview} from './tv-joinery-preview.js';
 import * as THREE from 'three';
 import {facadeBand,bandOutline,cornerOutside,balconyInfill,groundReturn,groundOutsideCorner} from './facade.js';
 import {revision} from './revision.js';
@@ -7,13 +6,11 @@ import fitout from './fitout-layout.json' with {type:'json'};
 import finishes from './finishes.json' with {type:'json'};
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
-import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingDivider,windowRoomSide} from './fitout-joinery.js';
-import {addDiningUnderStair,addLivingWithTvWall} from './dining-layout.js';
+import {addKitchenJoinery,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,windowRoomSide} from './fitout-joinery.js';
+import {LIVING_LAYOUT,addDiningUnderStair,addLivingWithTvWall} from './dining-layout.js';
 import {addCeilingLights} from './ceiling-lights.js';
-import {plan,LEVELS,rooms as planRooms,openingsFor as planOpenings,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
-// `layout` builds a second interior on the same walls, stair and outside (24 Dec 2026, dining-layout.js).
-export function createHouse({layout=null}={}){
- const openingsFor=level=>planOpenings(level,layout),rooms=layout?planRooms.map(r=>layout.rooms[r.id]?{...r,...layout.rooms[r.id]}:r):planRooms;
+import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
+export function createHouse(){
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);let ceilingLights;const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
  // `finish` tags a material for the browser-only textures in realism.js. Material.clone() copies
  // userData, so the per-level wall, aperture and cutaway clones keep their tag.
@@ -28,7 +25,7 @@ export function createHouse({layout=null}={}){
  // R20 exterior and fit-out finishes from fitout-layout.json, which the drawings read too.
  Object.assign(materials,{wood:mat(fitout.exterior.timber,{roughness:.75},'timber'),grain:mat(fitout.exterior.timberGrain),pave:mat(fitout.exterior.paving,{roughness:.95},'paver'),
   rearDoor:mat(fitout.exterior.rearDoor,{roughness:.6}),louvre:mat(fitout.exterior.timber,{metalness:.2,roughness:.6}),
-  bathFloor:mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),caneWeb:mat(fitout.living.divider.caneColour,{roughness:.85},'cane'),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
+  bathFloor:mat(fitout.bathrooms.floor,{roughness:.85},'bathTile'),bamboo:mat('#c9a46b',{transparent:true,opacity:.82,roughness:.9}),cane:mat('#c9a46b',{roughness:.95}),caneWeb:mat(LIVING_LAYOUT.washScreen.caneColour,{roughness:.85},'cane'),cord:mat('#d8c8a6',{roughness:.95}),plant:mat('#5f7d58')});
  materials.tile=materials.bathFloor;
  const bedAccents=Object.fromEntries(Object.entries(finishes.bedAccents).filter(([k])=>k!=='basis').map(([k,c])=>[k,mat(c,{roughness:.95},'fabric')]));
  const V=(x,h,y)=>new THREE.Vector3(x-3,h,4.85-y);
@@ -238,22 +235,13 @@ export function createHouse({layout=null}={}){
    // R20: oak uppers, ivory loft bridge, end-wall pantry, housed fridge and inclined hood.
    addKitchenJoinery({parent:f,z,box,rod,materials});
    box(f,3.25,8.95,3.85,9.55,z,z+.86,materials.white);const drum=new THREE.Mesh(new THREE.CylinderGeometry(.20,.20,.02,24),materials.dark);drum.rotation.z=Math.PI/2;drum.position.copy(V(3.86,z+.43,9.25));f.add(drum);
-   // Sofa: corner sofa with chaise, built in fitout-joinery.js from fitout-layout.json.
-   // R14 joinery, under the lower flight. Geometry comes from under-stair-layout.json, which the
-   // drawing scripts read too, and is checked against the real stair meshes as it is built.
-   if(layout)addDiningUnderStair({parent:f,z,box,soft,cylinder,rod,profilePrism,materials});
-   else addTvJoineryPreview({parent:f,stairs:g.getObjectByName('stairs'),z,box,profilePrism,cylinder,materials,V});
-   // ---- R15 washbasin, in the same band as the TV joinery and facing the same way ----
-   // Same 0.35 m depth and the same face plane (x = 1.04) as the TV cabinet, continuing that run
-   // past its end bay to the bedroom wall. Geometry comes from under-stair-layout.json, which the
-   // drawing scripts read too. The unit's front is now +x rather than -y, so the counter oversail,
-   // the drawer line, the spout and the soap dispenser all run on the x axis instead of the y axis.
-   const wash=new THREE.Group();wash.name='R15 washbasin in the lower-flight bay, continuing the TV run; basin faces east';f.add(wash);
+   // Dining under the stair (dining-layout.js).
+   addDiningUnderStair({parent:f,z,box,soft,cylinder,rod,profilePrism,materials});
+   // Washbasin under the landing, facing east. Geometry comes from under-stair-layout.json, which the drawing
+   // scripts read too. Its front is +x; the cane panel towards the table is built with the dining.
+   const wash=new THREE.Group();wash.name='Washbasin under the stair landing; basin faces east';f.add(wash);
    const w=revision.wash,fin=w.finish,b=w.box;
-   // Full-height oak fin closing the TV run's end bay and screening the joinery from basin splash.
-   // The second layout has its own wash screen in this place.
-   if(!layout)box(wash,fin.divider.box[0],fin.divider.box[1],fin.divider.box[2],fin.divider.box[3],z,z+fin.divider.top,materials.oak);
-   // The TV unit's own 30 mm oak backing, carried on behind the vanity to the bedroom wall.
+   // 30 mm oak backing behind the vanity.
    box(wash,fin.panelling.box[0],fin.panelling.box[1],fin.panelling.box[2],fin.panelling.box[3],z,z+fin.panelling.top,materials.oak);
    // R20: plain mirror in a thin oak frame on the backing; the backlit halo is gone.
    box(wash,fin.mirrorFrame.box[0],fin.mirrorFrame.box[1],fin.mirrorFrame.box[2],fin.mirrorFrame.box[3],z+fin.mirrorFrame.z[0],z+fin.mirrorFrame.z[1],materials.oak);
@@ -276,10 +264,9 @@ export function createHouse({layout=null}={}){
    const hook=fin.towelHook;box(wash,hook.at[0]-.012,hook.at[1],hook.at[0]+.012,hook.at[1]+.04,z+hook.z-.012,z+hook.z+.012,materials.noir);
    // One soap dispenser, set between the fin and the bowl rather than inside the bowl footprint.
    box(wash,b[2]-.11,b[1]+.04,b[2]-.05,b[1]+.10,z+fin.vanity.counter[1],z+fin.vanity.counter[1]+.14,materials.linen);
-   // 15 Dec 2026: 1.50 m table for six between two benches, cane pendant, coffee table.
-   if(layout)addLivingWithTvWall({parent:f,z,box,soft,cylinder,materials});
-   else{addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});addLivingDivider({parent:f,z,box,materials});}
-   ceilingLights=addCeilingLights({parent:g,z,box,layout,materials});
+   // Living room: TV wall on Ensuite 1, L sofa and coffee table.
+   addLivingWithTvWall({parent:f,z,box,soft,cylinder,materials});
+   ceilingLights=addCeilingLights({parent:g,z,box,materials});
   }else if(level==='first'){
    const work=new THREE.Group();work.name='Tailoring workbenches';f.add(work);
    for(const shelf of storage.study.shelves)for(const height of [1.35,1.65])box(work,...shelf,z+height,z+height+.025,materials.oak);
@@ -317,7 +304,7 @@ export function createHouse({layout=null}={}){
    const cut=revision.roofStair.slabCut,south=level==='first'?[[wx,0,6,cut[1]],[wx,cut[1],cut[0],cut[3]],[cut[2],cut[1],6,cut[3]]]:[[wx,0,6,3.2]];
    for(const b of [...south,[wx,3.2,.15,6.1],[2.05,3.2,6,6.1],[.15,6.1,6,dy],[wx,6.1,.15,dy],[1.05,3.2,2.05,4.2]])box(g,...b,z-.15,z,materials.stone);
   }
-  const pieces=wallPieces(level,layout);
+  const pieces=wallPieces(level);
   for(const p of pieces)box(walls,...p.box,z+p.bottom,z+p.top,wm);
   const apertureGroup=new THREE.Group();g.add(apertureGroup);apertureGroup.name='apertures';for(const o of openingsFor(level))opening(apertureGroup,o,z);
   if(level!=='roof'){windowHoods(apertureGroup,level,z);exhaustFans(apertureGroup,level,z);}
@@ -432,9 +419,9 @@ export function createHouse({layout=null}={}){
    // head to the 2.85 m slab soffit, and the flight's tread tops run +2.29 to +2.82 m, so the wall
    // encloses the walking zone and there is nothing to guard. The balustrade is therefore drawn
    // only if the opening is ever raised to full height - which is a separate verification, not a
-   // data edit - and revision.tv.balustrade keeps the coordinates it would be built to.
-   if(level==='ground'&&revision.tv.wallOpening.height>=2.8){
-    const b=revision.tv.balustrade,bx=b.x-.02;
+   // data edit - and revision.balustrade keeps the coordinates it would be built to.
+   if(level==='ground'&&revision.wallOpening.height>=2.8){
+    const b=revision.balustrade,bx=b.x-.02;
     rod(stairGroup,[bx,b.y[1],z+(landingRiser+1)*rise+b.height],[bx,b.y[0],z+3.9],.019,materials.noir);
     for(let i=0;i<upperCount;i++)rod(stairGroup,[bx,5.07-i*.25,z+(landingRiser+1+i)*rise],[bx,5.07-i*.25,z+(landingRiser+1+i)*rise+b.height],.012,materials.noir);
    }

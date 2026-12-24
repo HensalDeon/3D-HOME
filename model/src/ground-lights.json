@@ -1,27 +1,15 @@
 {
  "date": "2026-12-24",
- "status": "24 Dec 2026, owner request: the lighting sheet (13) is part of both complete plan files. Later the same day the owner asked for the lines in the 3D model too, which reads this file.",
- "note": "Surface-mounted aluminium LED profile lines on the plain concrete ceiling, no gypsum and no grooves. Plan metres, x north, y west; ceiling 2.85 m above the ground floor. 'new' is the approved layout with the dining under the stair (drawings/new-layout); 'current' is the earlier one (drawings/compact-v4). The profile size is a typical one, to be chosen with the supplier.",
+ "status": "24 Dec 2026, owner request: the lighting sheet (13) is part of the complete plan file. Later the same day the owner asked for the lines in the 3D model too, which reads this file.",
+ "note": "Surface-mounted aluminium LED profile lines on the plain concrete ceiling, no gypsum and no grooves. Plan metres, x north, y west; ceiling 2.85 m above the ground floor. The profile size is a typical one, to be chosen with the supplier.",
  "ceiling": 2.85,
  "profile": {"width": 0.03, "depth": 0.02},
- "new": {
-  "lines": [
-   {"id": "L1", "room": "living", "where": "Living, side near the stair", "from": [3.87, 2.05], "to": [3.87, 5.05], "kelvin": 3000, "wattsPerMetre": 12},
-   {"id": "L2", "room": "living", "where": "Living, over the long sofa", "from": [5.17, 2.05], "to": [5.17, 5.05], "kelvin": 3000, "wattsPerMetre": 12},
-   {"id": "L3", "room": "kitchen", "where": "Kitchen, along the counter", "from": [0.69, 0.9], "to": [2.49, 0.9], "kelvin": 4000, "wattsPerMetre": 15}
-  ],
-  "drivers": [{"id": "D1", "at": [3.87, 5.92], "place": "inside the TV cabinet"}, {"id": "D2", "at": [2.85, 0.9], "place": "on top of the kitchen loft cupboards"}],
-  "wires": [[[3.87, 5.84], [3.87, 5.05]], [[3.95, 5.84], [5.17, 5.05]], [[2.77, 0.9], [2.49, 0.9]]],
-  "pendant": [1.6, 4.72], "passageLight": [2.69, 4.2]
- },
- "current": {
-  "lines": [
-   {"id": "L1", "room": "living", "where": "Living and dining, side near the stair", "from": [3.87, 2.05], "to": [3.87, 5.05], "kelvin": 3000, "wattsPerMetre": 12},
-   {"id": "L2", "room": "living", "where": "Living, over the sofa", "from": [5.17, 2.05], "to": [5.17, 3.55], "kelvin": 3000, "wattsPerMetre": 12},
-   {"id": "L3", "room": "kitchen", "where": "Kitchen, along the counter", "from": [0.69, 0.9], "to": [2.49, 0.9], "kelvin": 4000, "wattsPerMetre": 15}
-  ],
-  "drivers": [{"id": "D1", "at": [4.85, 3.63], "place": "inside the low cabinet of the cane shelf"}, {"id": "D2", "at": [2.85, 0.9], "place": "on top of the kitchen loft cupboards"}],
-  "wires": [[[4.96, 3.63], [5.72, 3.63], [5.22, 3.5]], [[5.72, 3.63], [5.72, 3.86], [3.92, 3.86]], [[2.77, 0.9], [2.49, 0.9]]],
-  "pendant": [4.95, 4.5], "passageLight": [2.69, 4.2]
- }
+ "lines": [
+  {"id": "L1", "room": "living", "where": "Living, side near the stair", "from": [3.87, 2.05], "to": [3.87, 5.05], "kelvin": 3000, "wattsPerMetre": 12},
+  {"id": "L2", "room": "living", "where": "Living, over the long sofa", "from": [5.17, 2.05], "to": [5.17, 5.05], "kelvin": 3000, "wattsPerMetre": 12},
+  {"id": "L3", "room": "kitchen", "where": "Kitchen, along the counter", "from": [0.69, 0.9], "to": [2.49, 0.9], "kelvin": 4000, "wattsPerMetre": 15}
+ ],
+ "drivers": [{"id": "D1", "at": [3.87, 5.92], "place": "inside the TV cabinet"}, {"id": "D2", "at": [2.85, 0.9], "place": "on top of the kitchen loft cupboards"}],
+ "wires": [[[3.87, 5.84], [3.87, 5.05]], [[3.95, 5.84], [5.17, 5.05]], [[2.77, 0.9], [2.49, 0.9]]],
+ "pendant": [1.6, 4.72], "passageLight": [2.69, 4.2]
 }

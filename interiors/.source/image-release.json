@@ -71,9 +71,11 @@
       ],
       "render_review": "Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
         "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
-        "camera": "model/scripts/interior-references.mjs --set new-layout"
+        "camera": "model/scripts/interior-references.mjs --set new-layout",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
+        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
       },
       "prompt_file": ".source/image-release.json",
       "prompt_key": "new_layout_generation_history",
@@ -112,7 +114,7 @@
       ],
       "render_review": "Matches its render. The dining under the stair from the front: table, long bench with its back, short bench, stool, low cupboard, small south window, cane panel and basin. No retouching.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/03-stair-tv-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/model-view.png",
         "sha256": "87ac518f0ec4ad75779b6ce0516f2b72b9e33f1e7e3a9d77df8aa8d80c561002",
         "camera": "model/scripts/interior-references.mjs --set new-layout"
       },
@@ -153,9 +155,11 @@
       ],
       "render_review": "Matches its render. New camera: the TV wall with its oak panel and three-front cabinet, beside the bedroom door. Retouched by hand after the run: a white mark and a dark dot taken off the walls. The door closer on the rear door is staging.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
         "sha256": "6791c7fef1b21e881083ca0cec530eda1e3fb47201266187723607732d1349ce",
-        "camera": "model/scripts/interior-references.mjs --set new-layout"
+        "camera": "model/scripts/interior-references.mjs --set new-layout",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
+        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
       },
       "prompt_file": ".source/image-release.json",
       "prompt_key": "new_layout_generation_history",
@@ -194,7 +198,7 @@
       ],
       "render_review": "Matches its render. The basin in its old place, now with its short tap, beside the oak and cane panel and the bench back. Retouched by hand after the run: a door line taken off the plain side of the low cupboard. The towel is staging.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/05-wash-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/model-view.png",
         "sha256": "6e8e026f1e2ba4685dbe4e25143f77ebc736f7ceda9cfb0414990729e308d157",
         "camera": "model/scripts/interior-references.mjs --set new-layout"
       },
@@ -317,7 +321,7 @@
       ],
       "render_review": "Matches its render. The kitchen as before; the open door now shows the sofa, round table and living window. No retouching. The bolster on the sofa is staging.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/06-kitchen-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
         "sha256": "a0898226256390690b54d812e713e28bea9aa698935760ac2f618ce731e63949",
         "camera": "model/scripts/interior-references.mjs --set new-layout"
       },
@@ -399,7 +403,7 @@
       ],
       "render_review": "Matches its render. The bedroom as before; the table corner and stool show through the door. Retouched by hand after the run: a second kitchen tap in the distance taken out.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/07-bedroom1-opposite/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
         "sha256": "8bef7493e315b7e60eebbff2d4969d0f5f1f4014beeed8e5ab237ad3c5347fff",
         "camera": "model/scripts/interior-references.mjs --set new-layout"
       },
@@ -1014,7 +1018,7 @@
       ],
       "render_review": "Matches its render. The dining seen from beside the stair, with the cane lamp, small south window, low cupboard and Bedroom 1 through its door. No retouching.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/16-dining-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
         "sha256": "7b3999de0119d93177c76b5e989446698fc2016de1cf26124a26baff5bb59766",
         "camera": "model/scripts/interior-references.mjs --set new-layout"
       },
@@ -1096,9 +1100,11 @@
       ],
       "render_review": "Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
         "sha256": "10e2234fced9391ccd0bddcd86d7d85061ea1ac7b28426960ce7235096f27893",
-        "camera": "model/scripts/interior-references.mjs --set new-layout"
+        "camera": "model/scripts/interior-references.mjs --set new-layout",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
+        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
       },
       "prompt_file": ".source/image-release.json",
       "prompt_key": "new_layout_generation_history",
@@ -1286,7 +1292,7 @@
       ],
       "render_review": "The accepted photograph with one change: the new layout's small south window and its charcoal hood, below and behind the stair window. Added by hand from the photograph's own hood and window, scaled to the model's outline; nothing else changed.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/21-exterior-south-parking-wide/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/21-exterior-south-parking-wide/model-view.png",
         "sha256": "52a3956ae18d13d8494097c9502baf10449c8159c89b46a9a02778869506e975",
         "camera": "model/scripts/exterior-references.mjs --layout new --view 21-true-proportions"
       },
@@ -1422,9 +1428,11 @@
       ],
       "render_review": "Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step.",
       "geometry_source": {
-        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
         "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
-        "camera": "model/scripts/interior-references.mjs --set new-layout"
+        "camera": "model/scripts/interior-references.mjs --set new-layout",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
+        "note": "24 Dec 2026: the file at this path now shows the ceiling light lines and guides the next picture; this photograph was made from the earlier one in Git."
       },
       "prompt_file": ".source/image-release.json",
       "prompt_key": "new_layout_generation_history",
@@ -31109,7 +31117,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, with a dining place under the stair and a TV on the wall. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The dining place is UNDER THE STAIR at the left. The middle of the living room is open floor: put nothing on it except the round table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
           "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31132,7 +31140,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, with a dining place under the stair and a TV on the wall. Turn it into a photorealistic early evening interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The dining place is UNDER THE STAIR at the left. The middle of the living room is open floor: put nothing on it except the round table. The cane lamp over the table is switched on.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n\nLIGHT: early evening. Deep blue dusk outside the windows, and small warm lamps (2700 K) inside. The walls still look warm ivory in the lamp light, not orange. Clear detail in the shadows.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
           "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31155,7 +31163,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the living room of a real house, looking back to the sofa, the front door and the kitchen door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. The sofa is ONE L-shaped corner sofa with FIVE seat cushions: three along the wall with the big window and two under the small window, exactly as in the render.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The sofa = oatmeal linen with ivory seat cushions, one clay and one sage cushion. The round table = muted oak. A plain flat woven jute rug may lie under it.\n- The closed door = plain muted oak with a black lever handle, in a slim black frame. It is the front door.\n- Through the open doorway at the right you see a little of the kitchen: muted oak cupboards, a pale stone worktop and a window with black bars.\n- Both living room windows have thin black horizontal bars and an oak lining. The oak boxes above them hide curtain tracks: hang plain oatmeal linen curtains, open, only where there is wall for them.\n- The dark shape outside the small window = a smooth charcoal wall of the porch, with a few small square holes.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
           "sha256": "10e2234fced9391ccd0bddcd86d7d85061ea1ac7b28426960ce7235096f27893",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31178,7 +31186,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a dining place fitted under the stair of a real house, with a small wash basin behind it. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the number of steps, the slope of the stair, the table, both benches and the stool exactly. This is a SMALL place. Do NOT widen it. There is no TV here.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The wash basin = a small oak cabinet hanging on the wall, a pale stone top with a white basin set into it, a short black tap, an oak-framed mirror and one small black wall light above it.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- The two windows have thin black horizontal bars and a slim oak lining. Only green garden plants show behind them.\n- The oak at the right edge = an open bedroom door in a slim black frame.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/03-stair-tv-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/model-view.png",
           "sha256": "87ac518f0ec4ad75779b6ce0516f2b72b9e33f1e7e3a9d77df8aa8d80c561002",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31201,7 +31209,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the TV wall of a small living room, with a dining place under the stair at the left. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Copy the size of the TV, the oak panel and the three cabinet fronts exactly. Do not make the TV bigger. The floor in the middle is empty: no rug, no low table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The TV wall = a flat muted oak panel with ONE slim black TV, switched off, and under it ONE long low cabinet with an oak top and THREE plain greige fronts without handles.\n- At the left edge you see only a part of the dining place: the end of a muted oak table, one square oak stool, a fixed oak bench with a back and a thin oatmeal cushion, and the end of a short oak bench without a back. NO chairs.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The grey-green shapes at the top left = the underside of the stair, plain ivory plaster like the walls.\n- At the right front = the end of an oatmeal linen sofa with one ivory seat cushion.\n- The open door beside the TV = plain muted oak in a slim black frame; behind it a little of a bedroom with a green throw on the bed. The dark door at the back = a plain matte charcoal steel door, CLOSED.\n- The tall window at the right has three tall panels, thin black horizontal bars and an oak lining. The oak box above it hides a curtain track: hang plain oatmeal linen curtains, open, only where there is wall for them.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
           "sha256": "6791c7fef1b21e881083ca0cec530eda1e3fb47201266187723607732d1349ce",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31224,7 +31232,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small wash basin beside a dining place under a stair. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the outline of the basin cabinet, the mirror and the oak panel exactly. The basin is small. The upright oak panel stands BETWEEN the table and the basin.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The wash basin = a small oak cabinet hanging on the wall, a pale stone top with a white basin set into it, a short black tap, an oak-framed mirror and one small black wall light above it. One ivory soap bottle stands by the basin. The mirror softly reflects an ivory wall.\n- The upright oak panel = muted oak with a frame around a sheet of natural woven cane. The small black piece on it = a towel hook; one small oatmeal towel may hang on it.\n- At the left = the end of the muted oak dining table and the low oak back of its bench. The oak shape at the left edge = the side of a low cupboard. NO chairs.\n- The round ball = a small woven cane globe lamp.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The dark upright band at the right = a slim black door frame.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/05-wash-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/model-view.png",
           "sha256": "6e8e026f1e2ba4685dbe4e25143f77ebc736f7ceda9cfb0414990729e308d157",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31247,7 +31255,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the dining place under the stair of a real house, seen from beside the stair. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: copy the table, both benches and the stool exactly. This is a SMALL place. Do NOT widen it. The stair runs over the far end of the table.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The dining table = muted oak with four square legs. Its seats: ONE long fixed oak bench with a back against the oak panel, ONE short oak bench WITHOUT a back on the stair side, and ONE small square oak stool at the end. The benches have thin oatmeal cushions; the stool has none. NO chairs. On the table only one small clay bowl and one ivory vase.\n- The tall oak panel behind the long bench = solid muted oak with ONE upright rectangle of natural woven cane (the yellow rectangle in the render). It hides the wash basin. Behind it you see only a thin strip of the mirror and the end of the pale stone top.\n- The round ball = a small woven cane globe lamp on a thin black cord, hanging from the plaster under the stair, over the table.\n- The low cupboard under the stair = two creamy ivory doors with short black pulls. Its top slopes with the stair, with a thin oak edge.\n- The stair = solid pale sandy stone steps with slim black upright bars and a slim black handrail, exactly as many bars as in the render. The handrail is one joined line; no piece of it floats. ALL grey-green shapes under and behind the stair are plain ivory plaster, the same as the walls.\n- The small window by the table has thin black horizontal bars and a slim oak lining. Only green garden plants show behind it.\n- The open door at the right = plain muted oak in a slim black frame. Behind it a little of a bedroom: pale oak floor planks, a bed with ivory linen and a green throw, and a window with black bars.\n- The dining and living floor = sandy stone tiles.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/16-dining-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
           "sha256": "7b3999de0119d93177c76b5e989446698fc2016de1cf26124a26baff5bb59766",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31270,7 +31278,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of a small kitchen with its door standing open. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL, NARROW kitchen. Do NOT widen it. The worktop ends in an ANGLED corner beside a tall slim cupboard. The door is fully open, folded back flat against the wall, so only its plain oak face shows at the far left.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- Lower and upper cupboards = muted oak flat doors with thin black shadow gaps; the row at the very top = creamy ivory doors. Worktop = honed pale sandy stone. The wall between = plain pale sandy stone.\n- A soft warm light strip shines under the upper cupboards.\n- The plain oak panel at the far left edge = the open kitchen door. The black frame beside it = the slim door frame. Through the doorway you see a little of the living room: the end of an oatmeal linen sofa with ivory cushions, the round oak table, and a window with thin black horizontal bars and an oak box above it.\n- The tall narrow oak door with one black pull = a slim cupboard. Keep it exactly as narrow as it is.\n- The dark rectangle in the worktop = a stainless steel sink. The grey stick = a slim steel tap.\n- The window has thin black horizontal bars and an oak lining.\n- On the worktop only a small herb pot, two ivory jars and one wooden board.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/06-kitchen-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
           "sha256": "a0898226256390690b54d812e713e28bea9aa698935760ac2f618ce731e63949",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31293,7 +31301,7 @@
       "prompt": "Make one new landscape image, 3:2, at the highest quality, by turning the ONE image I attached into a photograph. Make exactly one image.\n\nThe attached image is an exact 3D render of the same small bedroom, looking back to its door. Turn it into a photorealistic daylight interior photograph. TRACE IT EXACTLY: the same camera, height, framing and perspective, with nothing stretched, and the same position, size and outline of every wall, door, window, step, rail, cupboard and piece of furniture. Do not add, remove, move or resize anything built in. Nothing hangs in the air. The thin dark lines only mark the edges: do not draw them.\n\nMOST IMPORTANT: this is a SMALL room. Do NOT widen it. Through the open door you see the passage and, behind a second doorway, a little of the kitchen. At the right edge of the doorway you see the corner of an oak dining table and one square oak stool in front of the first stone stair steps.\n\nTHE SAME LOOK IN EVERY PICTURE. This is one of a set of photographs of the same small house in Kerala, all taken by the same photographer with the same camera. Keep exactly these materials and colours:\n- Walls and ceiling = matte warm ivory plaster, with a very fine hand-finished texture.\n- Wood = muted natural oak, light to medium, fine straight grain, matte. Never orange, red, dark or glossy.\n- Metal, handles, window frames and horizontal window bars = matte charcoal black.\n- Fabric = oatmeal and ivory linen with a visible weave.\n- Stone and floor tiles = matte pale sandy beige, large tiles with thin joints, no marble veins, no shine.\n\nIN THIS PICTURE:\n- The tall cupboard = a wardrobe with muted oak doors below and creamy ivory doors on top, with short black pulls, exactly as many doors as in the render.\n- The bed = a plain oatmeal linen headboard, ivory linen, soft natural pillows and one throw in muted sage green, lying where the coloured band is.\n- The floor = pale oak planks, matte.\n- The open door = plain muted oak with a black lever handle, in a slim black frame. The oak panel at the far left = a sliding door. The passage floor = sandy stone tiles.\n- A small oak peg rail with one linen shirt may hang on the bare wall between the door and the wardrobe.\n\nLIGHT: soft natural daylight from the windows, bright and gentle, with soft shadows. Neutral white balance: the walls look clean warm ivory, never orange, yellow or pink. Outside the windows, only softly blurred green garden plants.\n\nNo people, no text, no logos. True material scale, natural colour, crisp straight verticals, natural contrast, a real camera photo and not a 3D render.\n",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/07-bedroom1-opposite/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
           "sha256": "8bef7493e315b7e60eebbff2d4969d0f5f1f4014beeed8e5ab237ad3c5347fff",
           "role": "The only attachment: geometry; materials and light described in words"
         }
@@ -31316,7 +31324,7 @@
       "prompt": "No image generation. Hand edit of the photograph at Git d7f123d: its own window hood and the lower part of its stair window, scaled to the outline of the new window in model-view.png.",
       "references": [
         {
-          "path": "interiors/.source/geometry/new-layout-2026-12-24/21-exterior-south-parking-wide/model-view.png",
+          "path": "interiors/.source/geometry/one-look-2026-12-23/21-exterior-south-parking-wide/model-view.png",
           "sha256": "52a3956ae18d13d8494097c9502baf10449c8159c89b46a9a02778869506e975",
           "role": "Outline of the new window and hood"
         }
@@ -32120,6 +32128,329 @@
         "sha256": "d1840219ffc3e15e86c083a11fede106029da0204c271763b2e75812771ca121",
         "recover_from_git": "b3ca4f7:model/references/revision-interior.png",
         "why": "Early screenshot of the 3D model; nothing uses it"
+      }
+    ]
+  },
+  "one_layout_2026_12_24": {
+    "note": "24 Dec 2026, owner decision: the dining under the stair is the only layout. The earlier layout (TV and storage under the stair, dining by the north window, cane shelf divider) was taken out of the drawings, the 3D model, the tests and the documents, and the photo guide folder of the new layout was merged into the regular one. Everything is in Git at 6d64d9b.",
+    "removed": [
+      {
+        "path": "drawings/compact-v4/04-elevations.png",
+        "sha256": "6c582b99084d1a100eb03e68ecbb3647d981dc88077189aa4acb7301396ee080",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/04-elevations.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/04-elevations.svg",
+        "sha256": "d7aec7f827185b729a26e0cd9df767848529b0e141aa565f026b2a2f38016f25",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/04-elevations.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/05-stair-vastu.png",
+        "sha256": "8cb0135a6b11ff2655b825267aee0e7645966884ecc8b6d03c3c83b6f1502f0a",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/05-stair-vastu.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/05-stair-vastu.svg",
+        "sha256": "c9d364031069d12bbf28f1d1bb9d3ce679df4c17c0f81b9c75b46e27b7d363af",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/05-stair-vastu.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/06-reference-comparison.png",
+        "sha256": "cd85546a5f66a30b7b442679db9ec1bc2450772f38dd84b15756feb3a9894a2e",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/06-reference-comparison.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/06-reference-comparison.svg",
+        "sha256": "3e4528f51918e4e9a5ed7bb7c070053b89bb9bb7626b6845bae097b945e417da",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/06-reference-comparison.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/07-exterior-concept.png",
+        "sha256": "b418f4a8267e23f7024b41d49d467874181a97904a72b2651dab0dec866ec564",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/07-exterior-concept.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/07-exterior-concept.svg",
+        "sha256": "2590b59f5fcf67ccde4c332ddc781d3aae009e67283187f3c6a1dd708bfb6ac6",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/07-exterior-concept.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/08-roof-plan.png",
+        "sha256": "daa13457149701bb1e7453ccc10417571cc75d750ff2ff36f462d3bb48b0b6f5",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/08-roof-plan.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/08-roof-plan.svg",
+        "sha256": "d87e5a7c4f97b6025e6ed6eec1421546d1c53357641959a846df59bb808d07d5",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/08-roof-plan.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/09-stair-section.png",
+        "sha256": "7893b5e0e7f5c7789cefa4accd6a4ad6019f4c90111204f7101d5fe8c885cc3f",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/09-stair-section.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/09-stair-section.svg",
+        "sha256": "e202fe7032759f8dbd6def4ff2f5430988ae3296c3567e2cb72204f29f5de3ea",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/09-stair-section.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/10-roof-setbacks.png",
+        "sha256": "606fe31e55d122768b8c61c889b8dc3d94e527c3af549958d7f6e038490733ca",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/10-roof-setbacks.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/10-roof-setbacks.svg",
+        "sha256": "3041634fbc376d5f6894a9c166da1d501042cfac5e83d622b69f2e4ae2060485",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/10-roof-setbacks.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/11-structural-framing.png",
+        "sha256": "033c04ee1361b787a4075d80634b3dbe630c126ee39c344fdc7dba97917adbfc",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/11-structural-framing.png",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/compact-v4/11-structural-framing.svg",
+        "sha256": "aeca3a402be260cd9a265e40fde937af76302fc9bfd248e31e19a60490f7dff1",
+        "recover_from_git": "6d64d9b:drawings/compact-v4/11-structural-framing.svg",
+        "why": "Sheet of the earlier layout, or its old number or name"
+      },
+      {
+        "path": "drawings/new-layout/.source/make_new_layout_plans.py",
+        "sha256": "5e8904843d17977c06f40b9ed36e771b641fd9df78bef60db4d09c6025100830",
+        "recover_from_git": "6d64d9b:drawings/new-layout/.source/make_new_layout_plans.py",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/Hensal_New_Layout_Plans.pdf",
+        "sha256": "4ccba85b63f2604c1eeb3a251a82aa0b9fc71c112a7003fbb46e2daf1730bc89",
+        "recover_from_git": "6d64d9b:drawings/new-layout/Hensal_New_Layout_Plans.pdf",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/README.md",
+        "sha256": "b0aece1e648b95926cd45a6326f7184459441112c31fe0c19b121363beac2ecd",
+        "recover_from_git": "6d64d9b:drawings/new-layout/README.md",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/dimensions.json",
+        "sha256": "84f86c0bc053c820ba2e2daa43ca312af66558904ddaba84ec8d8e53ce2ab54b",
+        "recover_from_git": "6d64d9b:drawings/new-layout/dimensions.json",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/00-cover.png",
+        "sha256": "2b14a71a3a0ddc5fc060522aa914644a29b89a9ceea645a9bad6509360f124b4",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/00-cover.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/01-site.png",
+        "sha256": "521e21aeac0084bd0373008a6779ce107c56064b9843427adc2fe77ae98c5054",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/01-site.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/02-ground.png",
+        "sha256": "cc7d09434ef062f9829647564580cf073f4699c5d442f46cf9504b6b4372f9d2",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/02-ground.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/03-first.png",
+        "sha256": "e7e211989d15165bf32deef6991938e95307cef319005de70bcffd932719b923",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/03-first.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/04-roof-plan.png",
+        "sha256": "13f29299bb969567befcd6a13b5b9bcbd5f4e32ef99a04573d8255f1a80794ac",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/04-roof-plan.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/05-elevations.png",
+        "sha256": "c6a75be6afd21194186bc63865afda338ff673dc71af8bf288891241687cde64",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/05-elevations.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/06-dining-under-stair.png",
+        "sha256": "493498e8a68f0ac171c78ee4b24a2c01c9d60615dc8baaa7668d5d9159015dc8",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/06-dining-under-stair.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/07-stair-section.png",
+        "sha256": "22ca43942fd411802133cf79fefc54c9e8c71e38123104924a082411cb1e2add",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/07-stair-section.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/08-structural-framing.png",
+        "sha256": "43999756810a7f344965027067aabc9991b3f77a6b0fb9847e054cc5e82db4d5",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/08-structural-framing.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/09-roof-setbacks.png",
+        "sha256": "b9bae5cfcd82615ac58902a31843a82d8998d257238a86e7ad683fdec4d6f2dc",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/09-roof-setbacks.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/10-south-elevation.png",
+        "sha256": "0f86d5982a5e85dbef6f1f751f7cd8d481789026a0498bd42a623e13c39af45c",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/10-south-elevation.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/11-exterior.png",
+        "sha256": "b62c9de82d66c9f2428b8939cc7a0ac37a79c04808a670760ab412d577ee9fda",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/11-exterior.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "drawings/new-layout/sheets/12-ground-lights.png",
+        "sha256": "c7a4fb19e9546b1aba8585fcdb01ec12145bace028132641d1d90aab3e082c7c",
+        "recover_from_git": "6d64d9b:drawings/new-layout/sheets/12-ground-lights.png",
+        "why": "The new layout is now the only one; its sheets and PDF are built in drawings/compact-v4"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/PROMPT.txt",
+        "sha256": "67ee8c62ea159ddc73e2cdc882185ea7985cd7bb8a20ddeb92cb9d8a3edbee9d",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/PROMPT.txt",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
+        "sha256": "10e2234fced9391ccd0bddcd86d7d85061ea1ac7b28426960ce7235096f27893",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-ground-floor-overview-wide/model-view.png",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/PROMPT.txt",
+        "sha256": "b7f16e2b578e8c5b2509eea4175c3d7744bc6b9e6a484f10a9350900341e580b",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/PROMPT.txt",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
+        "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-evening/model-view.png",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/PROMPT.txt",
+        "sha256": "45ed9456ae0eb8d1482d8ac1a665111b9142aeb245851889606e5c0f49e99776",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/PROMPT.txt",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
+        "sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/02-living-wide/model-view.png",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/PROMPT.txt",
+        "sha256": "6ffea387b8411ea4668c99109ca28cee2794ac8f8a49fad76508538c1b0eb131",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/PROMPT.txt",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
+        "sha256": "6791c7fef1b21e881083ca0cec530eda1e3fb47201266187723607732d1349ce",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/04-storage-wide/model-view.png",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/HOW-TO.txt",
+        "sha256": "eac0c706b6fd32e06ddb2862028a8bbef3cd46adce7a7834684f8d5cd3cedf96",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/HOW-TO.txt",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/audit.json",
+        "sha256": "32b038499a0c8dd2efba3b6a76c57c13798c70be8a36ee7e3fa7686e4dd7dfd6",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/audit.json",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/make_new_layout_folders.py",
+        "sha256": "fb4674e693d43984c41671c6df90a82bb53a2c543e62e96a89753426f9d1a7bc",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/make_new_layout_folders.py",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "interiors/.source/geometry/new-layout-2026-12-24/retouch.py",
+        "sha256": "8397a4bf5b21beb69efe0a373eb3eff34b9dfe258a17191909b413e691a137be",
+        "recover_from_git": "6d64d9b:interiors/.source/geometry/new-layout-2026-12-24/retouch.py",
+        "why": "Merged into interiors/.source/geometry/one-look-2026-12-23"
+      },
+      {
+        "path": "model/qa/new-layout-top.png",
+        "sha256": "3ea0c58fac9909ecb1910acb2f71d7cad7d4ee9d68bb89039518e2a29e6cf735",
+        "recover_from_git": "6d64d9b:model/qa/new-layout-top.png",
+        "why": "Check picture of the layout switch, which is gone"
+      },
+      {
+        "path": "model/qa/new-layout.png",
+        "sha256": "705c118c05f4577fe07f431b951aa8e8dd4f1ab6c8ca03f761a365ebe72fcc22",
+        "recover_from_git": "6d64d9b:model/qa/new-layout.png",
+        "why": "Check picture of the layout switch, which is gone"
+      },
+      {
+        "path": "model/qa/tour-new-layout.png",
+        "sha256": "c69ff5e6ad5b160f844ed5bf28419785bf6ed5442be1a5fcd8fbb21784c721da",
+        "recover_from_git": "6d64d9b:model/qa/tour-new-layout.png",
+        "why": "Check picture of the layout switch, which is gone"
+      },
+      {
+        "path": "model/scripts/r14-preview.test.mjs",
+        "sha256": "d165eb7920370277ecb44f41e9414aae45a6b01c6f51b87643706020ec065035",
+        "recover_from_git": "6d64d9b:model/scripts/r14-preview.test.mjs",
+        "why": "Only used by the earlier layout or the layout switch"
+      },
+      {
+        "path": "model/scripts/r14-reference-render.mjs",
+        "sha256": "ad2487c25cc402c489e90f944e5bd613fbdc44b671890f0cdce7509fd24306a8",
+        "recover_from_git": "6d64d9b:model/scripts/r14-reference-render.mjs",
+        "why": "Only used by the earlier layout or the layout switch"
+      },
+      {
+        "path": "model/scripts/under-stair-visual-check.mjs",
+        "sha256": "d2f25a1ab07aca2df62864dd0428d0c273d0d3e51ebdd7f9146b96f9bca2c15b",
+        "recover_from_git": "6d64d9b:model/scripts/under-stair-visual-check.mjs",
+        "why": "Only used by the earlier layout or the layout switch"
+      },
+      {
+        "path": "model/src/assets-new-layout.json",
+        "sha256": "4b675c6b55efdf229b431f20b81dfbbe44d150af9101fc1e43feaf57aec85745",
+        "recover_from_git": "6d64d9b:model/src/assets-new-layout.json",
+        "why": "Only used by the earlier layout or the layout switch"
+      },
+      {
+        "path": "model/src/tv-joinery-preview.js",
+        "sha256": "60d44dccee87c3a8bd12468f84ea0cd8d8b5107970c8903c7a5f0590bb05460c",
+        "recover_from_git": "6d64d9b:model/src/tv-joinery-preview.js",
+        "why": "Only used by the earlier layout or the layout switch"
       }
     ]
   }

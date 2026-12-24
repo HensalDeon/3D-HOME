@@ -37,37 +37,6 @@ export function addKitchenJoinery({parent,z,box,rod,materials}){
  return g;
 }
 
-export function addDiningAndLiving({parent,z,box,soft=box,cylinder,rod,materials}){
- const d=layout.dining,g=group(parent,'R20 dining table, bench and pendant');
- const [x0,y0,x1,y1]=d.table;
- box(g,x0,y0,x1,y1,z+d.tableTop-.04,z+d.tableTop,materials.oak).name='dining table top';
- for(const x of [x0+.04,x1-.09])for(const y of [y0+.04,y1-.09])box(g,x,y,x+.05,y+.05,z,z+d.tableTop-.04,materials.oak);
- // 15 Dec 2026: two matching benches seat six, the window bench and a backless room-side bench.
- for(const [b,name] of [[d.bench,'dining window bench'],[d.roomBench,'dining room-side bench']]){
-  box(g,...b,z+d.benchSeat-.09,z+d.benchSeat-.04,materials.oak).name=name;
-  soft(g,b[0]+.01,b[1]+.01,b[2]-.01,b[3]-.01,z+d.benchSeat-.04,z+d.benchSeat,materials.fabric,.015);
-  for(const y of [b[1],b[3]-.04])box(g,b[0]+.03,y,b[2]-.03,y+.04,z,z+d.benchSeat-.09,materials.oak);
- }
- // Woven cane globe pendant, centred over the table; cord to the 2.85 m ceiling.
- const pd=d.pendant,bottom=d.tableTop+pd.bottomAboveTable,r=pd.diameter/2;
- const globe=cylinder(g,...pd.at,z+bottom,z+bottom+pd.diameter,r,materials.cane,32);
- globe.geometry.dispose();globe.geometry=new THREE.SphereGeometry(r,32,20);globe.name='cane globe pendant';
- cylinder(g,...pd.at,z+bottom+.02,z+bottom+.022,r*.45,materials.glow,24);
- rod(g,[...pd.at,z+bottom+pd.diameter],[...pd.at,z+2.85],.004,materials.noir);
- // L-shaped corner sofa: back along the north wall, backless chaise along the front wall.
- const s=layout.living.sofa,sf=group(parent,'Corner sofa with chaise');
- // 15 Dec 2026: upholstery reads as soft rounded forms; footprints and heights are unchanged.
- for(const b of [s.main,s.chaise])soft(sf,...b,z+s.base,z+s.seat,materials.fabric,.04);
- soft(sf,...s.back,z+s.seat-.07,z+s.backTop,materials.fabric,.06).name='sofa back';
- soft(sf,...s.arm,z+s.seat-.07,z+s.armTop,materials.fabric,.06).name='sofa arm';
- for(let y=s.main[1]+.02;y<s.arm[1]-.1;y+=(s.arm[1]-s.main[1])/2)soft(sf,s.main[0]+.02,y,s.back[0],y+(s.arm[1]-s.main[1])/2-.04,z+s.seat,z+s.cushionTop,materials.linen,.05);
- soft(sf,s.chaise[0]+.02,s.chaise[1]+.02,s.back[0],s.chaise[3]-.02,z+s.seat,z+s.cushionTop,materials.linen,.05).name='chaise cushion';
- const c=layout.living.coffeeTable,l=group(parent,'R20 round coffee table');
- cylinder(l,...c.centre,z+c.top-.04,z+c.top,c.radius,materials.oak,32);
- cylinder(l,...c.centre,z,z+c.top-.04,c.radius*.55,materials.oak,32);
- return g;
-}
-
 // 23 Dec 2026: the small seat at the north end of the front gallery, from photograph 17 (owner decision).
 export function addGallerySeat({parent,z,box,soft=box,materials}){
  const s=layout.gallerySeat,g=group(parent,'Front gallery seat and mirror');
@@ -172,23 +141,3 @@ export function addWindowDressing({parent,level,z,openings,rooms,storageBoxes,bo
  }
  return g;
 }
-
-// 23 Dec 2026 (owner decision): open oak shelves with cane panels between the sofa and the dining table. Replaces the slatted screen of 25 Oct.
-export function addLivingDivider({parent,z,box,materials}){
- const s=layout.living.divider,[x0,y0,x1,y1]=s.box,t=s.board,b=s.base,d=b.doors,g=group(parent,'Living/dining cane shelf divider');
- box(g,x0+.03,y0+.03,x1,y1-.02,z,z+b.plinth,materials.noir).name='divider plinth';
- box(g,x0,y0,x1,y1,z+b.plinth,z+b.top-b.worktop,materials.oak).name='divider cabinet';
- box(g,x0-.01,y0-.01,x1,y1+.01,z+b.top-b.worktop,z+b.top,materials.oak).name='divider cabinet top';
- // Narrow doors on the free part only; the sofa arm stands in front of the rest.
- const w=(d.to-d.from)/d.count,lo=z+b.plinth+.012,hi=z+b.top-b.worktop-.012;
- for(let i=0;i<d.count;i++)box(g,d.from+i*w+.003,y0-d.thickness,d.from+(i+1)*w-.003,y0,lo,hi,materials.oak).name='divider door';
- for(let i=0;i<d.count;i+=2)box(g,d.from+(i+1)*w-.02,y0-d.thickness-.012,d.from+(i+1)*w+.02,y0-d.thickness,hi-.07,hi-.055,materials.noir).name='divider door pull';
- // The free end is cut at an angle, so the end sofa seat sees the whole TV past it.
- const e=s.endCut;for(const x of s.uprights)box(g,x,x===x0?e.backY:y0+.01,x+t,y1-.01,z+b.top,z+s.height,materials.oak).name='divider upright';
- const plank=new THREE.Shape([[e.frontX,y0+.01],[x1,y0+.01],[x1,y1-.01],[x0,y1-.01],[x0,e.backY]].map(([x,y])=>new THREE.Vector2(x-3,y)));
- for(const h of s.shelves){const o=new THREE.Mesh(new THREE.ExtrudeGeometry(plank,{depth:t,bevelEnabled:false}),materials.oak);o.rotation.x=-Math.PI/2;o.position.set(0,z+h,4.85);o.castShadow=o.receiveShadow=true;o.name='divider shelf';g.add(o);}
- const ym=(y0+y1)/2,floor=[b.top,...s.shelves.slice(0,-1).map(h=>h+t)];
- for(const [i,j] of s.cane)box(g,s.uprights[i]+t,ym-s.caneThickness/2,s.uprights[i+1],ym+s.caneThickness/2,z+floor[j],z+s.shelves[j],materials.caneWeb).name='divider cane panel';
- return g;
-}
-

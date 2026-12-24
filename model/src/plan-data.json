@@ -1,6 +1,6 @@
 {
   "source": "Hensal_Complete_House_Plans.pdf",
-  "source_sha256": "b52a6efc447e549cc3ecdfd81b2e69c96a45dd7cd315777c03cd047e0699b522",
+  "source_sha256": "dba491dbd0529f3a0da612a426d3eb936beaa0afafdc59aaafd6a524fef8a462",
   "coordinates": "x increases north; y increases west; metres; house east/south corner is origin",
   "levels": {
     "ground": [
@@ -279,6 +279,33 @@
           2.25,
           -0.07,
           3.2500000000000004,
+          "#42494d",
+          0.5,
+          [
+            2,
+            1.5
+          ]
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "window",
+        "args": [
+          -0.07,
+          4.7,
+          0.65,
+          0.22,
+          "v"
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "rect",
+        "args": [
+          -0.37,
+          4.6000000000000005,
+          -0.07,
+          5.45,
           "#42494d",
           0.5,
           [
@@ -1461,97 +1488,6 @@
         "kwargs": {}
       },
       {
-        "op": "rect",
-        "args": [
-          0.15,
-          4.5,
-          1.05,
-          5.1,
-          "#197a77",
-          0.7
-        ],
-        "kwargs": {
-          "dash": [
-            2,
-            2
-          ]
-        }
-      },
-      {
-        "op": "text",
-        "args": [
-          0.6,
-          4.8,
-          "STORE/WASH - VERIFY HEADROOM",
-          4,
-          true
-        ],
-        "kwargs": {
-          "rot": 90,
-          "col": "#197a77"
-        }
-      },
-      {
-        "op": "line",
-        "args": [
-          5.78,
-          1.42,
-          5.78,
-          3.5,
-          "#25343b",
-          0.35
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.78,
-          3.5,
-          5.12,
-          3.5,
-          "#25343b",
-          0.35
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.12,
-          3.5,
-          5.12,
-          2.08,
-          "#25343b",
-          0.35
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.12,
-          2.08,
-          4.3,
-          2.08,
-          "#25343b",
-          0.35
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          4.3,
-          2.08,
-          4.3,
-          1.42,
-          "#25343b",
-          0.35
-        ],
-        "kwargs": {}
-      },
-      {
         "op": "line",
         "args": [
           4.3,
@@ -1559,17 +1495,77 @@
           5.78,
           1.42,
           "#25343b",
-          0.35
+          0.4
         ],
         "kwargs": {}
       },
       {
         "op": "line",
         "args": [
+          5.78,
+          1.42,
+          5.78,
+          3.89,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          5.78,
+          3.89,
+          5.0,
+          3.89,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          5.0,
+          3.89,
+          5.0,
+          2.2,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          5.0,
+          2.2,
+          4.3,
+          2.2,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          4.3,
+          2.2,
+          4.3,
+          1.42,
+          "#25343b",
+          0.4
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          4.42,
+          1.58,
           5.62,
-          1.42,
-          5.62,
-          3.5,
+          1.58,
           "#60747c",
           0.3
         ],
@@ -1578,10 +1574,34 @@
       {
         "op": "line",
         "args": [
-          5.12,
-          3.35,
+          5.62,
+          1.58,
+          5.62,
+          3.79,
+          "#60747c",
+          0.3
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          4.42,
+          1.42,
+          4.42,
+          2.2,
+          "#60747c",
+          0.3
+        ],
+        "kwargs": {}
+      },
+      {
+        "op": "line",
+        "args": [
+          5.0,
+          3.79,
           5.78,
-          3.35,
+          3.79,
           "#60747c",
           0.3
         ],
@@ -1590,10 +1610,10 @@
       {
         "op": "line",
         "args": [
-          5.12,
-          2.08,
-          5.62,
-          2.08,
+          5.02,
+          1.58,
+          5.02,
+          2.2,
           "#60747c",
           0.3
         ],
@@ -1602,202 +1622,131 @@
       {
         "op": "line",
         "args": [
-          5.12,
-          2.715,
+          5.0,
+          2.2,
           5.62,
-          2.715,
+          2.2,
           "#60747c",
           0.3
         ],
         "kwargs": {}
       },
       {
-        "op": "rect",
+        "op": "line",
         "args": [
-          3.2,
-          3.4,
-          3.43,
-          4.4
+          5.0,
+          2.73,
+          5.62,
+          2.73,
+          "#60747c",
+          0.3
         ],
         "kwargs": {}
       },
       {
-        "op": "text",
+        "op": "line",
         "args": [
-          3.32,
-          3.9,
-          "TV",
-          5
-        ],
-        "kwargs": {
-          "rot": 90
-        }
-      },
-      {
-        "op": "label",
-        "args": [
-          3.75,
-          2.25,
-          "LIVING / NE",
-          null,
-          7.2
+          5.0,
+          3.26,
+          5.62,
+          3.26,
+          "#60747c",
+          0.3
         ],
         "kwargs": {}
       },
       {
         "op": "circle",
         "args": [
-          4.35,
-          2.9,
+          4.22,
+          3.0,
           0.375
         ],
         "kwargs": {}
       },
       {
-        "op": "rect",
+        "op": "fill_rect",
         "args": [
+          3.1,
+          5.75,
           4.55,
-          3.75,
-          5.35,
-          5.25
+          6.1,
+          "#e3cfaf"
         ],
         "kwargs": {}
       },
       {
         "op": "rect",
         "args": [
-          5.3,
-          3.75,
-          5.65,
-          5.25
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "rect",
-        "args": [
-          4.2,
-          3.75,
+          3.1,
+          5.75,
           4.55,
-          5.25
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "rect",
-        "args": [
-          4.3,
-          3.53,
-          5.78,
-          3.73,
+          6.1,
           "#25343b",
           0.45
         ],
         "kwargs": {}
       },
       {
-        "op": "line",
+        "op": "fill_rect",
         "args": [
-          4.53,
-          3.53,
-          4.3,
-          3.64,
-          "#60747c",
-          0.3
+          3.1,
+          6.075,
+          4.55,
+          6.1,
+          "#c9a77c"
         ],
         "kwargs": {}
       },
       {
-        "op": "line",
+        "op": "fill_rect",
         "args": [
-          4.325,
-          3.63,
-          4.72,
-          3.63,
-          "#60747c",
-          0.3
+          3.21,
+          6.01,
+          4.44,
+          6.05,
+          "#25343b"
         ],
         "kwargs": {}
       },
       {
-        "op": "line",
+        "op": "text",
         "args": [
-          4.745,
-          3.63,
-          5.2,
-          3.63,
-          "#60747c",
-          0.3
+          3.825,
+          5.84,
+          "TV 55 in",
+          4.6
         ],
-        "kwargs": {}
+        "kwargs": {
+          "col": "#25343b"
+        }
       },
       {
-        "op": "line",
+        "op": "polyline",
         "args": [
-          5.2250000000000005,
-          3.63,
-          5.755,
-          3.63,
-          "#60747c",
-          0.3
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          4.72,
-          3.53,
-          4.72,
-          3.73,
-          "#60747c",
-          0.3
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          4.745,
-          3.53,
-          4.745,
-          3.73,
-          "#60747c",
-          0.3
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.2,
-          3.53,
-          5.2,
-          3.73,
-          "#60747c",
-          0.3
-        ],
-        "kwargs": {}
-      },
-      {
-        "op": "line",
-        "args": [
-          5.2250000000000005,
-          3.53,
-          5.2250000000000005,
-          3.73,
-          "#60747c",
-          0.3
+          [
+            [
+              3.825,
+              5.67
+            ],
+            [
+              3.825,
+              5.25
+            ]
+          ],
+          "#457b9d",
+          0.6,
+          true
         ],
         "kwargs": {}
       },
       {
         "op": "label",
         "args": [
+          4.3,
           4.62,
-          5.7,
-          "DINING",
-          "OPEN WITH LIVING",
+          "LIVING / NE",
+          "2.530 x 4.680",
           7.2
         ],
         "kwargs": {}
@@ -5740,6 +5689,15 @@
         "g-stair"
       ],
       [
+        "west",
+        4.7,
+        0.65,
+        1.0,
+        0.65,
+        "window",
+        "g-media"
+      ],
+      [
         "north",
         3.9,
         1.5,
@@ -5831,6 +5789,18 @@
         "head_m": 2.2,
         "kind": "window",
         "room": "g-stair",
+        "hood_projection_m": 0.3
+      },
+      {
+        "floor": "GF",
+        "wall": "south side",
+        "position_m": 4.7,
+        "width_m": 0.65,
+        "height_m": 0.65,
+        "sill_m": 1.0,
+        "head_m": 1.65,
+        "kind": "window",
+        "room": "g-media",
         "hood_projection_m": 0.3
       },
       {
@@ -6247,7 +6217,7 @@
           2.55,
           2.85
         ],
-        "note": "First-floor stair-side partition removed below the retained beam/soffit band; no floor-level nib or separate pillar. Ground-floor headed TV/basin openings retain their existing heights."
+        "note": "First-floor stair-side partition removed below the retained beam/soffit band; no floor-level nib or separate pillar. Ground-floor headed stair opening and basin archway retain their existing heights."
       },
       "passage": {
         "clearBox": [
@@ -6937,74 +6907,196 @@
       "full_height_removal_assumed": false,
       "status": "Coordinated R10 headed opening, retained through R17; stair-side wall stays 150 mm finished. A full-height removal with no header is not assumed and must not be inferred; it requires separate structural and architectural verification. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
     },
-    "under_stair_composition": {
-      "under_flight": "lower/west flight",
-      "zone_m": [
-        0.69,
-        3.2,
-        1.04,
-        5.45
-      ],
-      "faces": "E",
-      "face_x_m": 1.04,
-      "cabinet_m": [
-        2.25,
-        0.35
-      ],
-      "cabinet_top_m": 0.45,
-      "panel_thickness_m": 0.03,
-      "panel_top_profile_m": [
-        [
-          3.23,
-          0.6354
+    "living_layout": {
+      "dining": {
+        "table": [
+          0.45,
+          4.33,
+          2.1,
+          5.08
         ],
-        [
-          4.7,
-          1.6724
+        "tableTop": 0.75,
+        "farBench": [
+          0.15,
+          5.03,
+          2.05,
+          5.41
         ],
-        [
-          4.7,
-          1.8876
+        "nearBench": [
+          1.15,
+          4.0,
+          2.1,
+          4.33
         ],
-        [
-          5.45,
-          1.8876
-        ]
-      ],
-      "panel_soffit_gap_m": 0.06,
-      "screen_diagonal_in": 43,
-      "screen_centreline_y_m": 4.64,
-      "screen_centre_height_m": 0.87,
-      "screen_mount": {
-        "type": "full-motion articulating wall mount (extend, swivel, tilt)",
-        "vesa": "to suit the selected 43-inch TV, typically 200 x 200",
-        "stowedFace_x": 0.86,
-        "extendMax_m": 0.4,
-        "swivelMax_deg": 30,
-        "tilt_deg": [
-          -12,
-          3
+        "stool": [
+          1.78,
+          4.53,
+          2.13,
+          4.88
         ],
-        "fixing": "Do not hang it from the 30 mm oak backing alone. Bolt a steel or 18 mm plywood mounting plate behind the backing to the floor slab and the west external wall (or the RCC waist above). TO BE DESIGNED with the joiner for the TV weight plus arm leverage.",
-        "use": "Stowed flat, the screen sits inside the joinery face at x = 1.04. Pull it out at least 0.25 m, clear of the end-bay shelf fronts at x = 1.02, before swivelling up to about 25 degrees toward the sofa; it already faces the dining table when flat. Tilt down for the chaise. Set the swivel stops so it cannot swing into the end-bay shelves, and push it back flat after viewing so it never stands in the basin standing zone or the stair entry. Run power and HDMI through a flexible cable sleeve behind the backing."
-      },
-      "viewing_from_sofa": {
-        "distance_m": [
-          4.75,
-          5.42
+        "stoolInUse": [
+          2.12,
+          4.53,
+          2.47,
+          4.88
         ],
-        "offAxis_deg": {
-          "seatNearestTV": 15,
-          "middleSeat": 21,
-          "seatByChaise": 26,
-          "chaise": 32
+        "seatHeight": 0.45,
+        "seats": [
+          [
+            0.72,
+            5.2
+          ],
+          [
+            1.25,
+            5.2
+          ],
+          [
+            1.78,
+            5.2
+          ],
+          [
+            1.42,
+            4.17
+          ],
+          [
+            1.9,
+            4.17
+          ],
+          [
+            2.32,
+            4.7
+          ]
+        ],
+        "pendant": {
+          "at": [
+            1.6,
+            4.72
+          ],
+          "diameter": 0.3,
+          "bottom": 1.5
         },
-        "note": "Measured in the model from a 1.10 m seated eye height to all four screen corners: every seat, including the chaise, sees the whole screen now that the cubby sits at the stair end (tested on every build). Choose an IPS or OLED panel for the side seats; pull the mount out and swivel it about 20-25 degrees toward the sofa for films."
+        "finish": "muted oak table; fixed oak bench on the wash side, backless oak bench on the stair side and one oak stool that tucks under the table; small woven cane pendant"
       },
-      "projection_into_passage_m": 0,
-      "enclosed_storage_m3": 0.265,
-      "open_display_m3": 0.05,
-      "balustrade_required": false
+      "washScreen": {
+        "tall": [
+          0.15,
+          5.42,
+          1.15,
+          5.48
+        ],
+        "tallTop": 1.888,
+        "solidTo": 0.72,
+        "splashTop": 1.1,
+        "frame": 0.04,
+        "low": [
+          1.15,
+          5.41,
+          2.05,
+          5.45
+        ],
+        "lowTop": 0.95,
+        "caneColour": "#d9bd8c",
+        "note": "Neat separation of the wash area: oak behind the basin line, then a cane panel above a solid oak splash part, then only a low bench back, so 0.65 m stays open beside the user."
+      },
+      "cupboard": {
+        "x": [
+          0.17,
+          1.03
+        ],
+        "y": [
+          3.22,
+          3.96
+        ],
+        "bottom": 0.08,
+        "gapUnderStair": 0.06,
+        "doors": 2,
+        "door": 0.018,
+        "note": "Low cupboard under the lowest part of the flight, with a sloping top."
+      },
+      "tvWall": {
+        "cabinet": [
+          3.1,
+          5.75,
+          4.55,
+          6.1
+        ],
+        "cabinetTop": 0.45,
+        "plinth": 0.08,
+        "drawers": 3,
+        "panel": [
+          3.1,
+          6.075,
+          4.55,
+          6.1
+        ],
+        "panelTop": 1.75,
+        "screen": [
+          3.21,
+          6.01,
+          4.44,
+          6.05
+        ],
+        "screenZ": [
+          0.72,
+          1.43
+        ],
+        "note": "55-inch screen, 1.23 x 0.71 m, on an oak panel fixed to the 220 mm wall of Ensuite 1. Pipes of the ensuite basin run in or on the other side of this wall: agree the fixings and conduits before plastering."
+      },
+      "sofa": {
+        "front": [
+          4.3,
+          1.42,
+          5.78,
+          2.2
+        ],
+        "side": [
+          5.0,
+          2.2,
+          5.78,
+          3.89
+        ],
+        "frontBack": [
+          4.3,
+          1.42,
+          5.62,
+          1.58
+        ],
+        "frontBackTop": 0.74,
+        "sideBack": [
+          5.62,
+          1.42,
+          5.78,
+          3.89
+        ],
+        "sideBackTop": 0.95,
+        "frontArm": [
+          4.3,
+          1.42,
+          4.42,
+          2.2
+        ],
+        "sideArm": [
+          5.0,
+          3.79,
+          5.78,
+          3.89
+        ],
+        "armTop": 0.66,
+        "base": 0.12,
+        "seat": 0.47,
+        "cushionTop": 0.57,
+        "frontSeats": 2,
+        "sideSeats": 3,
+        "note": "Two seats face the TV; their back stays under the +0.75 m sill of the front window. The side run ends just before the north window."
+      },
+      "coffeeTable": {
+        "centre": [
+          4.22,
+          3.0
+        ],
+        "radius": 0.375,
+        "top": 0.4
+      }
     },
     "under_stair_washbasin": {
       "zone_m": [
@@ -7034,16 +7126,8 @@
         1.0,
         1.8
       ],
-      "divider_m": [
-        0.69,
-        5.45,
-        1.04,
-        5.48
-      ],
       "clear_height_m": 1.95,
-      "continuous_run_m": 2.9,
-      "shares_face_plane_with_joinery": true,
-      "services": "The basin no longer backs onto the bedroom cross-wall, so supply and waste run behind the 30 mm backing panel in the dead zone at x = 0.15-0.69 under the landing and turn into that same y = 6.10 wall at the end of the run - a 0.62 m horizontal leg. TO BE COORDINATED WITH THE PLUMBING DESIGN."
+      "services": "Supply and waste run behind the 30 mm backing panel in the dead zone at x = 0.15-0.69 under the landing and turn into that same y = 6.10 wall at the end of the run - a 0.62 m horizontal leg. TO BE COORDINATED WITH THE PLUMBING DESIGN."
     },
     "fitout_layout": {
       "revision": "R20",
@@ -7770,43 +7854,6 @@
           "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90). 24 Dec 2026 (wall thicknesses from the builder plan): now 0.18 m deep and 0.38 m wide; the opening ends at x = 2.85."
         }
       },
-      "dining": {
-        "level": "ground",
-        "table": [
-          4.55,
-          3.75,
-          5.35,
-          5.25
-        ],
-        "tableTop": 0.75,
-        "bench": [
-          5.3,
-          3.75,
-          5.65,
-          5.25
-        ],
-        "benchSeat": 0.45,
-        "pendant": {
-          "at": [
-            4.95,
-            4.5
-          ],
-          "diameter": 0.55,
-          "bottomAboveTable": 0.8,
-          "type": "woven natural-cane globe pendant, warm 2700 K lamp",
-          "control": "own switch on a dimmer"
-        },
-        "finish": "muted oak 1.50 x 0.80 m table for six: a full-length oak window bench and a matching backless oak room-side bench, three seats each, both with oatmeal cushions; woven cane globe pendant centred over the table (15 Dec 2026, replacing the 1.20 x 0.75 m table and two wishbone chairs of 25 Oct)",
-        "clearToRearRouteM": 0.85,
-        "note": "15 Dec 2026, user decision: seat six every day. 23 Dec 2026: the slatted screen of that day is now the cane shelf divider (living.divider). The table ends at y = 5.25, leaving 0.85 m clear to the rear service route at y = 6.10. The room-side bench tucks under the table edge at x = 4.55, so x = 3.25-4.20 (0.95 m) stays open for the front-door route; seated diners still leave about 0.70 m plus the open strip beside the stair.",
-        "roomBench": [
-          4.2,
-          3.75,
-          4.55,
-          5.25
-        ],
-        "seats": 6
-      },
       "windows": {
         "date": "2026-11-07",
         "basis": "User reference photographs (interiors/.source/materials/window-references/): timber-lined windows with horizontal black safety-grill bars, a timber pelmet box concealing the curtain track and floor-length curtains.",
@@ -7852,134 +7899,10 @@
             "f-master (rear wall, relocated)",
             "f-child (north wall)",
             "f-study (front wall)",
-            "g-living (north wall, over the dining bench)"
+            "g-living (north wall)"
           ],
           "note": "7 Nov 2026, user reference photographs: tall three-panel sliding windows. The full-height fixed grill (25 mm bars, 85 mm clear gaps) also serves as the guard for the low first-floor sills. The front living window over the chaise and the kitchen window keep their sizes."
         }
-      },
-      "living": {
-        "level": "ground",
-        "divider": {
-          "box": [
-            4.3,
-            3.53,
-            5.78,
-            3.73
-          ],
-          "height": 2.145,
-          "board": 0.025,
-          "base": {
-            "top": 0.62,
-            "plinth": 0.08,
-            "worktop": 0.03,
-            "doors": {
-              "from": 4.325,
-              "to": 5.105,
-              "count": 4,
-              "thickness": 0.018
-            }
-          },
-          "uprights": [
-            4.3,
-            4.72,
-            5.2,
-            5.755
-          ],
-          "shelves": [
-            1.0,
-            1.38,
-            1.75,
-            2.12
-          ],
-          "cane": [
-            [
-              0,
-              0
-            ],
-            [
-              2,
-              0
-            ],
-            [
-              0,
-              1
-            ],
-            [
-              1,
-              1
-            ],
-            [
-              2,
-              1
-            ],
-            [
-              0,
-              2
-            ],
-            [
-              2,
-              2
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "caneThickness": 0.008,
-          "caneColour": "#d9bd8c",
-          "finish": "open muted-oak shelves on a low oak cabinet with a charcoal plinth; natural cane panels set in the middle of eight of the twelve openings, the other four open",
-          "note": "23 Dec 2026, owner decision: replaces the slatted screen, which left about two thirds of each diner in plain view. Three ideas were compared; the owner chose this one. It hides most of the table from the sofa, does not read as a wall (it stops 0.70 m below the ceiling, four openings stay open) and adds shelves and a cupboard. Cane cells are [column from the south end, row from the bottom]. The opening beside the sofa at eye level was open in the sketch and is closed here, because a third of the diners showed through it with nothing on the shelf. Fixed to the north wall at x = 5.78, so it needs no ceiling bracket. South end at x = 4.30, with the shelves cut at an angle there (endCut), so the end sofa seat still sees the whole TV. Only 0.20 m deep, so not for large dinner plates lying flat. The four cupboard doors are 0.20 m wide so they open clear of the coffee table; the part behind the sofa arm has a fixed panel. Plants, vases and books on the shelves are staging. Joiner to detail the wall fixing.",
-          "endCut": {
-            "frontX": 4.53,
-            "backY": 3.64,
-            "note": "The free end of the shelves is cut at an angle: the front edge starts at x = 4.53, the end post stands on the dining side from y = 3.64. The end sofa seat then sees the whole TV past it."
-          }
-        },
-        "coffeeTable": {
-          "centre": [
-            4.35,
-            2.9
-          ],
-          "radius": 0.375,
-          "top": 0.4,
-          "finish": "round muted oak pedestal table"
-        },
-        "sofa": {
-          "back": [
-            5.62,
-            1.42,
-            5.78,
-            3.5
-          ],
-          "main": [
-            5.12,
-            2.08,
-            5.78,
-            3.5
-          ],
-          "chaise": [
-            4.3,
-            1.42,
-            5.78,
-            2.08
-          ],
-          "arm": [
-            5.12,
-            3.35,
-            5.78,
-            3.5
-          ],
-          "base": 0.12,
-          "seat": 0.47,
-          "cushionTop": 0.57,
-          "backTop": 0.95,
-          "armTop": 0.72,
-          "finish": "oatmeal textured-linen L-shaped corner sofa: three-seat run against the north wall and a backless chaise along the front wall into the northeast corner",
-          "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise. 24 Dec 2026 (wall thicknesses from the builder plan): the front wall of the living room is 220 mm, so the corner starts at y = 1.42. The chaise keeps its 0.66 m depth, the two seats are 0.63 m each and the coffee table stands 0.445 m from the chaise. Table, benches, divider and rear route do not move."
-        },
-        "lighting": "Evening scheme from the accepted 02-living-evening image: dimmable dining pendant, the TV-plinth strip and basin wall light on their own switches, and a switched socket in the window corner for the floor lamp. Ceiling downlights are a separate circuit so they can stay off. The mushroom lamps are cordless and rechargeable; no wiring. Electrical layout to be coordinated.",
-        "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",
-        "note": "Coffee table 0.40 m in front of the sofa; 0.72 m walkway kept beside it."
       },
       "gallerySeat": {
         "date": "2026-12-23",

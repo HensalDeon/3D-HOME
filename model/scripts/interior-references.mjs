@@ -1,7 +1,6 @@
 // Software projection of the actual Three.js model: geometry references, never final photos.
 import {BoxGeometry,Mesh,MeshStandardMaterial,PerspectiveCamera,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
-import {NEW_LAYOUT} from '../src/dining-layout.js';
 import {LEVELS,openingsFor} from '../src/geometry.js';
 import {planBounds} from '../src/plan-bounds.js';
 import {revision} from '../src/revision.js';
@@ -13,10 +12,6 @@ const option=name=>{const i=process.argv.indexOf(name);return i<0?undefined:proc
 const out=pathToFileURL(resolve(option('--output')??'/tmp/hensal-interior-references')+'/');
 await mkdir(out,{recursive:true});
 const views=[
- // Living camera faces the bedroom/ensuite frontage squarely; lens shift includes the TV bay.
- {id:'02-living-wide',level:'ground',eye:[4.9,1.55,1.55],at:[4.9,6.8,1.55],fov:85,shiftX:-230},
- // Overview footprint review; the finished photograph retains its own composition.
- {id:'02-ground-floor-overview-wide',level:'ground',eye:[5.0,2.2,1.55],at:[2.6,5.8,1.3],fov:75},
  // Bedroom 1: level entrance-side camera explains the south-facing bed and primary side window.
  {id:'07-bedroom1-wide',level:'ground',eye:[2.9,7.45,1.5],at:[.8,8.05,1.5],fov:75},
  {id:'07-bedroom1-opposite',level:'ground',eye:[2.75,9.25,1.5],at:[1.5,6.6,1.35],fov:65},
@@ -26,18 +21,18 @@ const views=[
  {id:'10-study-storage',level:'first',eye:[1.75,3.00,1.5],at:[1.65,.50,1.35],fov:78},
  {id:'10-passage-wide',level:'first',eye:[2.65,5.95,1.5],at:[2.65,.75,1.35],fov:70}
 ];
-// 23 Dec 2026: one level camera per inside photograph, for the owner's Gemini run (--set photos). The lens is level,
+// 23 Dec 2026, with the dining under the stair since 24 Dec 2026: one level camera per inside photograph, for the owner's Gemini run (--set photos). The lens is level,
 // so verticals stay vertical; `rise` moves the picture up or down instead of tilting. `lines` adds thin edges to trace.
 const P=(id,level,eye,at,fov,more={})=>({id,level,eye,at:[...at,eye[2]],fov,lines:true,...more});
 // `shut` closes those door leaves (the opening's wall corner), which otherwise stand open into the picture; `cut` leaves out the
 // wall the camera stands behind, given as a plan rectangle, for rooms too small to stand in.
-const FRONT=[3.28,1.2],KITCHEN=[2.05,2.08],BED=[2.2,6.1],CHILD=[3.35,2.405];
+const FRONT=[3.28,1.2],KITCHEN=[2.05,2.08],BED=[2.2,6.1],CHILD=[3.35,2.405],BACK=[4.7,8.32];
 const photos=[
- P('02-living-wide','ground',[5.3,1.47,1.5],[3.844,5.47],66,{shiftX:-90,rise:60}),
- P('02-ground-floor-overview-wide','ground',[5.3,1.45,1.6],[2.75,4.9],72,{shiftX:190,rise:90,shut:[FRONT]}),
- P('03-stair-tv-wide','ground',[5.0,4.65,1.15],[0,4.65],48,{rise:-40}),
- P('04-storage-wide','ground',[4.6,4.35,1.05],[0,4.35],38,{rise:-20}),
- P('05-wash-wide','ground',[3.35,5.5,1.25],[0,5.5],46,{shiftX:170}),
+ P('02-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{shiftX:12,rise:40,shut:[FRONT,BACK]}),
+ P('02-ground-floor-overview-wide','ground',[3.4,5.5,1.5],[5.0,1.8],72,{rise:80,shut:[FRONT]}),
+ P('03-stair-tv-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),
+ P('04-storage-wide','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20,shut:[BACK]}),
+ P('05-wash-wide','ground',[3.0,5.75,1.45],[.7,5.7],52,{rise:70}),
  P('06-kitchen-wide','ground',[.92,1.3,1.5],[3.1,1.0],72,{rise:90}),
  P('06-kitchen-opposite','ground',[2.78,1.71,1.5],[.3,1.12],68,{shiftX:-130,rise:70,shut:[KITCHEN]}),
  P('06-kitchen-detail','ground',[1.2,1.15,1.4],[3.1,.96],51,{rise:90}),
@@ -54,25 +49,12 @@ const photos=[
  P('11-bathroom1-wide','ground',[1.95,6.75,1.5],[4.4,7.3],51,{shiftX:-62,rise:160,shut:[BED],cut:[2.95,5.9,3.3,9.8]}),
  P('12-bathroom2-wide','first',[1.95,6.75,1.5],[4.4,7.3],51,{shiftX:-62,rise:160,shut:[BED],cut:[2.95,5.9,3.3,9.8]}),
  P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.30]}),
- P('16-dining-wide','ground',[3.35,5.8,1.5],[5.1,4.1],66,{rise:110}),
-];
-// 24 Dec 2026: --set new-layout draws the new layout (dining-layout.js) from the cameras of the photographs it changes. Three old
-// cameras would now show nearly the same picture, so 02-ground-floor-overview-wide looks back to the sofa and the front door, and
-// 04-storage-wide shows the TV wall. --set photos --layout new compares the old cameras.
-const layout=option('--set')==='new-layout'||option('--layout')==='new'?NEW_LAYOUT:null;
-const REAR=openingsFor('ground',NEW_LAYOUT).filter(o=>o.kind==='door'&&o.axis==='h').sort((a,b)=>b.y-a.y)[0],BACK=[REAR.x,REAR.y];
-if(option('--set')==='new-layout')views.splice(0,views.length,
- P('02-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{shiftX:12,rise:40,shut:[FRONT,BACK]}),
- P('02-ground-floor-overview-wide','ground',[3.4,5.5,1.5],[5.0,1.8],72,{rise:80,shut:[FRONT]}),
- P('03-stair-tv-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),
- P('04-storage-wide','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20,shut:[BACK]}),
- P('05-wash-wide','ground',[3.0,5.75,1.45],[.7,5.7],52,{rise:70}),
  P('16-dining-wide','ground',[3.1,3.3,1.5],[.9,5.5],66,{rise:170}),
- ...photos.filter(v=>['06-kitchen-wide','07-bedroom1-opposite'].includes(v.id)));
+];
 if(option('--set')==='photos')views.splice(0,views.length,...photos);
 const selectedViews=views.filter(v=>!option('--view')||v.id===option('--view'));
 if(!selectedViews.length)throw new Error('Unknown --view; use one of: '+views.map(v=>v.id).join(', '));
-const h=createHouse({layout});h.root.updateMatrixWorld(true,true);
+const h=createHouse();h.root.updateMatrixWorld(true,true);
 const W=1536,H=1024;
 function clip(poly){
  const result=[];
@@ -84,7 +66,7 @@ function clip(poly){
  return result;
 }
 const hashes={};
-for(const n of ['house.js','geometry.js','storage-layout.json','storage-joinery.js','plan-data.json','structural-frame.json','under-stair-layout.json','stair-passage-layout.json','revision.js'])hashes[n]=createHash('sha256').update(await readFile(new URL('../src/'+n,import.meta.url))).digest('hex');
+for(const n of ['house.js','geometry.js','storage-layout.json','storage-joinery.js','plan-data.json','structural-frame.json','under-stair-layout.json','stair-passage-layout.json','dining-layout.json','fitout-layout.json','ground-lights.json','revision.js'])hashes[n]=createHash('sha256').update(await readFile(new URL('../src/'+n,import.meta.url))).digest('hex');
 for(const view of views.filter(v=>!option('--view')||v.id===option('--view'))){
  const camera=new PerspectiveCamera(view.fov,W/H,.05,100);
  if(view.shiftX||view.rise)camera.setViewOffset(W,H,view.shiftX??0,view.rise??0,W,H);
@@ -94,7 +76,7 @@ for(const view of views.filter(v=>!option('--view')||v.id===option('--view'))){
  // Close the named doors: hide the open leaf with its handle, and put a leaf in the frame.
  const hidden=new Set(),added=[],z0=LEVELS[view.level],inside=(b,r)=>b[0]>=r[0]&&b[1]>=r[1]&&b[3]<=r[2]&&b[4]<=r[3];
  for(const [dx,dy] of view.shut??[]){
-  const d=openingsFor(view.level,layout).find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.x-dx)<.01&&Math.abs(o.y-dy)<.01),hx=d.hinge==='lo'?d.x:d.x+d.w,hy=d.swing>0?d.y+d.t:d.y;
+  const d=openingsFor(view.level).find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.x-dx)<.01&&Math.abs(o.y-dy)<.01),hx=d.hinge==='lo'?d.x:d.x+d.w,hy=d.swing>0?d.y+d.t:d.y;
   const zone=d.flat?[hx-d.w-.02,hy+d.swing*.12-.02,hx+.02,hy+.02]:[hx-.12,Math.min(hy,hy+d.swing*d.w)-.02,hx+.12,Math.max(hy,hy+d.swing*d.w)+.02];let n=0;
   h.levels[view.level].traverse(o=>{if(o.isMesh&&inside(planBounds(o),zone)&&planBounds(o)[2]>z0-.001){hidden.add(o);n++;}});if(!n)throw Error(view.id+': no door leaf at '+dx);
   const leaf=(x0,y0,x1,y1,b,t,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,t-b,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(h.V((x0+x1)/2,z0+(b+t)/2,(y0+y1)/2));h.levels[view.level].add(o);added.push(o);};

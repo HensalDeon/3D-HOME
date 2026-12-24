@@ -1,12 +1,11 @@
 // Flat renders of the outside of the real model, for the exterior, balcony and terrace photographs. Geometry references, never final photos.
-// Run in model/: node scripts/exterior-references.mjs --out dir [--view id | --photos] [--layout new]. Verticals stay vertical (shift lens).
+// Run in model/: node scripts/exterior-references.mjs --out dir [--view id | --photos]. Verticals stay vertical (shift lens).
 // Until 24 Dec 2026 this was exterior-v2-guides.mjs, run with --v1 (Git 0eb559c).
 import {Box3,BoxGeometry,Matrix4,Mesh,MeshStandardMaterial,PerspectiveCamera,Vector3} from 'three';
 import {writeFile,mkdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {createHouse} from '../src/house.js';
 import {planBounds} from '../src/plan-bounds.js';
-import {NEW_LAYOUT} from '../src/dining-layout.js';
 import {openingsFor} from '../src/geometry.js';
 import fitout from '../src/fitout-layout.json' with {type:'json'};
 const opt=n=>{const i=process.argv.indexOf(n);return i<0?undefined:process.argv[i+1];};
@@ -44,7 +43,7 @@ const TRUE=[
 const photos=process.argv.includes('--photos');
 // Doors are drawn shut.
 const plain=VIEWS.some(v=>v.plain&&v.id===opt('--view'));
-const house=createHouse({layout:opt('--layout')==='new'?NEW_LAYOUT:null});
+const house=createHouse();
 {const {root}=house,gone=[];root.remove(house.structuralFrame,house.dimensions);root.updateMatrixWorld(true);
  const add=(x0,y0,z0,x1,y1,z1,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,z1-z0,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(house.V((x0+x1)/2,(z0+z1)/2,(y0+y1)/2));root.add(o);};
  const inside=(b,a)=>b[0]>=a[0]&&b[1]>=a[1]&&b[2]>=a[2]&&b[3]<=a[3]&&b[4]<=a[4]&&b[5]<=a[5];

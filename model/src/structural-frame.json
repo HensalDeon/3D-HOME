@@ -611,7 +611,7 @@
         6.1
       ],
       "within": "over the retained 150 mm finished stair-side partition line, spanning between the grid 3 and grid 4 beams",
-      "note": "FLOOR-SLAB TRIMMER ZONE - TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER R10 removes the partition below it between y = 3.20 and y = 5.20 for the built-in TV unit and retains a plastered header from +2.10 m to the slab, hung off this zone."
+      "note": "FLOOR-SLAB TRIMMER ZONE - TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER R10 removes the partition below it between y = 3.20 and y = 5.20 and retains a plastered header from +2.10 m to the slab, hung off this zone."
     },
     {
       "id": "stair-arrival-ground",
@@ -683,7 +683,7 @@
     "No column falls inside the living, dining, kitchen or any bedroom floor area.",
     "Foundations, plinth beams and the ground-slab build-up are not shown and are entirely for the engineer.",
     "The staircase follows the R6 conceptual waist-slab system, with R9's riser shift; the grid 4 beam between A4 and B4 is its landing beam line, now carrying the landing at riser 12 instead of riser 9.",
-    "R10 adds no member. It removes the lower 2.10 m of the 150 mm finished stair-side partition between y = 3.20 and y = 5.20 for the built-in TV unit and retains it above as a plastered header; the stair-side trimmer zone already spans that whole wall line at the first-floor slab. R10 also closes the first-floor slab over the arrival landing R9 extended to y = 4.20 (see slabs.openings.stairwell.exceptNote).",
+    "R10 adds no member. It removes the lower 2.10 m of the 150 mm finished stair-side partition between y = 3.20 and y = 5.20 and retains it above as a plastered header; the stair-side trimmer zone already spans that whole wall line at the first-floor slab. R10 also closes the first-floor slab over the arrival landing R9 extended to y = 4.20 (see slabs.openings.stairwell.exceptNote).",
     "24 Dec 2026: the rear cross wall is y = 8.32-8.50, 180 mm. Recheck the rear cross-beam, grid B, piers and the heavier walls against the final finished faces. The separate indicative frame can project beyond the walls and is not a construction design.",
     "23 Dec 2026: the first-to-roof stair starts with a suspended corner landing at riser 3 beside the grid 3 beam, over a cut in the first-floor slab, and its roof trimmer moves to y = 4.20. No beam or column moves; the engineer must design the landing support and the trimmed slab edges.",
     "24 Dec 2026: the thicker walls taken from the builder plan are heavier than the 150 mm partitions they replace. Slabs, beams and foundations must be designed for them, and the first-floor walls stand on the ground-floor wall lines."
