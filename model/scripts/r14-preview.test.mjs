@@ -6,6 +6,8 @@ import {revision} from '../src/revision.js';
 import {TV_PREVIEW as t} from '../src/tv-joinery-preview.js';
 import {stairLandingSlabs,STAIR_STRUCTURE} from '../src/geometry.js';
 import layout from '../src/under-stair-layout.json' with {type:'json'};
+// 24 Dec 2026: the basin tap ran up behind the mirror and showed as a floating dot in the photographs' guides.
+test('the basin tap stays below its mirror',()=>{const {tap,mirrorFrame:m}=layout.wash.finish;assert.ok(tap.z[1]<m.z[0]&&tap.z[1]-tap.z[0]>=.1,`tap top ${tap.z[1]}, mirror frame from ${m.z[0]}`);});
 const h=createHouse(),g=h.root.getObjectByName('R14 fitted TV joinery under the lower flight');
 const profile=g.userData.preview.profile,stairs=h.levels.ground.getObjectByName('stairs');
 // The soffit is the structural group only, on the same rule the joinery itself is set out from:

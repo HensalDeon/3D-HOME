@@ -50,8 +50,8 @@ export function addLivingWithTvWall({parent,z,box,soft,cylinder,materials}){
  for(const b of [o.front,o.side])soft(sf,...b,z+o.base,z+o.seat,materials.fabric,.04).name='sofa base';
  soft(sf,...o.frontBack,z+o.seat-.07,z+o.frontBackTop,materials.fabric,.05).name='sofa front back';soft(sf,...o.sideBack,z+o.seat-.07,z+o.sideBackTop,materials.fabric,.06).name='sofa side back';
  for(const b of [o.frontArm,o.sideArm])soft(sf,...b,z+o.seat-.07,z+o.armTop,materials.fabric,.045).name='sofa arm';
- {const a=o.frontArm[2],n=(o.sideBack[0]-a)/o.frontSeats;for(let i=0;i<o.frontSeats;i++)soft(sf,a+i*n+.01,o.frontBack[3],a+(i+1)*n-.01,o.front[3]-.02,z+o.seat,z+o.cushionTop,materials.linen,.05).name='sofa front cushion';}
- {const a=o.side[1],n=(o.sideArm[1]-a)/o.sideSeats;for(let i=0;i<o.sideSeats;i++)soft(sf,o.side[0]+.02,a+i*n+.01,o.sideBack[0],a+(i+1)*n-.01,z+o.seat,z+o.cushionTop,materials.linen,.05).name='sofa side cushion';}
+ {const a=o.frontArm[2],n=(o.sideBack[0]-a)/o.frontSeats;for(let i=0;i<o.frontSeats;i++)soft(sf,a+i*n+.01,o.frontBack[3],a+(i+1)*n-.01,o.front[3]-.02,z+o.seat-.04,z+o.cushionTop,materials.linen,.05).name='sofa front cushion';}
+ {const a=o.side[1],n=(o.sideArm[1]-a)/o.sideSeats;for(let i=0;i<o.sideSeats;i++)soft(sf,o.side[0]+.02,a+i*n+.01,o.sideBack[0],a+(i+1)*n-.01,z+o.seat-.04,z+o.cushionTop,materials.linen,.05).name='sofa side cushion';}
  const c=data.coffeeTable,l=group(parent,'Round coffee table');
  cylinder(l,...c.centre,z+c.top-.04,z+c.top,c.radius,oak,32);cylinder(l,...c.centre,z,z+c.top-.04,c.radius*.55,oak,32);
  return g;

@@ -1,8 +1,8 @@
 # Interior image register
 
-## Photos the new layout puts out of date · 24 December 2026
+## Photos changed for the new layout · complete, 24 December 2026
 
-The owner approved the new layout ([plans](../drawings/new-layout/README.md)). Every photo's camera was drawn in both layouts and compared. These ten change; all others stay valid.
+The owner approved the new layout ([plans](../drawings/new-layout/README.md)). Every photo's camera was drawn in both layouts and compared. These ten change; all others stay valid. The folders are in [new-layout-2026-12-24](.source/geometry/new-layout-2026-12-24/HOW-TO.txt). Two cameras are new, because the old ones would nearly repeat 02-living-wide and 03: 02-ground-floor-overview-wide looks back to the sofa, front door and kitchen, and 04-storage-wide shows the TV wall.
 
 | Photo | What changes |
 |---|---|
@@ -15,6 +15,23 @@ The owner approved the new layout ([plans](../drawings/new-layout/README.md)). E
 | 07-bedroom1-opposite | Small: a corner of the table and stool shows through the bedroom door |
 
 In 01 and 19 the only difference is behind the sit-out window's curtain, so they stay.
+
+### Placed, 24 December 2026
+
+All ten are in. The earlier photos are in Git at `d7f123d`. Six were retouched by hand ([retouch.py](.source/geometry/new-layout-2026-12-24/retouch.py)); Gemini's own pictures of those six are kept as `image.png` in their folders. Photo 21 needed no Gemini run and has the owner's yes.
+
+| View | Visual review |
+|---|---|
+| [02-living-wide.png](images/02-living-wide.png) | Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out. |
+| [02-living-evening.png](images/02-living-evening.png) | Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step. |
+| [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal. |
+| [03-stair-tv-wide.png](images/03-stair-tv-wide.png) | Matches its render. The dining under the stair from the front: table, long bench with its back, short bench, stool, low cupboard, small south window, cane panel and basin. No retouching. |
+| [04-storage-wide.png](images/04-storage-wide.png) | Matches its render. New camera: the TV wall with its oak panel and three-front cabinet, beside the bedroom door. Retouched by hand after the run: a white mark and a dark dot taken off the walls. The door closer on the rear door is staging. |
+| [05-wash-wide.png](images/05-wash-wide.png) | Matches its render. The basin in its old place, now with its short tap, beside the oak and cane panel and the bench back. Retouched by hand after the run: a door line taken off the plain side of the low cupboard. The towel is staging. |
+| [16-dining-wide.png](images/16-dining-wide.png) | Matches its render. The dining seen from beside the stair, with the cane lamp, small south window, low cupboard and Bedroom 1 through its door. No retouching. |
+| [06-kitchen-wide.png](images/06-kitchen-wide.png) | Matches its render. The kitchen as before; the open door now shows the sofa, round table and living window. No retouching. The bolster on the sofa is staging. |
+| [07-bedroom1-opposite.png](images/07-bedroom1-opposite.png) | Matches its render. The bedroom as before; the table corner and stool show through the door. Retouched by hand after the run: a second kitchen tap in the distance taken out. |
+| [21-exterior-south-parking-wide.png](images/21-exterior-south-parking-wide.png) | The accepted photograph with one change: the new layout's small south window and its charcoal hood, below and behind the stair window. Added by hand from the photograph's own hood and window, scaled to the model's outline; nothing else changed. |
 
 ## Wall thicknesses changed in the model · 24 December 2026
 

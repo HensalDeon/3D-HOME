@@ -56,16 +56,19 @@ const photos=[
  P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.30]}),
  P('16-dining-wide','ground',[3.35,5.8,1.5],[5.1,4.1],66,{rise:110}),
 ];
-// 24 Dec 2026: --set new-layout draws the second interior layout (dining-layout.js) from its own cameras; --set photos --layout new
-// draws it from the photographs' cameras.
+// 24 Dec 2026: --set new-layout draws the new layout (dining-layout.js) from the cameras of the photographs it changes. Three old
+// cameras would now show nearly the same picture, so 02-ground-floor-overview-wide looks back to the sofa and the front door, and
+// 04-storage-wide shows the TV wall. --set photos --layout new compares the old cameras.
 const layout=option('--set')==='new-layout'||option('--layout')==='new'?NEW_LAYOUT:null;
+const REAR=openingsFor('ground',NEW_LAYOUT).filter(o=>o.kind==='door'&&o.axis==='h').sort((a,b)=>b.y-a.y)[0],BACK=[REAR.x,REAR.y];
 if(option('--set')==='new-layout')views.splice(0,views.length,
- P('new-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{rise:40,shut:[FRONT]}),
- P('new-tv-wall','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20}),
- P('new-dining-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),
- P('new-dining-wash','ground',[3.1,3.3,1.5],[.9,5.5],66,{rise:80}),
- P('new-wash','ground',[3.0,5.75,1.45],[.7,5.7],52,{rise:70}),
- P('new-sofa','ground',[3.4,5.5,1.5],[5.0,1.8],72,{rise:80,shut:[FRONT]}));
+ P('02-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{shiftX:12,rise:40,shut:[FRONT,BACK]}),
+ P('02-ground-floor-overview-wide','ground',[3.4,5.5,1.5],[5.0,1.8],72,{rise:80,shut:[FRONT]}),
+ P('03-stair-tv-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),
+ P('04-storage-wide','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20,shut:[BACK]}),
+ P('05-wash-wide','ground',[3.0,5.75,1.45],[.7,5.7],52,{rise:70}),
+ P('16-dining-wide','ground',[3.1,3.3,1.5],[.9,5.5],66,{rise:170}),
+ ...photos.filter(v=>['06-kitchen-wide','07-bedroom1-opposite'].includes(v.id)));
 if(option('--set')==='photos')views.splice(0,views.length,...photos);
 const selectedViews=views.filter(v=>!option('--view')||v.id===option('--view'));
 if(!selectedViews.length)throw new Error('Unknown --view; use one of: '+views.map(v=>v.id).join(', '));
@@ -95,7 +98,7 @@ for(const view of views.filter(v=>!option('--view')||v.id===option('--view'))){
   const zone=d.flat?[hx-d.w-.02,hy+d.swing*.12-.02,hx+.02,hy+.02]:[hx-.12,Math.min(hy,hy+d.swing*d.w)-.02,hx+.12,Math.max(hy,hy+d.swing*d.w)+.02];let n=0;
   h.levels[view.level].traverse(o=>{if(o.isMesh&&inside(planBounds(o),zone)&&planBounds(o)[2]>z0-.001){hidden.add(o);n++;}});if(!n)throw Error(view.id+': no door leaf at '+dx);
   const leaf=(x0,y0,x1,y1,b,t,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,t-b,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(h.V((x0+x1)/2,z0+(b+t)/2,(y0+y1)/2));h.levels[view.level].add(o);added.push(o);};
-  const y=d.y+d.t/2;leaf(d.x+.04,y-.02,d.x+d.w-.04,y+.02,.005,d.height-.045,'#b39670');
+  const y=d.y+d.t/2;leaf(d.x+.04,y-.02,d.x+d.w-.04,y+.02,.005,d.height-.045,d.y>8&&view.level==='ground'?'#3b3d3f':'#b39670');
   const kx=d.hinge==='lo'?d.x+d.w-.16:d.x+.06;leaf(kx,y-.06,kx+.10,y+.06,1.0,1.025,'#1e2220');
  }
  h.root.updateMatrixWorld(true);
@@ -118,7 +121,7 @@ for(const view of views.filter(v=>!option('--view')||v.id===option('--view'))){
    // One number per surface for the traced lines. Flat pieces of one colour in one plane count as one surface (a wall built
    // from several blocks has no joints); cupboard doors stay separate, and a round piece (many small faces) is one surface.
    const wn=normal.clone().transformDirection(camera.matrixWorld),ax=[Math.abs(wn.x),Math.abs(wn.y),Math.abs(wn.z)],face=ix.length>600?0:ax[1]>.9?1:ax[0]>.9?2:ax[2]>.9?3:4,a0=o.geometry.attributes.position,w0=face&&Math.max(...ax)>.9999?new Vector3().fromBufferAttribute(a0,ix[i]).applyMatrix4(o.matrixWorld).dot(face===1?new Vector3(0,1,0):face===2?new Vector3(1,0,0):new Vector3(0,0,1)):null;
-   const door=/door$/.test(o.name),label=door||w0===null?`${count}/${face}`:`${o.material.uuid}/${face}/${Math.round(w0*250)}`;
+   const door=/(door|drawer)$/.test(o.name),label=door||w0===null?`${count}/${face}`:`${o.material.uuid}/${face}/${Math.round(w0*250)}`;
    if(!surfaces.has(label))surfaces.set(label,(surfaces.size+1)*16+(door?8:0)+face);
    tris.push({depth,points,color,rgb:[hex>>16,(hex>>8)&255,hex&255],key:surfaces.get(label),shower:o.material.transparent&&o.name==='shower glass',opacity:o.material.transparent?o.material.opacity:1});
   }

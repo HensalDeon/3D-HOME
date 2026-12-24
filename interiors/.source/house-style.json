@@ -54,14 +54,14 @@
     {
       "file": "images/06-kitchen-wide.png",
       "group": "Kitchen",
-      "role": "Traced from a render of the model; every main outline lies on it. Door folded flat at the left, longer sink run with its angled end, slim full-height cupboard with one pull, and the shelf divider beyond the doorway.",
-      "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e",
+      "role": "Matches its render. The kitchen as before; the open door now shows the sofa, round table and living window. No retouching. The bolster on the sofa is staging.",
+      "sha256": "ab49fec2ec24716251298a315e3448c1a71e04a668c39a5c428efc0dd98a44d7",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Kitchen floor now has pale sandy soft-matte stone-look tiles, low mineral variation and diffuse sun patches without cabinet/window reflections or glare streaks. Honed counters/backsplash, cabinetry, lofts, slanted hood, hob, sink, door/window and cotton runner visually retained.",
       "appliance_revision": "2026-10-24-kitchen-solid-hood-fridge",
       "appliance_role": "Thin hood replaced with a solid matte-charcoal inclined canopy and rectangular chimney, horizontal brushed-stainless underside, two baffle-filter panels and two small warm round lights. Source hob retained with only subtle local LED illumination. Original framing/pixel dimensions preserved; every pixel outside the hood/light masks is identical to the source.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/06-kitchen-detail.png",
@@ -84,12 +84,12 @@
     {
       "file": "images/16-dining-wide.png",
       "group": "Dining",
-      "role": "Traced from a render of the model; every main outline lies on it. Table with two backless benches, cane shelf divider and the living window beyond. Retouched by hand after the run: the window posts, drawn in oak, are charcoal, and the frame leg outside the living window is charcoal instead of white.",
-      "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae",
+      "role": "Matches its render. The dining seen from beside the stair, with the cane lamp, small south window, low cupboard and Bedroom 1 through its door. No retouching.",
+      "sha256": "148586ffddc4dce86f9a871a951f5bb72473f1892cfbe1d995c660e078ebb167",
       "floor_revision": "2026-10-24-common-stone-matte-floor",
       "floor_role": "Dining floor now reads matte without the previous bright window/furniture reflections, matching the living material. Two near-side chairs, cushioned bench, table, artwork, linen pendant, window and door visually retained. Native imagegen export is 1532 x 1026 rather than source 1531 x 1027; no external resize or crop was applied.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/07-bedroom1-wide.png",
@@ -108,12 +108,12 @@
     {
       "file": "images/07-bedroom1-opposite.png",
       "group": "Bedroom 1",
-      "role": "Traced from a render of the model; every main outline lies on it. Sliding ensuite door, open bedroom door with the kitchen beyond, and the six-door wardrobe. The coat and its hooks are staging.",
-      "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685",
+      "role": "Matches its render. The bedroom as before; the table corner and stool show through the door. Retouched by hand after the run: a second kitchen tap in the distance taken out.",
+      "sha256": "149e2d8d58bf1667dbad810ddd531a23d6fc663e44d9e902d017bfd10fe25410",
       "revision": "R18",
       "floor_revision": "2026-10-24-bedroom-matte-floor",
       "floor_role": "Bedroom floor matched to the light natural-oak matte reference, with soft diffuse sunlight. A slim flush transition separates bedroom planks from large pale sandy stone tiles in the passage and distant rooms. Wardrobe, wall peg rail/shirt, bed, curtains, doors and original camera visually retained.",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/08-bedroom2-wide.png",
@@ -248,28 +248,28 @@
     {
       "file": "images/02-living-wide.png",
       "group": "Living",
-      "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
-      "role": "Traced from a render of the model; every main outline lies on it. Cane shelf divider with its angled free end, TV wall under the stair, basin and bedroom door. Retouched by hand after the run: the middle bay of the third row, drawn open, was closed with cane.",
+      "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
+      "role": "Matches its render. The new layout from the sofa corner: dining for six under the stair, 55-inch TV on the bathroom wall, open floor and the shut rear door. Retouched by hand after the run: five extra stair bars taken out.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/02-ground-floor-overview-wide.png",
       "group": "Living",
-      "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc",
-      "role": "Traced from a render of the model; every main outline lies on it. The whole ground floor from the sofa corner: stair and TV wall, basin, bedroom door and the cane shelf divider. This is the first try of 23 Dec 2026. Retouched by hand after the run: the left and right bays of the third row, drawn open, were closed with cane, and the curtain box over the dining window, drawn as an open shelf, is a solid oak box.",
+      "sha256": "208ac9cbc4f0523a2d72e923d9c8ff3a765bd3a86a7ae4a11b57b3eb32ce2b0e",
+      "role": "Matches its render. New camera: looking back to the L sofa with five seats, both living windows, the front door and the kitchen. Retouched by hand after the run: the porch screen and window hood outside, drawn pale grey, are charcoal.",
       "styling_revision": "2026-10-25-video-inspired-styling",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/02-living-evening.png",
       "group": "Living",
-      "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
-      "role": "Traced from a render of the model; every main outline lies on it. The same view after dark: warm lamps, blue dusk in the window and the cane grid as designed. Retouched by hand after the run: the corner stair post now stops on the upper tread.",
+      "sha256": "2abcfd02c3abb4df46ecf58b9bb8a7838f0d6a251f733250882348c473b26891",
+      "role": "Matches its render. The same view after dark, with the cane lamp lit over the table. Retouched by hand after the run: five extra stair bars and a third corner bar taken out, and the corner post now stops on its own step.",
       "styling_revision": "2026-10-25-video-inspired-styling",
       "variant_of": "images/02-living-wide.png",
       "role_scope": "Evening lighting example; daytime kitchen/detail remain house material authorities.",
-      "presentation_revision": "one-look-2026-12-23"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/19-exterior-front-wide.png",
@@ -282,10 +282,10 @@
     {
       "file": "images/21-exterior-south-parking-wide.png",
       "group": "Exterior",
-      "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d",
-      "role": "The front corner at the true proportions: narrow front, stacked stair windows with hoods, car strip and solid front roof parapet, at a blue dusk.",
+      "sha256": "7e2833771281387dd48dcadf34d4bca73d8ef9b5717aee0c8851f0049b5ab7ae",
+      "role": "The accepted photograph with one change: the new layout's small south window and its charcoal hood, below and behind the stair window. Added by hand from the photograph's own hood and window, scaled to the model's outline; nothing else changed.",
       "cladding_revision": "2026-10-25-upper-right-strip-restored",
-      "presentation_revision": "2026-12-23-front-true-width"
+      "presentation_revision": "new-layout-2026-12-24"
     },
     {
       "file": "images/20-exterior-rear-backyard-wide.png",
@@ -315,7 +315,7 @@
   },
   "living_slatted_screen_reference": {
     "path": "images/02-living-wide.png",
-    "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33",
+    "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5",
     "size": [
       1536,
       1024

@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-24",
+ "request": "Owner: approved the new layout (dining under the stair) and asked for its photographs.",
+ "method": "Owner runs each PROMPT.txt in the free Gemini web app with only model-view.png attached.",
+ "cameras": "model/scripts/interior-references.mjs --set new-layout; model/scripts/exterior-references.mjs --layout new --view 21-true-proportions",
+ "layout_sha256": "ca40d86d06ca5dbf3ede7aed182c473ef1698bb4a99629970ad24faa43fe4e3a",
+ "views": {
+  "02-living-wide.png": {
+   "guide_sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
+   "prompt_sha256": "45ed9456ae0eb8d1482d8ac1a665111b9142aeb245851889606e5c0f49e99776",
+   "status": "placed"
+  },
+  "02-living-evening.png": {
+   "guide_sha256": "125275dd2d5b04e6d18ec9e4f721ae019adf3fb60e2394470225ef624bd38944",
+   "prompt_sha256": "b7f16e2b578e8c5b2509eea4175c3d7744bc6b9e6a484f10a9350900341e580b",
+   "status": "placed"
+  },
+  "02-ground-floor-overview-wide.png": {
+   "guide_sha256": "10e2234fced9391ccd0bddcd86d7d85061ea1ac7b28426960ce7235096f27893",
+   "prompt_sha256": "67ee8c62ea159ddc73e2cdc882185ea7985cd7bb8a20ddeb92cb9d8a3edbee9d",
+   "status": "placed"
+  },
+  "03-stair-tv-wide.png": {
+   "guide_sha256": "87ac518f0ec4ad75779b6ce0516f2b72b9e33f1e7e3a9d77df8aa8d80c561002",
+   "prompt_sha256": "3deb93c670d5a4ba1b18c4c250dedf6a16325a7d52d5ccbc534e16fe255ebe9f",
+   "status": "placed"
+  },
+  "04-storage-wide.png": {
+   "guide_sha256": "6791c7fef1b21e881083ca0cec530eda1e3fb47201266187723607732d1349ce",
+   "prompt_sha256": "6ffea387b8411ea4668c99109ca28cee2794ac8f8a49fad76508538c1b0eb131",
+   "status": "placed"
+  },
+  "05-wash-wide.png": {
+   "guide_sha256": "6e8e026f1e2ba4685dbe4e25143f77ebc736f7ceda9cfb0414990729e308d157",
+   "prompt_sha256": "b1d3b2dfb5455cce2c42783d37bf8cf7c62f8bae2f3a3b4cb669985aefaacfc1",
+   "status": "placed"
+  },
+  "16-dining-wide.png": {
+   "guide_sha256": "7b3999de0119d93177c76b5e989446698fc2016de1cf26124a26baff5bb59766",
+   "prompt_sha256": "3600314ad427fe3c43423c455996b4a32dd04780e7bee7283763ace5f4cd8ac7",
+   "status": "placed"
+  },
+  "06-kitchen-wide.png": {
+   "guide_sha256": "a0898226256390690b54d812e713e28bea9aa698935760ac2f618ce731e63949",
+   "prompt_sha256": "a060b0dc84f8a45d8b762fa51ba10b9adc1a7e13007ffe06fa583e046104a8c9",
+   "status": "placed"
+  },
+  "07-bedroom1-opposite.png": {
+   "guide_sha256": "8bef7493e315b7e60eebbff2d4969d0f5f1f4014beeed8e5ab237ad3c5347fff",
+   "prompt_sha256": "0180871e398de85f2eeba1c378026b4fd78e56c546cee671f5f21dc52906064a",
+   "status": "placed"
+  },
+  "21-exterior-south-parking-wide.png": {
+   "status": "placed",
+   "method": "No Gemini run. The photograph's own hood and window, scaled to the outline in model-view.png, were added by hand as the new small window; nothing else changed.",
+   "picture_sha256": "7e2833771281387dd48dcadf34d4bca73d8ef9b5717aee0c8851f0049b5ab7ae"
+  }
+ }
+}

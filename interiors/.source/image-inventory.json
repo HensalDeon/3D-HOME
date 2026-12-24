@@ -13,23 +13,23 @@
       1248,
       832
     ],
-    "sha256": "aa506cbe330c3a88e472926b630b5be5b85231b5cc27ce540eec543d57050ccc"
+    "sha256": "208ac9cbc4f0523a2d72e923d9c8ff3a765bd3a86a7ae4a11b57b3eb32ce2b0e"
   },
   {
     "file": "02-living-evening.png",
-    "sha256": "d37dd7ea6e2e285c0b7a4e32d50f7103892abf83133f08071a762660ce99ba8d",
+    "sha256": "2abcfd02c3abb4df46ecf58b9bb8a7838f0d6a251f733250882348c473b26891",
     "size": [
-      2496,
-      1664
+      1248,
+      832
     ]
   },
   {
     "file": "02-living-wide.png",
     "size": [
-      2496,
-      1664
+      1248,
+      832
     ],
-    "sha256": "a78c05b66836a23e62538f57dabd695b06e2f267a535703f88da9b604db83a33"
+    "sha256": "0e6e3dde3a14b067c548eff4ce594e2adcf767ef9c0245a436bfe3259f4320b5"
   },
   {
     "file": "03-stair-tv-wide.png",
@@ -37,7 +37,7 @@
       1248,
       832
     ],
-    "sha256": "b681e8bde133930337c1f9f76a4f9649b5be0f9798f0cef433f3731b7721c800"
+    "sha256": "573c16c15f36c5a31469a50aef346ded76571e692d5d5f2b13736a34386795ba"
   },
   {
     "file": "04-storage-wide.png",
@@ -45,15 +45,15 @@
       1248,
       832
     ],
-    "sha256": "461096f566b1f0de12e5d93c909c3f8fce18ede9c3779db028c28efd026c8b2a"
+    "sha256": "f50f4867760ba1bfc3deaa6e67956be76ed8c2f0f19755415c710e8e39302ea7"
   },
   {
     "file": "05-wash-wide.png",
     "size": [
-      1248,
-      832
+      2496,
+      1664
     ],
-    "sha256": "852f97b3b45ac70d671a21c92b1485cb68df9bb7d0a6cc46d31b28493bf14ac5"
+    "sha256": "eeb1748d8061af652bcd062dd18ffa11aefdf7fa45fa721244e46f4e12d13e90"
   },
   {
     "file": "06-kitchen-detail.png",
@@ -77,7 +77,7 @@
       2496,
       1664
     ],
-    "sha256": "65a20c15bdc013d6620342725261339b02436a0febafa6c064695ee35c6a162e"
+    "sha256": "ab49fec2ec24716251298a315e3448c1a71e04a668c39a5c428efc0dd98a44d7"
   },
   {
     "file": "07-bedroom1-detail.png",
@@ -90,10 +90,10 @@
   {
     "file": "07-bedroom1-opposite.png",
     "size": [
-      2496,
-      1664
+      1248,
+      832
     ],
-    "sha256": "6b3d0642b41cb050038fb20995bc9c628ace64c082ca57918f05ea9f27d54685"
+    "sha256": "149e2d8d58bf1667dbad810ddd531a23d6fc663e44d9e902d017bfd10fe25410"
   },
   {
     "file": "07-bedroom1-wide.png",
@@ -238,10 +238,10 @@
   {
     "file": "16-dining-wide.png",
     "size": [
-      1248,
-      832
+      2496,
+      1664
     ],
-    "sha256": "97d2da86d4197966868e0c6fbc2d848c94635778e1bb95911b77e711805461ae"
+    "sha256": "148586ffddc4dce86f9a871a951f5bb72473f1892cfbe1d995c660e078ebb167"
   },
   {
     "file": "17-front-gallery-wide.png",
@@ -281,7 +281,7 @@
       1344,
       756
     ],
-    "sha256": "216a32c8f37e11fba8cc32d4ed37dde6b83704b3b305a6caa9e09b7f63d2722d"
+    "sha256": "7e2833771281387dd48dcadf34d4bca73d8ef9b5717aee0c8851f0049b5ab7ae"
   },
   {
     "file": "22-exterior-rear-utility-wide.png",

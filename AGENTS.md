@@ -34,7 +34,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `assets-new-layout.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (71 tests): geometry, wall thicknesses, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (72 tests): geometry, wall thicknesses, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both layouts. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the current/new layout switch. It is generated, and it embeds the sheets and PDF of both layouts. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
@@ -55,7 +55,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and assets-new-layout.json (each 12 sheets and a PDF)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 71/71 (or more if you add tests)
+npm test                                      # must be 72/72 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets and exact PDF of each layout, modes, exports, zero JS errors
 ```
@@ -69,7 +69,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 **Sheet text overflows silently.** After editing any sheet body text, render the PNG and look at the bottom of the text column. Apostrophes inside the single-quoted Python strings break the build, so reword instead.
 
-**Geometry references for photo edits:** `model/scripts/interior-references.mjs` projects the real meshes for interior cameras (`--set photos` draws every inside photograph's view, `--set new-layout` the new layout's own cameras). `model/scripts/exterior-references.mjs --out dir` does the same for the outside, balcony and terrace photographs (`--photos` or `--view id`). Add `--layout new` to either to draw the new layout. Convert the PPM output with `sips -s format png`.
+**Geometry references for photo edits:** `model/scripts/interior-references.mjs` projects the real meshes for interior cameras (`--set photos` draws every inside photograph's view, `--set new-layout` the cameras of the photographs that the new layout changes). `model/scripts/exterior-references.mjs --out dir` does the same for the outside, balcony and terrace photographs (`--photos` or `--view id`). Add `--layout new` to either to draw the new layout. Convert the PPM output with `sips -s format png`.
 
 ## Working rules
 
@@ -148,7 +148,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Stair rail and wardrobe fixes, 23 Dec 2026:** the short corner handrail stands on two slim posts per floor, the bars reach the handrail, and wardrobe shelves stand inside the side panels. These were model faults that the Gemini pictures copied.
 - **Walk inside and guided tour, 23 Dec 2026:** the owner asked for these two from the walkable-house idea (jump to a room and evening light were not chosen). They live in `model/src/walk.js` and `main.js`, and only touch the explorer, not the drawings or photos.
 - **Wall thicknesses from the builder's plan, 24 Dec 2026** (owner decision, both looks; `wallThickness` in `fitout-layout.json`): only the thicknesses are taken, never the builder's room sizes, dining or longer kitchen wall. Including plaster: outside and main inside walls 220 mm on the ground floor and 180 mm on the first; ensuite rear walls and roof stair room 180 mm; light partitions 120 mm; the headed wall beside the stair 150 mm. The central wall keeps its living side at x = 3.25. The full list of room sizes is at the top of `model/README.md`. Do not go back to one 150 mm thickness; a test checks every wall.
-- **New layout approved, 24 Dec 2026** (owner idea and decision; `model/src/dining-layout.json`): the dining for six moves under the stair, a 55-inch TV goes on the Ensuite 1 wall, and one small south window (0.65 × 0.65 m, sill +1.00) is added. The washbasin stays exactly where it is, behind a cane panel: the owner rejected moving it to the back passage as a hindrance. The model and the plans ([drawings/new-layout](drawings/new-layout/README.md)) are done; the photos come next. The cane shelf divider, the 43-inch TV and the north dining benches above belong to the earlier layout, which stays in `drawings/compact-v4` and behind the explorer's switch.
+- **New layout approved, 24 Dec 2026** (owner idea and decision; `model/src/dining-layout.json`): the dining for six moves under the stair, a 55-inch TV goes on the Ensuite 1 wall, and one small south window (0.65 × 0.65 m, sill +1.00) is added. The washbasin stays exactly where it is, behind a cane panel: the owner rejected moving it to the back passage as a hindrance. The model, the plans ([drawings/new-layout](drawings/new-layout/README.md)) and the photos are done. The cane shelf divider, the 43-inch TV and the north dining benches above belong to the earlier layout, which stays in `drawings/compact-v4` and behind the explorer's switch.
 
 ## Known open items
 
@@ -157,7 +157,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 
 ## Pending work (as of 24 Dec 2026)
 
-The new layout's photos come next. [IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md) lists the ten that it puts out of date, found by drawing every photo's camera in both layouts. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
+No photos are waiting. The ten photos that the new layout changes were placed on 24 Dec 2026 ([IMAGE_REVIEW.md](interiors/IMAGE_REVIEW.md)): nine made with Gemini, and photo 21 edited by hand to add the small window. The owner said yes to 21; acceptance of the other nine is not recorded. All other photos are made with Gemini in one look and stay valid; the owner has not recorded acceptance of the last 23.
 
 For any new photo, use the same route and the shared look paragraph in `interiors/.source/geometry/one-look-2026-12-23/make_folders.py`: check `model-view.png` at full size before handing a folder over, check the result against it, retouch small faults by hand, then place it with `interiors/.source/place_gemini_results.py` and delete the copy left in its folder (keep Gemini's own picture only when the photo was retouched).
 
