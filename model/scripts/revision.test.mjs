@@ -8,8 +8,8 @@ import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js
 import {facadeProfiles,profilePoints,facadeBand,bandOutline,bandPlanY,balconyInfill,groundReturn,groundOutsideCorner} from '../src/facade.js';
 import {MeshBasicMaterial,Raycaster,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
-import {applyExteriorV2,planBounds,roomChanges,mergeSkin} from '../src/exterior-v2.js';
-import exteriorV2 from '../src/exterior-v2.json' with {type:'json'};
+import {planBounds} from '../src/plan-bounds.js';
+import {NEW_LAYOUT} from '../src/dining-layout.js';
 import {LEVELS} from '../src/geometry.js';
 import storage from '../src/storage-layout.json' with {type:'json'};
 import fitout from '../src/fitout-layout.json' with {type:'json'};
@@ -813,14 +813,15 @@ test('R20 cubby clears the screen and every sofa seat sees the whole picture',()
 test('no furniture or fitted joinery stands in front of any window',()=>{
  // 7 Nov 2026, after the R18 wardrobes were found covering the first 0.50 m of both bedroom side
  // windows. Anything rising above a window's sill within the clear zone of its wall face fails.
- const zone=fitout.windows.clearZone,h=createHouse();h.root.updateMatrixWorld(true,true);
+ // 24 Dec 2026: both interior layouts are checked.
+ const zone=fitout.windows.clearZone;for(const layout of [null,NEW_LAYOUT]){const h=createHouse({layout});h.root.updateMatrixWorld(true,true);
  // Deliberate, reviewed exceptions only. Each must name its reason.
  const allowed=[{level:'ground',name:/^hood /,kind:'window',why:'chimney hood over the hob hangs in front of the kitchen window by design; the sliding sash beside it stays operable'},
   {level:null,name:/^shower (riser|arm|head)$/,kind:'obscured',why:'shower fittings under a high obscured ensuite vent: a standard wet-room arrangement; frame and sill to be waterproofed'}];
  const problems=[];
  for(const level of Object.keys(LEVELS)){
   const z=LEVELS[level],furniture=h.furnitureGroups.find(f=>f.parent===h.levels[level]);
-  for(const o of openingsFor(level).filter(o=>['window','obscured'].includes(o.kind))){
+  for(const o of openingsFor(level,layout).filter(o=>['window','obscured'].includes(o.kind))){
    const b=o.box,area=o.axis==='h'?[b[0],b[1]-zone,b[2],b[3]+zone]:[b[0]-zone,b[1],b[2]+zone,b[3]];
    furniture.traverse(m=>{
     if(!m.isMesh||m.material?.transparent)return;
@@ -832,7 +833,8 @@ test('no furniture or fitted joinery stands in front of any window',()=>{
    });
   }
  }
- assert.deepEqual(problems,[]);
+ assert.deepEqual(problems,[]);}
+ const h=createHouse();h.root.updateMatrixWorld(true,true);
  // The bedroom side windows now start clear of their wardrobes.
  for(const id of ['bedroom1','bedroom2']){
   const ward=storage.units.find(u=>u.id===id).segments[0].box,level=storage.units.find(u=>u.id===id).level;
@@ -897,7 +899,7 @@ test('stair windows are clear of the flights, stacked and hooded',()=>{
  const h=createHouse();
  for(const level of ['ground','first']){let n=0;h.levels[level].traverse(o=>{if(o.name==='window hood')n++;});assert.equal(n,2,`${level} has a stair-window hood and a north hood`);}
 });
-test('the tall north windows have hoods in the old look only',()=>{
+test('the tall north windows have hoods',()=>{
  // 23 Dec 2026: owner decision. The same hood as the south side, clear of anyone on the north path.
  const hd=fitout.exterior.windowHoods,h=createHouse();h.root.updateMatrixWorld(true);
  for(const level of ['ground','first']){
@@ -908,7 +910,6 @@ test('the tall north windows have hoods in the old look only',()=>{
   [w.x+w.t,w.y-hd.overhang,w.x+w.t+hd.projection,w.y+w.w+hd.overhang].forEach((v,i)=>assert.ok(Math.abs([b[0],b[1],b[3],b[4]][i]-v)<1e-5,`${level} hood edge ${i}`));
   for(const [,c] of found)assert.ok(c[2]>=2.2,'head clearance over the north path');
  }
- const v=createHouse();applyExteriorV2(v);v.root.traverse(o=>assert.ok(!/^window hood/.test(o.name),'new look has no charcoal hoods'));
 });
 test('every ensuite has a matched high vent and an exhaust fan',()=>{
  // 15 Dec 2026: Ensuite 1's window matches the first-floor vents and sits under Ensuite 2's.
@@ -963,7 +964,7 @@ test('a slim canopy covers the rear work area and its steps, with no posts',()=>
  assert.deepEqual(under,[],'no posts under the canopy');
 });
 
-test('a wall closes the opening above the rear work canopy in the old look',()=>{
+test('a wall closes the opening above the rear work canopy',()=>{
  // 23 Dec 2026: owner decision, against wind-driven rain. It runs jamb to jamb, canopy to slab, flush with the rear face.
  const c=fitout.exterior.workCanopy,z=LEVELS.ground,h=createHouse();h.root.updateMatrixWorld(true);
  const w=h.levels.ground.getObjectByName('rear work canopy wall above');assert.ok(w,'wall is modelled');const b=planBounds(w);
@@ -971,7 +972,6 @@ test('a wall closes the opening above the rear work canopy in the old look',()=>
  assert.ok(b[2]-z>=2.2,'head clearance under it');
  // Rays straight in from the garden above the canopy all stop at the wall, right across the opening.
  for(const x of [3.27,3.8,4.5,5.2,5.76])for(const up of [2.42,2.6,2.83]){const ray=new Raycaster(h.V(x,z+up,11),new Vector3(0,0,1),0,3),hit=ray.intersectObject(w)[0];assert.ok(hit,`open at x ${x}, +${up}`);}
- const v=createHouse();applyExteriorV2(v);assert.ok(!v.root.getObjectByName('rear work canopy wall above'),'new look unchanged');
 });
 
 // 17 Dec 2026: the user found see-through slots beside the projecting frames and open sides at the
@@ -1078,41 +1078,14 @@ test('terrace guard is 1.10 m above every fixed foothold and the wall lights are
  assert.equal(count('terrace up-and-down light'),2);assert.equal(count('terrace bench light'),2);assert.equal(count('terrace low light'),3);
  const door=openingsFor('roof').find(o=>o.kind==='door');for(const y of [...t.lights.upDown.y,...t.lights.low.stairWall])assert.ok(y>door.y+door.w&&y<6.25,'stair-wall lights clear the door');
 });
-// 19 Dec 2026: the owner had the wall light of both looks' photographs 14 added to the plans and model.
-test('the balcony wall light sits on the end wall in both looks, clear of the sliding door',()=>{
- const l=fitout.exterior.balconyWallLight,fr=fitout.exterior.facadeFrames.corners,w=exteriorV2.sideWall,slider=openingsFor('first').find(o=>o.kind==='slider');
+// 19 Dec 2026: the owner had the wall light of photographs 14 added to the plans and model.
+test('the balcony wall light sits on the end wall, clear of the sliding door',()=>{
+ const l=fitout.exterior.balconyWallLight,fr=fitout.exterior.facadeFrames.corners,slider=openingsFor('first').find(o=>o.kind==='slider');
  near(l.face,fr.balconyPier.innerOak[0]);
- for(const [look,face] of [['old',l.face],['new',w.x[0]-w.lining]]){const h=createHouse();if(look==='new')applyExteriorV2(h,{explorer:true});h.root.updateMatrixWorld(true);
-  const found=[];h.levels.first.traverse(o=>{if(o.name==='balcony wall light')found.push(planBounds(o));});assert.equal(found.length,1,look);const b=found[0];
-  assert.ok(Math.abs(b[3]-face)<1e-6,look+' light touches the wall');assert.ok(b[0]>=slider.x+slider.w,'clear of the sliding door');
-  assert.ok(b[4]<=1.2&&b[1]>=0&&b[2]>=LEVELS.first+1.8,'on the end wall, at least 1.80 m above the floor');}
-});
-// 19 Dec 2026: the owner approved an old/new switch in the explorer and keeps both looks. The new one may change only
-// the outside, every new part must follow its own floor, and building it must leave the old house alone.
-test('the new look keeps every room, wall and opening, and leaves the old house alone',()=>{
- const shape=h=>{const out=[];h.root.updateMatrixWorld(true);h.root.traverse(o=>{if(o.isMesh)out.push(planBounds(o).map(v=>v.toFixed(4)).join()+o.material.color.getHexString());});return out.join('|');};
- const old=createHouse(),before=shape(old),h=createHouse();applyExteriorV2(h,{explorer:true});assert.equal(shape(old),before);
- assert.deepEqual(h.counts,old.counts);
- const tiles=x=>Object.fromEntries(x.pickables.filter(m=>m.userData.room.id!=='f-balcony').map((m,i)=>[m.userData.room.id+i,planBounds(m).map(v=>+v.toFixed(4))]));assert.deepEqual(tiles(h),tiles(old));
- // Only the balcony floor grows, as far as the thinner side wall.
- const balcony=h.pickables.find(m=>m.userData.room.id==='f-balcony'),b=planBounds(balcony),want=roomChanges['f-balcony'].box;[b[0],b[1],b[3],b[4]].forEach((v,i)=>assert.ok(Math.abs(v-want[i])<1e-6));
- assert.equal(roomChanges['f-balcony'].dimensions,'2.530 × 1.200 m clear');assert.equal(want[2],exteriorV2.balconyRail.x[1]);assert.ok(Object.keys(roomChanges).length===1);
- assert.ok(h.structuralFrame.parent===h.root&&h.dimensions.parent===h.root,'the frame and dimension layers still work');
-});
-test('each part of the new look sits with its own floor, facade or site',()=>{
- const h=createHouse();applyExteriorV2(h,{explorer:true});h.root.updateMatrixWorld(true);
- assert.equal(h.root.getObjectByName('exterior v2'),undefined,'no unsorted parts');
- for(const name of ['ground-reference-charcoal-band','first-reference-charcoal-band','rear-reference-charcoal-band','sit-out jaali screen'])assert.equal(h.root.getObjectByName(name),undefined,name);
- for(const [level,lo,hi] of [['ground',0,3.46],['first',3.29,6.46],['roof',6.44,9.01]])for(const g of h.skinGroups.filter(g=>g.parent===h.levels[level]))for(const o of g.children){const b=planBounds(o);assert.ok(b[2]>=lo-1e-6&&b[5]<=hi+1e-6,`${o.name} is on the ${level} floor`);}
- assert.ok(h.facades.length>=3);for(const {group,level} of h.facades)assert.equal(group.parent,h.levels[level]);
- const cuts=new Set(h.wallMaterials.map(w=>w.material));for(const g of h.skinGroups)for(const o of g.children)if(/^(side wall|jaali|rear screen)/.test(o.name)&&g.parent!==h.site)assert.ok(cuts.has(o.material),`${o.name} is cut with the walls`);
- assert.equal(h.rearBoundary.children.length,2);assert.equal(h.levels.roof.getObjectByName('cover').children.length,2);
- // No stair-room fin may show through the outer face of the south parapet.
- h.levels.roof.traverse(o=>{if(o.name!=='stair-room fin')return;const b=planBounds(o);if((b[4]<=2.151||b[1]>=6.249)&&b[0]<exteriorV2.parapet.thickness)assert.ok(b[2]>=exteriorV2.parapet.top-1e-6);});
- // Every light on the finned stair-room wall stands clear of the fins.
- {let n=0;h.levels.roof.traverse(o=>{if(!/^terrace (low|up-and-down) light$/.test(o.name))return;const b=planBounds(o);if(b[0]<2.4){n++;assert.ok(b[0]>=2.2+exteriorV2.stairRoof.fins.depth-1e-6,o.name);}});assert.equal(n,3);}
- const box=()=>new Box3().setFromObject(h.root),a=box();mergeSkin(h);const c=box();assert.ok(a.min.distanceTo(c.min)<1e-5&&a.max.distanceTo(c.max)<1e-5);
- let n=0;for(const g of h.skinGroups)n+=g.children.length;assert.ok(n<80,`${n} merged pieces`);
+ const h=createHouse();h.root.updateMatrixWorld(true);
+ const found=[];h.levels.first.traverse(o=>{if(o.name==='balcony wall light')found.push(planBounds(o));});assert.equal(found.length,1);const b=found[0];
+ assert.ok(Math.abs(b[3]-l.face)<1e-6,'the light touches the wall');assert.ok(b[0]>=slider.x+slider.w,'clear of the sliding door');
+ assert.ok(b[4]<=1.2&&b[1]>=0&&b[2]>=LEVELS.first+1.8,'on the end wall, at least 1.80 m above the floor');
 });
 // 19 Dec 2026: the owner saw hollow corners beside the first-floor front frame in the explorer, where photographs 19
 // and 21 show oak. Looking straight at the front, nothing open may remain between the frame, the oak strip and the floor line.
@@ -1132,23 +1105,24 @@ test('oak fills the first-floor frame corners and no slot stays open under the f
  near(c.oakStrip.bottom,3.45+fitout.exterior.facadeFinish.firstBottom);
 });
 // 23 Dec 2026: walk inside and the guided tour. The tour walks its route through the same collision code the
-// explorer uses (walk.js), so every stop must be reached on foot, in both looks: through the doors, up both stairs,
+// explorer uses (walk.js), so every stop must be reached on foot, in both layouts: through the doors, up both stairs,
 // never through a wall, rail or piece of furniture, and never stepping off an edge.
-test('the guided tour walks every stop on foot in both looks, and walls, rails and furniture stop a walker',async()=>{
- const {createWalker,TOUR,TOUR_START,toWorld,toPlan,WALK}=await import('../src/walk.js');
+test('the guided tour walks every stop on foot in both layouts, and walls, rails and furniture stop a walker',async()=>{
+ const {createWalker,TOUR,tourFor,TOUR_START,toWorld,toPlan,WALK}=await import('../src/walk.js');
  const floors={'g-':LEVELS.ground,'f-':LEVELS.first,'r-':LEVELS.roof};
- for(const look of ['old','new']){
-  const h=createHouse();if(look==='new'){applyExteriorV2(h,{explorer:true});mergeSkin(h);}
+ for(const title of Object.keys(NEW_LAYOUT.tour)){assert.ok(TOUR.some(s=>s.title===title),`${title} is a stop`);const id=NEW_LAYOUT.tour[title].sizeOf;assert.ok(!id||rooms.some(r=>r.id===id));}
+ for(const [look,layout] of [['current',null],['new',NEW_LAYOUT]]){
+  const h=createHouse({layout});
   h.dimensions.visible=false;h.structuralFrame.visible=false;h.arrivalStair.visible=false;
   const w=createWalker(h.root,{skip:[h.dimensions,h.siteDimensions,h.roofDimensions,h.structuralFrame]});w.refresh();
   let p=w.settle(toWorld(TOUR_START.x,TOUR_START.y,0));assert.ok(p.y>-.05&&p.y<.1,`${look}: the tour starts on the front yard`);
-  for(const stop of TOUR){
+  for(const stop of tourFor(layout)){
    for(const [x,y] of stop.path){const t=toWorld(x,y),q=w.toward(p,t,80);
     assert.ok(Math.hypot(q.x-t.x,q.z-t.z)<.03,`${look}: ${stop.title} is blocked short of [${x}, ${y}] at ${JSON.stringify(toPlan(q))}`);p=q;}
    // The stair stop is the half landing, looking up the upper flight.
    const half=LEVELS.ground+stairTreads('ground').find(t=>t.landing&&t.box[1]===5.2).height;
    if(stop.room){const want=stop.room==='g-stair'?half:floors[stop.room.slice(0,2)];assert.ok(Math.abs(p.y-want)<.02,`${look}: ${stop.title} stands on its floor (${p.y.toFixed(3)} vs ${want})`);
-    const r=rooms.find(r=>r.id===stop.room),[x0,y0,x1,y1]=r.box??r.rect??r.bounds,at=toPlan(p);
+    const r={...rooms.find(r=>r.id===stop.room)},[x0,y0,x1,y1]=r.box??r.rect??r.bounds,at=toPlan(p);
     if(stop.room!=='g-stair')assert.ok(at.x>x0-.05&&at.x<x1+.05&&at.y>y0-.05&&at.y<y1+.05,`${look}: ${stop.title} stands inside ${r.name}`);}
   }
   // Straight at a wall, at the rail of the front balcony and into the bed: each walker stops short.
@@ -1175,8 +1149,6 @@ test('the sit-out corner matches photograph 21',()=>{
  const skin=new Box3().setFromObject(h.levels.ground.getObjectByName('charcoal corner pier skin'));
  assert.ok(skin.min.x+3<pier.box[0]&&4.85-skin.max.z<=0&&4.85-skin.min.z>=fitout.exterior.sitoutScreen.box[1]-1e-6,'charcoal from the frame to the jaali');
  assert.ok(skin.max.x+3<ENVELOPE.ground[2],'the north face stays white');
- // The new look has neither: its own block screen stands in that corner.
- const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('sit-out planter'),undefined);
 });
 
 // 23 Dec 2026: owner decision. The kitchen door hinges on the south side (x = 2.05 since the thicker walls of 24 Dec) and folds back 180 degrees flat on
@@ -1208,11 +1180,11 @@ test('the corner handrail stands on posts',()=>{
  assert.equal(new Set(found.map(b=>b.min.toArray().map(v=>v.toFixed(3)).join())).size,4,'two on each floor (the first-floor flight is also kept as the arrival copy)');for(const b of found)assert.ok(b.max.y-b.min.y>.85,'post reaches from step to rail');
 });
 
-// 23 Dec 2026: owner check of the old look against photograph 19 (with 21 and 15-terrace-evening-opposite).
+// 23 Dec 2026: owner check against photograph 19 (with 21 and 15-terrace-evening-opposite).
 // The front roof screen over the south 3.40 m is itself the 1.10 m guard, a solid white parapet with a charcoal
 // coping and downlights; the railing stands only north of it (it ran in front of the screen like a picket fence).
-// The two charcoal wall lights on the front oak, ground and first floor, are in the model. Both are old look only.
-test('the front roofline and wall lights match photograph 19 in the old look only',()=>{
+// The two charcoal wall lights on the front oak, ground and first floor, are in the model.
+test('the front roofline and wall lights match photograph 19',()=>{
  const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-5,`${a} != ${b}`),fp=fitout.terrace.frontParapet,L=fitout.exterior.frontWallLights,RF=LEVELS.roof,h=createHouse();h.root.updateMatrixWorld(true);
  const coping=h.root.getObjectByName('front roof-level render band coping');assert.ok(coping);
  const b=planBounds(coping);close(b[5],RF+fp.top);near(fp.top,fitout.terrace.guards.height);close(b[0],0);close(b[3],fp.x[1]);
@@ -1224,8 +1196,6 @@ test('the front roofline and wall lights match photograph 19 in the old look onl
  const lights=[];h.root.traverse(o=>{if(o.name==='front wall light')lights.push(planBounds(o));});
  assert.equal(lights.length,L.lights.length);
  for(const l of L.lights){const z=LEVELS[l.level]+l.height;assert.ok(lights.some(q=>Math.abs((q[0]+q[3])/2-l.x)<1e-5&&Math.abs((q[2]+q[5])/2-z)<1e-5&&q[4]<=0),`${l.level} light on the front face`);}
- const v2=createHouse();applyExteriorV2(v2,{explorer:true});
- for(const n of ['front wall light','front roof-level render band coping','front roof-level render band trim','front roof-level render band downlight'])assert.equal(v2.root.getObjectByName(n),undefined,n);
 });
 
 // 23 Dec 2026: owner review of the entrance view. The ground frame's north leg, the corner pier and the pierced
@@ -1247,15 +1217,13 @@ test('the sit-out frame leg and its charcoal side wall are one flat face',()=>{
  const outer=bandOutline('ground');for(const p of fill.slice(1,-1))assert.ok(outer.some(v=>Math.abs(v.x-p.x)<.12&&v.y>p.y),'the charcoal starts behind the band');
  const ray=new Raycaster();for(const [x,z] of [[5.5,3.28],[5.65,3.25],[5.74,3.2]]){ray.set(new Vector3(x-3,z,8),new Vector3(0,0,-1));
   const hit=ray.intersectObject(h.levels.ground,true).find(v=>v.object.visible);assert.ok(hit&&4.85-hit.point.z<.01,`closed at x ${x}`);}
- const v2=createHouse();applyExteriorV2(v2,{explorer:true});for(const n of ['ground frame north return','charcoal above frame north corner'])assert.equal(v2.root.getObjectByName(n),undefined);
 });
 
 // 23 Dec 2026: the wall light on the rear oak is in photographs 20 and 22 and the rear elevation, and now in the model.
-test('the rear oak panel has its wall light in the old look only',()=>{
+test('the rear oak panel has its wall light',()=>{
  const l=fitout.exterior.rearWallLight,h=createHouse();h.root.updateMatrixWorld(true);const b=planBounds(h.root.getObjectByName('rear wall light')),close=(a,c)=>assert.ok(Math.abs(a-c)<1e-5,`${a} != ${c}`);
  close((b[0]+b[3])/2,l.x);close((b[2]+b[5])/2,LEVELS[l.level]+l.height);assert.ok(b[1]>=ENVELOPE.first[3]&&b[1]<ENVELOPE.first[3]+.02,'on the rear face');
  const win=openingsFor('first').find(o=>o.axis==='h'&&o.y>9&&o.x<1&&o.kind==='window');assert.ok(win&&b[0]>win.x+win.w+.25&&b[3]<3.0,'on the oak, clear of the window and the balcony');
- const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('rear wall light'),undefined);
 });
 test('every stair step has at least 2.20 m of headroom, measured on the model',()=>{
  // 23 Dec 2026: the ground west flight had 1.73 m under the first-to-roof stair. Rays go up from a grid on
@@ -1282,4 +1250,62 @@ test('the upper stair starts clear of the way in, with its slab cut and drops cl
  const y=side.children.map(o=>4.85-o.position.z).sort((a,b)=>a-b);near(Math.round(y[0]*1e6)/1e6,3.2);near(Math.round(y.at(-1)*1e6)/1e6,4.2);
  for(let i=1;i<y.length;i++)assert.ok(y[i]-y[i-1]-cfg.guards.balusterDiameter<.1);
  let plates=0;h.levels.first.traverse(o=>{if(o.name==='corner landing closing plate')plates++;});assert.equal(plates,4);
+});
+
+// 24 Dec 2026: the owner asked for a second interior layout in the model, beside the current one: dining under the
+// stair, TV on the Ensuite 1 wall, the washbasin left where it is, and one small south window (dining-layout.json).
+const solids=(h,re)=>{const out=[];h.root.updateMatrixWorld(true);h.levels.ground.traverse(o=>{if(o.isMesh&&re.test(o.name))out.push(planBounds(o));});return out;};
+const apart=(a,b)=>Math.min(a[3],b[3])-Math.max(a[0],b[0])<=1e-6||Math.min(a[4],b[4])-Math.max(a[1],b[1])<=1e-6||Math.min(a[5],b[5])-Math.max(a[2],b[2])<=1e-6;
+test('the new layout keeps the walls, stair, basin, upper floors and outside, and leaves the current layout alone',()=>{
+ const list=(g,skip=()=>false)=>{const out=[];g.traverse(o=>{if(o.isMesh&&!skip(o))out.push(planBounds(o).map(v=>v.toFixed(4)).join()+o.material.color.getHexString());});return out.sort();};
+ const old=createHouse();old.root.updateMatrixWorld(true);const before=list(old.root),h=createHouse({layout:NEW_LAYOUT});h.root.updateMatrixWorld(true);assert.deepEqual(list(old.root),before);
+ for(const level of ['first','roof'])assert.deepEqual(list(h.levels[level]),list(old.levels[level]),level);
+ assert.deepEqual(list(h.site),list(old.site));
+ const at=(x,n)=>x.levels.ground.getObjectByName(n);assert.deepEqual(list(at(h,'stairs')),list(at(old,'stairs')),'stair');
+ for(const f of h.facades)f.group.updateMatrixWorld(true);assert.deepEqual(h.facades.map(f=>list(f.group)),old.facades.map(f=>list(f.group)));
+ // The basin group loses only its old divider fin.
+ const wash=x=>{let g;x.levels.ground.traverse(o=>{if(/^R15 washbasin/.test(o.name))g=o;});return list(g);},a=wash(old),b=wash(h);
+ assert.equal(a.length-b.length,1);assert.ok(b.every(v=>a.includes(v)),'the basin, mirror and vanity do not move');
+ // One new opening, and the same doors.
+ const o=openingsFor('ground'),n=openingsFor('ground',NEW_LAYOUT);assert.equal(n.length,o.length+1);assert.deepEqual(n.slice(0,o.length),o);
+});
+test('the new layout seats six under the stair with real headroom, inside the bay and clear of the basin',()=>{
+ const d=NEW_LAYOUT.dining,h=createHouse({layout:NEW_LAYOUT}),z=LEVELS.ground,w=NEW_LAYOUT.washScreen;h.root.updateMatrixWorld(true);
+ assert.equal(d.seats.length,6);
+ // Straight up from each seat to whatever is built above it (furniture left out).
+ const above=(x,y,from)=>{const r=new Raycaster(h.V(x,z+from,y),new Vector3(0,1,0),0,4),hit=r.intersectObject(h.levels.ground.getObjectByName('stairs'),true).find(q=>q.object.isMesh);return hit?hit.point.y-z:2.85;};
+ for(const [i,[x,y]] of d.seats.entries())for(const [dx,dy] of [[0,0],[.12,0],[-.12,0],[0,.1],[0,-.1]]){const up=above(x+dx,y+dy,.6);assert.ok(up>=1.8,`seat ${i+1} has ${up.toFixed(2)} m above the floor`);}
+ assert.ok(d.table[2]-d.table[0]>=1.5&&d.table[3]-d.table[1]>=.75);
+ for(const b of [d.table,d.farBench,d.nearBench,d.stool])assert.ok(b[2]<=2.2+1e-9,'nothing stands out past the stair opening');
+ // The passage beside the table, with somebody on the stool, up to the open side of the central wall.
+ assert.ok(3.25-d.stoolInUse[2]>=.75,'passage past the stool in use');
+ // Basin: 0.65 m between the screen and the bedroom wall, and the screen never overlaps it.
+ const face=revision.bedroomWallFace;assert.ok(face-w.tall[3]>=.6,`${face-w.tall[3]} m at the basin`);
+ const screen=solids(h,/^(wash screen|bench back)/),wash=[];h.levels.ground.traverse(o=>{if(/^R15 washbasin/.test(o.name))o.traverse(m=>{if(m.isMesh)wash.push([m.name,planBounds(m)]);});});
+ assert.ok(screen.length>5&&wash.length>5);for(const s of screen)for(const [n,b] of wash)assert.ok(apart(s,b),`the screen cuts into the basin (${n}) ${s.map(v=>v.toFixed(3))} / ${b.map(v=>v.toFixed(3))}`);
+});
+test('the new small south window sits under the stair slab, over the table, with its hood',()=>{
+ const o=openingsFor('ground',NEW_LAYOUT).at(-1),h=createHouse({layout:NEW_LAYOUT}),z=LEVELS.ground,hd=fitout.exterior.windowHoods;h.root.updateMatrixWorld(true);
+ near(o.x,ENVELOPE.ground[0]);near(o.x+o.t,.15);assert.ok(o.sill>NEW_LAYOUT.dining.tableTop);
+ assert.ok(stairSoffit([.15,o.y,.3,o.y+o.w])>=o.sill+o.height+.05,'the glass ends under the stair slab');
+ for(const p of wallPieces('ground',NEW_LAYOUT))assert.ok(apart([p.box[0],p.box[1],p.bottom,p.box[2],p.box[3],p.top],[o.x,o.y,o.sill,o.x+o.t,o.y+o.w,o.sill+o.height]),'no wall behind the glass');
+ // Clear of the older south window, and the hood stays off it.
+ for(const q of openingsFor('ground').filter(q=>q.axis==='v'&&q.x<.1))assert.ok(q.y+q.w+hd.overhang<=o.y-hd.overhang||q.y-hd.overhang>=o.y+o.w+hd.overhang);
+ const hoods=solids(h,/^window hood$/);assert.ok(hoods.some(b=>Math.abs(b[1]-(o.y-hd.overhang))<1e-5&&b[0]<o.x&&b[2]>=z+o.sill+o.height-1e-6),'it has the same hood');
+});
+test('the new living room keeps its doors, windows and walkways clear and its TV in sight',()=>{
+ const t=NEW_LAYOUT.tvWall,s=NEW_LAYOUT.sofa,c=NEW_LAYOUT.coffeeTable,h=createHouse({layout:NEW_LAYOUT}),z=LEVELS.ground;h.root.updateMatrixWorld(true);
+ near(t.panel[3],6.1);assert.ok(Math.abs(Math.hypot(t.screen[2]-t.screen[0],t.screenZ[1]-t.screenZ[0])/.0254-55)<1.2,'a 55-inch screen');
+ // Walkways: front door side, between sofa and table, and past the TV cabinet to the rear door.
+ assert.ok(s.front[0]-3.25>=.9,'from the front door');assert.ok(s.side[0]-(c.centre[0]+c.radius)>=.35);assert.ok(c.centre[0]-c.radius-3.25>=.55);assert.ok(t.cabinet[1]-s.side[3]>=1.4,'across the room to the rear passage');assert.ok(5.78-t.cabinet[2]>=.9,'beside the cabinet');
+ // From both front seats the whole screen is in sight.
+ const eye=1.15,things=[];h.levels.ground.traverse(o=>{if(o.isMesh&&!/^TV (screen|mount|wall panel)/.test(o.name))things.push(o);});
+ const seat=(s.sideBack[0]-s.frontArm[2])/s.frontSeats;
+ for(let i=0;i<s.frontSeats;i++){const from=h.V(s.frontArm[2]+(i+.5)*seat,z+eye,1.9);
+  for(const x of [t.screen[0]+.02,t.screen[2]-.02])for(const up of [t.screenZ[0]+.02,t.screenZ[1]-.02]){const to=h.V(x,z+up,t.screen[1]-.01),dir=to.clone().sub(from),len=dir.length(),hit=new Raycaster(from,dir.normalize(),.05,len).intersectObjects(things,false)[0];assert.ok(!hit,`seat ${i+1} cannot see the screen at x ${x}: ${hit?.object.name}`);}}
+});
+test('the two layouts label the same rooms in the same order',()=>{
+ // The explorer swaps label i of one layout for label i of the other.
+ const a=createHouse().labels,b=createHouse({layout:NEW_LAYOUT}).labels;assert.deepEqual(b.map(l=>[l.type,l.level,l.room?.id]),a.map(l=>[l.type,l.level,l.room?.id]));
+ assert.ok(b.some((l,i)=>l.text!==a[i].text));
 });

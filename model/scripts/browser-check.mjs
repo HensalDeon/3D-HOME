@@ -48,20 +48,21 @@ await page.locator('#explode').click();await page.waitForTimeout(1000);await pag
 await page.locator('#cutaway').click();await page.waitForTimeout(1000);await page.screenshot({path:'qa/cutaway.png'});assert.equal(await page.evaluate(()=>window.houseExplorer.state.cutaway),true);assert.equal(await page.evaluate(()=>window.houseExplorer.state.explode),false);
 await page.locator('[data-mode="exterior"]').click();await page.locator('[data-view="rear"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/rear.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]<0);
 await page.locator('[data-view="front"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/front.png'});assert.ok((await page.evaluate(()=>window.houseExplorer.audit.camera))[2]>0);
-// 19 Dec 2026: the old/new switch. Old first; the new look has its own sheets and PDF; switching back restores the old.
-const oldFront=await page.locator('#viewport canvas').screenshot(),cameraBefore=await page.evaluate(()=>window.houseExplorer.audit.camera);assert.equal(await page.evaluate(()=>window.houseExplorer.state.look),'old');
-await page.getByRole('button',{name:'New look',exact:true}).click();await page.waitForTimeout(300);assert.equal(await page.evaluate(()=>window.houseExplorer.state.look),'new');
-(await page.evaluate(()=>window.houseExplorer.audit.camera)).forEach((v,i)=>assert.ok(Math.abs(v-cameraBefore[i])<1e-6,'the camera stays put'));assert.notEqual(hash(await page.locator('#viewport canvas').screenshot()),hash(oldFront));
-await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),14);
-for(let i=0;i<14;i++){await page.locator('#sheet-list button').nth(i).click();await page.waitForFunction(()=>{const img=document.querySelector('#sheet-image');return img.complete&&img.naturalWidth>0;});}
-const dl2=page.waitForEvent('download');await page.locator('#pdf-download').click();const newPdf=await dl2;assert.equal(newPdf.suggestedFilename(),'Hensal_Exterior_V2_Plans.pdf');assert.equal(hash(await readFile(await newPdf.path())),hash(await readFile('../drawings/exterior-v2/Hensal_Exterior_V2_Plans.pdf')));
-await page.getByRole('button',{name:'Close plan library'}).click();
-await page.locator('[data-mode="first"]').click();await page.getByLabel('Select a room',{exact:true}).selectOption('f-balcony');assert.match(await page.locator('#detail-dimension').textContent(),/2\.530 × 1\.200/);
-await page.getByRole('button',{name:'Old look',exact:true}).click();assert.match(await page.locator('#detail-dimension').textContent(),/2\.350 × 1\.200/);
-await page.getByRole('button',{name:'New look',exact:true}).click();await page.locator('[data-mode="exterior"]').click();await page.waitForTimeout(900);await page.screenshot({path:'qa/new-look.png'});
-await page.locator('[data-view="rear"]').click();await page.waitForTimeout(250);await page.screenshot({path:'qa/new-look-rear.png'});
-await page.getByRole('button',{name:'Old look',exact:true}).click();await page.locator('[data-view="front"]').click();await page.waitForTimeout(300);assert.equal(hash(await page.locator('#viewport canvas').screenshot()),hash(oldFront),'the old look comes back unchanged');assert.equal(await page.locator('#sheet-list button').count(),12);
-// 23 Dec 2026: walk inside and the guided tour, in both looks.
+// 24 Dec 2026: the current/new layout switch (it replaced the old/new look switch). Current first; the new layout has its
+// own room texts and says that the plans still show the current one; switching back restores the current one.
+const layoutButton=name=>page.getByRole('button',{name,exact:true});
+await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);
+const currentGround=await page.locator('#viewport canvas').screenshot(),cameraBefore=await page.evaluate(()=>window.houseExplorer.audit.camera);assert.equal(await page.evaluate(()=>window.houseExplorer.state.layout),'current');
+await layoutButton('New layout').click();await page.waitForTimeout(500);assert.equal(await page.evaluate(()=>window.houseExplorer.state.layout),'new');
+(await page.evaluate(()=>window.houseExplorer.audit.camera)).forEach((v,i)=>assert.ok(Math.abs(v-cameraBefore[i])<1e-6,'the camera stays put'));assert.notEqual(hash(await page.locator('#viewport canvas').screenshot()),hash(currentGround));
+await page.screenshot({path:'qa/new-layout.png'});
+await page.getByLabel('Select a room',{exact:true}).selectOption('g-media');assert.equal(await page.locator('#detail-name').textContent(),'Dining under the stair');
+await page.locator('#source-button').click();assert.equal(await page.locator('#sheet-list button').count(),12);assert.match(await page.locator('#sheet-caption').textContent(),/still show the current layout/);await page.getByRole('button',{name:'Close plan library'}).click();
+await page.locator('[data-view="top"]').click();await page.waitForTimeout(300);await page.screenshot({path:'qa/new-layout-top.png'});
+await layoutButton('Current layout').click();assert.notEqual(await page.locator('#detail-name').textContent(),'Dining under the stair');
+await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);assert.equal(hash(await page.locator('#viewport canvas').screenshot()),hash(currentGround),'the current layout comes back unchanged');
+await page.locator('[data-mode="exterior"]').click();await page.waitForTimeout(1000);
+// 23 Dec 2026: walk inside and the guided tour, in both layouts.
 const walkState=()=>page.evaluate(()=>window.houseExplorer.walk);
 await page.locator('#walk').click();await page.waitForTimeout(300);let ws=await walkState();assert.ok(ws&&!ws.tour&&ws.fov===62&&ws.colliders>1000,'walk inside starts');assert.ok(ws.at.y<-2,'on the front yard');
 await page.keyboard.down('w');await page.waitForTimeout(1800);await page.keyboard.up('w');ws=await walkState();assert.ok(ws.at.y>-1&&ws.floor>.3,`W walks up the entrance steps (${JSON.stringify(ws.at)})`);
@@ -70,11 +71,11 @@ await page.keyboard.press('Escape');await page.waitForTimeout(200);assert.equal(
 await page.locator('#tour').click();await page.waitForTimeout(300);ws=await walkState();assert.equal(ws.tour.stop,0);assert.equal(await page.locator('#tour-title').textContent(),'Front yard');
 for(let i=0;i<4;i++){await page.locator('#tour-next').click();await page.waitForTimeout(80);}
 ws=await walkState();assert.equal(ws.tour.stop,2,'Next walks on, and jumps when pressed again');assert.ok(ws.tour.arrived&&ws.floor>.4);
-await page.locator('#tour-pause').click();await page.getByRole('button',{name:'New look',exact:true}).click();await page.waitForTimeout(1200);
-ws=await walkState();assert.ok(ws?.tour&&ws.tour.paused,'the tour carries on in the new look');await page.screenshot({path:'qa/tour-new-look.png'});
+await page.locator('#tour-pause').click();await layoutButton('New layout').click();await page.waitForTimeout(1200);
+ws=await walkState();assert.ok(ws?.tour&&ws.tour.paused,'the tour carries on in the new layout');assert.equal(await page.locator('#tour-title').textContent(),'Living room');await page.screenshot({path:'qa/tour-new-layout.png'});
 await page.locator('#tour-back').click();await page.waitForTimeout(100);assert.equal((await walkState()).tour.stop,1);
 await page.locator('#walk-exit').click();await page.waitForTimeout(200);assert.equal(await walkState(),null);
-await page.getByRole('button',{name:'Old look',exact:true}).click();await page.waitForTimeout(300);
+await layoutButton('Current layout').click();await page.waitForTimeout(300);
 const pngWait=page.waitForEvent('download');await page.getByRole('button',{name:'Save image',exact:true}).click();await(await pngWait).saveAs('qa/export.png');assert.ok((await readFile('qa/export.png')).length>20000);
 await page.locator('#assumptions-button').click();assert.ok(await page.getByText('Visual assumptions',{exact:true}).isVisible());await page.keyboard.press('Escape');
 await page.setViewportSize({width:390,height:844});await page.locator('[data-mode="ground"]').click();await page.waitForTimeout(1000);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await page.screenshot({path:'qa/mobile.png',fullPage:true});
@@ -82,5 +83,5 @@ await page.locator('#walk').click();await page.waitForTimeout(600);const padStar
 await page.mouse.move(pad.x+pad.width/2,pad.y+pad.height/2);await page.mouse.down();await page.waitForTimeout(1000);await page.mouse.up();assert.ok((await walkState()).at.y>padStart.at.y+.5,'the phone pad walks');
 await page.screenshot({path:'qa/mobile-walk.png'});await page.locator('#walk-exit').click();await page.waitForTimeout(200);
 await page.getByLabel('Model assumptions',{exact:true}).click();assert.ok(await page.getByText('Visual assumptions',{exact:true}).isVisible());await page.keyboard.press('Escape');
-assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 12 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, old/new look switch, walk inside and the guided tour, exports, source notes, responsive layout, zero external requests and zero JS errors.');
+assert.deepEqual(errors,[]);assert.deepEqual(external,[]);console.log('PASS: 12 sheets, exact PDF download, floor selection, room details, camera modes, layer controls, current/new layout switch, walk inside and the guided tour, exports, source notes, responsive layout, zero external requests and zero JS errors.');
 await browser.close();

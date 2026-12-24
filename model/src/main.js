@@ -1,14 +1,13 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {createHouse} from './house.js';
-import {applyExteriorV2,mergeSkin,roomChanges} from './exterior-v2.js';
+import {NEW_LAYOUT} from './dining-layout.js';
 import {applyRealism} from './realism.js';
 import {rooms,LEVELS,plan} from './geometry.js';
 import assets from './assets.json';
-import assetsV2 from './assets-v2.json';
 import revisionAssets from './revision-assets.json';
 import {revision} from './revision.js';
-import {createWalker,TOUR,TOUR_START,WALK,toWorld,toPlan,yawTo,forward} from './walk.js';
+import {createWalker,tourFor,TOUR_START,WALK,toWorld,toPlan,yawTo,forward} from './walk.js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $('#study-area').firstChild.textContent=plan.dimensions.total_including_roof_m2.toFixed(2);
 $('#area-summary').textContent=`Ground ${plan.dimensions.ground_envelope_sqft.toFixed(2)} sq ft; first ${plan.dimensions.first_envelope_sqft.toFixed(2)} sq ft; main floors ${plan.dimensions.both_floors_sqft.toFixed(2)} sq ft; including the roof enclosure ${plan.dimensions.total_including_roof_sqft.toFixed(2)} sq ft. Gross areas include walls, stairs and covered outdoor spaces. The exterior footprint is unchanged.`;
@@ -24,11 +23,12 @@ const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamp
 scene.add(new THREE.HemisphereLight('#ffffff','#c4c2b8',.9));const sun=new THREE.DirectionalLight('#fffaf3',2.5);sun.position.set(-9,18,12);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-15;sun.shadow.camera.right=15;sun.shadow.camera.top=18;sun.shadow.camera.bottom=-15;sun.shadow.normalBias=.04;sun.shadow.bias=-.00015;sun.shadow.camera.far=65;sun.shadow.radius=4;scene.add(sun);scene.add(sun.target);
 // Shadow-only ground: the page background shows through, so the horizon never changes tone with the lighting.
 const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.ShadowMaterial({color:'#3d4a3f',opacity:.2}));floor.rotation.x=-Math.PI/2;floor.position.y=-.28;floor.receiveShadow=true;scene.add(floor);
-// 19 Dec 2026: two exteriors on the same rooms. The old one (v1) loads first and is never changed; the new one
-// (v2, "Laterite and lime") is a second house, built the first time it is chosen.
-const houses={old:createHouse()};let house=houses.old;scene.add(house.root);const realism=applyRealism({renderer,scene,root:house.root});
-function newHouse(){const h=createHouse();applyExteriorV2(h,{explorer:true});applyRealism({renderer,scene,root:h.root});mergeSkin(h);scene.add(h.root);return h;}
-const state={look:'old',mode:'exterior',view:'perspective',cutaway:false,explode:false,wallHeight:2.85,labels:true,dimensions:false,structure:false,furniture:true,site:true,selected:null};
+// 24 Dec 2026: two interior layouts on the same walls, stair and outside. The current one loads first and is never
+// changed; the new one (dining under the stair) is a second house, built the first time it is chosen.
+const LAYOUTS={current:null,new:NEW_LAYOUT};
+const houses={current:createHouse()};let house=houses.current,TOUR=tourFor(null);scene.add(house.root);const realism=applyRealism({renderer,scene,root:house.root});
+function buildHouse(layout){const h=createHouse({layout});applyRealism({renderer,scene,root:h.root});scene.add(h.root);return h;}
+const state={layout:'current',mode:'exterior',view:'perspective',cutaway:false,explode:false,wallHeight:2.85,labels:true,dimensions:false,structure:false,furniture:true,site:true,selected:null};
 let walk=null;// walk inside / guided tour state; null in the normal orbit view
 const horizontalPlanes={};for(const level of Object.keys(LEVELS))horizontalPlanes[level]=new THREE.Plane(new THREE.Vector3(0,-1,0),20);
 const cutPlane=new THREE.Plane(new THREE.Vector3(0,0,-1),.30);
@@ -37,7 +37,7 @@ function toast(message){$('#toast').textContent=message;$('#toast').classList.ad
 function resize(){const w=viewport.clientWidth,h=viewport.clientHeight;renderer.setSize(w,h);perspective.aspect=w/h;perspective.updateProjectionMatrix();const size=state.explode?15:11;ortho.left=-size*w/h;ortho.right=size*w/h;ortho.top=size;ortho.bottom=-size;ortho.updateProjectionMatrix();needsRender=true;}
 new ResizeObserver(resize).observe(viewport);
 const initialColors=new Map(),rememberColors=()=>{for(const m of house.pickables)if(!initialColors.has(m))initialColors.set(m,m.material.color.clone());};rememberColors();
-const roomInfo=room=>state.look==='new'&&roomChanges[room.id]?{...room,...roomChanges[room.id]}:room;
+const roomInfo=room=>({...room,...LAYOUTS[state.layout]?.rooms[room.id]});
 function clearSelection(){state.selected=null;for(const mesh of house.pickables)mesh.material.color.copy(initialColors.get(mesh));}
 function offsets(){return state.explode?{ground:0,first:4.4,roof:8.8}:{ground:0,first:0,roof:0};}
 function setCamera(view='perspective',animate=true){
@@ -59,22 +59,21 @@ function setCamera(view='perspective',animate=true){
  else{camera.position.copy(pos);controls.target.copy(target);camera.lookAt(target);controls.update();cameraTween=null;}
  resize();needsRender=true;
 }
-// The new look has its real 1.50 m garden walls. The straight rear view leaves the back one out, or it would hide
-// the rear door, work area and bedroom window.
 function showStatus(){
- const hide=!!house.rearBoundary&&state.view==='rear';if(house.rearBoundary)house.rearBoundary.visible=!hide;
- $('#model-status').textContent=walk?'Walking at eye height, 1.60 m · walls, rails and furniture stop you':state.mode!=='exterior'?'Select a room · dimensions from source':state.explode?'Separated view · display gaps are illustrative':hide&&state.site?'Rear garden wall left out of this view':'Dimensioned model · conceptual finishes';
+ $('#model-status').textContent=walk?'Walking at eye height, 1.60 m · walls, rails and furniture stop you':state.mode!=='exterior'?'Select a room · dimensions from source':state.explode?'Separated view · display gaps are illustrative':'Dimensioned model · conceptual finishes';
 }
 function defaultDetail(){
- const text={exterior:state.look==='new'?['NEW LOOK · LATERITE AND LIME','Same rooms. A new outside.','Red laterite stone, thin lime-white slabs, a hollow block screen and wood-look fins. No room, window, door or stair moves.','+9.00 m','Stair-room roof']:['A HOME WITH THREE LEVELS','Start outside. Then step into each floor.','Choose a level to see inside. Select a room to inspect its dimensions and design details.','+9.00 m','Roof enclosure cap'],ground:['GROUND FLOOR · +0.45 M','Everyday living, with a private bedroom.','The TV is built into the under-stair volume, not stood beside it, so nothing projects into the living passage. Behind the archway, an east-facing basin under the raised landing.',`${plan.dimensions.ground_envelope_sqft.toFixed(2)} sq ft`,`${plan.dimensions.ground_envelope_m2.toFixed(2)} m² gross incl. covered outdoors`],first:['FIRST FLOOR · +3.45 M','Private rooms. Shared breathing space.','Two bedroom suites, a family study, two covered balconies and the continuing stair to the roof.',`${plan.dimensions.first_envelope_sqft.toFixed(2)} sq ft`,`${plan.dimensions.first_envelope_m2.toFixed(2)} m² gross incl. covered outdoors`],roof:['ROOF · +6.45 M','A full stair to an open terrace.','Setback enclosure, north-side exit, continuous guarding and an open services reserve.',`${plan.dimensions.roof_enclosure_m2.toFixed(2)} m²`,'Additional enclosure area']}[state.mode];
+ const text={exterior:['A HOME WITH THREE LEVELS','Start outside. Then step into each floor.','Choose a level to see inside. Select a room to inspect its dimensions and design details.','+9.00 m','Roof enclosure cap'],ground:['GROUND FLOOR · +0.45 M','Everyday living, with a private bedroom.',state.layout==='new'?'The dining is under the stair, with a small new south window. The TV is on the bathroom wall, and the washbasin stays where it is.':'The TV is built into the under-stair volume, not stood beside it, so nothing projects into the living passage. Behind the archway, an east-facing basin under the raised landing.',`${plan.dimensions.ground_envelope_sqft.toFixed(2)} sq ft`,`${plan.dimensions.ground_envelope_m2.toFixed(2)} m² gross incl. covered outdoors`],first:['FIRST FLOOR · +3.45 M','Private rooms. Shared breathing space.','Two bedroom suites, a family study, two covered balconies and the continuing stair to the roof.',`${plan.dimensions.first_envelope_sqft.toFixed(2)} sq ft`,`${plan.dimensions.first_envelope_m2.toFixed(2)} m² gross incl. covered outdoors`],roof:['ROOF · +6.45 M','A full stair to an open terrace.','Setback enclosure, north-side exit, continuous guarding and an open services reserve.',`${plan.dimensions.roof_enclosure_m2.toFixed(2)} m²`,'Additional enclosure area']}[state.mode];
  $('#detail-kicker').textContent=text[0];$('#detail-name').textContent=text[1];$('#detail-description').textContent=text[2];$('#detail-dimension').textContent=text[3];$('#detail-metric-caption').textContent=text[4];
 }
 function selectRoom(room){
- if(!room)return;
+ // By id: each layout's floors and labels carry their own copy of the room.
+ room=rooms.find(r=>r.id===room?.id);if(!room)return;
  clearSelection();state.selected=room;$('#room-picker').value=room.id;for(const m of house.pickables)if(m.userData.room.id===room.id&&!m.material.transparent)m.material.color.set('#bbcfa7');
  $('#detail-kicker').textContent=`${room.level.toUpperCase()} · SHEET ${String(room.sheet).padStart(2,'0')}`;const info=roomInfo(room);$('#detail-name').textContent=info.name;$('#detail-description').textContent=info.description;$('#detail-dimension').textContent=info.dimensions;$('#detail-metric-caption').textContent=info.clearAreaM2?`${info.clearAreaM2.toFixed(3)} m² / ${(info.clearAreaM2/.09290304).toFixed(2)} sq ft clear zone`:'Drawing dimensions';needsRender=true;
 }
 $('#room-picker').addEventListener('change',e=>selectRoom(rooms.find(r=>r.id===e.target.value)));
+// Both layouts make their labels in the same order, so switching only swaps each label's data.
 const labelElements=house.labels.map(label=>{
  const el=document.createElement(label.type==='room'?'button':'span');el.className='room-label'+(label.type==='dimension'?' dimension-label':'');el.textContent=label.text;const sm=document.createElement('small');sm.textContent=label.detail;el.append(sm);el.hidden=true;$('#room-labels').append(el);if(label.room)el.addEventListener('click',()=>selectRoom(label.room));return {el,label};
 });
@@ -87,8 +86,6 @@ function apply(){
  }
  floor.receiveShadow=!isFloor;house.site.visible=state.site&&!isFloor;house.dimensions.visible=state.dimensions;house.structuralFrame.visible=state.structure;house.siteDimensions.visible=!isFloor&&state.site;house.roofDimensions.visible=state.mode==='exterior'||state.mode==='roof';house.roofDimensions.position.y=off.roof;house.arrivalStair.visible=state.mode==='roof';
  for(const g of house.furnitureGroups)g.visible=state.furniture;
- // The new look's lime render is an outside finish; the rooms keep their own wall colour.
- for(const w of house.renderedWalls??[])w.material.color.copy(!isFloor&&!state.cutaway&&!state.explode?w.outside:w.inside);
  for(const {group,level} of house.facades)group.visible=!isFloor&&!state.cutaway&&!state.explode&&state.wallHeight>=2.8;
  for(const {material,level} of house.wallMaterials){material.clippingPlanes=[...(state.wallHeight<2.85?[horizontalPlanes[level]]:[]),...(state.cutaway?[cutPlane]:[])];material.clipShadows=true;}
  // Interior cutaway removes the east half of the upper slabs and roof furniture too.
@@ -106,22 +103,27 @@ function apply(){
  $('#wall-output').textContent=state.wallHeight>=2.85?'Full':`${state.wallHeight.toFixed(2)} m`;showStatus();
  defaultDetail();
  const picker=$('#room-picker');picker.hidden=!isFloor&&!state.explode;picker.replaceChildren(new Option('Select a room…',''));
- for(const room of rooms.filter(r=>!isFloor||r.level===state.mode))picker.add(new Option(room.name,room.id));if(state.selected)selectRoom(state.selected);
+ for(const room of rooms.filter(r=>!isFloor||r.level===state.mode))picker.add(new Option(roomInfo(room).name,room.id));if(state.selected)selectRoom(state.selected);
  needsRender=true;
 }
-const lookText={old:{title:$('#look-title').textContent,text:$('#look-text').textContent,note:$('#sheet-note').textContent},
- new:{title:'New look · Laterite and lime',text:'A second outside design on the same house. Red laterite stone, lime-white slabs, a hollow block screen at the front right and wood-look fins. The rooms and stairs are the same as in the old look.',note:'14-sheet new look set · 19 Dec 2026'}};
-function setLook(look){
- if(look===state.look)return;
+const layoutText={current:{title:$('#layout-title').textContent,text:$('#layout-text').textContent,note:$('#sheet-note').textContent},
+ new:{title:'New layout · Dining under the stair',text:'The table for six moves under the stair, beside a small new south window. The TV goes on the wall of the ground-floor bathroom, so the living room is only for sitting. The washbasin, walls, doors and stair stay where they are.',note:'Model only · the plans still show the current layout'}};
+function setLayout(layout){
+ if(layout===state.layout)return;
  const selected=state.selected;clearSelection();house.root.visible=false;
- state.look=look;house=houses[look]??=newHouse();house.root.visible=true;rememberColors();state.selected=selected;
- $$('[data-look]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===look));
- $('#look-title').textContent=lookText[look].title;$('#look-text').textContent=lookText[look].text;$('#sheet-note').textContent=lookText[look].note;
- for(const {el,label} of labelElements)if(label.room)el.querySelector('small').textContent=roomInfo(label.room).dimensions;
- fillLibrary();apply();
- if(walk){walk.walker=makeWalker();walk.arrivals=null;}
+ state.layout=layout;house=houses[layout]??=buildHouse(LAYOUTS[layout]);TOUR=tourFor(LAYOUTS[layout]);house.root.visible=true;rememberColors();state.selected=selected;
+ $$('[data-layout]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.layout===layout));
+ $('#layout-title').textContent=layoutText[layout].title;$('#layout-text').textContent=layoutText[layout].text;$('#sheet-note').textContent=layoutText[layout].note;
+ labelElements.forEach((item,i)=>{item.label=house.labels[i];item.el.firstChild.textContent=item.label.text;item.el.querySelector('small').textContent=item.label.detail;});
+ apply();
+ if(!walk)return;
+ walk.walker=makeWalker();walk.arrivals=null;
+ // The other layout may have furniture on this spot: go to the tour stop, or to the nearest clear one.
+ if(walk.tour)goStop(walk.tour.i,true);
+ else if(!walk.walker.stands(walk.feet)){walk.arrivals=arrivals();const spots=walk.arrivals.filter(p=>Math.abs(p.y-walk.feet.y)<.3);if(spots.length)walk.feet=spots.reduce((a,b)=>b.distanceTo(walk.feet)<a.distanceTo(walk.feet)?b:a).clone();}
+ needsRender=true;
 }
-$$('[data-look]').forEach(b=>b.addEventListener('click',()=>setLook(b.dataset.look)));
+$$('[data-layout]').forEach(b=>b.addEventListener('click',()=>setLayout(b.dataset.layout)));
 function setMode(mode){leaveWalk();state.mode=mode;state.explode=false;state.cutaway=false;clearSelection();state.wallHeight=mode==='exterior'?2.85:.85;$('#wall-height').value=state.wallHeight;apply();setCamera('perspective');}
 $$('[data-mode]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
 $$('[data-view]').forEach(b=>b.addEventListener('click',()=>setCamera(b.dataset.view)));
@@ -130,7 +132,7 @@ $('#cutaway').addEventListener('click',()=>{leaveWalk();state.cutaway=!state.cut
 $('#explode').addEventListener('click',()=>{leaveWalk();state.explode=!state.explode;state.cutaway=false;state.mode='exterior';state.wallHeight=state.explode?.9:2.85;$('#wall-height').value=state.wallHeight;clearSelection();apply();setCamera('perspective');});
 for(const name of ['furniture','labels','dimensions','structure','site'])$('#'+name).addEventListener('change',e=>{state[name]=e.target.checked;apply();});
 $('#wall-height').addEventListener('input',e=>{leaveWalk();state.wallHeight=+e.target.value;apply();});
-$('#screenshot').addEventListener('click',()=>{renderer.render(scene,camera);const a=document.createElement('a');a.download=`Hensal-${state.look==='new'?'new-look-':''}${state.mode}-${state.view}.png`;a.href=renderer.domElement.toDataURL('image/png');a.click();toast('3D view saved as a PNG.');});
+$('#screenshot').addEventListener('click',()=>{renderer.render(scene,camera);const a=document.createElement('a');a.download=`Hensal-${state.layout==='new'?'new-layout-':''}${state.mode}-${state.view}.png`;a.href=renderer.domElement.toDataURL('image/png');a.click();toast('3D view saved as a PNG.');});
 let pointerStart;renderer.domElement.addEventListener('pointerdown',e=>{pointerStart={x:e.clientX,y:e.clientY};cameraTween=null;if(walk){walk.drag={x:e.clientX,y:e.clientY};renderer.domElement.setPointerCapture(e.pointerId);}});
 renderer.domElement.addEventListener('pointerup',e=>{
  if(walk){walk.drag=null;return;}
@@ -140,14 +142,11 @@ renderer.domElement.addEventListener('pointerup',e=>{
 });
 viewport.addEventListener('keydown',e=>{if(e.target!==viewport||walk)return;const d=.5;if(e.key==='ArrowLeft')controls.target.x-=d;else if(e.key==='ArrowRight')controls.target.x+=d;else if(e.key==='ArrowUp')controls.target.z-=d;else if(e.key==='ArrowDown')controls.target.z+=d;else if(e.key.toLowerCase()==='r')setCamera();else return;e.preventDefault();needsRender=true;});
 const sheetTitles=['Cover & drawing index','Site & parking','Ground floor','First floor','Roof plan','Front & rear elevations','Stair geometry & Vastu','Stair section & headroom','Conceptual structural framing','Roof setbacks & exit','Historical style references','Current exterior appearance'];
-const libraries={old:{...assets,titles:sheetTitles,file:'Hensal_Complete_House_Plans.pdf',note:'Coordinated set · R6 conceptual RCC stair on 03/07/08, R7 framing on 09, R9 riser shift on 03/07, R14 under-stair joinery, lower-flight bay, on 03/07, R20 fit-out on 03/04/05/06/07/12'},
- new:{...assetsV2,file:'Hensal_Exterior_V2_Plans.pdf',note:'New look, Laterite and lime · same floor plans as the old look'}};
+const libraryNote='Coordinated set · R6 conceptual RCC stair on 03/07/08, R7 framing on 09, R9 riser shift on 03/07, R14 under-stair joinery, lower-flight bay, on 03/07, R20 fit-out on 03/04/05/06/07/12';
 let currentSheet=1;
-function showSheet(n){const {sheets,titles,note}=libraries[state.look];currentSheet=n;$('#sheet-image').src=sheets[n-1];$('#sheet-image').alt=`Sheet ${n}: ${titles[n-1]}`;$('#sheet-caption').textContent=`Sheet ${String(n).padStart(2,'0')} / ${sheets.length} · ${titles[n-1]} · ${note}`;$$('#sheet-list button').forEach((b,i)=>b.classList.toggle('active',i===n-1));}
-function fillLibrary(){const {titles,pdf,file}=libraries[state.look];
- $('#sheet-list').replaceChildren(...titles.map((title,i)=>{const b=document.createElement('button');b.textContent=`${String(i+1).padStart(2,'0')}  ${title}`;b.addEventListener('click',()=>showSheet(i+1));return b;}));
- $('#pdf-download').href=pdf;$('#pdf-download').download=file;currentSheet=Math.min(currentSheet,titles.length);}
-fillLibrary();
+function showSheet(n){const {sheets}=assets,note=state.layout==='new'?'The plans still show the current layout, not the new one':libraryNote;currentSheet=n;$('#sheet-image').src=sheets[n-1];$('#sheet-image').alt=`Sheet ${n}: ${sheetTitles[n-1]}`;$('#sheet-caption').textContent=`Sheet ${String(n).padStart(2,'0')} / ${sheets.length} · ${sheetTitles[n-1]} · ${note}`;$$('#sheet-list button').forEach((b,i)=>b.classList.toggle('active',i===n-1));}
+$('#sheet-list').replaceChildren(...sheetTitles.map((title,i)=>{const b=document.createElement('button');b.textContent=`${String(i+1).padStart(2,'0')}  ${title}`;b.addEventListener('click',()=>showSheet(i+1));return b;}));
+$('#pdf-download').href=assets.pdf;$('#pdf-download').download='Hensal_Complete_House_Plans.pdf';
 $('#stair-review').src=revisionAssets.stairReview;$('#facade-reference').src=revisionAssets.facadeReference;$('#revision-button').addEventListener('click',()=>$('#revision-dialog').showModal());
 function openLibrary(n){showSheet(n);$('#library').showModal();}
 $('#source-button').addEventListener('click',()=>openLibrary(currentSheet));$('#detail-source').addEventListener('click',()=>openLibrary(state.selected?.sheet??({ground:3,first:4,roof:5,exterior:6}[state.mode])));
@@ -183,7 +182,7 @@ function animate(time){requestAnimationFrame(animate);
  if(needsRender&&time-lastRender>16){renderer.render(scene,camera);updateLabels();needsRender=false;lastRender=time;}
 }
 // 23 Dec 2026: walk inside at eye height, and a guided tour. Both move through walk.js, whose collision code the
-// tests run along the whole tour route in both looks. Leaving puts the camera back on the whole-house view.
+// tests run along the whole tour route in both layouts. Leaving puts the camera back on the whole-house view.
 const reduceMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=(v,a)=>Math.max(-a,Math.min(a,v)),turnBy=(a,b)=>Math.atan2(Math.sin(a-b),Math.cos(a-b));
 function makeWalker(){const w=createWalker(house.root,{skip:[house.dimensions,house.siteDimensions,house.roofDimensions,house.structuralFrame]});w.refresh();return w;}
 function leaveWalk(){if(walk)exitWalk();}
@@ -233,7 +232,7 @@ function arrive(){const t=walk.tour;t.wp=TOUR[t.i].path.length;t.hold=7;if(t.i==
 function goStop(i,jump=false){
  const t=walk.tour;t.i=Math.max(0,Math.min(TOUR.length-1,i));t.wp=0;t.stuck=0;
  if(jump||reduceMotion()){walk.arrivals??=arrivals();walk.feet=walk.arrivals[t.i].clone();walk.eyeY=walk.feet.y+WALK.eye;arrive();if(jump){const a=lookAtStop();walk.yaw=a.yaw;walk.pitch=a.pitch;}}
- const stop=TOUR[t.i],room=stop.room&&rooms.find(r=>r.id===stop.room),info=room&&roomInfo(room);
+ const stop=TOUR[t.i],room=stop.room&&rooms.find(r=>r.id===(stop.sizeOf??stop.room)),info=room&&roomInfo(room);
  $('#tour-count').textContent=`STOP ${t.i+1} OF ${TOUR.length}`;$('#tour-title').textContent=stop.title;$('#tour-text').textContent=stop.text;$('#tour-size').textContent=info?`${info.name} · ${info.dimensions}`:'';
  $('#tour-back').disabled=t.i===0;$('#tour-next').textContent=t.i===TOUR.length-1&&t.wp>=stop.path.length?'Walk on ›':'Next ›';
 }

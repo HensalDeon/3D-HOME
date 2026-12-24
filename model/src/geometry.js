@@ -48,7 +48,8 @@ for(const room of rooms){
  room.clearAreaM2=plan.dimensions.room_clear_areas_m2?.[room.id];
  const regions=plan.dimensions.room_regions_m?.[room.id];if(regions)room.regions=regions;
 }
-export function openingsFor(level){
+// `layout` (24 Dec 2026) is an optional second interior layout, which may add openings of its own (dining-layout.json).
+export function openingsFor(level,layout){
  const front=plan.openings[level==='ground'?'FRONT_GF':'FRONT_FF'];
  const rear=plan.openings[level==='ground'?'REAR_GF':'REAR_FF'];
  const openings=plan.levels[level].filter(c=>['door','window','opening'].includes(c.op)).filter(c=>!(level==='ground'&&c.op==='opening'&&c.args[0]===3.05&&[2.45,5.2].includes(c.args[1]))).map(c=>{
@@ -72,11 +73,11 @@ export function openingsFor(level){
   }
   return {x,y,w,t,axis,sill,height,kind,assumed,swing,hinge,...(c.kwargs?.flat?{flat:true}:{}),box:axis==='h'?[x,y,x+w,y+t]:[x,y,x+t,y+w]};
  });
- return level==='ground'?[...openings,...storageWallOpenings]:openings;
+ return [...openings,...(level==='ground'?storageWallOpenings:[]),...(layout?.openings?.[level]??[])];
 }
 // Split every wall at real aperture edges in plan and elevation; no opaque wall behind glazing.
-export function wallPieces(level){
- const ops=openingsFor(level),height=level==='roof'?2.4:2.85;
+export function wallPieces(level,layout){
+ const ops=openingsFor(level,layout),height=level==='roof'?2.4:2.85;
  const walls=revisedWallBoxes(level,plan.levels[level].filter(c=>c.op==='wall').map(c=>c.args.slice(0,4)));
  // The north rear privacy screen is drawn as a dark fill, not a wall command. R8: on the ground
  // floor it follows the thickened east and rear faces. R20: on the first floor it is a ventilated

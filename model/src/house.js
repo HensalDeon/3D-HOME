@@ -8,8 +8,11 @@ import finishes from './finishes.json' with {type:'json'};
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
 import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingDivider,windowRoomSide} from './fitout-joinery.js';
-import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
-export function createHouse(){
+import {addDiningUnderStair,addLivingWithTvWall} from './dining-layout.js';
+import {plan,LEVELS,rooms as planRooms,openingsFor as planOpenings,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
+// `layout` builds a second interior on the same walls, stair and outside (24 Dec 2026, dining-layout.js).
+export function createHouse({layout=null}={}){
+ const openingsFor=level=>planOpenings(level,layout),rooms=layout?planRooms.map(r=>layout.rooms[r.id]?{...r,...layout.rooms[r.id]}:r):planRooms;
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
  // `finish` tags a material for the browser-only textures in realism.js. Material.clone() copies
  // userData, so the per-level wall, aperture and cutaway clones keep their tag.
@@ -236,7 +239,8 @@ export function createHouse(){
    // Sofa: corner sofa with chaise, built in fitout-joinery.js from fitout-layout.json.
    // R14 joinery, under the lower flight. Geometry comes from under-stair-layout.json, which the
    // drawing scripts read too, and is checked against the real stair meshes as it is built.
-   addTvJoineryPreview({parent:f,stairs:g.getObjectByName('stairs'),z,box,profilePrism,cylinder,materials,V});
+   if(layout)addDiningUnderStair({parent:f,z,box,soft,cylinder,rod,profilePrism,materials});
+   else addTvJoineryPreview({parent:f,stairs:g.getObjectByName('stairs'),z,box,profilePrism,cylinder,materials,V});
    // ---- R15 washbasin, in the same band as the TV joinery and facing the same way ----
    // Same 0.35 m depth and the same face plane (x = 1.04) as the TV cabinet, continuing that run
    // past its end bay to the bedroom wall. Geometry comes from under-stair-layout.json, which the
@@ -245,7 +249,8 @@ export function createHouse(){
    const wash=new THREE.Group();wash.name='R15 washbasin in the lower-flight bay, continuing the TV run; basin faces east';f.add(wash);
    const w=revision.wash,fin=w.finish,b=w.box;
    // Full-height oak fin closing the TV run's end bay and screening the joinery from basin splash.
-   box(wash,fin.divider.box[0],fin.divider.box[1],fin.divider.box[2],fin.divider.box[3],z,z+fin.divider.top,materials.oak);
+   // The second layout has its own wash screen in this place.
+   if(!layout)box(wash,fin.divider.box[0],fin.divider.box[1],fin.divider.box[2],fin.divider.box[3],z,z+fin.divider.top,materials.oak);
    // The TV unit's own 30 mm oak backing, carried on behind the vanity to the bedroom wall.
    box(wash,fin.panelling.box[0],fin.panelling.box[1],fin.panelling.box[2],fin.panelling.box[3],z,z+fin.panelling.top,materials.oak);
    // R20: plain mirror in a thin oak frame on the backing; the backlit halo is gone.
@@ -270,9 +275,8 @@ export function createHouse(){
    // One soap dispenser, set between the fin and the bowl rather than inside the bowl footprint.
    box(wash,b[2]-.11,b[1]+.04,b[2]-.05,b[1]+.10,z+fin.vanity.counter[1],z+fin.vanity.counter[1]+.14,materials.linen);
    // 15 Dec 2026: 1.50 m table for six between two benches, cane pendant, coffee table.
-   addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});
-   addLivingDivider({parent:f,z,box,materials});
-   
+   if(layout)addLivingWithTvWall({parent:f,z,box,soft,cylinder,materials});
+   else{addDiningAndLiving({parent:f,z,box,soft,cylinder,rod,materials});addLivingDivider({parent:f,z,box,materials});}
   }else if(level==='first'){
    const work=new THREE.Group();work.name='Tailoring workbenches';f.add(work);
    for(const shelf of storage.study.shelves)for(const height of [1.35,1.65])box(work,...shelf,z+height,z+height+.025,materials.oak);
@@ -310,7 +314,7 @@ export function createHouse(){
    const cut=revision.roofStair.slabCut,south=level==='first'?[[wx,0,6,cut[1]],[wx,cut[1],cut[0],cut[3]],[cut[2],cut[1],6,cut[3]]]:[[wx,0,6,3.2]];
    for(const b of [...south,[wx,3.2,.15,6.1],[2.05,3.2,6,6.1],[.15,6.1,6,dy],[wx,6.1,.15,dy],[1.05,3.2,2.05,4.2]])box(g,...b,z-.15,z,materials.stone);
   }
-  const pieces=wallPieces(level);
+  const pieces=wallPieces(level,layout);
   for(const p of pieces)box(walls,...p.box,z+p.bottom,z+p.top,wm);
   const apertureGroup=new THREE.Group();g.add(apertureGroup);apertureGroup.name='apertures';for(const o of openingsFor(level))opening(apertureGroup,o,z);
   if(level!=='roof'){windowHoods(apertureGroup,level,z);exhaustFans(apertureGroup,level,z);}

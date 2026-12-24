@@ -1,8 +1,9 @@
 // Software projection of the actual Three.js model: geometry references, never final photos.
 import {BoxGeometry,Mesh,MeshStandardMaterial,PerspectiveCamera,Vector3,Box3} from 'three';
 import {createHouse} from '../src/house.js';
+import {NEW_LAYOUT} from '../src/dining-layout.js';
 import {LEVELS,openingsFor} from '../src/geometry.js';
-import {planBounds} from '../src/exterior-v2.js';
+import {planBounds} from '../src/plan-bounds.js';
 import {revision} from '../src/revision.js';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
@@ -55,10 +56,19 @@ const photos=[
  P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.30]}),
  P('16-dining-wide','ground',[3.35,5.8,1.5],[5.1,4.1],66,{rise:110}),
 ];
+// 24 Dec 2026: --set new-layout draws the second interior layout (dining-layout.js) for review.
+const layout=option('--set')==='new-layout'?NEW_LAYOUT:null;
+if(layout)views.splice(0,views.length,
+ P('new-living-wide','ground',[5.3,1.75,1.5],[3.3,5.6],72,{rise:40,shut:[FRONT]}),
+ P('new-tv-wall','ground',[4.6,2.0,1.35],[3.9,6.0],62,{rise:20}),
+ P('new-dining-wide','ground',[4.6,4.6,1.45],[.6,4.65],60,{rise:60}),
+ P('new-dining-wash','ground',[3.1,3.3,1.5],[.9,5.5],66,{rise:80}),
+ P('new-wash','ground',[3.0,5.75,1.45],[.7,5.7],52,{rise:70}),
+ P('new-sofa','ground',[3.4,5.5,1.5],[5.0,1.8],72,{rise:80,shut:[FRONT]}));
 if(option('--set')==='photos')views.splice(0,views.length,...photos);
 const selectedViews=views.filter(v=>!option('--view')||v.id===option('--view'));
 if(!selectedViews.length)throw new Error('Unknown --view; use one of: '+views.map(v=>v.id).join(', '));
-const h=createHouse();h.root.updateMatrixWorld(true,true);
+const h=createHouse({layout});h.root.updateMatrixWorld(true,true);
 const W=1536,H=1024;
 function clip(poly){
  const result=[];
@@ -80,7 +90,7 @@ for(const view of views.filter(v=>!option('--view')||v.id===option('--view'))){
  // Close the named doors: hide the open leaf with its handle, and put a leaf in the frame.
  const hidden=new Set(),added=[],z0=LEVELS[view.level],inside=(b,r)=>b[0]>=r[0]&&b[1]>=r[1]&&b[3]<=r[2]&&b[4]<=r[3];
  for(const [dx,dy] of view.shut??[]){
-  const d=openingsFor(view.level).find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.x-dx)<.01&&Math.abs(o.y-dy)<.01),hx=d.hinge==='lo'?d.x:d.x+d.w,hy=d.swing>0?d.y+d.t:d.y;
+  const d=openingsFor(view.level,layout).find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.x-dx)<.01&&Math.abs(o.y-dy)<.01),hx=d.hinge==='lo'?d.x:d.x+d.w,hy=d.swing>0?d.y+d.t:d.y;
   const zone=d.flat?[hx-d.w-.02,hy+d.swing*.12-.02,hx+.02,hy+.02]:[hx-.12,Math.min(hy,hy+d.swing*d.w)-.02,hx+.12,Math.max(hy,hy+d.swing*d.w)+.02];let n=0;
   h.levels[view.level].traverse(o=>{if(o.isMesh&&inside(planBounds(o),zone)&&planBounds(o)[2]>z0-.001){hidden.add(o);n++;}});if(!n)throw Error(view.id+': no door leaf at '+dx);
   const leaf=(x0,y0,x1,y1,b,t,c)=>{const o=new Mesh(new BoxGeometry(x1-x0,t-b,y1-y0),new MeshStandardMaterial({color:c}));o.position.copy(h.V((x0+x1)/2,z0+(b+t)/2,(y0+y1)/2));h.levels[view.level].add(o);added.push(o);};

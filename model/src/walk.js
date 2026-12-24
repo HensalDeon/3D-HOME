@@ -27,7 +27,7 @@ export function doorways(){
 export function createWalker(root,{doors=doorways(),skip=[]}={}){
  const ray=new THREE.Raycaster(),down=new THREE.Vector3(0,-1,0);let colliders=[],lastBlock=null;
  // Everything visible is solid, as it is drawn. Call again after anything is shown or hidden.
- // Big merged meshes (the new look's skin) are cut into 1.5 m pieces, so a step only tests what is near it.
+ // Big meshes are cut into 1.5 m pieces, so a step only tests what is near it.
  let pieces=[];
  function refresh(){
   for(const g of pieces)g.dispose();pieces=[];colliders=[];root.updateMatrixWorld(true);
@@ -86,7 +86,16 @@ export function createWalker(root,{doors=doorways(),skip=[]}={}){
  }
  // Put feet on the floor below a point given at about floor height (from up to 0.6 m above it).
  const settle=feet=>{const p=feet.clone(),y=floorAt(p,p.y,near(p,.5));if(y!==null)p.y=y;return p;};
- return {refresh,step,toward,settle,floorAt:(p,feetY)=>floorAt(p,feetY,near(p,.5)),get count(){return colliders.length;},get lastBlock(){return lastBlock;}};
+ // True when nothing stands where the feet are. Switching the layout can put furniture on that spot.
+ function stands(feet){
+  const list=near(feet,.5);
+  for(const [dx,dz] of [[0,0],[WALK.radius,0],[-WALK.radius,0],[0,WALK.radius],[0,-WALK.radius]]){
+   ray.set(new THREE.Vector3(feet.x+dx,feet.y+1.5,feet.z+dz),down);ray.far=1.5;
+   const hit=ray.intersectObjects(list,false)[0];if(hit&&hit.point.y>feet.y+WALK.stepUp)return false;
+  }
+  return true;
+ }
+ return {refresh,step,toward,settle,stands,floorAt:(p,feetY)=>floorAt(p,feetY,near(p,.5)),get count(){return colliders.length;},get lastBlock(){return lastBlock;}};
 }
 
 // The guided tour. Each stop walks its path (plan x, y), then turns to look at `look` (plan x, y, height above the floor).
@@ -107,3 +116,5 @@ export const TOUR=[
  {room:'r-terrace',title:'Roof terrace',text:'Up the second stair to the open terrace: bench, planters and the hidden water-tank yard.',path:[[2.62,9.02],[2.6,7.0],[2.62,5.7],[2.65,3.0],[1.6,2.75],[.6,2.75],[.6,4.9],[.6,5.65],[1.6,5.65],[1.6,4.0],[1.6,2.8],[2.7,2.8],[3.7,4.2]],look:[4.4,8.5,1.1]}
 ];
 export const TOUR_START={x:3.9,y:-2.7,yaw:0};
+// 24 Dec 2026: the second interior layout has its own words, views and paths for the stops it changes (dining-layout.json).
+export const tourFor=layout=>layout?TOUR.map(stop=>({...stop,...layout.tour[stop.title]})):TOUR;
