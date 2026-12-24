@@ -8,7 +8,7 @@ import finishes from './finishes.json' with {type:'json'};
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {addStorageJoinery,addStorageBed} from './storage-joinery.js';
 import {addKitchenJoinery,addDiningAndLiving,addGallerySeat,addRearScreen,addTerrace,addWindowDressing,addLivingDivider,windowRoomSide} from './fitout-joinery.js';
-import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE} from './geometry.js';
+import {plan,LEVELS,rooms,openingsFor,wallPieces,stairTreads,STAIR_STRUCTURE,stairBeamZones,stairFlights,stairLandingSlabs,FRAME,ENVELOPE,ROOF_HEAD} from './geometry.js';
 export function createHouse(){
  const root=new THREE.Group(),levels={},pickables=[],labels=[],wallMaterials=[],furnitureGroups=[],facades=[],dimensions=new THREE.Group();root.add(dimensions);const siteDimensions=new THREE.Group(),roofDimensions=new THREE.Group();dimensions.add(siteDimensions,roofDimensions);
  // `finish` tags a material for the browser-only textures in realism.js. Material.clone() copies
@@ -463,7 +463,7 @@ export function createHouse(){
    furniture(g,level,z);
    // 17 Dec 2026: the balcony's north end is a solid wall (a drawing wall command), not a glass side rail.
    // The front rail now stops at the balcony's oak pier (fitout corners.balconyPier).
-   if(level==='first'){const c=fitout.exterior.facadeFrames.corners,y=c.balconyInfill.railY;rail(g,3.25,y,c.balconyPier.box[0],y,z,1.1,true);rail(g,3.25,9.63,5.85,9.63,z,1.1);}
+   if(level==='first'){const c=fitout.exterior.facadeFrames.corners,y=c.balconyInfill.railY;rail(g,3.25,y,c.balconyPier.box[0],y,z,1.1,true);const ry=ENVELOPE.first[3]-.09;rail(g,3.25,ry,5.85,ry,z,1.1);}
    const facade=new THREE.Group();g.add(facade);facades.push({group:facade,level});
    // Front finishes are split around the scheduled window so they never seal its aperture.
    const o=openingsFor(level).find(o=>o.axis==='h'&&o.y===0&&o.kind==='window');
@@ -536,7 +536,7 @@ export function createHouse(){
     facade.add(facadeBand('rear',materials.dark));
     // Rear oak panel, split around the master's tall rear window (7 Nov 2026).
     const r=openingsFor(level).find(o=>o.axis==='h'&&o.y>9&&o.kind==='window');
-    // 18 Dec 2026: on the actual rear face (ENVELOPE, 9.72 since R8 thickened the walls outward); at
+    // 18 Dec 2026: on the actual rear face (ENVELOPE, 9.73 since 24 Dec 2026); at
     // y = 9.70 it sat inside the wall and the master's wall showed white instead of oak (photos 20, 22).
     // It starts at the south corner and passes behind the frame's leg, 0.15 m in, and rises to the
     // frame's top edge, so no white strip shows under the band or outside its curve.
@@ -567,9 +567,9 @@ export function createHouse(){
     run(from,end,guards.height);
    }
    rail(g,.15,3.2,1.05,3.2,z,1.1);{const a=revision.stairPassage.guards.roofArrival;rail(g,a.x,a.y[0],a.x,a.y[1],z,1.1);}
-   const cover=new THREE.Group();g.add(cover);cover.name='cover';box(cover,0,2.15,2.2,6.25,8.85,9,materials.wall);box(cover,0,2.15,2.2,6.25,8.955,9,materials.dark);
+   const cover=new THREE.Group();g.add(cover);cover.name='cover';box(cover,...ROOF_HEAD,8.85,9,materials.wall);box(cover,...ROOF_HEAD,8.955,9,materials.dark);
    const roofFinish=new THREE.Group();g.add(roofFinish);facades.push({group:roofFinish,level});
-   for(const y of [2.147,6.25])for(const b of [[0,.55,6.45,8.85],[1.45,2.2,6.45,8.85],[.55,1.45,6.45,7.95],[.55,1.45,8.4,8.85]])cladding(roofFinish,b[0],y,b[1],y+.003,b[2],b[3],true);
+   for(const y of [ROOF_HEAD[1]-.003,ROOF_HEAD[3]])for(const b of [[ROOF_HEAD[0],.55,6.45,8.85],[1.45,ROOF_HEAD[2],6.45,8.85],[.55,1.45,6.45,7.95],[.55,1.45,8.4,8.85]])cladding(roofFinish,b[0],y,b[1],y+.003,b[2],b[3],true);
    // 25 Oct 2026: the front roof-level band is warm-white render; the rear band stays oak.
    // 23 Dec 2026 (terrace.frontParapet): the front band is itself the 1.10 m guard, a solid white parapet with a
    // charcoal coping and two downlights under it, as in photographs 19 and 21; the railing stands only north of it.
@@ -580,7 +580,7 @@ export function createHouse(){
    for(const pts of [[[1.75,6.95,6.47],[2.95,6.5,6.47]],[[3.45,8.9,6.47],[4.9,4.5,6.47]],[[3.5,4.7,6.47],[5.65,.55,6.47]],[[.8,1.7,6.47],[4.7,.55,6.47]]]){line(roofDimensions,pts,'#6799a0');const a=V(pts[0][0],pts[0][2],pts[0][1]),b=V(pts[1][0],pts[1][2],pts[1][1]);roofDimensions.add(new THREE.ArrowHelper(b.clone().sub(a).normalize(),a,a.distanceTo(b),'#6799a0',.17,.1));}
    // Space kept clear for a second tank.
    {const {centre:[cx,cy],diameter}=fitout.terrace.waterYard.reserve,r=diameter/2;line(g,[[cx-r,cy-r,z+.02],[cx+r,cy-r,z+.02],[cx+r,cy+r,z+.02],[cx-r,cy+r,z+.02],[cx-r,cy-r,z+.02]],'#8e9d80',true);}
-   line(g,[[2.2,2.3,z+.02],[3.3,2.3,z+.02],[3.3,3.45,z+.02],[2.2,3.45,z+.02]],'#819e7c',true);
+   line(g,[[ROOF_HEAD[2],2.3,z+.02],[3.3,2.3,z+.02],[3.3,3.45,z+.02],[ROOF_HEAD[2],3.45,z+.02]],'#819e7c',true);
    cylinder(g,5.62,.45,z,z+.025,.10,materials.dark);rod(g,[5.75,1.05,z+.10],[6.12,1.05,z+.10],.035,materials.metal);
    label('Roof outlet','Indicative',5.55,.5,z+.25,'roof','dimension');label('Overflow','Route to coordinate',5.9,1.05,z+.5,'roof','dimension');
   }
@@ -593,7 +593,7 @@ export function createHouse(){
  structuralFrame.name='Conceptual structural frame - COLUMN AND BEAM SIZES, SLABS, REINFORCEMENT, FOUNDATIONS AND CONNECTIONS TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER';
  structuralFrame.visible=false;
  {
-  const enclosure=[0,2.15,2.2,6.25];
+  const enclosure=ROOF_HEAD;
   const within=c=>c.x>=enclosure[0]&&c.x<=enclosure[2]&&c.y>=enclosure[1]&&c.y<=enclosure[3];
   const columns=new THREE.Group();structuralFrame.add(columns);columns.name='Column zones (indicative footprint)';
   for(const c of FRAME.columns){
@@ -630,7 +630,7 @@ export function createHouse(){
  for(const [x,y,r] of [[.7,12.8,.53],[2.9,12.9,.6],[5.1,12.8,.50],[.4,-1.9,.35],[5.3,-1.85,.33]]){cylinder(site,x,y,0,.23,r*.72,materials.soil);const shrub=new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),materials.green);shrub.position.copy(V(x,.45,y));shrub.scale.y=.8;shrub.castShadow=true;site.add(shrub);}
  function dim(a,b,text,detail,level=null){const dg=level==='roof'?roofDimensions:siteDimensions;line(dg,[a,b],'#698975');for(const p of [a,b])line(dg,[[p[0]-.09,p[1]-.09,p[2]],[p[0]+.09,p[1]+.09,p[2]]],'#698975');label(text,detail,(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2+.10,level,'dimension');}
  dim([-.07,-1.05,.06],[6,-1.05,.06],'6.07 m','Ground width (220 mm walls)');dim([6.4,0,.08],[6.4,9.77,.08],'9.77 m','Ground depth (220 mm walls)');dim([-2.7,8,.05],[-.07,8,.05],'2.63 m','South parking strip');dim([6,7,.05],[7,7,.05],'1.00 m','North path');dim([2,-3,.05],[2,0,.05],'3.00 m','Front yard');dim([4,9.77,.06],[4,13.8,.06],'4.03 m','Rear garden');
- dim([-.35,0,6.55],[-.35,2.15,6.55],'2.15 m','Front roof setback','roof');dim([-.35,6.25,6.55],[-.35,9.7,6.55],'3.45 m','Rear roof setback','roof');
+ dim([-.35,0,6.55],[-.35,ROOF_HEAD[1],6.55],'2.12 m','Front roof setback','roof');dim([-.35,ROOF_HEAD[3],6.55],[-.35,9.7,6.55],'3.42 m','Rear roof setback','roof');
  label('Well','Indicative position',6.5,-1.7,.75,null,'dimension');label('Septic reserve','Indicative position',6.5,10.8,.25,null,'dimension');label('East · private road','3.60 m nominal',2,-5,.1,null,'dimension');label('Compact parking','2.50 × 5.00 m · turning unverified',-1.4,6.3,.1,null,'dimension');
  return {root,levels,pickables,labels,wallMaterials,furnitureGroups,facades,dimensions,siteDimensions,roofDimensions,arrivalStair,structuralFrame,site,materials,V,counts:{walls:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,wallPieces(l).length])),openings:Object.fromEntries(Object.keys(LEVELS).map(l=>[l,openingsFor(l).length]))}};
 }

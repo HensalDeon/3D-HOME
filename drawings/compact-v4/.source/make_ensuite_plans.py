@@ -25,16 +25,21 @@ GRAIN=HexColor(FITOUT['exterior']['timberGrain'])
 DARK=HexColor('#42494d'); WALL=HexColor('#f1eeE8'); GLASS=HexColor('#b1c7c9')
 BLUE=HexColor('#457b9d'); ROSE=HexColor('#f3e6df'); LINE=HexColor('#bdcbc9')
 W,D=6.0,9.7
-# R8 external wall thickness per floor: 220 mm on the ground, 170 mm on the first, with the
-# internal partitions revised in R17 to 150 mm FINISHED, INCLUDING PLASTER. Hybrid growth: the
+# Wall thicknesses, all FINISHED, INCLUDING PLASTER. 24 Dec 2026, owner decision: the thicknesses follow
+# the builder's own plan (HENSAL PLAN FINAL), while the rooms and layout stay ours. Ground floor: outside
+# walls and main inside walls 220 mm (were 220 / 150). First floor: outside and main inside walls 180 mm
+# (were 170 / 150). Rear walls of the ensuites 180 mm and light partitions 120 mm (were 150) on both floors.
+# The headed stair-side wall stays 150 mm; the builder has no wall there. R8 hybrid growth: the
 # west wall grows outward into the 2.70 m parking strip and the rear wall into the 4.10 m garden,
 # while the east and front walls thicken inward so the 1.00 m path and 3.00 m front yard keep
 # their setbacks. Every inner face the stair and the under-stair unit depend on stays put.
-EXT={'GF':.22,'FF':.17}
-INTERNAL=.15
-WALL_SPEC={'finished_mm':150,'basis':'finished thickness including plaster',
-           'method':'shared flush wall bands on both floors; fixed stair/basin faces; 900 mm first-floor passage; deeper rebalanced bathrooms',
-           'masonry_and_plaster_build_up':'Select the masonry unit and plaster coats to total 150 mm; do not add plaster outside this allowance.',
+EXT={'GF':.22,'FF':.18}
+MAIN={'GF':.22,'FF':.18}
+REAR_WALL,SLIM,STAIR_SIDE=.18,.12,.15
+WALL_SPEC={'main_mm':{'GF':220,'FF':180},'ensuite_rear_mm':180,'light_partition_mm':120,'stair_side_header_mm':150,
+           'basis':'finished thickness including plaster','source':'24 Dec 2026, owner decision: thicknesses from the builder plan HENSAL PLAN FINAL; rooms and layout stay as in this set',
+           'method':'thicker walls grow into the southwest bedrooms, kitchen, study and bathrooms; stair, basin, facades, living side of the central wall and first-floor passage width stay fixed',
+           'masonry_and_plaster_build_up':'About 200, 150 and 100 mm masonry units with plaster on both faces; coats must total 220, 180 and 120 mm. Do not add plaster outside this allowance.',
            'wet_finish_note':'Bathroom dimensions are to plastered wall faces; final tile build-up requires coordination.'}
 def grow(floor):
  """How far this floor's west and rear outer faces sit beyond the nominal envelope."""
@@ -51,60 +56,68 @@ GF_AREA=floor_area('GF');FF_AREA=floor_area('FF')
 SQFT=AREA/0.09290304
 GF_SQFT=GF_AREA/0.09290304;FF_SQFT=FF_AREA/0.09290304
 
-# R17: shared finished face lines, rather than independently expanded wall centrelines.
-SPINE=[3.10,3.25]
-BATH_DIVIDER=[4.465,4.615]
-BATH_FRONT=[6.10,6.25]
-BATH_REAR=[8.35,8.50]
+# R17: shared finished face lines, rather than independently expanded wall centrelines. 24 Dec 2026: the
+# central wall keeps its north face at x = 3.25 on both floors, so living, sit-out and facades do not move.
+SPINE={f:[round(3.25-t,3),3.25] for f,t in MAIN.items()}
+BATH_DIVIDER=[4.475,4.595]
+BATH_FRONT={f:[6.10,round(6.10+t,3)] for f,t in MAIN.items()}
+BATH_REAR=[8.32,8.50]
+KITCHEN_BACK=[2.08,2.30]
+OUTDOOR_WALL={f:[1.20,round(1.20+t,3)] for f,t in MAIN.items()}
+GALLERY_WALL=[2.405,2.525]
+# Clear strip of the first-floor passage; its guard stands in the band between the stair and this line.
+PASSAGE_EDGE=STAIR_PASSAGE['passage']['clearBox'][0]
 WC_SPEC={'projection_m':.55,'width_m':.36,'type':'compact WC with concealed cistern',
          'installation_note':'Maximum installed projection 550 mm from finished wall; coordinate cistern/carrier within the wall/service construction without taking space from the published clear room. Larger fixtures require a fresh clearance check.'}
 
 def internal_walls(floor):
- """Shared 150 mm finished bands; preserve stairs and the 900 mm passage."""
- n=5.85-grow(floor)
+ """Finished wall bands; preserve stairs and the 900 mm passage."""
+ n=5.85-grow(floor);sp,bf=SPINE[floor],BATH_FRONT[floor]
  boxes={
-  'front_spine':[SPINE[0],0,SPINE[1],2.3],
-  'rear_spine':[SPINE[0],BATH_FRONT[0],SPINE[1],D+grow(floor)],
-  'kitchen_study_back':[.15,2.15,SPINE[1],2.3],
-  'bedroom_front':[.15,BATH_FRONT[0],SPINE[1],BATH_FRONT[1]],
-  'stair_side':[2.05,2.3,2.2,6.1],
-  'ensuite_front':[SPINE[1],BATH_FRONT[0],BATH_DIVIDER[1] if floor=='GF' else n,BATH_FRONT[1]],
-  'ensuite_divider':[BATH_DIVIDER[0],BATH_FRONT[1],BATH_DIVIDER[1],BATH_REAR[0]],
-  'ensuite_rear':[SPINE[1],BATH_REAR[0],n,BATH_REAR[1]],
+  'front_spine':[sp[0],0,sp[1],2.3],
+  'rear_spine':[sp[0],bf[0],sp[1],D+grow(floor)],
+  'kitchen_study_back':[.15,KITCHEN_BACK[0],sp[1],KITCHEN_BACK[1]],
+  'bedroom_front':[.15,bf[0],sp[1],bf[1]],
+  'stair_side':[2.05,2.3,round(2.05+STAIR_SIDE,3),6.1],
+  'ensuite_front':[sp[1],bf[0],BATH_DIVIDER[1] if floor=='GF' else n,bf[1]],
+  'ensuite_divider':[BATH_DIVIDER[0],bf[1],BATH_DIVIDER[1],BATH_REAR[0]],
+  'ensuite_rear':[sp[1],BATH_REAR[0],n,BATH_REAR[1]],
  }
  if floor=='FF':
   del boxes['kitchen_study_back']  # R18: open study to stair base; retain the structural beam.
-  boxes['passage_spine']=[SPINE[0],2.3,SPINE[1],BATH_FRONT[0]]
-  boxes['north_bedroom_front']=[SPINE[1],2.375,n,2.525]
+  boxes['passage_spine']=[sp[0],2.3,sp[1],bf[0]]
+  boxes['north_bedroom_front']=[sp[1],GALLERY_WALL[0],n,GALLERY_WALL[1]]
  return boxes
 
 def room_boxes(floor):
- n=5.85-grow(floor);rear=D+grow(floor)
- b={'kitchen' if floor=='GF' else 'study':[.15,.15+grow(floor),SPINE[0],2.15],
-    'bedroom_sw':[.15,BATH_FRONT[1],SPINE[0],9.55],
-    'ensuite_main':[SPINE[1],BATH_FRONT[1],BATH_DIVIDER[0],BATH_REAR[0]],
-    'front_outdoor':[SPINE[1],0,n,1.2],
-    'rear_outdoor':[SPINE[1],BATH_REAR[1],n,rear],
+ n=5.85-grow(floor);rear=D+grow(floor);sp,bf,ow=SPINE[floor],BATH_FRONT[floor],OUTDOOR_WALL[floor]
+ b={'kitchen' if floor=='GF' else 'study':[.15,.15+grow(floor),sp[0],KITCHEN_BACK[0]],
+    'bedroom_sw':[.15,bf[1],sp[0],9.55],
+    'ensuite_main':[sp[1],bf[1],BATH_DIVIDER[0],BATH_REAR[0]],
+    'front_outdoor':[sp[1],0,n,ow[0]],
+    'rear_outdoor':[sp[1],BATH_REAR[1],n,rear],
     'stair':[.15,2.3,2.05,6.1]}
  if floor=='GF':
-  b.update(living=[SPINE[1],1.35,n,BATH_FRONT[0]],passage=[2.2,2.3,SPINE[1],6.1],
-           service_passage=[BATH_DIVIDER[1],BATH_FRONT[0],n,BATH_REAR[0]])
+  b.update(living=[sp[1],ow[1],n,bf[0]],passage=[2.2,2.3,sp[1],6.1],
+           service_passage=[BATH_DIVIDER[1],bf[0],n,BATH_REAR[0]])
  else:
   b['study'][3]=2.30  # Include the former 150 mm partition band in the open study zone.
   # 17 Dec 2026: the front balcony ends at the oak-faced pier the first-floor frame meets.
   b['front_outdoor'][2]=FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box'][0]
-  b.update(bedroom_north=[SPINE[1],2.525,n,BATH_FRONT[0]],
-           ensuite_north=[BATH_DIVIDER[1],BATH_FRONT[1],n,BATH_REAR[0]],
-           passage=[2.2,2.3,SPINE[0],6.1],gallery=[SPINE[1],1.35,n,2.375])
+  b.update(bedroom_north=[sp[1],GALLERY_WALL[1],n,bf[0]],
+           ensuite_north=[BATH_DIVIDER[1],bf[1],n,BATH_REAR[0]],
+           passage=[PASSAGE_EDGE,2.3,sp[0],6.1],gallery=[sp[1],ow[1],n,GALLERY_WALL[0]])
  return b
 
 def bathroom_layout(floor):
  out=[]
  for key in ['ensuite_main']+(['ensuite_north'] if floor=='FF' else []):
   b=room_boxes(floor)[key];x0,y0,x1,y1=b
-  cy=7.03 if key=='ensuite_north' else 6.99
-  basin=[x0,6.43,.35,.28,'x0'] if key=='ensuite_north' else [x0+.35,y0,.4,.28,'y0']
-  bb=[x0,6.255,x0+.28,6.605] if key=='ensuite_north' else [x0+.15,y0,x0+.55,y0+.28]
+  # 24 Dec 2026: the WC is centred between the basin and the shower screen, as the rooms are a little shorter.
+  basin=[x0,y0+.18,.35,.28,'x0'] if key=='ensuite_north' else [x0+.35,y0,.4,.28,'y0']
+  bb=[x0,y0+.005,x0+.28,y0+.355] if key=='ensuite_north' else [x0+.15,y0,x0+.55,y0+.28]
+  # Ensuite 3's WC stands ahead of its door, so it sits as near the shower as the 0.38 m rule allows.
+  cy=round(y1-.915-.38,3) if key=='ensuite_north' else round((bb[3]+y1-.915)/2,3)
   out.append({'room':key,'box':b,'shower':[x0,y1-.9,x1,y1],
               'shower_entry_width_m':.6,
               'wc':[x1,cy,'-x',WC_SPEC['projection_m'],WC_SPEC['width_m']],
@@ -198,19 +211,20 @@ def outer(p,floor):
  fill(p,envelope(floor),white)
  for key,col in [('front_outdoor',SAND),('rear_outdoor',PALE),('bedroom_sw',ROSE),('ensuite_main',HexColor('#e6eff3')),('kitchen' if floor=='GF' else 'study',SAND)]:fill(p,r[key],col)
  if floor=='FF':fill(p,r['ensuite_north'],HexColor('#e6eff3'))
- for box in [(west(floor),0,.15,D+g),(.15,0,3.25,.15+g),(.15,9.55,3.25,D+g),(n,1.2,6,8.50),(3.25,1.2,6,1.35)]:p.wall(*box)
+ for box in [(west(floor),0,.15,D+g),(.15,0,3.25,.15+g),(.15,9.55,3.25,D+g),(n,1.2,6,8.50),(3.25,*[OUTDOOR_WALL[floor][0],6,OUTDOOR_WALL[floor][1]])]:p.wall(*box)
  for box in internal_walls(floor).values():p.wall(*box)
- # Door widths are retained; their reveals now cross the complete 150 mm wall band.
- p.door(2.20,6.1,.80,INTERNAL,'h',+1,'lo')
- p.opening(3.1,6.60,.75,INTERNAL,'v')
- p.rect(3.065,7.35,3.09,8.10,TEAL,.6);p.text(2.95,6.95,'SL',4.8,col=TEAL)
- if floor=='GF':p.door(4.70,8.35,.90,INTERNAL,'h',-1,'hi')
+ # Door widths are retained; their reveals cross the complete wall band.
+ t=MAIN[floor];s0=SPINE[floor][0]
+ p.door(2.20,6.1,.80,t,'h',+1,'lo')
+ p.opening(s0,6.60,.75,t,'v')
+ p.rect(s0-.035,7.35,s0-.01,8.10,TEAL,.6);p.text(s0-.15,6.95,'SL',4.8,col=TEAL)
+ if floor=='GF':p.door(4.70,BATH_REAR[0],.90,REAR_WALL,'h',-1,'hi')
  else:
-  p.door(5.00,6.10,.75,INTERNAL,'h',-1,'hi',leaf=False)
+  p.door(5.00,6.10,.75,t,'h',-1,'hi',leaf=False)
   p.rect(4.25,6.055,5.00,6.08,TEAL,.6);p.text(4.625,6.02,'SL / ENSUITE 3',3.8,col=TEAL)
   # 7 Nov 2026: the master's balcony door opens outward onto the covered drying balcony, parking
   # beside the railing, so no leaf sweeps the bedroom floor.
-  p.door(3.1,8.60,.85,INTERNAL,'v',+1,'hi')
+  p.door(s0,8.60,.85,t,'v',+1,'hi')
  for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF):
   p.window(west(floor) if wall=='west' else n,y,w,.15+g,'v')
   # 15 Dec 2026: charcoal hood over each south-wall window, dashed because it is overhead.
@@ -230,23 +244,24 @@ def outer(p,floor):
   x0,x1=ex['firstRear'];r=D+grow(floor);p.rect(x0,r,x1,r+pr,DARK,.5,[2,1.5])
   p.text((x0+x1)/2,r+pr/2-.04,'FRAME ABOVE, %.2f'%pr,4.4,col=MUTED)
  if floor=='FF':
-  b=STAIR_PASSAGE['opening']['box'];p.opening(b[0],b[1],b[3]-b[1],INTERNAL,'v')
- else:p.opening(2.05,2.35,.80,INTERNAL,'v')
+  b=STAIR_PASSAGE['opening']['box'];p.opening(b[0],b[1],b[3]-b[1],STAIR_SIDE,'v')
+ else:p.opening(2.05,2.35,.80,STAIR_SIDE,'v')
  for x,w,sill,h,kind in (FRONT_GF if floor=='GF' else FRONT_FF):
-  yy=0 if x<3.05 else 1.2;t=(.15+g) if yy==0 else .15
+  yy=0 if x<3.05 else 1.2;t=.15+g if yy==0 else MAIN[floor]
   if kind=='door':p.door(x,yy,w,t,'h',+1,'lo')
   elif kind=='slider':p.window(x,yy,w,t,'h');p.text(x+w/2,yy+.25,'SLIDING DOOR',5,col=BLUE)
   else:p.window(x,yy,w,t,'h')
  for x,w,sill,h,kind in (REAR_GF if floor=='GF' else REAR_FF):
   if kind=='door':continue
-  yy=9.55 if x<3.05 else 8.35
-  p.window(x,yy,w,(.15+g) if x<3.05 else INTERNAL,'h')
+  yy=9.55 if x<3.05 else BATH_REAR[0]
+  p.window(x,yy,w,(.15+g) if x<3.05 else REAR_WALL,'h')
  if floor=='FF':
   # R20: ventilated oak-tone louvre screen at the north end of the drying balcony.
   p.fill_rect(n,8.50,6,D+g,WOOD)
   for i in range(1,int((D+g-8.50)/.08)):p.line(n,8.50+i*.08,6,8.50+i*.08,GRAIN,.25)
  else:p.fill_rect(n,8.50,6,D+g,DARK)
- for x,y in [(SPINE[0],0),(5.85,0),(SPINE[0],9.55),(5.85,9.55)]:p.wall(x-g if x>5 else x,y,x+.15,y+.15+g)
+ for x0,x1 in [SPINE[floor],[n,6]]:
+  for y in [0,9.55]:p.wall(x0,y,x1,y+.15+g)
  if floor=='FF':
   # 17 Dec 2026: the front balcony's north end is a solid wall, as in photograph 14, in place of
   # the glass side rail; the front and rear railings stay. Third pass the same day: the end wall is a
@@ -254,7 +269,7 @@ def outer(p,floor):
   bp=FITOUT['exterior']['facadeFrames']['corners']['balconyPier']['box']
   p.wall(bp[0],0,n,.15+g);p.wall(bp[0],.15+g,6,bp[3])
   p.fill_rect(bp[0],.02,bp[0]+.03,bp[3]-.02,WOOD);p.fill_rect(bp[0]+.03,-.03,6,0,WOOD)
-  p.railing(3.25,0,bp[0],0);p.railing(3.25,9.63,5.85,9.63)
+  p.railing(3.25,0,bp[0],0);p.railing(3.25,D+g-.09,5.85,D+g-.09)
  else:
   # 17 Dec 2026: a charcoal perforated screen wall closes the sit-out's north side, as in photographs
   # 19, 21 and 01. Drawn as a fill, not a wall command: the model builds it with its holes.
@@ -313,8 +328,8 @@ def bathroom(p,floor):
   p.line(x0+.6,y1-.9,x1,y1-.9,TEAL,.5)
   number='3' if fit['room']=='ensuite_north' else ('1' if floor=='GF' else '2')
   p.text(cx,y1-.30,'SHOWER / 900',4.4,col=MUTED)
-  p.text(cx,6.67,'ENSUITE '+number,5.8,True)
-  p.text(cx,6.44,clear_size(fit['box']),5.1,col=BLUE)
+  p.text(cx,y0+.375,'ENSUITE '+number,5.8,True)
+  p.text(cx,y0+.19,clear_size(fit['box']),5.1,col=BLUE)
  # 15 Dec 2026: one exhaust fan per ensuite, in its high vent (EF).
  for fx,fy in fan_points(floor):
   p.circle(fx,fy,FITOUT['bathrooms']['exhaustFans']['diameter']/2,DARK,.6);p.text(fx,fy-.05,'EF',3.6,True,col=DARK)
@@ -327,10 +342,10 @@ def fan_points(floor):
   if u['level']!=level:continue
   if u['wall']=='rear':
    x,w=next((x,w) for x,w,sill,h,kind in (REAR_GF if floor=='GF' else REAR_FF) if kind=='obscured' and abs(x-u['at'])<1e-6)
-   out.append((x+w/2,8.35-.12))
+   out.append((x+w/2,BATH_REAR[0]-.12))
   else:
    y,w=next((y,w) for wall,y,w,sill,h,kind,room in (SIDE_GF if floor=='GF' else SIDE_FF) if wall=='north' and kind=='obscured' and abs(y-u['at'])<1e-6)
-   out.append((5.83-.12,y+w/2))
+   out.append((5.85-grow(floor)-.12,y+w/2))
  return out
 
 
@@ -361,10 +376,12 @@ def storage_plan(p,unit_id):
 def bedroom(p,floor):
  # Bed turned 90 deg from the earlier head-west layout so the sleeper's head points
  # south, the classical preference for the SW corner; south window moved clear of it.
- p.bed(.20,7.425,2.20,8.925,'x0')
+ # 24 Dec 2026: centred between the wardrobe and the rear wall, 590 mm each side downstairs and 610 mm upstairs.
+ wy=next(u for u in STORAGE['units'] if u['id']==('bedroom1' if floor=='GF' else 'bedroom2'))['segments'][0]['box'][3]
+ by=round((wy+9.55-1.5)/2,3);p.bed(.20,by,2.20,by+1.5,'x0')
  storage_plan(p,'bedroom1' if floor=='GF' else 'bedroom2')
  p.text(1.91,8.2,'LIFT-UP BASE',4.2,rot=90,col=TEAL)
- label(p,1.65,7.10,'BED 1 / SW' if floor=='GF' else 'MASTER / SW',clear_size(room_boxes(floor)['bedroom_sw']))
+ label(p,1.65,7.19,'BED 1 / SW' if floor=='GF' else 'MASTER / SW',clear_size(room_boxes(floor)['bedroom_sw']))
  p.text(1.25,9.96 if floor=='GF' else 9.91,'TALL W 1.50 x 1.90 / SILL 0.30',4.4,col=TEAL)
  p.text(.35,8.45,'HEAD SOUTH',5,rot=90,col=TEAL)
 
@@ -382,10 +399,11 @@ def ground(p):
  kitchen_fitout(p)
  # Door moved off the living-facing wall onto the passage wall, so cooking odours
  # vent through the service corridor rather than straight into the sitting/dining room.
- # 23 Dec 2026, owner decision: hinged on the south side (x = 2.10) and folded back flat on the free wall
+ # 23 Dec 2026, owner decision: hinged on the south side and folded back flat on the free wall
  # beside it, so the sink run could grow to the passage wall (fitout kitchen.door, base and slimUnit).
- p.door(2.10,2.15,.80,INTERNAL,'h',-1,'lo',flat=True)
- label(p,1.78,1.68,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
+ # 24 Dec 2026: the opening starts at x = 2.05 (was 2.10), because the thicker central wall takes 70 mm.
+ p.door(*FITOUT['kitchen']['door']['opening'],.80,MAIN['GF'],'h',-1,'lo',flat=True)
+ label(p,1.86,1.62,'KITCHEN / SE',clear_size(room_boxes('GF')['kitchen']))
  # Indicative store/wash nook in the tallest part of the void under the rising
  # flight, near the mid-landing; headroom tapers toward the ground-floor entry,
  # so treat as a study item pending a stair section check.
@@ -415,7 +433,7 @@ def ground(p):
  for a,b in zip(dv['uprights'],dv['uprights'][1:]):p.line(a+dv['board'],ym,b,ym,MUTED,.3)
  for u in dv['uprights'][1:-1]:p.line(u,db[1],u,db[3],MUTED,.3);p.line(u+dv['board'],db[1],u+dv['board'],db[3],MUTED,.3)
  label(p,4.62,5.70,'DINING','OPEN WITH LIVING')
- p.text(5.20,7.3,'REAR ROUTE 1.165',5.5,rot=90,col=MUTED)
+ p.text(5.20,7.3,'REAR ROUTE %.3f'%(room_boxes('GF')['service_passage'][2]-room_boxes('GF')['service_passage'][0]),5.5,rot=90,col=MUTED)
  p.chair(4.65,.65,.45);p.chair(5.32,.65,.45)
  label(p,4.23,.23,'SIT-OUT / 2.530 x 1.200')
  p.steps(3.25,5.65,0,3,tread=.28)
@@ -439,10 +457,10 @@ def kitchen_fitout(p):
  # the loft bridge and the hood, all overhead at the plan cut.
  k=FITOUT['kitchen'];pb=k['pantry']['box'];mid=(pb[1]+pb[3])/2
  p.rect(*pb);p.line(pb[0],mid,pb[2],mid,MUTED,.3)
- p.text(.33,1.16,'PANTRY 350',3.6,rot=90,col=TEAL)
- p.rect(*k['slimUnit']['box']);p.text(3.02,1.935,'SLIM 200',3.2,rot=90,col=TEAL)
+ p.text(.33,1.125,'PANTRY 350',3.6,rot=90,col=TEAL)
+ p.rect(*k['slimUnit']['box']);p.text(2.96,1.89,'SLIM 180',3.0,rot=90,col=TEAL)
  f=k['fridgeHousing']['box'];t=k['fridgeHousing']['panel']
- p.rect(*f);p.rect(f[0],f[1]+t,f[2]-.02,f[3]-t,MUTED,.3);p.text(.47,1.8,'FR',6)
+ p.rect(*f);p.rect(f[0],f[1]+t,f[2]-.02,f[3]-t,MUTED,.3);p.text(.47,1.73,'FR',6)
  for b in k['uppers']['boxes']:p.rect(*b,MUTED,.35,dash=[1.5,1.5])
  bridge=k['lofts']['boxes'][2];p.rect(*bridge,MUTED,.3,dash=[1,2])
  p.rect(*k['hood']['canopy'],DARK,.45,dash=[1.5,1])
@@ -460,10 +478,10 @@ def first(p):
  for seat in STORAGE['study']['chairs']:p.chair(*seat)
  storage_plan(p,'linen')
  p.text(1.65,2.23,'OPEN TO STAIRS / BEAM ABOVE',4.5,col=TEAL)
- p.opening(3.1,1.35,.85,INTERNAL,'v')
+ p.opening(SPINE['FF'][0],OUTDOOR_WALL['FF'][1],.85,MAIN['FF'],'v')
  label(p,1.65,1.90,'STUDY / FAMILY',clear_size(room_boxes('FF')['study']))
  # Removing the public rear lobby makes the north bedroom rectangular.
- p.door(3.35,2.375,.80,INTERNAL,'h',+1,'lo')
+ p.door(3.35,GALLERY_WALL[0],.80,SLIM,'h',+1,'lo')
  p.bed(3.25,3.955,5.25,5.455,'x0')
  storage_plan(p,'bedroom3')
  p.text(4.97,4.7,'LIFT-UP BASE',4.2,rot=90,col=TEAL)
@@ -488,21 +506,22 @@ def first(p):
 
 def dimensions(p,floor='GF'):
  g=grow(floor);e=.15+g;wx=west(floor)
- # The rear chain is through the southwest bedroom and the relocated 150 mm spine.
- p.dims('x',D+g+.50,wx,[e,2.95,INTERNAL,2.6-g,e],size=6,precision=3)
+ # The rear chain is through the southwest bedroom and the central wall.
+ sp,bf,ow=SPINE[floor],BATH_FRONT[floor],OUTDOOR_WALL[floor];t=MAIN[floor]
+ p.dims('x',D+g+.50,wx,[e,sp[0]-.15,t,5.85-g-sp[1],e],size=6,precision=3)
  p.dims('x',D+g+1.05,wx,[W+g],size=7)
- chain=[e,2.15-e,INTERNAL,3.80,INTERNAL,3.30,e] if floor=='GF' else [e,2.30-e,3.80,INTERNAL,3.30,e]
+ chain=[e,KITCHEN_BACK[0]-e,t,3.80,t,9.55-bf[1],e] if floor=='GF' else [e,2.30-e,3.80,t,9.55-bf[1],e]
  p.dims('y',wx-.60,0,chain,size=6,precision=3)
  p.dims('y',wx-1.2,0,[D+g],size=7)
- p.dims('y',W+.60,0,[1.20,.15,4.75,INTERNAL,2.10,INTERNAL,1.20+g],size=6,side=-1)
+ p.dims('y',W+.60,0,[ow[0],t,bf[0]-ow[1],t,BATH_REAR[0]-bf[1],REAR_WALL,D+g-BATH_REAR[1]],size=6,side=-1)
  if floor=='FF':
-  p.dims('x',5.05,2.2,[.90],size=5.0,precision=3)
+  p.dims('x',5.05,PASSAGE_EDGE,[sp[0]-PASSAGE_EDGE],size=5.0,precision=3)
  p.text(wx-.22,D+g+.25,'SW',6,True,col=TEAL);p.text(W+.22,D+g+.25,'NW',6,True,col=TEAL)
  p.text(wx-.22,-.3,'SE',6,True,col=TEAL);p.text(W+.22,-.3,'NE',6,True,col=TEAL)
 
 
 def site(c):
- base(c,1,'A smaller footprint. More useful yard.','SITE STUDY  /  1:100 AT A3  /  ROOF ENCLOSURE ADDITIONAL: 9.02 m2 / 97.1 SQ FT')
+ base(c,1,'A smaller footprint. More useful yard.','SITE STUDY  /  1:100 AT A3  /  ROOF ENCLOSURE ADDITIONAL: 9.40 m2 / 101.2 SQ FT')
  p=Plan(c,35,61,10)
  p.fill_rect(0,0,9.7,16.8,PALE)
  p.fill_rect(0,0,2.7,16.8,SAND);p.fill_rect(8.7,0,9.7,16.8,SAND)
@@ -512,8 +531,8 @@ def site(c):
  p.fill_rect(2.7,3,8.7,12.7,HexColor('#d5e2de'))
  p.fill_rect(5.85,3,8.7,4.2,white);p.fill_rect(5.85,11.3,8.7,12.7,white)
  p.text(5.7,8.6,'6.07 x 9.77 m',11,True,col=TEAL)
- p.text(5.7,7.8,'59.30 / 58.51 m2',8,True)
- p.text(5.7,7.1,'GF 638.34 / FF 629.84 sq ft',7)
+ p.text(5.7,7.8,f'{GF_AREA:.2f} / {FF_AREA:.2f} m2',8,True)
+ p.text(5.7,7.1,f'GF {GF_SQFT:.2f} / FF {FF_SQFT:.2f} sq ft',7)
  p.text(7.25,3.5,'SIT-OUT',6)
  p.text(7.25,11.8,'REAR WORK',6,True)
  p.steps(5.95,8.35,3,3,tread=.28)
@@ -547,7 +566,7 @@ def site(c):
  compass(p,12.8,15.8)
  tx(c,180,237,'AREA LIMIT / COUNTED CONSERVATIVELY',10,TEAL,True)
  y=225
- for a,b in [('Ground external envelope','59.30 m2 / 638.3 sq ft'),('First external envelope','58.51 m2 / 629.8 sq ft'),('Main floors only (roof additional)','117.82 m2 / 1,268.2 sq ft'),('Included on each floor','Walls, stairs + covered open spaces')]:
+ for a,b in [('Ground external envelope',f'{GF_AREA:.2f} m2 / {GF_SQFT:.1f} sq ft'),('First external envelope',f'{FF_AREA:.2f} m2 / {FF_SQFT:.1f} sq ft'),('Main floors only (roof additional)',f'{GF_AREA+FF_AREA:.2f} m2 / {GF_SQFT+FF_SQFT:,.1f} sq ft'),('Included on each floor','Walls, stairs + covered open spaces')]:
   tx(c,180,y,a,8);tx(c,290,y,b,8,INK,True);y-=8
  y=block(c,180,185,'SIDE PARKING - FITS AS A SPACE STUDY','A 2.50 x 5.00 m stall fits in the nominal 2.63 m south strip. The drawn car is 1.75 x 4.20 m without mirrors. This is for a compact car, with tight door clearance; no covered carport is added.',213)
  y=block(c,180,y,'THE GATE IS THE UNRESOLVED PART','The 3.60 m road, boundary-wall thickness and actual vehicle turning circle control entry. The arrow shows approach only, not a verified swept path. Confirm with the real car and surveyed gate position; do not infer parking approval from this rectangle.',213)
@@ -562,25 +581,25 @@ def ground_sheet(c):
  ground(p)
  compass(Plan(c,0,0,10),23.4,22.1)
  y=231
- y=block(c,246,y,'638.3 AND 629.8 SQ FT, INCLUDING THE WORK AREA','R8: the 220 mm ground walls make that floor 6.07 x 9.77 m / 638.3 sq ft; the 170 mm first-floor walls make that one 6.02 x 9.72 m / 629.8 sq ft. Both include the front sit-out and the rear work area. Neither is added beyond the floor-area limit.',149)
+ y=block(c,246,y,'638.3 AND 631.5 SQ FT, INCLUDING THE WORK AREA','The 220 mm ground walls make that floor 6.07 x 9.77 m / 638.3 sq ft; the 180 mm first-floor walls make that one 6.03 x 9.73 m / 631.5 sq ft. Both include the front sit-out and the rear work area. Neither is added beyond the floor-area limit.',149)
  y=block(c,246,y,'SOUTH STAIR / NE KEPT LIGHT','The stair is in the south band. The main entrance and living room occupy the east/northeast. A corner sofa fills the northeast corner of the living room.',149)
  y=block(c,246,y,'SE KITCHEN / SW BEDROOM','The hob faces east. The ground bedroom occupies the southwest, with the bed head to the south. Cooking remains in the kitchen; the rear work area has a sink and washing machine, with no second stove.',149)
- y=block(c,246,y,'A CONTINUOUS REAR ROUTE','The 1.30 m north-side internal passage leads from dining to the rear work area. It does not pass through the bedroom or its bathroom. The bedroom entrance is separately reached from the level passage beside the stair.',149)
- y=block(c,246,y,'PRIVATE ATTACHED BATHROOM','Ensuite 1 opens directly from Bedroom 1 through a sliding door. Its clear size is 1.215 x 2.100 m, with WC, basin and shower. There is no shared-bathroom entrance. All three bedrooms in this house have their own bathroom.',149)
- y=block(c,246,y,'DRAWING CONVENTIONS','Dark: walls. Fine lines: furniture. Dashed arcs: door swings. Blue: dimensions. External walls are 220 / 170 mm; internal walls are 150 mm finished including plaster; this is a concept for an engineered frame, not a load-bearing masonry design.',149)
+ y=block(c,246,y,'A CONTINUOUS REAR ROUTE','The 1.185 m north-side internal passage leads from dining to the rear work area. It does not pass through the bedroom or its bathroom. The bedroom entrance is separately reached from the level passage beside the stair.',149)
+ y=block(c,246,y,'PRIVATE ATTACHED BATHROOM','Ensuite 1 opens directly from Bedroom 1 through a sliding door. Its clear size is 1.225 x 2.000 m, with WC, basin and shower. There is no shared-bathroom entrance. All three bedrooms in this house have their own bathroom.',149)
+ y=block(c,246,y,'DRAWING CONVENTIONS','Dark: walls. Fine lines: furniture. Dashed arcs: door swings. Blue: dimensions. Main walls are 220 mm on the ground floor and 180 mm on the first; light partitions are 120 mm, all including plaster; this is a concept for an engineered frame, not a load-bearing masonry design.',149)
 
 
 def first_sheet(c):
- base(c,3,'First floor / open stair passage and fitted storage','R20 / 23 OCT 2026 / OPEN STAIR SIDE WITH GUARDS / PLAN 1:55 AT A3 / PASSAGE 900 MM DESIGN CLEAR')
+ base(c,3,'First floor / open stair passage and fitted storage','R20 / 23 OCT 2026 / OPEN STAIR SIDE WITH GUARDS / PLAN 1:55 AT A3 / MAIN WALLS 180 MM INCLUDING PLASTER')
  p=Plan(c,44,45,1000/55);first(p)
  compass(Plan(c,0,0,10),23.4,22.1)
  y=231
  y=block(c,246,y,'R18 / FITTED WARDROBES AND LINEN STORAGE','All wardrobes keep their footprints and gain 400 mm lofts above the 2100 mm main units. R20: muted oak main doors, ivory lofts and sides, narrow paired leaves and short recessed pulls. Cabinet tops at 2500 mm leave 50 mm below the indicative beam soffit; the space above is left open. Bedroom 3 has a continuous 90-degree L carcass with no solid filler. The study opens to the stairs below the retained beam. A 750 x 450 mm ivory linen cabinet sits beside the tailoring benches, which now have oak waterfall ends. All beds gain lift-up storage bases.',149)
- y=block(c,246,y,'BEDROOMS IN SW AND NORTH','R17 aligns the central wall faces through both floors. The southwest master is 2.950 x 3.300 m; Bedroom 3 is 2.580 x 3.575 m. The passage stays 900 mm clear. Both ensuites are rebalanced to 1.215 x 2.100 m, with a 900 mm deep shower zone and compact WC. Ensuite 3 uses a surface-sliding door. 7 Nov 2026: tall three-panel windows, 1500 x 1900 mm, sill +0.30 m: the master window moves to the rear wall, Bedroom 3 and the study windows become tall, with full-height grill bars.',149)
- y=block(c,246,y,'NO BEDROOM IN THE SOUTHEAST','The southeast room remains a study above the kitchen. Bed heads retain their southward orientation. The master keeps 625 mm at each side of the double bed and 865 mm at its foot with the sliding leaf parked (900 mm to the wall). Bedroom 3 keeps 625 mm to its wardrobe, 600 mm behind the bed and 580 mm at the foot: compact, with a sliding ensuite door.',149)
- y=block(c,246,y,'REAR DRYING TERRACE','The covered rear balcony remains above the work area, now 2.580 x 1.220 m clear. Its 850 mm side door at y = 8.60 now opens outward onto the balcony. R20 makes the north end a ventilated oak-tone louvre screen; the long rear railing stays open. Access stays private to the master.',149)
+ y=block(c,246,y,'BEDROOMS IN SW AND NORTH','24 Dec 2026: with 180 mm main walls and 120 mm light partitions, the southwest master is 2.920 x 3.270 m and Bedroom 3 is 2.570 x 3.575 m. The passage stays 900 mm clear. Both ensuites are 1.225 x 2.040 m, with a 900 mm deep shower zone and compact WC. Ensuite 3 uses a surface-sliding door. 7 Nov 2026: tall three-panel windows, 1500 x 1900 mm, sill +0.30 m: the master window moves to the rear wall, Bedroom 3 and the study windows become tall, with full-height grill bars.',149)
+ y=block(c,246,y,'NO BEDROOM IN THE SOUTHEAST','The southeast room remains a study above the kitchen. Bed heads retain their southward orientation. The master keeps 610 mm at each side of the double bed and 835 mm at its foot with the sliding leaf parked (870 mm to the wall). Bedroom 3 keeps 625 mm to its wardrobe, 600 mm behind the bed and 570 mm at the foot: compact, with a sliding ensuite door.',149)
+ y=block(c,246,y,'REAR DRYING TERRACE','The covered rear balcony remains above the work area, now 2.570 x 1.230 m clear. Its 850 mm side door at y = 8.60 now opens outward onto the balcony. R20 makes the north end a ventilated oak-tone louvre screen; the long rear railing stays open. Access stays private to the master.',149)
  y=block(c,246,y,'OPEN STAIR SIDE / GUARDED PASSAGE','The first-floor stair-side partition opens below +2.55 m; the overhead beam/soffit band to +2.85 m remains. Slim charcoal vertical guards with oak rails protect the passage drop and upper return flight. Proposed guards are 1100 mm high with 100 mm maximum baluster centre pitch. The former wall band is reserved for edge/guard details; the passage keeps its 900 mm design clear width. Level stair entry remains open. The gallery boundary, bedrooms and private ensuites are retained. Verify support, rail connections and fixings.',149)
- y=block(c,246,y,'WALL THICKNESS, AREA AND STRUCTURE','Gross floor envelope remains 58.51 m2 / 629.84 sq ft, including stairs and covered balconies. Walls are 150 mm total including plaster. Bathroom WC projection is limited to 550 mm installed, giving 665 mm clear in front; it is a compact layout. Coordinate carrier/cistern, tiles, services and structural pier sizes without consuming the published clearances.',149)
+ y=block(c,246,y,'WALL THICKNESS, AREA AND STRUCTURE','24 Dec 2026, thicknesses from the builder plan: outside and main inside walls 180 mm, the wall between the two ensuites and the gallery / Bedroom 3 wall 120 mm, all including plaster. Gross floor envelope 58.67 m2 / 631.54 sq ft, including stairs and covered balconies. Bathroom WC projection is limited to 550 mm installed, giving 675 mm clear in front; it is a compact layout. Coordinate carrier/cistern, tiles, services and structural pier sizes without consuming the published clearances.',149)
 
 
 def rr(p,x,y,w,h,r,fillcol,stroke=None,lw=1):
@@ -858,7 +877,8 @@ def window_schedule():
 
 
 def validate():
- assert FF_SQFT<=630       # first floor with its 170 mm walls
+ # 24 Dec 2026: 180 mm first-floor walls make 631.5 sq ft (629.8 with 170 mm); the builder's plan draws 638 sq ft here.
+ assert FF_SQFT<=632
  assert GF_SQFT<=645       # ground floor with its 220 mm walls; see R8
  # The plot is fixed. The west wall grows into the parking strip and the rear into the garden,
  # so those two setbacks absorb the whole increase; the 1.00 m path and 3.00 m yard do not move.
@@ -883,13 +903,13 @@ def validate():
  assert sf['arm'][3]<db[1] and db[3]<dn['table'][1] and db[0]>=dn['roomBench'][0]+.1 and abs(db[2]-room_boxes('GF')['living'][2])<1e-6
  assert dv['height']<=2.85-.7 and dv['base']['doors']['to']<=sf['arm'][0]
  # 23 Dec 2026: the kitchen door folds back 180 degrees. Nothing stands inside its swing, and the wall it parks on is free.
- k=FITOUT['kitchen'];hinge=(2.10,2.15)
+ k=FITOUT['kitchen'];hinge=tuple(k['door']['opening']);assert hinge[1]==KITCHEN_BACK[0]
  def off(a,b):
   dx,dy=b[0]-a[0],b[1]-a[1];u=max(0,min(1,((hinge[0]-a[0])*dx+(hinge[1]-a[1])*dy)/(dx*dx+dy*dy)));return ((a[0]+u*dx-hinge[0])**2+(a[1]+u*dy-hinge[1])**2)**.5
  run=k['base']['sinkRun'];assert min(off(a,b) for a,b in zip(run,run[1:]))>=.83
  for b in k['uppers']['boxes']+[k['slimUnit']['box'],k['pantry']['box'],k['fridgeHousing']['box']]:
   x=max(b[0],min(hinge[0],b[2]));y=max(b[1],min(hinge[1],b[3]));assert ((x-hinge[0])**2+(y-hinge[1])**2)**.5>=.8-1e-9
- assert k['fridgeHousing']['box'][2]<=2.10-.80-.45 and k['slimUnit']['box'][0]>=2.10+.80-1e-9
+ assert k['fridgeHousing']['box'][2]<=hinge[0]-.80-.45+1e-9 and k['slimUnit']['box'][0]>=hinge[0]+.80-1e-9
  # Frames project as sunshades, but leave most of each yard open.
  assert .3<=FITOUT['exterior']['facadeFrames']['projection']<=.75
  # R17 checks geometry at junctions, circulation and fixture clearances.
@@ -897,13 +917,15 @@ def validate():
  area=lambda b:round((b[2]-b[0])*(b[3]-b[1]),6)
  assert abs(f['passage'][2]-f['passage'][0]-.9)<1e-9
  for floor in ['GF','FF']:
-  w=internal_walls(floor)
+  w=internal_walls(floor);assert w['stair_side']==[2.05,2.3,2.2,6.1]  # exact: sheet 03 matches this box to leave the TV opening out
   assert w['bedroom_front'][1::2]==w['ensuite_front'][1::2]
-  for role,box in w.items():assert abs(min(box[2]-box[0],box[3]-box[1])-INTERNAL)<1e-9,role
+  want={'stair_side':STAIR_SIDE,'ensuite_divider':SLIM,'north_bedroom_front':SLIM,'ensuite_rear':REAR_WALL}
+  for role,box in w.items():assert abs(min(box[2]-box[0],box[3]-box[1])-want.get(role,MAIN[floor]))<1e-9,role
   for fit in bathroom_layout(floor):
    assert fit['wc_front_clear_m']>=.65
    assert fit['shower'][3]-fit['shower'][1]>=.9-1e-9
-   assert area(fit['box'])>=2.5
+   # 24 Dec 2026: 2.45 m2 downstairs and 2.50 m2 upstairs, with at least 0.38 m from the WC centre to its neighbours.
+   assert area(fit['box'])>=2.44 and min(fit['wc_centre_to_shower_m'],fit['wc_centre_to_basin_m'])>=.38
  assert internal_walls('FF')['front_spine'][::2]==internal_walls('FF')['passage_spine'][::2]==internal_walls('FF')['rear_spine'][::2]
  # No fitted joinery may stand in front of a window (7 Nov 2026, after the R18 wardrobes were found
  # covering the first 0.50 m of both bedroom side windows). Full-height storage counts at any height.
@@ -919,7 +941,7 @@ def validate():
   for yy,t,ops in [(0,.15+gr,FRONT_GF if floor=='GF' else FRONT_FF),(9.55,.15+gr,REAR_GF if floor=='GF' else REAR_FF)]:
    for x,w,sill,h,kind in ops:
     if kind in ('window','obscured'):
-     wy=yy if x<3.05 else (1.2 if yy==0 else 8.35)
+     wy=yy if x<3.05 else (1.2 if yy==0 else BATH_REAR[0])
      zones.append(((x,wy-WINDOW_CLEAR_ZONE,x+w,wy+t+WINDOW_CLEAR_ZONE),f'{floor} window at x = {x}'))
   for unit in [u for u in STORAGE['units'] if u['level']==level]:
    for b in [seg['box'] for seg in unit['segments']]+([unit['corner']] if unit.get('corner') else []):
@@ -936,7 +958,7 @@ def validate():
  areas['g-living']=round(area(g['living'])+area(g['passage']),6)
  clear_totals={floor:round(sum(v for k,v in areas.items() if k.startswith(prefix)),6) for floor,prefix in [('ground','g-'),('first','f-')]}
  return {'window_schedule':window_schedule(),'window_clear_zone_m':WINDOW_CLEAR_ZONE,'width_m':W,'depth_m':D,'external_wall_mm':{k:round(v*1000) for k,v in EXT.items()},
-         'internal_wall_mm':150,'internal_wall_spec':WALL_SPEC,
+         'internal_wall_mm':{'GF':220,'FF':180,'ensuite_rear':180,'light_partition':120,'stair_side_header':150},'internal_wall_spec':WALL_SPEC,
          'storage_layout':STORAGE,
          'study_stair_opening':STORAGE['study'],
          'first_stair_passage_opening':STAIR_PASSAGE,
@@ -955,8 +977,8 @@ def validate():
          'both_floors_m2':round(GF_AREA+FF_AREA,4),
          'bedroom_sw_clear_m2':area(g['bedroom_sw']),'child_clear_m2':area(f['bedroom_north']),
          'front_sitout_balcony_clear_m2':area(g['front_outdoor']),'rear_work_drying_clear_m2':area(g['rear_outdoor']),
-         'ensuite_count':3,'ensuite_clear_m':[1.215,2.1],'ensuite_clear_m2_each':2.5515,
-         'ensuite_clear_sizes_m':{'GF_Ensuite1':[1.215,2.1],'FF_Ensuite2':[1.215,2.1],'FF_Ensuite3':[1.215,2.1]},
+         'ensuite_count':3,
+         'ensuite_clear_sizes_m':{k:[round(b[2]-b[0],3),round(b[3]-b[1],3)] for k,b in [('GF_Ensuite1',g['ensuite_main']),('FF_Ensuite2',f['ensuite_main']),('FF_Ensuite3',f['ensuite_north'])]},
          'bedroom_bathroom_pairs':{'GF_Bed1':'GF_Ensuite1','FF_Master':'FF_Ensuite2','FF_Bed3':'FF_Ensuite3'},
          'rear_balcony_access':'private side door from master, opening outward onto the balcony','rear_work_access':'independent north passage',
          'facade_frame_projection_m':FITOUT['exterior']['facadeFrames']['projection'],
@@ -968,10 +990,10 @@ def validate():
          'clear_area_basis':'Named clear zones to plastered wall faces; stairs and covered outdoor zones included; removed study/stair partition band included; remaining wall bands/door reveals and the stair guard reserve excluded. Not a statutory carpet-area measurement.',
          'bathroom_layout_m':{floor:bathroom_layout(floor) for floor in ['GF','FF']},
          'compact_wc_spec':WC_SPEC,
-         'comfort_clearances_mm':{'first_passage':900,'ground_service_route':1165,
-           'southwest_bed_sides':[625,625],'southwest_bed_foot':865,'southwest_bed_foot_to_wall':900,
-           'north_bed_to_wardrobe':625,'north_bed_rear':600,'north_bed_foot':580,
-           'bathroom_wc_front':665,'shower_depth':900,'shower_entry':600,'rear_work_counter_aisle':820},
+         'comfort_clearances_mm':{'first_passage':900,'ground_service_route':1185,
+           'southwest_bed_sides':{'GF':[590,590],'FF':[610,610]},'southwest_bed_foot':{'GF':795,'FF':835},'southwest_bed_foot_to_wall':{'GF':830,'FF':870},
+           'north_bed_to_wardrobe':625,'north_bed_rear':600,'north_bed_foot':570,
+           'bathroom_wc_front':675,'shower_depth':900,'shower_entry':600,'rear_work_counter_aisle':820},
          'comfort_basis':'Compact single-user planning; not universal-access or full NKBA clearance compliance. Fixture selection, tile finish and structural projections need coordination.',
          'comfort_references':['https://media.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf',
            'https://www.uk.roca.com/products/vitreous-china-wall-hung-rimless-wc-34647L..0?sku=A34647L000'],
@@ -992,7 +1014,7 @@ def gallery():
  pages=[('07-exterior-concept','Exterior'),('02-ground','Ground floor'),('03-first','First floor'),('04-elevations','Elevations'),('01-site','Site + parking'),('05-stair-vastu','Stair + Vastu'),('06-reference-comparison','References')]
  buttons=''.join(f'<button role="tab" aria-selected="{str(i==0).lower()}" data-target="{slug}" aria-controls="{slug}" id="tab-{slug}">{name}</button>' for i,(slug,name) in enumerate(pages))
  panels=''.join(f'<section role="tabpanel" id="{slug}" aria-labelledby="tab-{slug}" '+('' if i==0 else 'hidden')+'><img alt="'+name+' drawing sheet" src="data:image/png;base64,'+base64.b64encode((OUT/f'{slug}.png').read_bytes()).decode()+'"></section>' for i,(slug,name) in enumerate(pages))
- html='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Three ensuites v4</title><style>*{box-sizing:border-box}body{margin:0;background:#edf0eb;color:#25343b;font:15px system-ui,sans-serif}header{max-width:1450px;margin:auto;padding:30px 28px 20px}small{color:#197a77;letter-spacing:.15em;font-weight:700}h1{font-size:34px;letter-spacing:-.04em;margin:10px 0}p{line-height:1.6;max-width:1100px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}button{border:1px solid #b8c6c0;border-radius:30px;padding:11px 18px;color:#25343b;background:transparent;cursor:pointer;font:inherit}button[aria-selected=true]{background:#197a77;color:white;border-color:#197a77}button:focus-visible{outline:3px solid #ca9b56;outline-offset:3px}main{max-width:1450px;margin:0 auto;padding:0 18px 24px}img{width:100%;display:block;background:white;box-shadow:0 6px 28px #25343b14}footer{max-width:1450px;margin:auto;padding:0 28px 30px;color:#60747c;font-size:13px}@media(max-width:600px){header{padding:20px 16px}h1{font-size:26px}button{font-size:13px;padding:9px 12px}main{padding:0 6px 20px}}</style><header><small>HENSAL / COMPACT VARIANT V4</small><h1>Three bedrooms. Three attached bathrooms.</h1><p>Ground 638.34 sq ft; first 629.84 sq ft, including the covered outdoor spaces. The rear work area has independent access; the drying balcony is private to the master bedroom. South staircase, southeast kitchen and side parking retained.</p><nav role="tablist" aria-label="Drawing sheets">'''+buttons+'''</nav></header><main>'''+panels+'''</main><footer>Exterior appearance follows your references, with service-opening changes for the ensuites. Concept for review: measured boundaries, vehicle entry, detailed Vastu and structural design remain to be verified. Use the A3 PDF for drawing scales.</footer><script>const tabs=[...document.querySelectorAll('[role=tab]')];function activate(t){tabs.forEach(b=>b.setAttribute('aria-selected',String(b===t)));document.querySelectorAll('[role=tabpanel]').forEach(p=>p.hidden=p.id!==t.dataset.target)}tabs.forEach((t,i)=>{t.onclick=()=>activate(t);t.onkeydown=e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;else return;e.preventDefault();activate(tabs[j]);tabs[j].focus()}});</script></html>'''
+ html='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Three ensuites v4</title><style>*{box-sizing:border-box}body{margin:0;background:#edf0eb;color:#25343b;font:15px system-ui,sans-serif}header{max-width:1450px;margin:auto;padding:30px 28px 20px}small{color:#197a77;letter-spacing:.15em;font-weight:700}h1{font-size:34px;letter-spacing:-.04em;margin:10px 0}p{line-height:1.6;max-width:1100px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}button{border:1px solid #b8c6c0;border-radius:30px;padding:11px 18px;color:#25343b;background:transparent;cursor:pointer;font:inherit}button[aria-selected=true]{background:#197a77;color:white;border-color:#197a77}button:focus-visible{outline:3px solid #ca9b56;outline-offset:3px}main{max-width:1450px;margin:0 auto;padding:0 18px 24px}img{width:100%;display:block;background:white;box-shadow:0 6px 28px #25343b14}footer{max-width:1450px;margin:auto;padding:0 28px 30px;color:#60747c;font-size:13px}@media(max-width:600px){header{padding:20px 16px}h1{font-size:26px}button{font-size:13px;padding:9px 12px}main{padding:0 6px 20px}}</style><header><small>HENSAL / COMPACT VARIANT V4</small><h1>Three bedrooms. Three attached bathrooms.</h1><p>Ground 638.34 sq ft; first 631.54 sq ft, including the covered outdoor spaces. The rear work area has independent access; the drying balcony is private to the master bedroom. South staircase, southeast kitchen and side parking retained.</p><nav role="tablist" aria-label="Drawing sheets">'''+buttons+'''</nav></header><main>'''+panels+'''</main><footer>Exterior appearance follows your references, with service-opening changes for the ensuites. Concept for review: measured boundaries, vehicle entry, detailed Vastu and structural design remain to be verified. Use the A3 PDF for drawing scales.</footer><script>const tabs=[...document.querySelectorAll('[role=tab]')];function activate(t){tabs.forEach(b=>b.setAttribute('aria-selected',String(b===t)));document.querySelectorAll('[role=tabpanel]').forEach(p=>p.hidden=p.id!==t.dataset.target)}tabs.forEach((t,i)=>{t.onclick=()=>activate(t);t.onkeydown=e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;else if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;else return;e.preventDefault();activate(tabs[j]);tabs[j].focus()}});</script></html>'''
  (OUT/'index.html').write_text(html)
 
 
@@ -1000,7 +1022,7 @@ def main():
  data=validate()
  pdf=OUT/'Hensal_Compact_630_v4.pdf'
  c=canvas.Canvas(str(pdf),pagesize=PAGE)
- c.setTitle('Hensal - Aligned 150 mm internal walls - v4');c.setAuthor('Hensal residence design study')
+ c.setTitle('Hensal - Compact plans - v4');c.setAuthor('Hensal residence design study')
  for fn in [site,ground_sheet,first_sheet,elevations_sheet,detail_sheet,references_sheet,exterior_sheet]:fn(c);c.showPage()
  c.save()
  import pymupdf

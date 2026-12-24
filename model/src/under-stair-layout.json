@@ -11,7 +11,7 @@
   "note": "STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R9 RE-DISTRIBUTED RISERS BETWEEN THE STARTER AND THE UPPER RETURN FLIGHT ON THE GROUND-TO-FIRST STAIR ONLY; THE FIRST-TO-ROOF STAIR IS UNCHANGED. R10 CHANGES NO RISER, FLIGHT, LANDING OR SUPPORT: IT ONLY BUILDS THE TV UNIT INTO THE UNDER-STAIR VOLUME AND CUTS THE 150 MM FINISHED STAIR-SIDE PARTITION AWAY BELOW +2.10 m BETWEEN y = 3.20 AND y = 5.20, RETAINING IT ABOVE AS A PLASTERED HEADER TO THE 2.85 m SLAB SOFFIT. THAT HEADED OPENING IS THE COORDINATED CONDITION AND IS WHAT SHEET 11 AND structural-frame.json ARE DRAWN TO. A FULL-HEIGHT REMOVAL WITH NO HEADER IS NOT ASSUMED AND MUST NOT BE INFERRED: IT WOULD HAVE TO BE SEPARATELY VERIFIED STRUCTURALLY AND ARCHITECTURALLY BEFORE IT COULD BE DRAWN. THE PARTITION IS NOT ASSUMED LOAD-BEARING AND THE STAIR-SIDE TRIMMER ZONE ALREADY SPANS THE WALL LINE AT THE SLAB, BUT THE OPENING MUST STILL BE CONFIRMED WITH THE REST OF THE STAIR SUPPORT SYSTEM. 23 DEC 2026: THE FIRST-TO-ROOF STAIR IS RE-DISTRIBUTED (3 + 9 + 4-PLUS-ARRIVAL, SEE roofStair); THE GROUND-TO-FIRST STAIR IS UNCHANGED.",
   "supports": [
    "starter landing at +0.882 m (riser 5) bears on plinth fill / ground slab",
-   "west 150 mm external wall at x = 0.00-0.15 along both flights",
+   "south external wall (220 mm ground, 180 mm first) at the x = 0.15 inner face, along both flights",
    "landing beam zone at the rear stair landing edge x = 0.15-2.05, y = 6.10-6.20; no extension across the bedroom entrance; bearing at the landing edge requires structural design",
    "floor-slab trimmer at the stairwell opening edge, y = 4.20, on both upper flights (ground-to-first since R9, first-to-roof since 23 Dec 2026, both moved from y = 3.45)",
    "first-floor corner landing (riser 3) of the first-to-roof stair at x = 0.15-1.05, y = 2.30-3.20, suspended over the ground starter landing: support from the south external wall and the grid 3 beam line to be designed"
@@ -44,7 +44,7 @@
   ],
   "excluded": [
    "150 mm finished stair-side partition at x = 2.05-2.20",
-   "150 mm finished bedroom partition as a bearing wall",
+   "220 mm finished bedroom wall as a bearing wall, unless the engineer designs it so",
    "steel stringers",
    "cantilevered individual treads",
    "new columns inside the living area",

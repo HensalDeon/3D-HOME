@@ -54,7 +54,7 @@
           5.6
         ],
         "firstRear": [
-          0.13,
+          0.12,
           5.07
         ]
       },
@@ -255,27 +255,27 @@
             ],
             [
               "L",
-              0.5625,
+              0.5525,
               6.26
             ],
             [
               "C",
-              0.3625,
+              0.3525,
               6.26,
-              0.23,
+              0.22,
               6.1475,
-              0.23,
+              0.22,
               5.9475
             ],
             [
               "L",
-              0.23,
+              0.22,
               3.52
             ]
           ]
         }
       },
-      "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window.",
+      "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window. 24 Dec 2026 (wall thicknesses from the builder plan): the first-floor walls are 180 mm, so the south and rear faces stand 10 mm further out. The leg moved 10 mm with the corner (outer face x = 0.12) and keeps its 0.15 m inset.",
       "groundNote": "23 Dec 2026: the ground frame's north leg runs straight down into the sit-out planter (exterior.sitoutPlanter), as in photographs 01, 19 and 21. The short curl at its foot (to x = 5.80 at the sit-out floor) hung 0.46 m over the yard with nothing under it.",
       "groundReturn": {
         "date": "2026-12-23",
@@ -410,7 +410,7 @@
         3.25
       ],
       "firstCharcoal": [
-        -0.02,
+        -0.03,
         3.25
       ],
       "groundTop": 2.85,
@@ -426,8 +426,8 @@
       "box": [
         3.25,
         8.5,
-        5.83,
-        9.72
+        5.82,
+        9.73
       ],
       "bottom": 2.695,
       "top": 2.85,
@@ -436,9 +436,9 @@
       "underFrame": {
         "box": [
           3.25,
-          9.72,
+          9.73,
           4.6,
-          10.29
+          10.3
         ],
         "thickness": 0.015
       }
@@ -511,10 +511,10 @@
   "rearScreen": {
     "level": "first",
     "box": [
-      5.83,
+      5.82,
       8.5,
       6.0,
-      9.72
+      9.73
     ],
     "top": 2.695,
     "blade": [
@@ -542,20 +542,20 @@
         [
           2.3,
           0.22,
-          2.75,
+          2.68,
           0.57
         ],
         [
-          2.9,
-          1.6,
-          3.1,
-          1.72
+          2.85,
+          1.53,
+          3.03,
+          1.7
         ],
         [
-          2.75,
+          2.68,
           0.22,
-          3.1,
-          1.6
+          3.03,
+          1.53
         ]
       ],
       "light": "warm concealed strip under the north uppers"
@@ -569,31 +569,31 @@
           0.15,
           0.22,
           0.5,
-          1.5
+          1.43
         ],
         [
           0.15,
-          1.5,
+          1.43,
           0.8,
-          2.15
+          2.08
         ],
         [
           0.5,
           0.22,
-          2.75,
+          2.68,
           0.57
         ],
         [
-          2.75,
+          2.68,
           0.22,
-          3.1,
-          1.6
+          3.03,
+          1.53
         ],
         [
-          2.9,
-          1.6,
-          3.1,
-          2.15
+          2.85,
+          1.53,
+          3.03,
+          2.08
         ]
       ],
       "note": "Continuous loft row around the upper perimeter, bridging the east window above its +2.15 m head and continuing over the fridge housing. Tops at +2.50 m, 50 mm under the indicative beam soffit."
@@ -603,19 +603,19 @@
         0.15,
         0.82,
         0.5,
-        1.5
+        1.43
       ],
       "top": 2.15,
       "doors": 2,
       "finish": "muted oak tall doors, recessed charcoal pulls, plinth matching the base units",
-      "note": "Shallow 350 mm full-height pantry on the south end wall between the counter return and the fridge housing. Its face at x = 0.50 stays 0.20 m short of the hob."
+      "note": "Shallow 350 mm full-height pantry on the south end wall between the counter return and the fridge housing. Its face at x = 0.50 stays 0.20 m short of the hob. 24 Dec 2026 (wall thicknesses from the builder plan): the pantry is 0.61 m wide (was 0.68 m); the fridge keeps its full niche."
     },
     "fridgeHousing": {
       "box": [
         0.15,
-        1.5,
+        1.43,
         0.8,
-        2.15
+        2.08
       ],
       "top": 2.15,
       "panel": 0.018,
@@ -657,16 +657,16 @@
       ],
       "note": "Over the existing two-burner hob in front of the east window, rising into the loft bridge above the window head. Extract duct route through the external wall above the lintel TO BE COORDINATED."
     },
-    "aisleM": 1.33,
+    "aisleM": 1.26,
     "excluded": "The washable cotton runner, plants and accessories are staging.",
     "door": {
       "opening": [
-        2.1,
-        2.15
+        2.05,
+        2.08
       ],
-      "hinge": "south side, x = 2.10",
-      "opens": "180 degrees, flat against the kitchen side of the passage wall, x = 1.30-2.10",
-      "note": "23 Dec 2026, owner decision: hinged on the south side and folded right back on the free wall beside it, so no open leaf stands in front of the sink run. Needs hinges that clear the frame for a full 180 degree opening, and a magnetic holder on the wall. With the door folded back the fridge door (hinged on the wall side) opens to about 80 degrees; with the hinges on the pantry side it opens fully."
+      "hinge": "south side, x = 2.05",
+      "opens": "180 degrees, flat against the kitchen side of the passage wall, x = 1.25-2.05",
+      "note": "23 Dec 2026, owner decision: hinged on the south side and folded right back on the free wall beside it, so no open leaf stands in front of the sink run. Needs hinges that clear the frame for a full 180 degree opening, and a magnetic holder on the wall. With the door folded back the fridge door (hinged on the wall side) opens to about 80 degrees; with the hinges on the pantry side it opens fully. 24 Dec 2026 (wall thicknesses from the builder plan): the central wall is 70 mm thicker towards the kitchen, so the door moved 50 mm south, to x = 2.05-2.85, in line with the first stair step."
     },
     "base": {
       "top": 0.9,
@@ -674,53 +674,53 @@
       "main": [
         0.15,
         0.22,
-        3.1,
+        3.03,
         0.82
       ],
       "sinkRun": [
         [
-          2.5,
+          2.45,
           0.82
         ],
         [
-          2.5,
-          1.4
+          2.45,
+          1.3
         ],
         [
-          2.9,
-          1.72
+          2.85,
+          1.7
         ],
         [
-          3.1,
-          1.72
+          3.03,
+          1.7
         ],
         [
-          3.1,
+          3.03,
           0.82
         ]
       ],
       "sink": [
-        2.62,
+        2.56,
         0.86,
-        2.98,
+        2.92,
         1.28
       ],
       "tap": [
-        3.04,
+        2.98,
         1.07
       ],
-      "note": "23 Dec 2026: the sink run was 0.48 m long beyond the corner and is now 0.58 m at the front and 0.90 m at the wall. Its end is cut at an angle because the opening door swings past it; it stays at least 0.83 m from the door hinge, for a 0.80 m leaf. A square end up to the wall would block half of the doorway."
+      "note": "23 Dec 2026: the sink run was 0.48 m long beyond the corner and is now 0.58 m at the front and 0.90 m at the wall. Its end is cut at an angle because the opening door swings past it; it stays at least 0.83 m from the door hinge, for a 0.80 m leaf. A square end up to the wall would block half of the doorway. 24 Dec 2026 (wall thicknesses from the builder plan): the kitchen is 2.88 x 1.86 m. The run is 0.48 m long at the front and 0.88 m at the wall, 0.58 m deep, and still clears the door hinge by 0.83 m."
     },
     "slimUnit": {
       "box": [
-        2.9,
-        1.72,
-        3.1,
-        2.15
+        2.85,
+        1.7,
+        3.03,
+        2.08
       ],
       "top": 2.15,
       "finish": "muted oak door, recessed charcoal pull, plinth matching the base units",
-      "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90)."
+      "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90). 24 Dec 2026 (wall thicknesses from the builder plan): now 0.18 m deep and 0.38 m wide; the opening ends at x = 2.85."
     }
   },
   "dining": {
@@ -900,21 +900,21 @@
     "sofa": {
       "back": [
         5.62,
-        1.35,
+        1.42,
         5.78,
         3.5
       ],
       "main": [
         5.12,
-        2.01,
+        2.08,
         5.78,
         3.5
       ],
       "chaise": [
         4.3,
-        1.35,
+        1.42,
         5.78,
-        2.01
+        2.08
       ],
       "arm": [
         5.12,
@@ -928,7 +928,7 @@
       "backTop": 0.95,
       "armTop": 0.72,
       "finish": "oatmeal textured-linen L-shaped corner sofa: three-seat run against the north wall and a backless chaise along the front wall into the northeast corner",
-      "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise."
+      "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise. 24 Dec 2026 (wall thicknesses from the builder plan): the front wall of the living room is 220 mm, so the corner starts at y = 1.42. The chaise keeps its 0.66 m depth, the two seats are 0.63 m each and the coffee table stands 0.445 m from the chaise. Table, benches, divider and rear route do not move."
     },
     "lighting": "Evening scheme from the accepted 02-living-evening image: dimmable dining pendant, the TV-plinth strip and basin wall light on their own switches, and a switched socket in the window corner for the floor lamp. Ceiling downlights are a separate circuit so they can stay off. The mushroom lamps are cordless and rechargeable; no wiring. Electrical layout to be coordinated.",
     "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",
@@ -938,41 +938,41 @@
     "date": "2026-12-23",
     "level": "first",
     "bench": [
-      5.38,
-      1.36,
-      5.83,
-      2.365
+      5.37,
+      1.39,
+      5.82,
+      2.395
     ],
     "benchZ": [
       0.25,
       0.33
     ],
     "cushion": [
-      5.4,
-      1.38,
-      5.8,
-      2.345
+      5.39,
+      1.41,
+      5.79,
+      2.375
     ],
     "seat": 0.45,
     "back": [
-      5.8,
-      1.36,
-      5.83,
-      2.365
+      5.79,
+      1.39,
+      5.82,
+      2.395
     ],
     "backTop": 0.72,
     "ledge": [
-      4.75,
-      2.17,
-      5.38,
-      2.375
+      4.74,
+      2.2,
+      5.37,
+      2.405
     ],
     "ledgeZ": [
       0.62,
       0.76
     ],
     "mirror": {
-      "centreY": 1.9,
+      "centreY": 1.93,
       "width": 0.56,
       "height": 0.8,
       "bottom": 1.02,
@@ -980,7 +980,7 @@
       "frame": 0.012
     },
     "finish": "wall-hung muted oak bench with a low oak back and an oatmeal cushion, a matching wall-hung oak side ledge, and an uneven pebble-shaped mirror in a thin dark bronze frame, as in photograph 17",
-    "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging."
+    "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging. 24 Dec 2026 (wall thicknesses from the builder plan): the seat moved 30 mm rearwards and 10 mm south with its walls; sizes are unchanged."
   },
   "bathrooms": {
     "vanity": "wall-hung oak vanity with two drawers, pale stone counter and slim rectangular under-counter basin, within the published basin footprint",
@@ -1053,7 +1053,7 @@
     "waterYard": {
       "box": [
         0.15,
-        6.25,
+        6.28,
         2.08,
         9.525
       ],
@@ -1118,7 +1118,7 @@
         3.0,
         7.15
       ],
-      "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard."
+      "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard. 24 Dec 2026 (wall thicknesses from the builder plan): the stair room walls are 180 mm, so the yard starts at y = 6.28. Tank, gate and screen do not move."
     },
     "bench": {
       "boxes": [
@@ -1228,7 +1228,7 @@
     ],
     "lights": {
       "upDown": {
-        "x": 2.2,
+        "x": 2.23,
         "y": [
           3.97,
           5.23
@@ -1256,5 +1256,23 @@
     },
     "floor": "matte warm pale sand outdoor tiles, R11 anti-skid, 600 x 600 mm or smaller",
     "excluded": "The outdoor rug and festoon lights are staging; any lighting is an outdoor-rated electrical installation."
+  },
+  "wallThickness": {
+    "date": "2026-12-24",
+    "ground_mm": {
+      "outside": 220,
+      "mainInside": 220,
+      "ensuiteRear": 180,
+      "lightPartition": 120
+    },
+    "first_mm": {
+      "outside": 180,
+      "mainInside": 180,
+      "ensuiteRear": 180,
+      "lightPartition": 120
+    },
+    "roofStairRoom_mm": 180,
+    "stairSideHeader_mm": 150,
+    "note": "24 Dec 2026, owner decision: only the wall thicknesses are taken from the builder plan (HENSAL PLAN FINAL); its room sizes, dining place and longer kitchen wall are not. All values include plaster. The extra thickness comes out of the bedrooms, kitchen, study and ensuites; the stair, the living side of the central wall, the facades and the 0.90 m first-floor passage stay. The builder also draws the south wall beside the upper stairs at 220 mm; here it is 180 mm like the rest of that floor. Block sizes (about 200, 150 and 100 mm) are to be confirmed with the builder."
   }
 }

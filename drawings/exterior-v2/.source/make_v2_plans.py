@@ -154,9 +154,10 @@ def bush(p, x, z, w, h):
 
 
 def stair_room(p, left, south_at_left):
-    a, _, b, _ = X['stairRoof']['plan']; over = (-a, b-2.20)
-    stair_top(p, left, left+2.20, *(over if south_at_left else over[::-1]), openings=[(left+.55, 7.95, .90, .45)])
-    house.glazing(p, left+.55, 7.95, .90, .45, 'obscured')
+    # Every floor is drawn from x = 0, so the stair room lines up with the wall below, as it does in the house.
+    a, _, b, _ = X['stairRoof']['plan']; h0, h1 = 0, roof.HEAD[2]; over = (h0-a, b-h1); window = .55 if south_at_left else 4.55
+    stair_top(p, left, left+h1-h0, *(over if south_at_left else over[::-1]), openings=[(window, 7.95, .90, .45)])
+    house.glazing(p, window, 7.95, .90, .45, 'obscured')
 
 
 def hood(p, x0, x1, z):
@@ -201,7 +202,7 @@ def rear(p):
     """West. Drawn north to the left: u = 6 - plan x."""
     terrace = house.FITOUT['terrace']; tank = terrace['waterYard']['tank']
     run = next(r for r in terrace['guards']['raisedRuns'] if r['side'] == 'rear')
-    stair_room(p, 3.80, False)
+    stair_room(p, W-roof.HEAD[2], False)
     x, r, foot = 6-tank['centre'][0], tank['diameter']/2, RF+tank['baseHeight']
     p.fill_rect(x-r, foot, x+r, foot+tank['height'], white); p.rect(x-r, foot, x+r, foot+tank['height'], house.BLUE, .5)
     p.text(x, 7.64, 'WATER TANK', 5, col=house.BLUE)
@@ -237,7 +238,7 @@ def side(p, wall):
     U = (lambda y: DEPTH-y) if south else (lambda y: y)
     def R(y0, z0, y1, z1, col): p.fill_rect(min(U(y0), U(y1)), z0, max(U(y0), U(y1)), z1, col)
     def span(y0, y1): return sorted((U(y0), U(y1)))
-    u0, u1 = span(2.15, 6.25); door = span(2.35, 3.25)[0]; a, b = 2.15-X['stairRoof']['plan'][1], X['stairRoof']['plan'][3]-6.25
+    u0, u1 = span(roof.HEAD[1], roof.HEAD[3]); door = span(2.35, 3.25)[0]; a, b = roof.HEAD[1]-X['stairRoof']['plan'][1], X['stairRoof']['plan'][3]-roof.HEAD[3]
     stair_top(p, u0, u1, *((b, a) if south else (a, b)), openings=() if south else [(door, RF, .90, 2.10)])
     if not south: house.glazing(p, door, RF, .90, 2.10, 'door', COL['teak'])
     R(0, GF, DEPTH, RF, COL['lime']); R(0, .22, DEPTH, GF, COL['stone'])
@@ -302,7 +303,7 @@ def cover(c):
     house.tx(c, 262, 235, 'DRAWING INDEX', 11, house.TEAL, True)
     for i, (_, label, _) in enumerate(SHEETS):
         house.tx(c, 262, 225.5-i*7, f'{i+1:02d}', 8, house.TEAL, True); house.tx(c, 274, 225.5-i*7, label, 8, house.INK)
-    y = house.block(c, 262, 121, 'WHAT STAYS', 'Every room, window, door, stair, level and setback is the R20 design. One end wall differs: the front balcony pier is slimmer, so the balcony is 2.53 m clear, not 2.35 m. The entrance steps are 2.15 m wide, not 2.40 m. Ground 638.34 sq ft, first 629.84 sq ft, roof enclosure 97.09 sq ft; 1,365.28 sq ft in all. Charcoal window sashes and grills stay, so the interiors do not change.', 134)
+    y = house.block(c, 262, 121, 'WHAT STAYS', 'Every room, window, door, stair, level and setback is the R20 design. One end wall differs: the front balcony pier is slimmer, so the balcony is 2.53 m clear, not 2.35 m. The entrance steps are 2.15 m wide, not 2.40 m. Ground 638.34 sq ft, first 631.54 sq ft, roof enclosure 101.20 sq ft; 1,371.08 sq ft in all. Charcoal window sashes and grills stay, so the interiors do not change.', 134)
     house.block(c, 262, y, 'FOR ARCHITECT / BUILDER REVIEW', 'Dimensioned drawings govern over the pictures, which are generated. The 0.60 m slab projections, terracotta screen, glass rail, fin fixings, stair-room slab overhang, cladding ties and waterproofing must be designed by a structural engineer. Check yard projections against the permit; the top stays at +9.00 m, as in R20.', 134)
     y = house.block(c, 25, 97, 'WHAT CHANGES', 'The curved charcoal frames, charcoal walls and oak boards go. Two thin lime-white slabs now cross the front, one at each floor line, and shade the same 0.60 m the frames did. Kerala laterite faces the ground floor. The balcony keeps its clear glass rail, a screen of small terracotta blocks frames the right side with a closed wall behind it, and a flat floating slab with teak-tone fins under it tops the stair room.', 222)
     house.block(c, 25, y, 'WHY', 'Monsoon rain and sun do the damage here, so colour comes from stone and fired clay rather than dark paint, and the eaves keep water off the walls. Ivory and teak tones also match the rooms inside.', 222)
@@ -316,7 +317,7 @@ def roof_sheet(c):
     p.text = lambda x, y_, t, *a_, **k: text(x, {10.6: 11.02, -.45: -.90}.get(y_, y_), t, *a_, **k)
     roof.roof_plan(p); p.dims, p.text = dims, text
     a = X['parapet']; t = a['thickness']
-    for b in ((0, 0, a['front'][1], t), (0, 0, t, 2.15), (0, 6.25, t, 9.7), (0, 9.7-t, a['rear'][1], 9.7)): p.fill_rect(*b, COL['lime'], 1, .4)
+    for b in ((0, 0, a['front'][1], t), (0, 0, t, roof.HEAD[1]), (0, roof.HEAD[3], t, 9.7), (0, 9.7-t, a['rear'][1], 9.7)): p.fill_rect(*b, COL['lime'], 1, .4)
     p.rect(*X['stairRoof']['plan'], COL['teak'], .9, dash=[3, 1.5])
     for y0, y1 in ((-.60, 0), (9.7, 10.30)): p.rect(0, y0, 6, y1, house.DARK, .5, dash=[2, 1.5])
     p.text(4.75, -.36, 'EAVE BELOW, 0.60', 4.4, col=house.MUTED); p.text(4.75, 9.96, 'EAVE BELOW, 0.60', 4.4, col=house.MUTED)
@@ -344,18 +345,18 @@ def setbacks(c):
     base(c, 10, 'Setbacks, height and the roof exit', 'LONGITUDINAL MASSING PROFILE 1:50 / ENCLOSURE NORTH ELEVATION 1:35 AT A3')
     house.tx(c, 27, 243, 'SOUTH-WING PROFILE / FRONT AT LEFT', 10, house.TEAL, True)
     p = Plan(c, 34, 42, 20); t = X['parapet']['thickness']
-    slab(p, -.60, 10.30, (6.30, RF)); stair_top(p, 2.15, 6.25, .45, .45)
+    slab(p, -.60, 10.30, (6.30, RF)); stair_top(p, roof.HEAD[1], roof.HEAD[3], .45, .45)
     for x in (0, 9.70-t): p.fill_rect(x, RF, x+t, X['parapet']['top'], COL['lime'], 1, .4)
-    p.dims('x', 5.85, -.60, [.60, 2.15, 4.10, 3.45, .60], size=6.5); p.dims('y', 10.75, RF, [2.40], size=6, side=-1)
+    p.dims('x', 5.85, -.60, [.60, 2.12, 4.16, 3.42, .60], size=6.5); p.dims('y', 10.75, RF, [2.40], size=6, side=-1)
     p.fill_rect(2.75, 7.5, 5.65, 8.3, white); p.text(4.2, 8.0, 'SETBACK STAIR ROOM', 7, True); p.text(4.2, 7.65, '2.40 m clear above roof landing', 6, col=house.MUTED)
     p.text(0, 5.4, 'FRONT', 6, True, col=house.TEAL, align='l'); p.text(9.70, 5.4, 'REAR', 6, True, col=house.TEAL, align='r')
     house.para(c, 28, 139, 'Parapet +7.55 m at both ends; stair slab and highest point +9.00 m. Teak-tone fins cover the stair-room walls. This is a massing profile, not a stair section.', 203, 8, 4.5)
     house.tx(c, 260, 243, 'ROOF EXIT / NORTH SIDE', 10, house.TEAL, True)
-    e = Plan(c, 267, 147, 1000/35); e2 = Plan(c, 267, 147-RF*1000/35, 1000/35); stair_top(e2, 0, 4.10, .45, .45, [(.20, RF, .90, 2.10)])
-    house.glazing(e, .20, 0, .90, 2.10, 'door', COL['teak']); e.line(-.10, 0, 4.25, 0, house.MUTED, .6); e.dims('x', -.48, 0, [4.10], size=7)
+    e = Plan(c, 267, 147, 1000/35); e2 = Plan(c, 267, 147-RF*1000/35, 1000/35); stair_top(e2, 0, 4.16, .45, .45, [(.23, RF, .90, 2.10)])
+    house.glazing(e, .23, 0, .90, 2.10, 'door', COL['teak']); e.line(-.10, 0, 4.25, 0, house.MUTED, .6); e.dims('x', -.48, 0, [4.16], size=7)
     house.para(c, 261, 121, 'The door sits near the front end of the north wall and opens outward onto the roof. The 0.45 m slab overhang shelters it. Confirm the finished threshold and landing drainage together.', 133, 8, 4.5)
     y = house.block(c, 28, 119, 'FULL STAIR GEOMETRY RETAINED', 'The south dog-leg stair climbs another 3.00 m: 17 equal risers of 176.47 mm, 250 mm treads, and 900 mm clear flights and landing. See sheet 08 for the developed stair profile.', 202)
-    house.block(c, 28, y, 'HEIGHT AND AREA ARE EXPLICIT', 'Roof landing +6.45 m; slab underside +8.85 m; slab top and highest point +9.00 m. The stair room stays 9.02 m2 and the combined study area 126.84 m2 / 1,365.28 sq ft. Eaves and the slab overhang are not counted as floor area here; confirm this with the permit office.', 202)
+    house.block(c, 28, y, 'HEIGHT AND AREA ARE EXPLICIT', 'Roof landing +6.45 m; slab underside +8.85 m; slab top and highest point +9.00 m. The stair room is 9.40 m2 and the combined study area 127.38 m2 / 1,371.08 sq ft. Eaves and the slab overhang are not counted as floor area here; confirm this with the permit office.', 202)
 
 
 def landscape(c):
@@ -447,7 +448,7 @@ def materials(c):
     for z in (X['ledge'], X['eave']):
         p.fill_rect(-.60, z['z'][0], 1.9, z['z'][1], cut, 1, .5); p.fill_rect(-.56, z['z'][0]-.04, 1.20, z['z'][0]-.01, COL['teak'])
     for z0, z1, openings in ((GF, 3.30, 2.20), (FF, 6.30, 2.20)):
-        p.fill_rect(1.20, z0+openings, 1.35, z1, cut, 1, .5); p.fill_rect(1.25, z0, 1.30, z0+openings, house.GLASS, 1, .3)
+        t = house.MAIN['GF' if z0 == GF else 'FF']; p.fill_rect(1.20, z0+openings, 1.20+t, z1, cut, 1, .5); p.fill_rect(1.18+t/2, z0, 1.23+t/2, z0+openings, house.GLASS, 1, .3)
     p.fill_rect(-.012, FF+.02, .012, top-s['handrail'], house.GLASS, 1, .3); p.fill_rect(-.03, FF, .03, FF+.08, COL['metal']); p.fill_rect(-.03, top-s['handrail'], .03, top, COL['teak'], 1, .3)
     pickets(p, 0, .001, RF, GUARD)
     p.dims('x', 7.85, -.60, [.60, 1.20], size=6.5); p.dims('y', 2.15, GF, [2.85, .15, 2.85, .15], size=6.5, side=-1)
@@ -518,7 +519,7 @@ def validate():
     for f in e['windowBox']['fins']['x']: assert x+w+.045 <= f and f+e['windowBox']['fins']['width'] <= c1-k
     assert d['setbacks_m']['south_parking_strip']-e['laterite']['thickness'] >= 2.50
     assert e['parapet']['top']-RF >= 1.10-1e-9
-    r = e['stairRoof']; assert r['z'] == [8.85, 9.0] and r['plan'][0] >= -.30  # R20 slab; 2.40 m headroom; car strip
+    r = e['stairRoof']; assert r['z'] == [8.85, 9.0] and r['plan'][0] >= -.33  # R20 slab; 2.40 m headroom; car strip
     assert r['fins']['z'][0] >= RF and r['fins']['z'][1] <= r['z'][0]
     return d
 

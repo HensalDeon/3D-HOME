@@ -78,7 +78,7 @@ def depth_diagram(q):
 
 
 def sheet(c):
-    h.base(c, 9, 'Conceptual structural framing', 'R17 WALL ALIGNMENT / 08 OCT 2026 / TYPICAL FRAMING PLAN 1:55 AT A3 / ONE COORDINATED OPTION, NOT A STRUCTURAL DESIGN')
+    h.base(c, 9, 'Conceptual structural framing', 'WALL THICKNESSES OF 24 DEC 2026 / TYPICAL FRAMING PLAN 1:55 AT A3 / ONE COORDINATED OPTION, NOT A STRUCTURAL DESIGN')
     framing_plan(h.Plan(c, 52, 52, 1000 / 55))
     h.tx(c, 25, 32, 'Typical framing plan / both suspended floors', 8, h.TEAL, True)
     h.para(c, 25, 26, 'Solid = column zones. Green = beam lines. Amber = stairwell trimmers. '
@@ -87,18 +87,18 @@ def sheet(c):
     y = 231
     for title, body in [
         ('THE GRID', 'Three longitudinal and six transverse lines, every one set out on a wall or pier that already '
-                     'exists. A / B / C = west external wall, central spine line with its piers, east external wall. '
+                     'exists. A / B / C = south external wall, central spine line with its piers, north external wall. '
                      '1 to 6 = front face, sit-out edge, kitchen/stair wall, bedroom wall, rear cross wall, rear face.'),
         ('COLUMNS', '%d column zones. Fourteen fall on an existing wall junction or an existing pier. Only C4 is new: it '
                     'stands inside the 220 mm ground external wall beside the rear service passage, added to keep the grid C '
                     'span under 5 m. No column stands free of a wall, on the stair, or in the under-stair unit.' % len(F['columns'])),
-        ('HOW MEMBERS ARE SIZED HERE', 'R17 internal wall bands are 150 mm finished including plaster. The previously drawn conceptual member boxes '
-                    'and grid positions are retained for engineer review; 230 mm members can project beyond a partition. '
-                    'Grid B straddles the aligned wall band by 50 mm west / 30 mm east. Other projection sides: '
+        ('HOW MEMBERS ARE SIZED HERE', 'Main walls are 220 mm on the ground floor and 180 mm on the first, including plaster. The 230 mm conceptual members '
+                    'follow those walls: almost hidden downstairs, about 50 mm proud upstairs. '
+                    'Grid B lines up with the living side of the central wall. Projection sides: '
                     '3 south into the kitchen, 4 north into Bedroom 1, 5 north into the rear work '
                     'area. Grids 3 and 4 matter - the other way would leave 2.20 m over the stair starter landing and clash '
                     'with the R9 basin against the bedroom wall. 230 mm is indicative only.'),
-        ('BEAMS AND SLABS', '%d beam lines; longest %.2f m, shortest %.2f m. Indicative floor slabs are 150 mm. Stair trimmers stand at y = 4.20 for both the first-floor and roof arrivals; the first-floor slab is also cut under the roof stair corner landing (23 Dec 2026). The rear cross-beam grid follows the revised wall at y = 8.425. A3 and A4 continue to the +9.00 m stair cover. Grid 4 A4-B4 carries the 12R landing. The ground-floor stair-side opening retains its +2.10 to +2.85 m header. R19 opens the first-floor stair side below +2.55 m, retaining the overhead band to +2.85 m. Guard loads, fixings and connections need structural design; frame members remain unchanged. The ground floor is on grade.'
+        ('BEAMS AND SLABS', '%d beam lines; longest %.2f m, shortest %.2f m. Indicative floor slabs are 150 mm. Stair trimmers stand at y = 4.20 for both the first-floor and roof arrivals; the first-floor slab is also cut under the roof stair corner landing (23 Dec 2026). The rear cross-beam grid follows the rear cross wall at y = 8.41. A3 and A4 continue to the +9.00 m stair cover. Grid 4 A4-B4 carries the 12R landing. The ground-floor stair-side opening retains its +2.10 to +2.85 m header. R19 opens the first-floor stair side below +2.55 m, retaining the overhead band to +2.85 m. Guard loads, fixings and connections need structural design; frame members remain unchanged. The ground floor is on grade.'
          % (len(F['beams']), spans[0]['span'], spans[-1]['span'])),
         ('COORDINATION TO RESOLVE', F['coordination'][1] + ' ' + F['coordination'][3]),
         ('STATUS', 'CONCEPTUAL FRAMING ONLY. The revised rear grid and retained member sizes are an option for review, not a structural design. Column and beam sizes, partition loads, slab thicknesses, reinforcement, foundations and connections require engineering. Partitions are not assumed load-bearing.'),

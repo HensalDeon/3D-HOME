@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import v2 from './exterior-v2.json' with {type:'json'};
 import fitout from './fitout-layout.json' with {type:'json'};
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
-import {openingsFor,LEVELS,ENVELOPE} from './geometry.js';
+import {openingsFor,LEVELS,ENVELOPE,ROOF_HEAD} from './geometry.js';
 
 const GF=LEVELS.ground,FF=LEVELS.first,RF=LEVELS.roof;
 // Plan bounds of an object as [x0,y0,z0,x1,y1,z1].
@@ -34,7 +34,7 @@ export function applyExteriorV2(h,{explorer=false}={}){
  const inside=(b,a)=>b[0]>=a[0]-.01&&b[1]>=a[1]-.01&&b[2]>=a[2]-.01&&b[3]<=a[3]+.01&&b[4]<=a[4]+.01&&b[5]<=a[5]+.01;
  const names=/^(window hood|window hood cheek|roof guards|cover|front roof-level render band|rear work canopy drip edge|rear work canopy wall above|window outer reveal|pergola|bamboo chick-blind shade)/;
  const solidEnds=[[5.59,-.01,FF,6,1.20,RF],[5.78,8.50,GF,6,9.77,FF]]; // the v1 oak pier, and the rear end that becomes an open screen
- const leaves=[[3.25,9.40,FF,4.12,9.50,FF+2.2],[5.55,7.40,GF,5.65,8.40,GF+2.2],[3.2,1.30,GF,3.35,2.30,GF+2.3]]; // open leaves, redrawn shut
+ const leaves=[[3.25,9.40,FF,4.12,9.50,FF+2.2],[5.55,7.40,GF,5.65,8.40,GF+2.2],[3.2,1.36,GF,3.35,2.33,GF+2.3]]; // open leaves, redrawn shut
  root.traverse(o=>{
   if(names.test(o.name)){gone.push(o);return;}
   if(!o.isMesh)return;const b=planBounds(o);
@@ -80,7 +80,7 @@ export function applyExteriorV2(h,{explorer=false}={}){
  // ---- Slab edges and soffits.
  const [ex0,ex1]=v2.eave.x,[ez0,ez1]=v2.eave.z,ep=v2.eave.projection,rearFF=ENVELOPE.first[3],rearGF=ENVELOPE.ground[3];
  box(ex0,-ep,ez0,ex1,0,ez1,M.edge,'front eave');teakUnder(ex0,-ep+.04,ex1,0,ez0);teakUnder(3.25,0,5.78,1.20,ez0);
- box(ex0,rearFF,ez0,ex1,rearFF+ep,ez1,M.edge,'rear eave');teakUnder(ex0,rearFF,ex1,rearFF+ep-.04,ez0);teakUnder(3.25,8.50,5.83,rearFF,ez0);
+ box(ex0,rearFF,ez0,ex1,rearFF+ep,ez1,M.edge,'rear eave');teakUnder(ex0,rearFF,ex1,rearFF+ep-.04,ez0);teakUnder(3.25,8.50,5.82,rearFF,ez0);
  const L=v2.ledge;box(L.x[0],-L.projection,L.z[0],L.x[1],0,L.z[1],M.edge,'ledge');teakUnder(L.x[0],-L.projection+.04,L.x[1],0,L.z[0]);teakUnder(3.25,0,5.78,1.20,L.z[0]);
  // ---- Glass balcony rail with a slim handrail, and pots behind it.
  {const r=v2.balconyRail,[x0,x1]=r.x,top=FF+r.height;const glass=mat('#bcd3d2');
@@ -114,7 +114,7 @@ export function applyExteriorV2(h,{explorer=false}={}){
   for(const l of r.levels){const z0=LEVELS[l],z1=z0+2.85;for(let i=0;i<=n;i++)box(6-fd,r.y[0]+i*step,z0,6,r.y[0]+i*step+fw,z1,M.teak,'rear screen fin');for(const z of [z0,z1-.05])box(6-fd,r.y[0],z,6,r.y[1],z+.05,M.teak,'rear screen rail');}}
  // ---- Roof: parapet, guards, stair-room top.
  {const p=v2.parapet,t=p.thickness,c=p.coping,run=(x0,y0,x1,y1)=>{box(x0,y0,RF,x1,y1,p.top-c,M.lime,'parapet');box(x0-.02,y0-.02,p.top-c,x1+.02,y1+.02,p.top,M.stone,'coping');};
-  run(0,0,p.front[1],t);run(0,9.7-t,p.rear[1],9.7);run(0,t,t,2.15);run(0,6.25,t,9.7-t);box(-.02,2.10,p.top-c,.02,6.30,p.top,M.stone,'coping');
+  run(0,0,p.front[1],t);run(0,9.7-t,p.rear[1],9.7);run(0,t,t,ROOF_HEAD[1]);run(0,ROOF_HEAD[3],t,9.7-t);box(ROOF_HEAD[0]-.02,ROOF_HEAD[1]-.05,p.top-c,ROOF_HEAD[0]+.02,ROOF_HEAD[3]+.05,p.top,M.stone,'coping');
   const G=fitout.terrace.guards,hi=RF+G.raised,lo=RF+G.height,raised=side=>G.raisedRuns.filter(r=>r.side===side);
   const seg=(side,a,b,at,along)=>{let from=a;const pt=u=>along?[u,at]:[at,u];for(const r of raised(side).sort((m,n)=>m.from-n.from)){const u=Math.max(a,r.from),w=Math.min(b,r.to);if(w<=u)continue;if(u>from)pickets(pt(from),pt(u),RF,lo);pickets(pt(u),pt(w),RF,hi);from=w;}if(b>from)pickets(pt(from),pt(b),RF,lo);};
   seg('front',p.front[1],5.975,.025,true);seg('rear',p.rear[1],5.975,9.675,true);seg('north',.025,9.675,5.975,false);
@@ -124,10 +124,10 @@ export function applyExteriorV2(h,{explorer=false}={}){
    const put=(p0,q0,lo,hi,d,m)=>{const e=[at,at+out*d].sort((m1,n1)=>m1-n1);axis==='x'?box(p0,e[0],lo,q0,e[1],hi,m,'stair-room fin'):box(e[0],p0,lo,e[1],q0,hi,m,'stair-room fin');};
    const clear=(p0,q0,d,m)=>{let spans=[[axis==='x'&&p0<t?p.top:z0,f.z[1]]];/* above the south parapet, not through it */for(const o of ops){const u=axis==='x'?o.x:o.y;if(q0>u-.03&&p0<u+o.w+.03)spans=spans.flatMap(([l,t])=>[[l,Math.min(t,RF+o.sill-.03)],[Math.max(l,RF+o.sill+o.height+.03),t]].filter(v=>v[1]-v[0]>.02));}for(const [l,t] of spans)put(p0,q0,l,t,d,m);};
    for(let k=0;k<=n;k++){const u=a+k*step;clear(u,u+f.width,f.depth,M.teak);if(k<n)clear(u+f.width,u+step,.006,M.backing);}};
-  fins('x',0,2.2,2.15,-1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y<4));fins('x',0,2.2,6.25,1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y>4));
-  fins('y',2.15,6.25,0,-1,p.top,[]);fins('y',2.15,6.25,2.2,1,f.z[0],ro.filter(o=>o.axis==='v'&&o.x>1));}
+  const [hx0,hy0,hx1,hy1]=ROOF_HEAD;fins('x',hx0,hx1,hy0,-1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y<4));fins('x',hx0,hx1,hy1,1,f.z[0],ro.filter(o=>o.axis==='h'&&o.y>4));
+  fins('y',hy0,hy1,hx0,-1,p.top,[]);fins('y',hy0,hy1,hx1,1,f.z[0],ro.filter(o=>o.axis==='v'&&o.x>1));}
  // 19 Dec 2026: the stair-room wall lights sit on the fins, not inside them (the low one had disappeared).
- h.levels.roof.traverse(o=>{if(!o.isMesh||(o.material!==materials.noir&&o.material!==materials.glow))return;const b=planBounds(o);if(b[0]>=2.195&&b[3]<=2.31&&b[1]>2.15&&b[4]<6.25)o.position.x+=v2.stairRoof.fins.depth;});
+ h.levels.roof.traverse(o=>{if(!o.isMesh||(o.material!==materials.noir&&o.material!==materials.glow))return;const b=planBounds(o);if(b[0]>=ROOF_HEAD[2]-.005&&b[3]<=ROOF_HEAD[2]+.11&&b[1]>ROOF_HEAD[1]&&b[4]<ROOF_HEAD[3])o.position.x+=v2.stairRoof.fins.depth;});
  // ---- South window hoods.
  for(const level of ['ground','first'])for(const o of openingsFor(level).filter(o=>o.axis==='v'&&o.x<1&&o.kind==='window')){const d=v2.hoods,z=LEVELS[level]+o.sill+o.height+.05;box(o.x-d.projection,o.y-d.overhang,z,o.x,o.y+o.w+d.overhang,z+d.thickness,M.edge,'lime hood');}
  // ---- Outside doors, shut: entrance, rear work area, and the master's side door to the drying balcony.

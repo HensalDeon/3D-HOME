@@ -1,5 +1,9 @@
 # Interior image register
 
+## Wall thicknesses changed in the model · 24 December 2026
+
+The walls now follow the builder's thicknesses ([details](../model/README.md)). Inside faces moved by 10 to 100 mm and the furniture moved with them. No opening, fitting or finish was added or removed, so no photo needs to be remade. The rooms where walls moved most are the kitchen (06), Bedroom 1 (07) and Ensuite 1 (11); draw a fresh model view before any later edit of these.
+
 ## One look for every photo · complete, 24 December 2026
 
 The owner wanted every old look photo made with Gemini, all in the same look. All of them are now, and none still shows the slatted screen, the old kitchen door or the short sink run. The model views and prompts are in [one-look-2026-12-23](.source/geometry/one-look-2026-12-23); all prompts share one paragraph for materials and light. Several cameras moved, because the older photos drew the rooms larger than they are. [Audit](.source/geometry/one-look-2026-12-23/audit.json).

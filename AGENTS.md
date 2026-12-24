@@ -13,8 +13,8 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
   - South parking strip: 2.63 m, car bay 2.50 × 5.00 m.
   - North walkway: 1.0 m, with the well at the north-east corner and the septic tank at the north-west.
   - West rear garden: 4.03 m.
-- **Rooms:** three bedrooms, each with a compact ensuite (1.215 × 2.100 m). The stair runs along the south wall, the kitchen is south-east, and the living and dining are north-east.
-- **Gross area:** 638.34 sq ft ground + 629.84 sq ft first = 1,268.19 sq ft, or 1,365.28 sq ft including the roof enclosure.
+- **Rooms:** three bedrooms, each with a compact ensuite (1.225 × 2.000 m below, 1.225 × 2.040 m above). The stair runs along the south wall, the kitchen is south-east, and the living and dining are north-east.
+- **Gross area:** 638.34 sq ft ground + 631.54 sq ft first = 1,269.88 sq ft, or 1,371.08 sq ft including the roof enclosure.
 
 **Coordinates everywhere:** plan x increases north, plan y increases west, in metres, with the origin at the house's east/south corner. Floor levels: ground +0.45, first +3.45, roof +6.45. The model maps plan to world as `V(x,h,y) = (x-3, h, 4.85-y)`.
 
@@ -32,7 +32,7 @@ Read this file first. Before touching any photograph, also read [interiors/AGENT
 | `model/src/realism.js` | Browser-only finishing pass: room environment light and seeded canvas textures. It never runs in tests. |
 | `model/src/geometry.js`, `fitout-joinery.js`, `revision.js`, `facade.js` | Openings, wall pieces, stair treads, joinery builders and the facade frames. `facade.js` builds the three curved charcoal frames from `fitout.exterior.facadeFrames.profiles`, which the elevations also draw. |
 | `model/src/plan-data.json`, `assets.json`, `revision-assets.json` | **Generated files. Never hand-edit them.** |
-| `model/scripts/*.test.mjs` | `npm test` (65 tests): geometry, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
+| `model/scripts/*.test.mjs` | `npm test` (67 tests): geometry, wall thicknesses, clearances, window clear zones, dining for six, TV sight lines, stair windows, stair headroom, vents and fans, projecting frames, closed corners and the work canopy. |
 | `model/src/walk.js` | Walk inside and the guided tour (23 Dec 2026): collision, floor finding and the 14-stop `TOUR` route. Node-safe; a test walks the whole route in both looks. Change a stop only with that test passing. |
 | `drawings/compact-v4/interactive-3d.html` | Built standalone explorer with the old/new look switch. It is generated, and it embeds the sheets and PDFs of both looks. |
 | `interiors/images/` | Canonical presentation photographs (Codex-generated). |
@@ -53,7 +53,7 @@ cd ../../../model
 /usr/bin/python3 scripts/make_assets.py       # src/assets.json and src/assets-v2.json (sheets + PDFs of both looks)
 node scripts/revision-review.mjs              # src/revision-assets.json
 npm run build                                 # writes drawings/compact-v4/interactive-3d.html
-npm test                                      # must be 65/65 (or more if you add tests)
+npm test                                      # must be 67/67 (or more if you add tests)
 PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chrome-mac/Chromium.app/Contents/MacOS/Chromium \
   node scripts/browser-check.mjs              # 12 sheets, exact PDF, modes, exports, zero JS errors
 ```
@@ -90,7 +90,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 ## Decisions already made (do not re-propose)
 
 - **R20** (23 Oct 2026) is the design of record. Fit-out from the accepted images is coordinated through `fitout-layout.json`.
-- **Ensuite doors** stay surface sliders. A hinged inward door hits the WC in a 1.215 m wide room, and the owner chose sliders.
+- **Ensuite doors** stay surface sliders. A hinged inward door hits the WC in a 1.225 m wide room, and the owner chose sliders.
 - **Windows:**
   - The tall windows are three-panel, 1.50 × 1.90 m, sill +0.30, with charcoal sash outside, oak lining inside, horizontal charcoal grill bars, and oak pelmets in the bedrooms and living/dining.
   - Only the kitchen hood and the shower fittings under the ensuite vents may stand in a window's 0.25 m clear zone.
@@ -142,13 +142,14 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Front roofline and wall lights, 23 Dec 2026** (owner check against photograph 19): the white front roof screen over the south 3.40 m is a solid 1.10 m parapet (top +7.55, charcoal coping, two downlights) and the front railing starts at its north end (`fitout.terrace.frontParapet`), and the two charcoal wall lights on the front oak are in (`fitout.exterior.frontWallLights`). Both old look only. Left alone on purpose: window panel counts (the photos disagree) and the sit-out downlight (staging).
 - **Upper stair changed for headroom, 23 Dec 2026** (owner decision; `roofStair` in `under-stair-layout.json`, both looks): the ground stair's main flight had 1.73 m. Only the first-to-roof stair changed, to two steps, a corner landing and 3 + 9 + 4 risers and arrival, with the first-floor slab cut under its start and the roof arrival at y = 4.20. Every step now has at least 2.26 m, and a test measures it on the model. The ground stair, TV bay and basin stay fixed. Do not bring back the 9 + 8 stair.
 - **Cane shelf divider, 23 Dec 2026** (owner decision; `living.divider` in `fitout-layout.json`, both looks): open oak shelves with cane panels on a low cabinet stand between the sofa and the table, instead of the slatted screen. The free end is cut at an angle so the end sofa seat sees the whole TV; do not lengthen it or square that end off. A test measures how many diners show.
-- **Kitchen door and longer sink run, 23 Dec 2026** (owner decision, both looks; `kitchen.door`, `base` and `slimUnit` in `fitout-layout.json`): the door hinges on the south side (x = 2.10) and folds back 180° flat on the wall beside it. The sink run is longer, with an angled end, and a 0.20 m deep full-height cupboard fills the rest up to the passage wall. Do not square the counter end off: it would block half of the doorway and the door would hit it. A test measures the clearances.
+- **Kitchen door and longer sink run, 23 Dec 2026** (owner decision, both looks; `kitchen.door`, `base` and `slimUnit` in `fitout-layout.json`): the door hinges on the south side (x = 2.05 since 24 Dec 2026) and folds back 180° flat on the wall beside it. The sink run is longer, with an angled end, and a 0.18 m deep full-height cupboard fills the rest up to the passage wall. Do not square the counter end off: it would block half of the doorway and the door would hit it. A test measures the clearances.
 - **Stair rail and wardrobe fixes, 23 Dec 2026:** the short corner handrail stands on two slim posts per floor, the bars reach the handrail, and wardrobe shelves stand inside the side panels. These were model faults that the Gemini pictures copied.
 - **Walk inside and guided tour, 23 Dec 2026:** the owner asked for these two from the walkable-house idea (jump to a room and evening light were not chosen). They live in `model/src/walk.js` and `main.js`, and only touch the explorer, not the drawings or photos.
+- **Wall thicknesses from the builder's plan, 24 Dec 2026** (owner decision, both looks; `wallThickness` in `fitout-layout.json`): only the thicknesses are taken, never the builder's room sizes, dining or longer kitchen wall. Including plaster: outside and main inside walls 220 mm on the ground floor and 180 mm on the first; ensuite rear walls and roof stair room 180 mm; light partitions 120 mm; the headed wall beside the stair 150 mm. The central wall keeps its living side at x = 3.25. The full list of room sizes is at the top of `model/README.md`. Do not go back to one 150 mm thickness; a test checks every wall.
 
 ## Known open items
 
-- **For the specialists:** structural design (the frame is conceptual), the suspended corner landing and slab cut of the upper stair, the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
+- **For the specialists:** structural design (the frame is conceptual, and the thicker walls of 24 Dec 2026 are heavier), the suspended corner landing and slab cut of the upper stair, the 0.60 m frame and 0.80 m canopy cantilevers and whether the frame and north hood projections into the yards suit the permit, the wall or edge beam above the work canopy, the hood duct route, the roof slab under the full water tank (about 1,030 kg), the tank base, pump and pipe route, pergola anchors, exhaust-fan model and switching, window lintels, and the fridge width (at most 0.60 m).
 - **Unaccepted variants:** the `-v2` bedroom images (two-tone paint, mirrors, ledges, floor mattresses) are variants the owner has not yet accepted. They are not in the model, so ask before modelling them.
 
 ## Pending work (as of 24 Dec 2026)

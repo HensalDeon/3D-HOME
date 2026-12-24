@@ -19,6 +19,8 @@ await mkdir('qa',{recursive:true});
 await page.goto(new URL('../../drawings/compact-v4/interactive-3d.html',import.meta.url).href);
 await page.waitForFunction(()=>window.houseExplorer?.audit.renderer.calls>0);
 await page.screenshot({path:'qa/exterior.png'});
+// 24 Dec 2026: the area was typed into the page and went stale when the walls changed; it must match the plan.
+assert.equal(await page.locator('#study-area').textContent(),String(JSON.parse(await readFile(new URL('../../drawings/compact-v4/dimensions.json',import.meta.url))).total_including_roof_m2.toFixed(2))+' m²');
 const beforeOrbit=await page.evaluate(()=>window.houseExplorer.audit.camera);
 await page.mouse.move(900,500);await page.mouse.down();await page.mouse.move(1040,555,{steps:12});await page.mouse.up();await page.waitForTimeout(350);
 assert.notDeepEqual(await page.evaluate(()=>window.houseExplorer.audit.camera),beforeOrbit);

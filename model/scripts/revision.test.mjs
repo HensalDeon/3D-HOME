@@ -1,7 +1,7 @@
 import test from 'node:test';
 import fixedArchitecture from '../revisions/r2-architecture.json' with {type:'json'};
 import assert from 'node:assert/strict';
-import {wallPieces,openingsFor,stairTreads,stairLandingExtensions,rooms,plan,STAIR_STRUCTURE,STAIR_BEAM_ZONES,stairBeamZones,stairFlights,stairLandingSlabs,stairSoffit,FRAME,frameColumns,frameBeams,frameTrimmers,ENVELOPE,EXTERNAL_WALL} from '../src/geometry.js';
+import {wallPieces,openingsFor,stairTreads,stairLandingExtensions,rooms,plan,STAIR_STRUCTURE,STAIR_BEAM_ZONES,stairBeamZones,stairFlights,stairLandingSlabs,stairSoffit,FRAME,frameColumns,frameBeams,frameTrimmers,ENVELOPE,EXTERNAL_WALL,ROOF_HEAD} from '../src/geometry.js';
 import * as baseline from '../revisions/baseline-v4/geometry.js';
 import {revision,storageWallOpenings} from '../src/revision.js';
 import {stairOptions,optionTreads,modeledHeadroom} from '../src/stair-options.js';
@@ -27,10 +27,15 @@ const UPPER_STAIR=[[[1.3,2.3,1.55,3.2],1],[[1.05,2.3,1.3,3.2],2],[[.15,2.3,1.05,
  ...[0,1,2,3,4,5,6,7].map(i=>[[.15,3.2+i*.25,1.05,3.45+i*.25],4+i]),[[.15,5.2,2.05,6.1],12],
  ...[0,1,2,3].map(i=>[[1.15,4.95-i*.25,2.05,5.2-i*.25],13+i]),[[1.15,2.3,2.05,4.2],17]];
 const isUpperStair=()=>{const t=stairTreads('first');assert.equal(t.length,17);t.forEach((s,i)=>{assert.ok(sameBox(s.box,UPPER_STAIR[i][0]),`upper stair step ${i+1}: ${s.box}`);near(s.height,UPPER_STAIR[i][1]*R);});};
+// 24 Dec 2026: the roof stair room has 180 mm walls (were 150), grown outward; its inside, door and windows keep their size and place.
+const roofRoomKeepsItsInside=()=>{
+ const H=ROOF_HEAD;assert.deepEqual(H,[-.03,2.12,2.23,6.28]);
+ assert.deepEqual(plan.levels.roof.filter(c=>c.op==='wall').map(c=>c.args.slice(0,4)),[[H[0],H[1],.15,H[3]],[2.05,H[1],H[2],H[3]],[.15,H[1],2.05,2.3],[.15,6.1,2.05,H[3]]]);
+ const size=o=>[o.kind,o.axis,o.x,o.w,o.sill,o.height];assert.deepEqual(openingsFor('roof').map(size),baseline.openingsFor('roof').map(size));
+};
 test('retained exterior schedules allow only the requested window changes',()=>{
  isUpperStair();
- assert.deepEqual(wallPieces('roof'),baseline.wallPieces('roof'));
- assert.deepEqual(openingsFor('roof'),baseline.openingsFor('roof'));
+ roofRoomKeepsItsInside();
  // Every door and opening is unchanged; windows changed only as the user asked on 9 Oct and 7 Nov 2026.
  for(const level of ['ground','first']){
   const now=plan.levels[level].filter(c=>['door','opening'].includes(c.op));
@@ -246,8 +251,8 @@ test('R9 riser shift: starter grows to 5, west flight keeps its tread positions 
  assert.ok(modeledHeadroom({...revision.stair,starterRisers:2,westRisers:7})>0); // study tool still runs on the R2 baseline shape
 });
 test('L wardrobe matches existing depth/height and avoids door, window and bed',()=>{
- const w=revision.wardrobe;assert.deepEqual(w.existing,[5.28,2.625,5.83,3.33]);near(w.extension[3]-w.extension[1],w.depth);near(w.height,2.1);
- const door=openingsFor('first').find(o=>o.kind==='door'&&o.y===2.375);
+ const w=revision.wardrobe;assert.deepEqual(w.existing,[5.27,2.625,5.82,3.33]);near(w.extension[3]-w.extension[1],w.depth);near(w.height,2.1);
+ const door=openingsFor('first').find(o=>o.kind==='door'&&o.y===2.405);
  const window=openingsFor('first').find(o=>o.kind==='window'&&o.y===3.5&&o.axis==='v');
  const bed=plan.levels.first.filter(c=>c.op==='bed').at(-1).args.slice(0,4);
  const swing=[door.x,door.y+door.t,door.x+door.w,door.y+door.t+door.w];
@@ -308,7 +313,7 @@ test('R6 represents the stair as a continuous RCC waist/landing system carried o
  // R9 moves the ground stairwell trimmer to y = 4.2; the first-to-roof trimmer joined it on 23 Dec 2026.
  assert.deepEqual(STAIR_BEAM_ZONES.map(z=>z.box),[[.15,6.1,2.05,6.2],[1.05,3.95,2.05,4.2]]);
  assert.deepEqual(stairBeamZones('first').map(z=>z.box),[[.15,6.1,2.05,6.2],[1.05,3.95,2.05,4.2]]);
- assert.ok(wallPieces('ground').some(p=>p.box[1]===6.1&&p.box[3]===6.25));
+ assert.ok(wallPieces('ground').some(p=>p.box[1]===6.1&&p.box[3]===6.32));
  for(const zone of STAIR_BEAM_ZONES){
   assert.ok(!overlaps(zone.box,[2.05,2.3,2.15,6.1]),'no bearing on the stair-side partition');
   assert.ok(!overlaps(zone.box,[3.15,1.35,5.85,6.1]),'nothing new inside the living area');
@@ -384,8 +389,8 @@ test('R7 whole-house frame is set out on existing wall lines and adds only one n
  const X_=Object.fromEntries(FRAME.gridX.map(g=>[g.id,g])),Y_=Object.fromEntries(FRAME.gridY.map(g=>[g.id,g]));
  for(const c of frameColumns()){
   near(c.x,X[c.id[0]]);near(c.y,Y[c.id[1]]);
-  // Members are the host wall's thickness where that is 150 mm, otherwise 230 mm carried across
-  // the 100 mm wall to one declared side. Either way the member sits on its grid intersection.
+  // Members are the host wall's thickness on the outside grids and grid 2, otherwise 230 mm carried
+  // across the wall to one declared side. Either way the member sits on its grid intersection.
   for(const [lo,hi,g] of [[c.box[0],c.box[2],X_[c.id[0]]],[c.box[1],c.box[3],Y_[c.id[1]]]]){
    near(hi-lo,['B','3','4','5'].includes(g.id)?FRAME.memberWidth:g.thickness);
    assert.ok(lo<=g.at+eps&&hi>=g.at-eps,`${g.id} retained member crosses its grid`);
@@ -429,9 +434,9 @@ test('R7 whole-house frame is set out on existing wall lines and adds only one n
  assert.ok(FRAME.coordination.some(c=>/Foundations/.test(c)));
 });
 test('R8 thickens the external walls per floor without moving a single inner face the stair needs',()=>{
- near(EXTERNAL_WALL.ground,.22);near(EXTERNAL_WALL.first,.17);
+ near(EXTERNAL_WALL.ground,.22);near(EXTERNAL_WALL.first,.18);
  assert.deepEqual(ENVELOPE.ground,[-.07,0,6,9.77]);
- assert.deepEqual(ENVELOPE.first,[-.02,0,6,9.72]);
+ assert.deepEqual(ENVELOPE.first,[-.03,0,6,9.73]);
  for(const level of ['ground','first']){
   const t=EXTERNAL_WALL[level],E=ENVELOPE[level],walls=plan.levels[level].filter(c=>c.op==='wall').map(c=>c.args.slice(0,4));
   const has=b=>walls.some(w=>sameBox(w,b));
@@ -440,13 +445,13 @@ test('R8 thickens the external walls per floor without moving a single inner fac
   assert.ok(has([.15,9.55,3.25,E[3]]),`${level} rear wall`);
   assert.ok(has([6-t,1.2,6,8.5]),`${level} east wall`);
   assert.ok(has([.15,0,3.25,t]),`${level} front wall`);
-  // Internal walls retain the stair faces and keep the new 150 mm finished allowance.
-  for(const b of [[3.1,0,3.25,2.3],[.15,6.1,3.25,6.25],[2.05,2.3,2.2,6.1],...(level==='ground'?[[.15,2.15,3.25,2.3]]:[])])assert.ok(has(b),`${level} partition ${b}`);
+  // 24 Dec 2026: main inside walls are as thick as the outside ones. They keep the stair faces and the living side (x = 3.25).
+  for(const b of [[3.25-t,0,3.25,2.3],[.15,6.1,3.25,6.1+t],[2.05,2.3,2.2,6.1],...(level==='ground'?[[.15,2.08,3.25,2.3]]:[])])assert.ok(has(b),`${level} partition ${b}`);
   // 17 Dec 2026: the balcony's 0.40 m oak-faced end pier (fitout corners.balconyPier) is the one
   // deliberate exception, so the first-floor frame's north leg meets solid wall as in photograph 19.
   const bp=fitout.exterior.facadeFrames.corners.balconyPier.box;
   const thick=walls.filter(w=>!(level==='first'&&Math.abs(w[0]-bp[0])<eps)).map(w=>Math.min(w[2]-w[0],w[3]-w[1]));
-  assert.ok(thick.every(v=>[.15,t].some(k=>Math.abs(v-k)<eps)),`${level} has an unexpected wall thickness`);
+  assert.ok(thick.every(v=>[.12,.15,.18,t].some(k=>Math.abs(v-k)<eps)),`${level} has an unexpected wall thickness`);
  }
  // The stair and everything built under it depend on the west and rear inner faces, which is
  // exactly why those two walls were grown outward rather than inward.
@@ -460,19 +465,40 @@ test('R8 thickens the external walls per floor without moving a single inner fac
  near(site.setbacks_m.south_parking_strip,2.63);near(site.setbacks_m.rear_garden,4.03);
  near(1+site.ground_envelope_m[0]+site.setbacks_m.south_parking_strip,9.7);
  near(3+site.ground_envelope_m[1]+site.setbacks_m.rear_garden,16.8);
- assert.ok(site.first_envelope_sqft<=630,'first floor stays inside the published area guard');
+ // 24 Dec 2026: 631.54 sq ft with 180 mm walls (629.84 with 170); the builder's plan draws the full 638 sq ft on this floor.
+ assert.ok(site.first_envelope_sqft<=632,'first floor stays inside the published area guard');
 });
 
-test('150 mm finished walls keep the upstairs passage, stairs, rooms and fittings clear',()=>{
- near(plan.dimensions.internal_wall_mm,150);
+// 24 Dec 2026, owner decision: wall thicknesses come from the builder's plan, room layout stays ours.
+test('every inside wall has the thickness taken from the builder plan',()=>{
+ const special={stair_side:.15,ensuite_divider:.12,north_bedroom_front:.12,ensuite_rear:.18};
+ for(const [floor,main] of [['GF',.22],['FF',.18]])for(const [role,b] of Object.entries(plan.dimensions.internal_wall_boxes_m[floor]))
+  near(Math.min(b[2]-b[0],b[3]-b[1]),special[role]??main);
+ assert.deepEqual(plan.dimensions.internal_wall_mm,{GF:220,FF:180,ensuite_rear:180,light_partition:120,stair_side_header:150});
+ // The first-floor walls stand on ground-floor walls: no upper wall line is left without one below, apart from the two new rooms' partitions.
+ for(const role of ['front_spine','rear_spine','bedroom_front','ensuite_divider','ensuite_rear']){
+  const [g,f]=['GF','FF'].map(k=>plan.dimensions.internal_wall_boxes_m[k][role]);assert.ok(overlaps(g,f),role);
+  const thin=f[2]-f[0]<f[3]-f[1]?0:1;assert.ok(f[thin]>=g[thin]-eps&&f[thin+2]<=g[thin+2]+eps,`${role} stands fully on the wall below`);
+ }
+});
+// 24 Dec 2026: areas typed into the pages were missed when the walls changed. No page may show the figures from before.
+test('no page or room text still shows the areas and sizes from before the thicker walls',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ for(const f of ['../index.html','../src/main.js','../src/geometry.js','../../drawings/compact-v4/index.html']){
+  const text=(await readFile(new URL(f,import.meta.url),'utf8')).replace(/base64,[A-Za-z0-9+/=]+/g,'');
+  for(const old of ['126.84','1,365.28','1,268.19','629.84','97.09','9.02 m²','1.215 ×','2.950 × 3.300','6.02 × 9.72','nternal walls: 150','nternal walls 150'])assert.ok(!text.includes(old),`${f} still says ${old}`);
+ }
+});
+test('finished walls keep the upstairs passage, stairs, rooms and fittings clear',()=>{
  assert.match(plan.dimensions.internal_wall_spec.basis,/including plaster/i);
  // Walkable passage is defined independently of labels: opposed faces must remain 900 mm apart.
  const first=plan.levels.first.filter(c=>c.op==='wall').map(c=>c.args.slice(0,4));
  const stairWall=first.find(b=>sameBox(b,[2.05,2.3,2.2,6.1]));
- const bedroomWall=first.find(b=>sameBox(b,[3.1,2.3,3.25,6.1]));
- assert.ok(stairWall&&bedroomWall);near(bedroomWall[0]-stairWall[2],.9);
+ const bedroomWall=first.find(b=>sameBox(b,[3.07,2.3,3.25,6.1]));
+ // 24 Dec 2026: the wall came 30 mm closer, so the guard moved 30 mm towards the stair; from wall to handrail it stays over 0.90 m.
+ const pass=revision.stairPassage;assert.ok(stairWall&&bedroomWall);near(bedroomWall[0]-pass.passage.clearBox[0],.9);near(bedroomWall[0],pass.passage.clearBox[2]);
+ assert.ok(pass.guards.floorEdge.x+pass.guards.handrailRadius<=pass.passage.clearBox[0]&&pass.guards.floorEdge.x-pass.guards.handrailRadius>=2.05,'guard stands between the stair and the passage');
  for(const level of ['ground','first']){
-  for(const wall of Object.values(plan.dimensions.internal_wall_boxes_m[level==='ground'?'GF':'FF']))near(Math.min(wall[2]-wall[0],wall[3]-wall[1]),.15);
   for(const tread of stairTreads(level))for(const wall of wallPieces(level))assert.ok(!overlaps(tread.box,wall.box),`${level} wall intrudes on a stair or landing`);
   for(const room of rooms.filter(r=>r.level===level&&/kitchen|study|master|child|^g-bed$|bath/.test(r.id))){
    for(const wall of wallPieces(level))assert.ok(!overlaps(room.box,wall.box),`${room.id} clear floor overlaps a wall`);
@@ -482,10 +508,9 @@ test('150 mm finished walls keep the upstairs passage, stairs, rooms and fitting
  }
  const room=rooms.find(r=>r.id==='f-child');
  for(const b of [revision.wardrobe.existing,revision.wardrobe.extension,revision.wardrobe.filler])assert.ok(b[0]>=room.box[0]-eps&&b[1]>=room.box[1]-eps&&b[2]<=room.box[2]+eps&&b[3]<=room.box[3]+eps,'wardrobe fits inside finished bedroom');
- const door=openingsFor('first').find(o=>o.kind==='door'&&o.y===2.375);
+ const door=openingsFor('first').find(o=>o.kind==='door'&&o.y===2.405);
  assert.ok(door.x+door.w<revision.wardrobe.extension[0],'north-bedroom entrance stays clear of wardrobe');
- near(rooms.find(r=>r.id==='g-bed').box[2]-.15,2.95);
- near(rooms.find(r=>r.id==='g-bed').box[3]-rooms.find(r=>r.id==='g-bed').box[1],3.3);
+ for(const [id,w,d] of [['g-bed',2.88,3.23],['f-master',2.92,3.27],['f-child',2.57,3.575],['g-kitchen',2.88,1.86],['g-living',2.53,4.68]]){const b=rooms.find(r=>r.id===id).box;near(b[2]-b[0],w);near(b[3]-b[1],d);}
 });
 
 test('R17 wall junctions are flush in plan and the rear vent stays inside its bathroom',()=>{
@@ -497,7 +522,7 @@ test('R17 wall junctions are flush in plan and the rear vent stays inside its ba
   const level=floor==='GF'?'ground':'first';
   const drawn=plan.levels[level].filter(c=>c.op==='wall').map(c=>c.args.slice(0,4));
   for(const y of [0,9.55]){
-   const cap=drawn.find(b=>nearValue(b[0],3.1)&&nearValue(b[1],y)&&nearValue(b[2],3.25)&&b[3]-b[1]<.3);
+   const cap=drawn.find(b=>nearValue(b[0],level==='ground'?3.03:3.07)&&nearValue(b[1],y)&&nearValue(b[2],3.25)&&b[3]-b[1]<.3);
    assert.ok(cap,`${level} rear/front pier cap is aligned`);
   }
   assert.ok(!drawn.some(b=>nearValue(b[0],3.05)&&nearValue(b[2],3.2)),'old projecting pier is absent');
@@ -516,7 +541,8 @@ test('R17 compact fixtures, private door routes and bed circulation are usable',
    for(const fixture of [fit.wc_box,fit.basin_box,fit.shower])assert.ok(fixture[0]>=b[0]-eps&&fixture[1]>=b[1]-eps&&fixture[2]<=b[2]+eps&&fixture[3]<=b[3]+eps,'fixture stays inside finished room');
    assert.ok(!overlaps(fit.wc_box,fit.basin_box)&&!overlaps(fit.wc_box,fit.shower),'toilet is clear of basin and shower');
    assert.ok(fit.wc_front_clear_m>=.65);near(fit.shower[3]-fit.shower[1],.9);near(fit.shower_entry_width_m,.6);
-   const route=fit.room==='ensuite_main'?[b[0],6.6,b[0]+.6,7.35]:[5,6.25,5.75,6.85];
+   // 24 Dec 2026: the thicker front wall leaves 0.565 m from Ensuite 3's door to its WC (was 0.60); keep at least that.
+   const route=fit.room==='ensuite_main'?[b[0],6.6,b[0]+.6,7.35]:[5,6.28,5.75,6.845];
    assert.ok(!overlaps(route,fit.wc_box)&&!overlaps(route,fit.basin_box),'750 mm private doorway has a clear approach inside the bath');
    const wc=house.levels[level].getObjectByName(`Compact WC ${level} ${fit.wc[0]}`);assert.ok(wc);
    const mesh=new Box3().setFromObject(wc);
@@ -524,18 +550,20 @@ test('R17 compact fixtures, private door routes and bed circulation are usable',
    assert.ok(Math.abs(4.85-mesh.max.z-fit.wc_box[1])<1e-5&&Math.abs(4.85-mesh.min.z-fit.wc_box[3])<1e-5,'built WC uses the published width');
   }
   const bed=plan.levels[level].find(c=>c.op==='bed').args.slice(0,4),sw=rooms.find(r=>r.id===(level==='ground'?'g-bed':'f-master')).box;
-  near(bed[1]-6.8,.625);near(sw[3]-bed[3],.625);near(sw[2]-.035-bed[2],.865);
+  // 24 Dec 2026: 590 / 795 mm downstairs and 610 / 835 mm upstairs (were 625 / 865), from the thicker walls.
+  const side=level==='ground'?.59:.61,wardrobe=storage.units.find(u=>u.id===(level==='ground'?'bedroom1':'bedroom2')).segments[0].box;near(wardrobe[1],sw[1]);
+  near(bed[1]-wardrobe[3],side);near(sw[3]-bed[3],side);near(sw[2]-.035-bed[2],level==='ground'?.795:.835);
   const door=openingsFor(level).find(o=>o.kind==='surface-slider'&&o.axis==='v');near(door.w,.75);near(door.y,6.6);
  }
  const child=plan.levels.first.filter(c=>c.op==='bed').at(-1).args.slice(0,4),room=rooms.find(r=>r.id==='f-child').box;
- near(child[1]-revision.wardrobe.existing[3],.625);near(6.055-child[3],.6);near(room[2]-child[2],.58);
+ near(child[1]-revision.wardrobe.existing[3],.625);near(6.055-child[3],.6);near(room[2]-child[2],.57);
  assert.ok(openingsFor('first').some(o=>o.kind==='surface-slider'&&o.axis==='h'&&o.x===5&&o.y===6.1));
  const work=rooms.find(r=>r.id==='g-work').box;near(work[3]-8.95,.82);
 });
 test('R17 area totals use actual envelopes and clear zones without overlap',()=>{
  const d=plan.dimensions;
- near(d.both_floors_m2,6.07*9.77+6.02*9.72);
- near(d.total_including_roof_m2,d.both_floors_m2+2.2*4.1);
+ near(d.both_floors_m2,6.07*9.77+6.03*9.73);
+ near(d.total_including_roof_m2,d.both_floors_m2+2.26*4.16);
  near(d.total_including_roof_sqft,Math.round(d.total_including_roof_m2/.09290304*100)/100);
  assert.ok(!('gross_envelope_sqft_per_floor' in d),'obsolete equal-floor total is withdrawn');
  for(const level of ['ground','first']){
@@ -576,7 +604,7 @@ test('R18 fitted storage keeps its footprints and clears beams, windows and door
   });
  }
  near(loftGross,storage.capacity.additionalLoftsGrossM3);
- near(plan.dimensions.total_including_roof_sqft,1365.28);
+ near(plan.dimensions.total_including_roof_sqft,1371.08);
 });
 
 test('R18 wardrobe lofts and lift-up bed bases contain actual storage cavities',()=>{
@@ -634,23 +662,22 @@ test('the front gallery has its small seat, ledge and mirror, clear of both door
 });
 test('R18 opens study to stairs, keeps the gallery boundary and fits the tailoring workspace',()=>{
  const strip=storage.study.removedPartition;
- assert.ok(!wallPieces('first').some(p=>overlaps(p.box,strip)),'study/stair partition is absent at every height');
+ assert.ok(!wallPieces('first').some(p=>overlaps(p.box,[strip[0],strip[1],3.07,strip[3]])),'study/stair partition is absent at every height');
  assert.ok(wallPieces('ground').some(p=>overlaps(p.box,strip)),'ground kitchen wall retained');
- assert.ok(wallPieces('first').some(p=>overlaps(p.box,[3.1,.3,3.25,1.2])),'gallery/balcony boundary retained');
+ assert.ok(wallPieces('first').some(p=>overlaps(p.box,[3.07,.3,3.25,1.2])),'gallery/balcony boundary retained');
  assert.ok(!openingsFor('first').some(o=>o.x===.95&&o.y===2.15),'obsolete doorway removed with wall');
- const study=rooms.find(r=>r.id==='f-study').box;near(study[3],2.3);near(study[3]-study[1],2.13);
- near(plan.dimensions.room_clear_areas_m2['f-study'],2.95*2.13);
- near(plan.dimensions.room_clear_areas_m2['f-study']-2.95*1.98,.4425);
+ const study=rooms.find(r=>r.id==='f-study').box;near(study[3],2.3);near(study[3]-study[1],2.12);
+ near(plan.dimensions.room_clear_areas_m2['f-study'],Math.round(2.92*2.12*1e6)/1e6);
  const linen=storage.units.find(u=>u.id==='linen').segments[0].box;
  for(const table of storage.study.tables){
   assert.ok(!overlaps(table.box,linen));
-  for(const route of [strip,[2.2,2.3,3.1,6.1],[3.1,1.35,3.25,2.15]])assert.ok(!overlaps(table.box,route),'workbench keeps routes clear');
+  for(const route of [strip,revision.stairPassage.passage.clearBox,[3.07,1.38,3.25,2.15]])assert.ok(!overlaps(table.box,route),'workbench keeps routes clear');
  }
- assert.ok(!overlaps(linen,[.6,2.15,3.1,2.3]),'cabinet keeps a 2500 mm clear stair connection beside the west edge');
+ assert.ok(!overlaps(linen,[.6,2.15,.6+storage.study.clearStairConnectionM,2.3]),'cabinet keeps a 2470 mm clear stair connection beside the west edge');
  const h=createHouse();let machines=0;h.levels.first.traverse(o=>{if(o.name==='Sewing machine')machines++});assert.equal(machines,3);
- near((2.15-.225)-(1.05+.225),storage.study.workingAisleM);
+ near((storage.study.chairs[2][0]-.225)-(storage.study.chairs[0][0]+.225),storage.study.workingAisleM);
  assert.ok(frameBeams('first').some(b=>overlaps(b.box,strip)),'existing cross beam remains');
- near(plan.dimensions.total_including_roof_sqft,1365.28);
+ near(plan.dimensions.total_including_roof_sqft,1371.08);
 });
 
 
@@ -671,7 +698,7 @@ test('stair landing support meshes leave both bedroom entrances clear',()=>{
   const entrance=openingsFor(level).find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.y-6.1)<eps);
   assert.ok(entrance);assert.ok(stairBeamZones(level)[0].box[2]<=entrance.box[0]);
  }
- assert.equal(plan.dimensions.total_including_roof_sqft,1365.28);
+ assert.equal(plan.dimensions.total_including_roof_sqft,1371.08);
 });
 
 
@@ -684,7 +711,7 @@ test('R19 opens the upper stair side, retains structure and guards the actual dr
  const h=createHouse();h.root.updateMatrixWorld(true,true);const guards=h.levels.first.getObjectByName('R19 open stair passage guards');assert.ok(guards);
  const low=guards.getObjectByName('Level passage drop-edge guard'),high=guards.getObjectByName('First-to-roof outer flight guard');assert.ok(low&&high);
  const b=new Box3().setFromObject(low);near(cfg.guards.floorEdge.y[0],4.2);near(cfg.guards.floorEdge.y[1],6.1);
- assert.ok(b.min.x+3>2.05&&b.max.x+3<2.2,'guard fits former wall band and preserves passage');
+ assert.ok(b.min.x+3>2.05&&b.max.x+3<cfg.passage.clearBox[0],'guard fits former wall band and preserves passage');
  assert.ok(b.max.y-LEVELS.first>1.1-.001);
  for(const group of [low,high]){
   const bars=group.children.filter(o=>o.name==='Vertical guard baluster');assert.ok(bars.length>=(group===low?16:11));
@@ -692,16 +719,16 @@ test('R19 opens the upper stair side, retains structure and guards the actual dr
   for(let i=1;i<centres.length;i++)assert.ok(centres[i]-centres[i-1]-cfg.guards.balusterDiameter<.1);
  }
  isUpperStair();
- assert.deepEqual(wallPieces('roof'),baseline.wallPieces('roof'));
+ roofRoomKeepsItsInside();
  assert.ok(frameTrimmers().some(t=>t.id==='stair-arrival-first'),'roof-arrival trimmer retained');
- near(cfg.passage.clearBox[2]-cfg.passage.clearBox[0],.9);near(plan.dimensions.total_including_roof_sqft,1365.28);
+ near(cfg.passage.clearBox[2]-cfg.passage.clearBox[0],.9);near(plan.dimensions.total_including_roof_sqft,1371.08);
  assert.deepEqual(plan.dimensions.first_stair_passage_opening,cfg);
 });
 
 
 test('R20 fit-out is published once and shared by drawings and model',()=>{
  assert.deepEqual(plan.dimensions.fitout_layout,fitout);assert.equal(fitout.revision,'R20');
- near(plan.dimensions.total_including_roof_sqft,1365.28);
+ near(plan.dimensions.total_including_roof_sqft,1371.08);
  // Images may not change the architecture: walls, openings and rooms are unchanged on every level.
  for(const level of ['ground','first','roof'])assert.ok(openingsFor(level).length>0);
  const kitchen=rooms.find(r=>r.id==='g-kitchen').box,k=fitout.kitchen;
@@ -709,7 +736,7 @@ test('R20 fit-out is published once and shared by drawings and model',()=>{
   assert.ok(b[0]>=kitchen[0]-eps&&b[1]>=kitchen[1]-eps&&b[2]<=kitchen[2]+eps&&b[3]<=kitchen[3]+eps,'kitchen joinery stays in the room');
  assert.ok(k.lofts.top<=2.85-FRAME.indicativeBeam+eps,'lofts stay below the indicative beam soffit');
  const window=openingsFor('ground').find(o=>o.axis==='h'&&o.y===0);near(window.sill+window.height,k.lofts.bottom);
- near(.70-k.pantry.box[2],.2);near(2.15-.82,k.aisleM);
+ near(.70-k.pantry.box[2],.2);near(kitchen[3]-.82,k.aisleM);
 });
 
 test('R20 dining, living and terrace layouts keep their routes and supports',()=>{
@@ -829,7 +856,7 @@ test('every 1.50 m tall window is a three-panel slider in the model, as in the d
 });
 
 test('master balcony door opens outward and its leaf sweeps only the drying balcony',()=>{
- const d=openingsFor('first').find(o=>o.kind==='door'&&o.axis==='v'&&o.x===3.1&&o.y===8.6);
+ const d=openingsFor('first').find(o=>o.kind==='door'&&o.axis==='v'&&o.x===3.07&&o.y===8.6);
  assert.ok(d);assert.equal(d.swing,1);assert.equal(d.hinge,'hi');
  const sweep=[d.x+d.t,d.y,d.x+d.t+d.w,d.y+d.w],balcony=plan.dimensions.room_boxes_m['f-drying'],master=plan.dimensions.room_boxes_m['f-master'];
  assert.ok(sweep[0]>=balcony[0]-eps&&sweep[2]<=balcony[2]&&sweep[1]>=balcony[1]&&sweep[3]<=balcony[3],'swing stays on the balcony');
@@ -1152,22 +1179,22 @@ test('the sit-out corner matches photograph 21',()=>{
  const v2=createHouse();applyExteriorV2(v2,{explorer:true});assert.equal(v2.root.getObjectByName('sit-out planter'),undefined);
 });
 
-// 23 Dec 2026: owner decision. The kitchen door hinges on the south side (x = 2.10) and folds back 180 degrees flat on
+// 23 Dec 2026: owner decision. The kitchen door hinges on the south side (x = 2.05 since the thicker walls of 24 Dec) and folds back 180 degrees flat on
 // the wall beside it, so the sink run could grow to an angled end with a slim cupboard up to the passage wall.
 test('the kitchen door folds flat on the wall and the longer sink run stays clear of it',async()=>{
  const h=createHouse(),k=fitout.kitchen,g=h.levels.ground;
- const d=openingsFor('ground').find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.y-2.15)<1e-6&&Math.abs(o.x-2.1)<1e-6);
+ const d=openingsFor('ground').find(o=>o.kind==='door'&&o.axis==='h'&&Math.abs(o.y-2.08)<1e-6&&Math.abs(o.x-2.05)<1e-6);
  assert.ok(d);assert.equal(d.hinge,'lo');assert.equal(d.swing,-1);assert.equal(d.flat,true);
  // Parked leaf: against the wall, off the doorway, and nothing in the room behind or through it.
- const leaf=planBounds(g.getObjectByName('folded door leaf'));near(leaf[3],2.10);near(leaf[0],1.30);assert.ok(leaf[4]<=2.15&&leaf[1]>=2.05,'flat on the wall');
+ const leaf=planBounds(g.getObjectByName('folded door leaf'));near(leaf[3],2.05);near(leaf[0],1.25);assert.ok(leaf[4]<=2.08&&leaf[1]>=1.98,'flat on the wall');
  for(const n of ['sink run base','sink run counter','kitchen sink rim','kitchen tap','slim cupboard'])assert.ok(g.getObjectByName(n),n);
  // Every fitted piece stands outside the 0.80 m half circle the leaf sweeps, and the doorway itself is free.
- const hinge=[2.10,2.15],gap=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],u=Math.max(0,Math.min(1,((hinge[0]-a[0])*dx+(hinge[1]-a[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(a[0]+u*dx-hinge[0],a[1]+u*dy-hinge[1]);};
+ const hinge=k.door.opening,gap=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],u=Math.max(0,Math.min(1,((hinge[0]-a[0])*dx+(hinge[1]-a[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(a[0]+u*dx-hinge[0],a[1]+u*dy-hinge[1]);};
  const run=k.base.sinkRun;for(let i=1;i<run.length;i++)assert.ok(gap(run[i-1],run[i])>=.83,`counter edge ${i} is ${gap(run[i-1],run[i]).toFixed(3)} m from the hinge`);
  for(const b of [k.slimUnit.box,k.pantry.box,k.fridgeHousing.box,...k.uppers.boxes])assert.ok(Math.hypot(Math.max(b[0],Math.min(hinge[0],b[2]))-hinge[0],Math.max(b[1],Math.min(hinge[1],b[3]))-hinge[1])>=.8-1e-6,`${b} is in the way of the door`);
  assert.ok(k.slimUnit.box[0]>=d.x+d.w-1e-9,'the slim cupboard stands beside the doorway, not in it');
  // The basin sits on the counter with a rim all round, and the run is longer than the 0.48 m it was.
- const sk=k.base.sink;assert.ok(sk[0]>run[0][0]+.05&&sk[2]<3.1-.05&&sk[1]>.82&&sk[3]<run[1][1]);assert.ok(run[3][1]-.82>=.9-1e-9);
+ const sk=k.base.sink;assert.ok(sk[0]>run[0][0]+.05&&sk[2]<3.03-.05&&sk[1]>.82&&sk[3]<run[1][1]);assert.ok(run[3][1]-.82>=.88-1e-9);
  const {createWalker,toWorld,toPlan}=await import('../src/walk.js');h.dimensions.visible=false;h.structuralFrame.visible=false;h.arrivalStair.visible=false;
  const w=createWalker(h.root,{skip:[h.dimensions,h.siteDimensions,h.roofDimensions,h.structuralFrame]});w.refresh();
  let p=w.settle(toWorld(2.5,2.7,LEVELS.ground));for(const [x,y] of [[2.5,2.0],[2.2,1.5],[1.6,1.15]]){p=w.toward(p,toWorld(x,y),10);}

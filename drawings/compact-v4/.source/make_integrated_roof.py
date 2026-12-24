@@ -34,11 +34,13 @@ def base(c, number, title, subtitle):
 
 def integrated_elevation(p, rear=False):
     # Same measured enclosure as the roof study. Finish is the only massing revision.
-    left = 3.80 if rear else 0
-    v4.timber(p, left, RF, left+2.20, UNDER, True)
-    p.fill_rect(left, UNDER, left+2.20, TOP, v4.WALL)
-    p.fill_rect(left, TOP-.045, left+2.20, TOP, v4.DARK)
-    v4.glazing(p, left+.55, 7.95, .90, .45, 'obscured')
+    # The elevations draw every floor from x = 0, so the south face lines up with the wall below, as it does in the house.
+    h1 = roof.HEAD[2]
+    left, wide = (6-h1 if rear else 0), h1
+    v4.timber(p, left, RF, left+wide, UNDER, True)
+    p.fill_rect(left, UNDER, left+wide, TOP, v4.WALL)
+    p.fill_rect(left, TOP-.045, left+wide, TOP, v4.DARK)
+    v4.glazing(p, 4.55 if rear else .55, 7.95, .90, .45, 'obscured')
     # 18 Dec 2026: the water tank stands on the rear-left roof corner, in front of the enclosure.
     terrace = v4.FITOUT['terrace']
     if rear:
@@ -80,7 +82,7 @@ def plan_sheet(c):
         ('MATERIALS CONNECT THE TWO ROOF LEVELS', 'R20: every exterior timber surface uses one warm honey-oak tone. Oak is kept to the entrance panel, balcony ceiling and adjacent strip, the enclosure end walls and the rear; the front roof-level screen is warm-white render with downlights. A white fascia with a thin charcoal edge keeps it light.'),
         ('TERRACE / WATER TANK YARD', '18 Dec 2026: one 1,000 litre tank, about a day for six people at 150 litres each, stands behind a 1.65 m slatted screen with a 0.80 m gate. The grey circle keeps space for a second. A full tank weighs about 1,030 kg: the engineer must design the slab and base for it. Allow a pressure pump.'),
         ('TERRACE / BENCH, LIGHTS AND PERGOLA', 'An L-shaped bench lines the screen and the rear parapet. The guard rises to +1.55 m beside the bench, corner planter and planter box. Wall, bench and low lights need conduits before plastering. The charcoal pergola over B4, B5, C4 and C5 is a later phase; plan its post anchors with the slab.'),
-        ('SAME STAIR, SAME FOOTPRINT', 'The roof enclosure remains 2.20 x 4.10 m outside, adding 9.02 m2 / 97.1 sq ft. Its front face is set back 2.15 m; the rear face is set back 3.45 m. Ground remains 638.34 sq ft; first remains 629.84 sq ft. Internal alignment changes do not enlarge either footprint.'),
+        ('SAME STAIR, SAME FOOTPRINT', f'24 Dec 2026: with 180 mm walls the roof enclosure is 2.26 x 4.16 m outside, adding {roof.HEAD_AREA:.2f} m2 / {roof.HEAD_AREA/.09290304:.1f} sq ft; the stair inside keeps its size. Its front face is set back 2.12 m; the rear face is set back 3.42 m. Ground is {v4.GF_SQFT:.2f} sq ft; first is {v4.FF_SQFT:.2f} sq ft.'),
         ('KEEP THE OPEN ROOF USABLE', 'The 900 mm exit door opens onto the north-side roof landing. Keep its swing and approach clear. The perimeter guard is at least 1.10 m high throughout; final infill and fixings need detailed design.'),
         ('THE SILHOUETTE IS TALLER', 'The cap is +9.00 m, 1.60 m above the existing +7.40 m roof screen. The enclosure is narrower and set back, but remains visible. This option retains the approved first-floor rear canopy and toilet-vent arrangement.'),
         ('DETAILING STILL TO COORDINATE', 'Cladding build-up must fit the stated envelope. Coordinate weathering, cap flashings, waterproofing, guard anchors, stair structure and clear headroom. Drainage arrows are concept indications; the tank yard drains under its gate.'),
@@ -104,9 +106,9 @@ def profile_sheet(c):
     # Cropped vertical view of the roof zone, with full horizontal scale.
     p = Plan(c, 28, 50, 20)
     p.fill_rect(0, 6.30, 9.70, RF, HexColor('#c9c6bf'))
-    p.fill_rect(2.15, RF, 6.25, UNDER, v4.WALL)
-    p.fill_rect(2.15, UNDER, 6.25, TOP, v4.WALL)
-    p.fill_rect(2.15, TOP-.045, 6.25, TOP, v4.DARK)
+    p.fill_rect(roof.HEAD[1], RF, roof.HEAD[3], UNDER, v4.WALL)
+    p.fill_rect(roof.HEAD[1], UNDER, roof.HEAD[3], TOP, v4.WALL)
+    p.fill_rect(roof.HEAD[1], TOP-.045, roof.HEAD[3], TOP, v4.DARK)
     for x in [0, 9.55]:
         # Front screen is warm-white render; the rear screen stays oak.
         # 23 Dec 2026: the front one is the 1.10 m parapet (terrace.frontParapet).
@@ -115,7 +117,7 @@ def profile_sheet(c):
         else: p.fill_rect(x, RF, x+.15, top-.20, v4.WALL)
         p.fill_rect(x, top-.20, x+.15, top, v4.DARK)
     p.line(0, GUARD, 9.70, GUARD, v4.MUTED, .6, dash=[2, 2])
-    p.dims('x', 5.90, 0, [2.15, 4.10, 3.45], size=7)
+    p.dims('x', 5.90, 0, [2.12, 4.16, 3.42], size=7)
     p.dims('y', 10.15, RF, [UNDER-RF], size=6, side=-1)
     p.text(4.2, 8.0, 'SETBACK STAIR ENCLOSURE', 7, True)
     p.text(4.2, 7.65, '2.40 m clear above roof landing', 6, col=v4.MUTED)
@@ -124,16 +126,16 @@ def profile_sheet(c):
     v4.para(c, 28, 152, 'The front screen is the solid 1.10 m parapet at +7.55 m; the rear screen stays at +7.40 m. The new cap is +9.00 m; the dashed guard top is +7.55 m. The long enclosure wall uses warm-white plaster. Screen thickness is diagrammatic; this is a massing profile, not a stair section.', 203, 8, 4.5)
     v4.tx(c, 260, 234, 'ROOF EXIT / NORTH SIDE', 10, v4.TEAL, True)
     e = Plan(c, 263, 147, 1000/35)
-    e.fill_rect(0, 0, 4.10, UNDER-RF, v4.WALL)
-    e.fill_rect(0, UNDER-RF, 4.10, TOP-RF, v4.WALL)
-    e.fill_rect(0, TOP-RF-.045, 4.10, TOP-RF, v4.DARK)
-    v4.glazing(e, .20, 0, .90, 2.10, 'door')
+    e.fill_rect(0, 0, 4.16, UNDER-RF, v4.WALL)
+    e.fill_rect(0, UNDER-RF, 4.16, TOP-RF, v4.WALL)
+    e.fill_rect(0, TOP-RF-.045, 4.16, TOP-RF, v4.DARK)
+    v4.glazing(e, .23, 0, .90, 2.10, 'door')
     e.line(-.10, 0, 4.25, 0, v4.MUTED, .6)
-    e.dims('x', -.48, 0, [4.10], size=7)
+    e.dims('x', -.48, 0, [4.16], size=7)
     v4.para(c, 261, 121, 'The door sits near the front end of the north wall and opens outward onto the roof. It is distinct from the master-bedroom balcony door one floor below. Confirm the finished threshold and landing drainage together.', 133, 8, 4.5)
     y = 119
     y = v4.block(c, 28, y, 'FULL STAIR GEOMETRY RETAINED', 'Continue the south dog-leg stair for another 3.00 m rise: 17 equal risers of 176.47 mm, 250 mm treads, and 900 mm clear flights and landing. See sheet 08 in this set for the developed stair profile.', 202)
-    v4.block(c, 28, y, 'HEIGHT AND AREA ARE EXPLICIT', 'Cap +9.00 m; roof landing +6.45 m; underside +8.85 m. Added enclosure 9.02 m2; conservative combined enclosed/covered study area 126.84 m2 / 1,365.28 sq ft. Finishes do not enlarge the proposed enclosure.', 202)
+    v4.block(c, 28, y, 'HEIGHT AND AREA ARE EXPLICIT', f'Cap +9.00 m; roof landing +6.45 m; underside +8.85 m. Added enclosure {roof.HEAD_AREA:.2f} m2; conservative combined enclosed/covered study area {v4.GF_AREA+v4.FF_AREA+roof.HEAD_AREA:.2f} m2 / {(v4.GF_AREA+v4.FF_AREA+roof.HEAD_AREA)/.09290304:,.2f} sq ft. Finishes do not enlarge the proposed enclosure.', 202)
 
 
 def exterior_sheet(c):
@@ -147,8 +149,8 @@ def exterior_sheet(c):
 
 
 def main():
-    assert abs(roof.HEAD_AREA-9.02) < 1e-8
-    assert abs(2.15+4.10+3.45-v4.D) < 1e-8
+    assert abs(roof.HEAD_AREA-9.4016) < 1e-8
+    assert abs(2.12+4.16+3.42-v4.D) < 1e-8
     assert abs(UNDER-RF-2.40) < 1e-8
     assert abs(TOP-SCREEN-1.60) < 1e-8
     names = ['01-roof-plan', '02-integrated-elevations', '03-setbacks-and-exit', '04-exterior-concept']
@@ -164,8 +166,8 @@ def main():
             page.get_pixmap(matrix=pymupdf.Matrix(1.3, 1.3), alpha=False).save(OUT/f'{name}.png')
             (OUT/f'{name}.svg').write_text(page.get_svg_image())
     panels = ''.join('<section><h2>'+title+'</h2><img alt="'+title+'" src="data:image/png;base64,'+base64.b64encode((OUT/f'{name}.png').read_bytes()).decode()+'"></section>' for name, title in zip(names, ['Roof plan', 'Integrated elevations', 'Setbacks and exit', 'Exterior concept']))
-    (OUT/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Integrated roof access</title><style>body{margin:0;background:#edf0eb;color:#25343b;font:16px system-ui}header,main{max-width:1450px;margin:auto;padding:24px}h1{font-size:32px;letter-spacing:-.03em}p{line-height:1.6;max-width:1050px}h2{font-size:19px;color:#197a77}section{margin-bottom:32px}img{display:block;width:100%;box-shadow:0 4px 24px #25343b18}</style><header><h1>Full roof access, in the same materials.</h1><p>A compact stair enclosure with timber end walls, warm-white sides and a white/charcoal cap. Cap height +9.00 m; added enclosure 97.1 sq ft. The approved upper rear facade remains below. This is a concept option; the vector drawings govern dimensions.</p><a href="Hensal_Integrated_Roof_Access.pdf">Download A3 PDF</a></header><main>'+panels+'</main></html>')
-    data = {'roof_enclosure_m': [2.20, 4.10], 'added_area_m2': roof.HEAD_AREA, 'roof_landing_m': RF, 'cover_underside_m': UNDER, 'cover_top_m': TOP, 'retained_screen_top_m': SCREEN, 'guard_top_m': GUARD, 'front_setback_m': 2.15, 'rear_setback_m': 3.45, 'balcony_access': 'master bedroom side door retained', 'status': 'appearance concept; structural and waterproofing detailing pending'}
+    (OUT/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hensal / Integrated roof access</title><style>body{margin:0;background:#edf0eb;color:#25343b;font:16px system-ui}header,main{max-width:1450px;margin:auto;padding:24px}h1{font-size:32px;letter-spacing:-.03em}p{line-height:1.6;max-width:1050px}h2{font-size:19px;color:#197a77}section{margin-bottom:32px}img{display:block;width:100%;box-shadow:0 4px 24px #25343b18}</style><header><h1>Full roof access, in the same materials.</h1><p>A compact stair enclosure with timber end walls, warm-white sides and a white/charcoal cap. Cap height +9.00 m; added enclosure 101.2 sq ft. The approved upper rear facade remains below. This is a concept option; the vector drawings govern dimensions.</p><a href="Hensal_Integrated_Roof_Access.pdf">Download A3 PDF</a></header><main>'+panels+'</main></html>')
+    data = {'roof_enclosure_m': [2.26, 4.16], 'added_area_m2': roof.HEAD_AREA, 'roof_landing_m': RF, 'cover_underside_m': UNDER, 'cover_top_m': TOP, 'retained_screen_top_m': SCREEN, 'guard_top_m': GUARD, 'front_setback_m': 2.12, 'rear_setback_m': 3.42, 'balcony_access': 'master bedroom side door retained', 'status': 'appearance concept; structural and waterproofing detailing pending'}
     (OUT/'dimensions.json').write_text(json.dumps(data, indent=2)+'\n')
     print(pdf)
 

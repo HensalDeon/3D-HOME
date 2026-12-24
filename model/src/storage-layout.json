@@ -19,9 +19,9 @@
         {
           "box": [
             0.15,
-            6.25,
+            6.32,
             1.65,
-            6.8
+            6.87
           ],
           "face": "y1",
           "modules": 3
@@ -38,9 +38,9 @@
         {
           "box": [
             0.15,
-            6.25,
+            6.28,
             1.65,
-            6.8
+            6.83
           ],
           "face": "y1",
           "modules": 3
@@ -58,7 +58,7 @@
           "box": [
             4.2,
             2.525,
-            5.28,
+            5.27,
             3.075
           ],
           "face": "y1",
@@ -66,9 +66,9 @@
         },
         {
           "box": [
-            5.28,
+            5.27,
             2.625,
-            5.83,
+            5.82,
             3.33
           ],
           "face": "x0",
@@ -80,12 +80,12 @@
         }
       ],
       "corner": [
-        5.28,
+        5.27,
         2.525,
-        5.83,
+        5.82,
         2.625
       ],
-      "grossLoftM3": 0.4147,
+      "grossLoftM3": 0.4125,
       "cornerAngleDeg": 90,
       "cornerNote": "Continuous 90 degree L carcass. The short exposed return face is 255 mm wide; hidden corner volume is accessed with both corner leaves open. No solid filler or fixed face post. The full 705 mm footprint length is retained."
     },
@@ -122,13 +122,13 @@
     "mechanismNote": "Volume is the empty panel-lined cavity before lift mechanism, dividers, bedding supports and ventilation allowance; it is not guaranteed usable capacity. Supplier to select rated lift hardware and verify open-lid headboard/window clearance."
   },
   "capacity": {
-    "bedroomLoftsGrossM3": 1.0747,
+    "bedroomLoftsGrossM3": 1.0725,
     "linenLoftGrossM3": 0.135,
-    "additionalLoftsGrossM3": 1.2097,
+    "additionalLoftsGrossM3": 1.2075,
     "bedCavitiesNominalM3": 1.4146,
     "basis": "Loft figures are external geometric volume before panels, partitions and hardware. Bed figures are nominal panel-lined cavities before mechanisms/dividers. These figures must not be presented as net usable storage."
   },
-  "constraints": "Bedroom cabinet and bed footprints, room directions, windows, bedroom/ensuite doors and gross floor-area totals retained. Study/stair partition removed; shared cabinet moved and reduced to 750 x 450 mm beside the tailoring benches. No overhead cupboards above the bed or across windows/doorways. Upper lofts store occasional-use light items; access with a suitable step stool. Provide ventilation and moisture-resistant detailing to the furniture supplier's specification.",
+  "constraints": "Bedroom cabinet and bed footprints, room directions, windows, bedroom/ensuite doors and gross floor-area totals retained. Study/stair partition removed; shared cabinet moved and reduced to 750 x 450 mm beside the tailoring benches. No overhead cupboards above the bed or across windows/doorways. Upper lofts store occasional-use light items; access with a suitable step stool. Provide ventilation and moisture-resistant detailing to the furniture supplier's specification. 24 Dec 2026 (wall thicknesses from the builder plan): the southwest wardrobes keep their size and moved with the thicker bedroom wall; the Bedroom 3 front run is 10 mm shorter.",
   "ceilingInfill": false,
   "study": {
     "openToStairs": true,
@@ -152,9 +152,9 @@
       },
       {
         "box": [
-          2.55,
+          2.52,
           0.35,
-          3.1,
+          3.07,
           1.35
         ],
         "face": "x0",
@@ -163,38 +163,38 @@
     ],
     "chairs": [
       [
-        1.05,
+        1.03,
         0.68,
         0.45
       ],
       [
-        1.05,
+        1.03,
         1.2,
         0.45
       ],
       [
-        2.15,
+        2.13,
         0.85,
         0.45
       ]
     ],
     "workingAisleM": 0.65,
-    "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear.",
+    "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear. 24 Dec 2026 (wall thicknesses from the builder plan): the study is 2.92 m wide, so the single bench moved 30 mm and the chairs 20 mm; the 0.65 m aisle between occupied chairs stays.",
     "shelves": [
       [
         0.2,
-        0.17,
+        0.18,
         0.55,
         0.4
       ],
       [
         2.4,
-        0.17,
+        0.18,
         3.0,
         0.4
       ]
     ],
-    "clearStairConnectionM": 2.5,
+    "clearStairConnectionM": 2.47,
     "benchFinish": "muted oak tops on solid oak waterfall end panels; R20 replaces the dark legs",
     "chairFinish": "solid muted oak chairs with a curved back rail and an oak seat",
     "chairNote": "7 Nov 2026: the first tailoring chair sits 80 mm further from the front wall so it stays out of the tall study window's clear zone."

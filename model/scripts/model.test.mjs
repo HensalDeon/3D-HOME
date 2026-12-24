@@ -6,9 +6,9 @@ import {plan,rooms,LEVELS,openingsFor,wallPieces,stairTreads} from '../src/geome
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`);
 test('data traces to the current PDF and its published dimensions',()=>{
  const source=readFileSync(new URL('../../drawings/compact-v4/Hensal_Complete_House_Plans.pdf',import.meta.url));assert.equal(createHash('sha256').update(source).digest('hex'),plan.source_sha256);
- // R8: the two floors no longer share an envelope - 220 mm walls below, 170 mm above.
- near(6.07*9.77,plan.dimensions.ground_envelope_m2);near(6.02*9.72,plan.dimensions.first_envelope_m2);
- near(Math.round((plan.dimensions.ground_envelope_m2+plan.dimensions.first_envelope_m2+2.2*4.1)*100)/100,126.84);near(LEVELS.roof,6.45);near(9-6.45-.15,2.4);near(2.15+4.1+3.45,9.7);
+ // 24 Dec 2026: 220 mm outside walls below, 180 mm above (was 170) and round the roof stair room (was 150).
+ near(6.07*9.77,plan.dimensions.ground_envelope_m2);near(6.03*9.73,plan.dimensions.first_envelope_m2);
+ near(Math.round((plan.dimensions.ground_envelope_m2+plan.dimensions.first_envelope_m2+2.26*4.16)*100)/100,127.38);near(LEVELS.roof,6.45);near(9-6.45-.15,2.4);near(2.12+4.16+3.42,9.7);
 });
 test('every door/window aperture is empty in the generated wall volumes',()=>{
  for(const l of Object.keys(LEVELS))for(const o of openingsFor(l))for(const p of wallPieces(l)){
@@ -19,14 +19,14 @@ test('every door/window aperture is empty in the generated wall volumes',()=>{
 });
 test('three private ensuites have correct size, stacking and door positions',()=>{
  const baths=rooms.filter(r=>r.id.includes('bath'));assert.equal(baths.length,3);
- // R8: Ensuite 3 sits against the east wall, which thickened inward by 20 mm on the first floor.
- for(const r of baths){near(r.box[2]-r.box[0],1.215);near(r.box[3]-r.box[1],2.1);}
- assert.deepEqual(baths[0].box,baths[1].box);
- for(const l of ['ground','first'])assert.ok(openingsFor(l).some(o=>o.kind==='surface-slider'&&o.x===3.1&&o.y===6.6&&o.w===.75));
+ // 24 Dec 2026: thicker front and rear walls and a 120 mm divider make them 1.225 m wide, 2.00 m deep below and 2.04 m above.
+ for(const r of baths){near(r.box[2]-r.box[0],1.225);near(r.box[3]-r.box[1],r.level==='ground'?2:2.04);}
+ assert.deepEqual([0,2,3].map(i=>baths[0].box[i]),[0,2,3].map(i=>baths[1].box[i]),'stacked on the same side and rear walls');
+ for(const l of ['ground','first'])assert.ok(openingsFor(l).some(o=>o.kind==='surface-slider'&&o.x===(l==='ground'?3.03:3.07)&&o.y===6.6&&o.w===.75));
  assert.ok(openingsFor('first').some(o=>o.x===5&&o.y===6.1&&o.w===.75));
 });
 test('master rear balcony has side door, rear has exactly two high toilet vents',()=>{
- const doors=openingsFor('first');assert.ok(doors.some(o=>o.kind==='door'&&o.x===3.1&&o.y===8.6&&o.axis==='v'&&o.w===.85));
+ const doors=openingsFor('first');assert.ok(doors.some(o=>o.kind==='door'&&o.x===3.07&&o.y===8.6&&o.axis==='v'&&o.w===.85));
  const rear=doors.filter(o=>o.axis==='h'&&o.y>=8.2&&o.kind==='obscured');assert.equal(rear.length,2);for(const o of rear){near(o.sill,1.65);near(o.height,.5);}
  // 7 Nov 2026: the master's tall window moved to the rear wall, beside the two vents.
  const tall=doors.filter(o=>o.axis==='h'&&o.y>=8.2&&o.kind==='window');assert.equal(tall.length,1);near(tall[0].x,.5);near(tall[0].sill,.3);

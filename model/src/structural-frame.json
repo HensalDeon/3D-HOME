@@ -1,9 +1,9 @@
 {
-  "revision": "R17 wall alignment / retained conceptual member sizing",
+  "revision": "24 Dec 2026 wall thicknesses / retained conceptual member sizing",
   "system": "conceptual cast-in-situ RCC frame: columns inside existing wall lines and piers, beams on the grid, two-way floor slabs",
   "status": "TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER",
   "indicative": true,
-  "note": "STRUCTURE SHOWN AS CONCEPTUAL FRAMING MASSING ONLY. COLUMN AND BEAM SIZES, SLAB THICKNESSES, REINFORCEMENT, FOUNDATIONS AND ALL CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. THE GRID AND MEMBER POSITIONS ARE ONE COORDINATED OPTION, NOT A STRUCTURAL DESIGN. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. R17 coordinates the rear cross-beam line with the deeper bathrooms. Other member positions and all indicative widths/depths are retained; grid B and column/pier projections require engineer review against the aligned 150 mm wall faces. No member has been reduced to hide a projection.",
+  "note": "STRUCTURE SHOWN AS CONCEPTUAL FRAMING MASSING ONLY. COLUMN AND BEAM SIZES, SLAB THICKNESSES, REINFORCEMENT, FOUNDATIONS AND ALL CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. THE GRID AND MEMBER POSITIONS ARE ONE COORDINATED OPTION, NOT A STRUCTURAL DESIGN. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING. 24 Dec 2026 (wall thicknesses from the builder plan): the grid follows the thicker walls and the 230 mm members line up with their fixed faces. No member has been reduced or removed; sizes and positions require engineer review.",
   "slab": 0.15,
   "indicativeBeam": 0.3,
   "gridX": [
@@ -19,15 +19,15 @@
     },
     {
       "id": "B",
-      "at": 3.1,
+      "at": 3.14,
       "host": [
-        3.1,
+        3.03,
         3.25
       ],
-      "note": "central spine wall line, 150 mm finished, with the existing front and rear piers",
-      "thickness": 0.15,
-      "project": "+",
-      "projectNote": "retained conceptual members straddle the R17 wall band: 50 mm to its west and 30 mm to its east; engineer to coordinate pier finishes, member sizing and usable clearance"
+      "note": "central wall line, 220 mm ground and 180 mm first, with the existing front and rear piers",
+      "thickness": 0.22,
+      "project": "-",
+      "projectNote": "230 mm members line up with the living side of the wall (x = 3.25) and stand 10 mm proud on the bedroom and kitchen side downstairs, 50 mm upstairs"
     },
     {
       "id": "C",
@@ -53,47 +53,47 @@
     },
     {
       "id": "2",
-      "at": 1.275,
+      "at": 1.31,
       "host": [
         1.2,
-        1.35
+        1.42
       ],
       "note": "sit-out and balcony edge wall",
-      "thickness": 0.15
+      "thickness": 0.22
     },
     {
       "id": "3",
-      "at": 2.25,
+      "at": 2.19,
       "host": [
-        2.15,
+        2.08,
         2.3
       ],
-      "note": "kitchen / stair cross wall, 150 mm finished",
-      "thickness": 0.15,
+      "note": "kitchen / stair cross wall, 220 mm finished",
+      "thickness": 0.22,
       "project": "-",
       "projectNote": "south, into the kitchen; projecting into the stair side would drop headroom over the starter landing to 2.20 m"
     },
     {
       "id": "4",
-      "at": 6.15,
+      "at": 6.21,
       "host": [
         6.1,
-        6.25
+        6.32
       ],
-      "note": "bedroom cross wall, 150 mm finished; also carries the stair intermediate landing",
-      "thickness": 0.15,
+      "note": "bedroom cross wall, 220 mm ground and 180 mm first; also carries the stair intermediate landing",
+      "thickness": 0.22,
       "project": "+",
       "projectNote": "north, into Bedroom 1; projecting into the stair side would clash with the under-stair store"
     },
     {
       "id": "5",
-      "at": 8.425,
+      "at": 8.41,
       "host": [
-        8.35,
+        8.32,
         8.5
       ],
-      "note": "rear cross wall, 150 mm finished",
-      "thickness": 0.15,
+      "note": "rear cross wall, 180 mm finished",
+      "thickness": 0.18,
       "project": "+",
       "projectNote": "north, into the rear work area"
     },
@@ -125,7 +125,7 @@
     {
       "id": "A3",
       "x": 0.04,
-      "y": 2.25,
+      "y": 2.19,
       "box": [
         -0.07,
         2.07,
@@ -138,7 +138,7 @@
     {
       "id": "A4",
       "x": 0.04,
-      "y": 6.15,
+      "y": 6.21,
       "box": [
         -0.07,
         6.1,
@@ -163,38 +163,38 @@
     },
     {
       "id": "B1",
-      "x": 3.1,
+      "x": 3.14,
       "y": 0.11,
       "box": [
-        3.05,
+        3.02,
         0,
-        3.28,
+        3.25,
         0.22
       ],
-      "within": "existing front pier at x = 3.05-3.20",
+      "within": "existing front pier at x = 3.03-3.25",
       "size": "230 x 220 mm indicative"
     },
     {
       "id": "B2",
-      "x": 3.1,
-      "y": 1.275,
+      "x": 3.14,
+      "y": 1.31,
       "box": [
-        3.05,
+        3.02,
         1.2,
-        3.28,
-        1.35
+        3.25,
+        1.42
       ],
       "within": "spine meets the sit-out edge wall",
-      "size": "230 x 150 mm indicative"
+      "size": "230 x 220 mm indicative"
     },
     {
       "id": "B3",
-      "x": 3.1,
-      "y": 2.25,
+      "x": 3.14,
+      "y": 2.19,
       "box": [
-        3.05,
+        3.02,
         2.07,
-        3.28,
+        3.25,
         2.3
       ],
       "within": "spine meets the kitchen cross wall",
@@ -202,12 +202,12 @@
     },
     {
       "id": "B4",
-      "x": 3.1,
-      "y": 6.15,
+      "x": 3.14,
+      "y": 6.21,
       "box": [
-        3.05,
+        3.02,
         6.1,
-        3.28,
+        3.25,
         6.33
       ],
       "within": "spine meets the bedroom cross wall; east support of the stair landing beam",
@@ -215,28 +215,28 @@
     },
     {
       "id": "B5",
-      "x": 3.1,
-      "y": 8.425,
+      "x": 3.14,
+      "y": 8.41,
       "box": [
-        3.05,
-        8.35,
-        3.28,
-        8.58
+        3.02,
+        8.32,
+        3.25,
+        8.55
       ],
       "within": "spine meets the rear cross wall",
       "size": "230 x 230 mm indicative"
     },
     {
       "id": "B6",
-      "x": 3.1,
+      "x": 3.14,
       "y": 9.66,
       "box": [
-        3.05,
+        3.02,
         9.55,
-        3.28,
+        3.25,
         9.77
       ],
-      "within": "existing rear pier at x = 3.05-3.20",
+      "within": "existing rear pier at x = 3.03-3.25",
       "size": "230 x 220 mm indicative"
     },
     {
@@ -249,26 +249,26 @@
         6.0,
         0.22
       ],
-      "within": "existing front pier at x = 5.85-6.00",
+      "within": "existing front pier at x = 5.78-6.00",
       "size": "220 x 220 mm indicative"
     },
     {
       "id": "C2",
       "x": 5.89,
-      "y": 1.275,
+      "y": 1.31,
       "box": [
         5.78,
         1.2,
         6.0,
-        1.35
+        1.42
       ],
       "within": "east wall meets the sit-out edge wall",
-      "size": "220 x 150 mm indicative"
+      "size": "220 x 220 mm indicative"
     },
     {
       "id": "C4",
       "x": 5.89,
-      "y": 6.15,
+      "y": 6.21,
       "box": [
         5.78,
         6.1,
@@ -281,12 +281,12 @@
     {
       "id": "C5",
       "x": 5.89,
-      "y": 8.425,
+      "y": 8.41,
       "box": [
         5.78,
-        8.35,
+        8.32,
         6.0,
-        8.58
+        8.55
       ],
       "within": "east wall meets the rear cross wall",
       "size": "220 x 230 mm indicative"
@@ -301,7 +301,7 @@
         6.0,
         9.77
       ],
-      "within": "existing rear pier at x = 5.85-6.00",
+      "within": "existing rear pier at x = 5.78-6.00",
       "size": "220 x 220 mm indicative"
     }
   ],
@@ -311,12 +311,12 @@
       "from": "A1",
       "to": "A3",
       "within": "west external wall",
-      "span": 2.14,
+      "span": 2.08,
       "box": [
         -0.07,
         0.11,
         0.15,
-        2.25
+        2.19
       ],
       "runs": "y"
     },
@@ -325,12 +325,12 @@
       "from": "A3",
       "to": "A4",
       "within": "west external wall",
-      "span": 3.9,
+      "span": 4.02,
       "box": [
         -0.07,
-        2.25,
+        2.19,
         0.15,
-        6.15
+        6.21
       ],
       "runs": "y"
     },
@@ -339,10 +339,10 @@
       "from": "A4",
       "to": "A6",
       "within": "west external wall",
-      "span": 3.51,
+      "span": 3.45,
       "box": [
         -0.07,
-        6.15,
+        6.21,
         0.15,
         9.66
       ],
@@ -353,12 +353,12 @@
       "from": "B1",
       "to": "B2",
       "within": "spine wall line",
-      "span": 1.165,
+      "span": 1.2,
       "box": [
-        3.05,
+        3.02,
         0.11,
-        3.28,
-        1.275
+        3.25,
+        1.31
       ],
       "runs": "y"
     },
@@ -367,12 +367,12 @@
       "from": "B2",
       "to": "B3",
       "within": "spine wall line",
-      "span": 0.975,
+      "span": 0.88,
       "box": [
-        3.05,
-        1.275,
-        3.28,
-        2.25
+        3.02,
+        1.31,
+        3.25,
+        2.19
       ],
       "runs": "y"
     },
@@ -381,12 +381,12 @@
       "from": "B3",
       "to": "B4",
       "within": "spine wall line",
-      "span": 3.9,
+      "span": 4.02,
       "box": [
-        3.05,
-        2.25,
-        3.28,
-        6.15
+        3.02,
+        2.19,
+        3.25,
+        6.21
       ],
       "runs": "y"
     },
@@ -395,12 +395,12 @@
       "from": "B4",
       "to": "B5",
       "within": "spine wall line",
-      "span": 2.275,
+      "span": 2.2,
       "box": [
-        3.05,
-        6.15,
-        3.28,
-        8.425
+        3.02,
+        6.21,
+        3.25,
+        8.41
       ],
       "runs": "y"
     },
@@ -409,11 +409,11 @@
       "from": "B5",
       "to": "B6",
       "within": "spine wall line",
-      "span": 1.235,
+      "span": 1.25,
       "box": [
-        3.05,
-        8.425,
-        3.28,
+        3.02,
+        8.41,
+        3.25,
         9.66
       ],
       "runs": "y"
@@ -423,12 +423,12 @@
       "from": "C1",
       "to": "C2",
       "within": "east external wall",
-      "span": 1.165,
+      "span": 1.2,
       "box": [
         5.78,
         0.11,
         6.0,
-        1.275
+        1.31
       ],
       "runs": "y"
     },
@@ -437,12 +437,12 @@
       "from": "C2",
       "to": "C4",
       "within": "east external wall",
-      "span": 4.875,
+      "span": 4.9,
       "box": [
         5.78,
-        1.275,
+        1.31,
         6.0,
-        6.15
+        6.21
       ],
       "runs": "y"
     },
@@ -451,12 +451,12 @@
       "from": "C4",
       "to": "C5",
       "within": "east external wall",
-      "span": 2.275,
+      "span": 2.2,
       "box": [
         5.78,
-        6.15,
+        6.21,
         6.0,
-        8.425
+        8.41
       ],
       "runs": "y"
     },
@@ -465,10 +465,10 @@
       "from": "C5",
       "to": "C6",
       "within": "east external wall",
-      "span": 1.235,
+      "span": 1.25,
       "box": [
         5.78,
-        8.425,
+        8.41,
         6.0,
         9.66
       ],
@@ -479,11 +479,11 @@
       "from": "A1",
       "to": "B1",
       "within": "front face wall",
-      "span": 3.06,
+      "span": 3.1,
       "box": [
         0.04,
         0,
-        3.1,
+        3.14,
         0.22
       ],
       "runs": "x"
@@ -493,9 +493,9 @@
       "from": "B1",
       "to": "C1",
       "within": "over the sit-out / balcony opening",
-      "span": 2.79,
+      "span": 2.75,
       "box": [
-        3.1,
+        3.14,
         0,
         5.89,
         0.22
@@ -507,12 +507,12 @@
       "from": "B2",
       "to": "C2",
       "within": "sit-out and balcony edge wall",
-      "span": 2.79,
+      "span": 2.75,
       "box": [
-        3.1,
+        3.14,
         1.2,
         5.89,
-        1.35
+        1.42
       ],
       "runs": "x"
     },
@@ -521,11 +521,11 @@
       "from": "A3",
       "to": "B3",
       "within": "kitchen / stair cross wall",
-      "span": 3.06,
+      "span": 3.1,
       "box": [
         0.04,
         2.07,
-        3.1,
+        3.14,
         2.3
       ],
       "runs": "x"
@@ -535,11 +535,11 @@
       "from": "A4",
       "to": "B4",
       "within": "bedroom cross wall; this is the R6 stair landing beam line",
-      "span": 3.06,
+      "span": 3.1,
       "box": [
         0.04,
         6.1,
-        3.1,
+        3.14,
         6.33
       ],
       "runs": "x"
@@ -549,9 +549,9 @@
       "from": "B4",
       "to": "C4",
       "within": "cross wall and rear service passage",
-      "span": 2.79,
+      "span": 2.75,
       "box": [
-        3.1,
+        3.14,
         6.1,
         5.89,
         6.33
@@ -563,12 +563,12 @@
       "from": "B5",
       "to": "C5",
       "within": "rear cross wall",
-      "span": 2.79,
+      "span": 2.75,
       "box": [
-        3.1,
-        8.35,
+        3.14,
+        8.32,
         5.89,
-        8.58
+        8.55
       ],
       "runs": "x"
     },
@@ -577,11 +577,11 @@
       "from": "A6",
       "to": "B6",
       "within": "rear face wall",
-      "span": 3.06,
+      "span": 3.1,
       "box": [
         0.04,
         9.55,
-        3.1,
+        3.14,
         9.77
       ],
       "runs": "x"
@@ -591,9 +591,9 @@
       "from": "B6",
       "to": "C6",
       "within": "over the rear work area opening",
-      "span": 2.79,
+      "span": 2.75,
       "box": [
-        3.1,
+        3.14,
         9.55,
         5.89,
         9.77
@@ -678,16 +678,17 @@
     ]
   },
   "coordination": [
-    "Beam and column lines on grids B, 3, 4 and 5 (the 150 mm finished walls; A, C, 1 and 6 are now 220 mm and fully conceal their members) follow revised 150 mm finished walls, so those members must be wider than the wall. Each is shown projecting to one declared side: grid B east into the living and service side, grid 3 south into the kitchen (projecting the other way would drop headroom over the stair starter landing to 2.20 m), grid 4 north into Bedroom 1 (projecting the other way would clash with the R9 basin against the bedroom wall), grid 5 north into the rear work area.",
+    "24 Dec 2026: with 220 mm main walls on the ground floor, grids A, B, C, 1, 2, 3, 4 and 6 hide their members or show no more than 10 mm. On the first floor the walls are 180 mm, and the 180 mm ensuite rear wall carries grid 5 on both floors, so there the 230 mm members are still wider than the wall by about 50 mm. Each projects to one declared side: grid B into the bedroom side, grid 3 south into the kitchen (projecting the other way would drop headroom over the stair starter landing to 2.20 m), grid 4 north into Bedroom 1 (projecting the other way would clash with the R9 basin against the bedroom wall), grid 5 north into the rear work area.",
     "Column C4 is the only member not already implied by an existing wall junction or pier. It stands inside the 220 mm ground external wall beside the rear service passage and takes no room area.",
     "No column falls inside the living, dining, kitchen or any bedroom floor area.",
     "Foundations, plinth beams and the ground-slab build-up are not shown and are entirely for the engineer.",
     "The staircase follows the R6 conceptual waist-slab system, with R9's riser shift; the grid 4 beam between A4 and B4 is its landing beam line, now carrying the landing at riser 12 instead of riser 9.",
     "R10 adds no member. It removes the lower 2.10 m of the 150 mm finished stair-side partition between y = 3.20 and y = 5.20 for the built-in TV unit and retains it above as a plastered header; the stair-side trimmer zone already spans that whole wall line at the first-floor slab. R10 also closes the first-floor slab over the arrival landing R9 extended to y = 4.20 (see slabs.openings.stairwell.exceptNote).",
-    "R17 rear cross-wall moves to y = 8.35-8.50. Recheck the rear cross-beam, grid B, piers and increased partition loads against final finished faces. Architectural walls/pier caps are flush; the separate indicative frame can project beyond those bands and is not a construction design.",
-    "23 Dec 2026: the first-to-roof stair starts with a suspended corner landing at riser 3 beside the grid 3 beam, over a cut in the first-floor slab, and its roof trimmer moves to y = 4.20. No beam or column moves; the engineer must design the landing support and the trimmed slab edges."
+    "24 Dec 2026: the rear cross wall is y = 8.32-8.50, 180 mm. Recheck the rear cross-beam, grid B, piers and the heavier walls against the final finished faces. The separate indicative frame can project beyond the walls and is not a construction design.",
+    "23 Dec 2026: the first-to-roof stair starts with a suspended corner landing at riser 3 beside the grid 3 beam, over a cut in the first-floor slab, and its roof trimmer moves to y = 4.20. No beam or column moves; the engineer must design the landing support and the trimmed slab edges.",
+    "24 Dec 2026: the thicker walls taken from the builder plan are heavier than the 150 mm partitions they replace. Slabs, beams and foundations must be designed for them, and the first-floor walls stand on the ground-floor wall lines."
   ],
   "indicativeBeamNote": "Beams are drawn as an indicative 300 mm downstand under the slab soffit. No size is specified.",
   "memberWidth": 0.23,
-  "memberWidthNote": "R16 retains the previously published conceptual member boxes and structural grids. Internal walls are now 150 mm finished including plaster; indicative 230 mm members remain wider than the partitions on their declared projection sides. The engineer must coordinate final member sizes and partition loads."
+  "memberWidthNote": "The 230 mm conceptual members are kept. 24 Dec 2026 (wall thicknesses from the builder plan): main walls are 220 mm on the ground floor and 180 mm on the first, so the members are almost hidden downstairs and stand about 50 mm proud upstairs. The engineer must coordinate final member sizes and wall loads."
 }

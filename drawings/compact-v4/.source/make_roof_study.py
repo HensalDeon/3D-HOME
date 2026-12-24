@@ -12,7 +12,9 @@ import pymupdf
 OUT=Path(__file__).resolve().parent/'roof-study'
 T=v4.TEAL; I=v4.INK; M=v4.MUTED; B=v4.BLUE
 FOOTPRINT=6*9.7
-HEAD=(0,2.15,2.2,6.25)
+# 24 Dec 2026: 180 mm walls as on the first floor (were 150 mm). They grow outward, so the stair keeps its width.
+HEAD_WALL=.18
+HEAD=(-.03,2.12,2.23,6.28)
 HEAD_AREA=(HEAD[2]-HEAD[0])*(HEAD[3]-HEAD[1])
 GF=.45; FF=3.45; RF=6.45; COVER_UNDER=8.85; COVER_TOP=9.0
 
@@ -36,14 +38,14 @@ def roof_plan(p):
  if fp:p.fill_rect(0,fp['y'],px,fp['y']+fp['thickness'],v4.INK);p.text(px/2,.34,'SOLID PARAPET +1.10',4.2,col=M)
  for coords in [(px,0,6,0),(6,0,6,9.7),(6,9.7,0,9.7),(0,9.7,0,0)]:p.railing(*coords)
  p.fill_rect(*HEAD,white)
- for r in [(0,2.15,.15,6.25),(2.05,2.15,2.2,6.25),(.15,2.15,2.05,2.3),(.15,6.1,2.05,6.25)]:p.wall(*r)
+ for r in [(HEAD[0],HEAD[1],.15,HEAD[3]),(2.05,HEAD[1],HEAD[2],HEAD[3]),(.15,HEAD[1],2.05,2.3),(.15,6.1,2.05,HEAD[3])]:p.wall(*r)
  v4.stair(p,'FF',False,show_stair_passage=False)
- p.door(2.05,2.35,.90,.15,'v',+1,'lo')
- p.window(.55,2.15,.90,.15,'h');p.window(.55,6.1,.90,.15,'h')
- p.rect(2.2,2.3,3.3,3.45,T,.6,dash=[2,2])
+ p.door(2.05,2.35,.90,HEAD_WALL,'v',+1,'lo')
+ p.window(.55,HEAD[1],.90,HEAD_WALL,'h');p.window(.55,6.1,.90,HEAD_WALL,'h')
+ p.rect(HEAD[2],2.3,3.3,3.45,T,.6,dash=[2,2])
  p.text(3.42,2.80,'EXIT LANDING',5.5,col=T,align='l')
  p.text(1.1,.92,'STAIR HEADHOUSE',7,True)
- p.text(1.1,.58,'2.20 x 4.10 m OUTSIDE',5.8,col=B)
+ p.text(1.1,.58,'%.2f x %.2f m OUTSIDE'%(HEAD[2]-HEAD[0],HEAD[3]-HEAD[1]),5.8,col=B)
  p.text(4.12,5.75,'OPEN ROOF TERRACE',8,True,col=T)
  p.text(4.12,5.38,'ROOF FFL +6.45 m',6,col=M)
  terrace(p)
@@ -53,7 +55,7 @@ def roof_plan(p):
  p.line(5.75,1.05,6.12,1.05,B,1);p.text(6.2,1.05,'OVERFLOW',5,col=B,align='l')
  p.text(3.8,1.45,'FALLS / OUTLETS INDICATIVE',5.4,col=B)
  p.dims('x',10.2,0,[6],size=7);p.dims('y',-.65,0,[9.7],size=7)
- p.dims('x',1.75,0,[2.2],size=6)
+ p.dims('x',1.75,HEAD[0],[HEAD[2]-HEAD[0]],size=6)
  p.text(3,-.45,'FRONT / EAST',7,True,col=T)
  p.text(3,10.6,'REAR / WEST',7,True,col=T)
  v4.compass(p,7.4,8.8)
@@ -75,8 +77,8 @@ def terrace(p):
  for x,y,r in t['planters']:p.circle(x,y,r,v4.TEAL,.5)
  b=t['planterBox']['box'];p.fill_rect(*b,v4.PALE);p.rect(*b,v4.TEAL,.5)
  L=t['lights'];low=L['low']
- for y in L['upDown']['y']:p.fill_rect(2.2,y-.05,2.31,y+.05,v4.DARK)
- for y in low['stairWall']:p.fill_rect(2.2,y-.09,2.25,y+.09,B)
+ for y in L['upDown']['y']:p.fill_rect(HEAD[2],y-.05,HEAD[2]+.11,y+.05,v4.DARK)
+ for y in low['stairWall']:p.fill_rect(HEAD[2],y-.09,HEAD[2]+.05,y+.09,B)
  for y in low['planterBox']:p.fill_rect(b[0]-.05,y-.09,b[0],y+.09,B)
  w=t['waterYard'];s=w['screen'];g=w['gate']
  p.fill_rect(s['x'][0],s['wallY'][0],s['x'][1],s['wallY'][1],v4.WALL);p.rect(s['x'][0],s['wallY'][0],s['x'][1],s['wallY'][1],I,.5)
@@ -144,16 +146,16 @@ def sheet2(c):
  v4.para(c,25,74,'Remove the former guard across the bottom of the upward flight at first-floor level. The north return flight lands from below; two steps and a corner landing begin the next rise to the roof.',117,8,4.5)
  v4.para(c,25,46,'Two rises of 3.00 m, each 17 risers of 176.47 mm and 250 mm treads. Ground stair: 5 + 7 + 4 and arrival. First-to-roof, 23 Dec 2026: 3 + 9 + 4 and arrival. WALKING-LINE HEADROOM NOW MEETS THE 2.20 m BENCHMARK EVERYWHERE: ground west flight 2.26 m, ground starter 2.32 m, ground return 2.62 m; first floor 2.32 m under the roof slab and 2.40 m at the roof arrival. Verify with final slab and finish thicknesses.',117,8,4.5)
  section(Plan(c,180,53,20))
- v4.para(c,180,36,'Developed paths: GF has a 5 + 7 + 4-plus-arrival riser turn, unchanged since R9. First-to-roof now starts with two steps and a corner landing (3 + 9 + 4-plus-arrival, was 9 + 8), over a cut in the first-floor slab. Each flight shows its slab depth and soffit, landing on the plinth, the landing slabs and the floor slabs. STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. 150 MM FINISHED PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING.',215,8,4.5)
- v4.para(c,180,239,'The existing +7.40 m decorative screen is too low to be a roof-access enclosure. The new stair cover is +9.00 m, set back 2.15 m from the front and 3.45 m from the rear. Setbacks reduce visibility; they do not guarantee an unchanged roof silhouette.',215,8,4.5)
+ v4.para(c,180,36,'Developed paths: GF has a 5 + 7 + 4-plus-arrival riser turn, unchanged since R9. First-to-roof now starts with two steps and a corner landing (3 + 9 + 4-plus-arrival, was 9 + 8), over a cut in the first-floor slab. Each flight shows its slab depth and soffit, landing on the plinth, the landing slabs and the floor slabs. STAIR SHOWN AS CONCEPTUAL RCC WAIST-SLAB SYSTEM. FINAL WAIST-SLAB THICKNESS, LANDING BEAMS, SUPPORT CONDITIONS, REINFORCEMENT AND CONNECTIONS TO BE DESIGNED BY STRUCTURAL ENGINEER. PARTITION WALLS ARE NOT TO BE ASSUMED LOAD-BEARING.',215,8,4.5)
+ v4.para(c,180,239,'The existing +7.40 m decorative screen is too low to be a roof-access enclosure. The new stair cover is +9.00 m, set back 2.12 m from the front and 3.42 m from the rear. Setbacks reduce visibility; they do not guarantee an unchanged roof silhouette.',215,8,4.5)
 
 
 def roof_elevation(p,rear=False):
  # Draw the setback enclosure first, then the existing facade in front of it.
- x0=3.8 if rear else 0
- p.fill_rect(x0,RF,x0+2.2,COVER_UNDER,HexColor('#e3e5df'))
- p.fill_rect(x0,COVER_UNDER,x0+2.2,COVER_TOP,v4.DARK)
- v4.glazing(p,x0+.55,7.95,.90,.45,'obscured')
+ x0=6-HEAD[2] if rear else HEAD[0];x1=x0+HEAD[2]-HEAD[0]
+ p.fill_rect(x0,RF,x1,COVER_UNDER,HexColor('#e3e5df'))
+ p.fill_rect(x0,COVER_UNDER,x1,COVER_TOP,v4.DARK)
+ v4.glazing(p,4.55 if rear else .55,7.95,.90,.45,'obscured')
  v4.elevation(p,rear,False)
  # Slim guarding shown explicitly; not hidden to preserve an impossible old silhouette.
  p.line(0,RF+1.1,6,RF+1.1,I,.8)
@@ -175,7 +177,7 @@ def sheet3(c):
 
 
 def main():
- assert abs(HEAD_AREA-9.02)<1e-8
+ assert abs(HEAD_AREA-9.4016)<1e-8
  assert abs(COVER_UNDER-RF-2.4)<1e-8
  assert abs(17*(3/17)-3)<1e-8
  pdf=OUT/'Hensal_Roof_Access_Study.pdf'

@@ -30,7 +30,7 @@ const views=[
 const P=(id,level,eye,at,fov,more={})=>({id,level,eye,at:[...at,eye[2]],fov,lines:true,...more});
 // `shut` closes those door leaves (the opening's wall corner), which otherwise stand open into the picture; `cut` leaves out the
 // wall the camera stands behind, given as a plan rectangle, for rooms too small to stand in.
-const FRONT=[3.28,1.2],KITCHEN=[2.1,2.15],BED=[2.2,6.1],CHILD=[3.35,2.375];
+const FRONT=[3.28,1.2],KITCHEN=[2.05,2.08],BED=[2.2,6.1],CHILD=[3.35,2.405];
 const photos=[
  P('02-living-wide','ground',[5.3,1.47,1.5],[3.844,5.47],66,{shiftX:-90,rise:60}),
  P('02-ground-floor-overview-wide','ground',[5.3,1.45,1.6],[2.75,4.9],72,{shiftX:190,rise:90,shut:[FRONT]}),
@@ -38,7 +38,7 @@ const photos=[
  P('04-storage-wide','ground',[4.6,4.35,1.05],[0,4.35],38,{rise:-20}),
  P('05-wash-wide','ground',[3.35,5.5,1.25],[0,5.5],46,{shiftX:170}),
  P('06-kitchen-wide','ground',[.92,1.3,1.5],[3.1,1.0],72,{rise:90}),
- P('06-kitchen-opposite','ground',[2.85,1.78,1.5],[.3,1.15],68,{shiftX:-130,rise:70,shut:[KITCHEN]}),
+ P('06-kitchen-opposite','ground',[2.78,1.71,1.5],[.3,1.12],68,{shiftX:-130,rise:70,shut:[KITCHEN]}),
  P('06-kitchen-detail','ground',[1.2,1.15,1.4],[3.1,.96],51,{rise:90}),
  P('07-bedroom1-wide','ground',[2.9,7.45,1.5],[.8,8.05],72,{rise:110}),
  P('07-bedroom1-opposite','ground',[2.75,9.25,1.5],[1.5,6.6],65,{rise:60}),
@@ -52,7 +52,7 @@ const photos=[
  P('10-study-storage','first',[2.75,2.35,1.5],[.5,.85],66,{rise:80}),
  P('11-bathroom1-wide','ground',[1.95,6.75,1.5],[4.4,7.3],51,{shiftX:-62,rise:160,shut:[BED],cut:[2.95,5.9,3.3,9.8]}),
  P('12-bathroom2-wide','first',[1.95,6.75,1.5],[4.4,7.3],51,{shiftX:-62,rise:160,shut:[BED],cut:[2.95,5.9,3.3,9.8]}),
- P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.27]}),
+ P('13-bathroom3-wide','first',[5.24,5.58,1.5],[5.22,8.3],64,{rise:200,cut:[3.0,5.9,6.2,6.30]}),
  P('16-dining-wide','ground',[3.35,5.8,1.5],[5.1,4.1],66,{rise:110}),
 ];
 if(option('--set')==='photos')views.splice(0,views.length,...photos);

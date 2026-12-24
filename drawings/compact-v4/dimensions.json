@@ -155,14 +155,27 @@
   "depth_m": 9.7,
   "external_wall_mm": {
     "GF": 220,
-    "FF": 170
+    "FF": 180
   },
-  "internal_wall_mm": 150,
+  "internal_wall_mm": {
+    "GF": 220,
+    "FF": 180,
+    "ensuite_rear": 180,
+    "light_partition": 120,
+    "stair_side_header": 150
+  },
   "internal_wall_spec": {
-    "finished_mm": 150,
+    "main_mm": {
+      "GF": 220,
+      "FF": 180
+    },
+    "ensuite_rear_mm": 180,
+    "light_partition_mm": 120,
+    "stair_side_header_mm": 150,
     "basis": "finished thickness including plaster",
-    "method": "shared flush wall bands on both floors; fixed stair/basin faces; 900 mm first-floor passage; deeper rebalanced bathrooms",
-    "masonry_and_plaster_build_up": "Select the masonry unit and plaster coats to total 150 mm; do not add plaster outside this allowance.",
+    "source": "24 Dec 2026, owner decision: thicknesses from the builder plan HENSAL PLAN FINAL; rooms and layout stay as in this set",
+    "method": "thicker walls grow into the southwest bedrooms, kitchen, study and bathrooms; stair, basin, facades, living side of the central wall and first-floor passage width stay fixed",
+    "masonry_and_plaster_build_up": "About 200, 150 and 100 mm masonry units with plaster on both faces; coats must total 220, 180 and 120 mm. Do not add plaster outside this allowance.",
     "wet_finish_note": "Bathroom dimensions are to plastered wall faces; final tile build-up requires coordination."
   },
   "storage_layout": {
@@ -186,9 +199,9 @@
           {
             "box": [
               0.15,
-              6.25,
+              6.32,
               1.65,
-              6.8
+              6.87
             ],
             "face": "y1",
             "modules": 3
@@ -205,9 +218,9 @@
           {
             "box": [
               0.15,
-              6.25,
+              6.28,
               1.65,
-              6.8
+              6.83
             ],
             "face": "y1",
             "modules": 3
@@ -225,7 +238,7 @@
             "box": [
               4.2,
               2.525,
-              5.28,
+              5.27,
               3.075
             ],
             "face": "y1",
@@ -233,9 +246,9 @@
           },
           {
             "box": [
-              5.28,
+              5.27,
               2.625,
-              5.83,
+              5.82,
               3.33
             ],
             "face": "x0",
@@ -247,12 +260,12 @@
           }
         ],
         "corner": [
-          5.28,
+          5.27,
           2.525,
-          5.83,
+          5.82,
           2.625
         ],
-        "grossLoftM3": 0.4147,
+        "grossLoftM3": 0.4125,
         "cornerAngleDeg": 90,
         "cornerNote": "Continuous 90 degree L carcass. The short exposed return face is 255 mm wide; hidden corner volume is accessed with both corner leaves open. No solid filler or fixed face post. The full 705 mm footprint length is retained."
       },
@@ -289,13 +302,13 @@
       "mechanismNote": "Volume is the empty panel-lined cavity before lift mechanism, dividers, bedding supports and ventilation allowance; it is not guaranteed usable capacity. Supplier to select rated lift hardware and verify open-lid headboard/window clearance."
     },
     "capacity": {
-      "bedroomLoftsGrossM3": 1.0747,
+      "bedroomLoftsGrossM3": 1.0725,
       "linenLoftGrossM3": 0.135,
-      "additionalLoftsGrossM3": 1.2097,
+      "additionalLoftsGrossM3": 1.2075,
       "bedCavitiesNominalM3": 1.4146,
       "basis": "Loft figures are external geometric volume before panels, partitions and hardware. Bed figures are nominal panel-lined cavities before mechanisms/dividers. These figures must not be presented as net usable storage."
     },
-    "constraints": "Bedroom cabinet and bed footprints, room directions, windows, bedroom/ensuite doors and gross floor-area totals retained. Study/stair partition removed; shared cabinet moved and reduced to 750 x 450 mm beside the tailoring benches. No overhead cupboards above the bed or across windows/doorways. Upper lofts store occasional-use light items; access with a suitable step stool. Provide ventilation and moisture-resistant detailing to the furniture supplier's specification.",
+    "constraints": "Bedroom cabinet and bed footprints, room directions, windows, bedroom/ensuite doors and gross floor-area totals retained. Study/stair partition removed; shared cabinet moved and reduced to 750 x 450 mm beside the tailoring benches. No overhead cupboards above the bed or across windows/doorways. Upper lofts store occasional-use light items; access with a suitable step stool. Provide ventilation and moisture-resistant detailing to the furniture supplier's specification. 24 Dec 2026 (wall thicknesses from the builder plan): the southwest wardrobes keep their size and moved with the thicker bedroom wall; the Bedroom 3 front run is 10 mm shorter.",
     "ceilingInfill": false,
     "study": {
       "openToStairs": true,
@@ -319,9 +332,9 @@
         },
         {
           "box": [
-            2.55,
+            2.52,
             0.35,
-            3.1,
+            3.07,
             1.35
           ],
           "face": "x0",
@@ -330,38 +343,38 @@
       ],
       "chairs": [
         [
-          1.05,
+          1.03,
           0.68,
           0.45
         ],
         [
-          1.05,
+          1.03,
           1.2,
           0.45
         ],
         [
-          2.15,
+          2.13,
           0.85,
           0.45
         ]
       ],
       "workingAisleM": 0.65,
-      "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear.",
+      "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear. 24 Dec 2026 (wall thicknesses from the builder plan): the study is 2.92 m wide, so the single bench moved 30 mm and the chairs 20 mm; the 0.65 m aisle between occupied chairs stays.",
       "shelves": [
         [
           0.2,
-          0.17,
+          0.18,
           0.55,
           0.4
         ],
         [
           2.4,
-          0.17,
+          0.18,
           3.0,
           0.4
         ]
       ],
-      "clearStairConnectionM": 2.5,
+      "clearStairConnectionM": 2.47,
       "benchFinish": "muted oak tops on solid oak waterfall end panels; R20 replaces the dark legs",
       "chairFinish": "solid muted oak chairs with a curved back rail and an oak seat",
       "chairNote": "7 Nov 2026: the first tailoring chair sits 80 mm further from the front wall so it stays out of the tall study window's clear zone."
@@ -391,9 +404,9 @@
       },
       {
         "box": [
-          2.55,
+          2.52,
           0.35,
-          3.1,
+          3.07,
           1.35
         ],
         "face": "x0",
@@ -402,38 +415,38 @@
     ],
     "chairs": [
       [
-        1.05,
+        1.03,
         0.68,
         0.45
       ],
       [
-        1.05,
+        1.03,
         1.2,
         0.45
       ],
       [
-        2.15,
+        2.13,
         0.85,
         0.45
       ]
     ],
     "workingAisleM": 0.65,
-    "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear.",
+    "note": "Retain the approved three-machine tailoring function using two compact workbenches. Machine envelopes and seating are illustrative; check actual machines and movement before fabrication. The cabinet is 750 x 450 mm at the west-side edge, leaving the open stair connection clear. 24 Dec 2026 (wall thicknesses from the builder plan): the study is 2.92 m wide, so the single bench moved 30 mm and the chairs 20 mm; the 0.65 m aisle between occupied chairs stays.",
     "shelves": [
       [
         0.2,
-        0.17,
+        0.18,
         0.55,
         0.4
       ],
       [
         2.4,
-        0.17,
+        0.18,
         3.0,
         0.4
       ]
     ],
-    "clearStairConnectionM": 2.5,
+    "clearStairConnectionM": 2.47,
     "benchFinish": "muted oak tops on solid oak waterfall end panels; R20 replaces the dark legs",
     "chairFinish": "solid muted oak chairs with a curved back rail and an oak seat",
     "chairNote": "7 Nov 2026: the first tailoring chair sits 80 mm further from the front wall so it stays out of the tall study window's clear zone."
@@ -457,19 +470,19 @@
     },
     "passage": {
       "clearBox": [
-        2.2,
+        2.17,
         2.3,
-        3.1,
+        3.07,
         6.1
       ],
       "minimumDesignClearM": 0.9,
       "guardReserve": [
         2.05,
         4.2,
-        2.2,
+        2.17,
         6.1
       ],
-      "areaBasis": "The former 150 mm wall band is reserved for guard/edge details; it is not added to named room clear areas. Gross floor area is unchanged."
+      "areaBasis": "The first 120 mm of the former 150 mm wall band is reserved for guard/edge details; it is not added to named room clear areas. 24 Dec 2026 (wall thicknesses from the builder plan): the central wall is 30 mm thicker towards the passage, so the guard moved 30 mm closer to the stair and the passage keeps 0.90 m."
     },
     "guards": {
       "height": 1.1,
@@ -478,7 +491,7 @@
       "handrailRadius": 0.025,
       "finish": "Slim charcoal vertical balusters with muted oak top rails, matching the passage reference.",
       "floorEdge": {
-        "x": 2.15,
+        "x": 2.12,
         "y": [
           4.2,
           6.1
@@ -522,20 +535,20 @@
   "internal_wall_boxes_m": {
     "GF": {
       "front_spine": [
-        3.1,
+        3.03,
         0,
         3.25,
         2.3
       ],
       "rear_spine": [
-        3.1,
+        3.03,
         6.1,
         3.25,
         9.77
       ],
       "kitchen_study_back": [
         0.15,
-        2.15,
+        2.08,
         3.25,
         2.3
       ],
@@ -543,7 +556,7 @@
         0.15,
         6.1,
         3.25,
-        6.25
+        6.32
       ],
       "stair_side": [
         2.05,
@@ -554,40 +567,40 @@
       "ensuite_front": [
         3.25,
         6.1,
-        4.615,
-        6.25
+        4.595,
+        6.32
       ],
       "ensuite_divider": [
-        4.465,
-        6.25,
-        4.615,
-        8.35
+        4.475,
+        6.32,
+        4.595,
+        8.32
       ],
       "ensuite_rear": [
         3.25,
-        8.35,
+        8.32,
         5.779999999999999,
         8.5
       ]
     },
     "FF": {
       "front_spine": [
-        3.1,
+        3.07,
         0,
         3.25,
         2.3
       ],
       "rear_spine": [
-        3.1,
+        3.07,
         6.1,
         3.25,
-        9.719999999999999
+        9.729999999999999
       ],
       "bedroom_front": [
         0.15,
         6.1,
         3.25,
-        6.25
+        6.28
       ],
       "stair_side": [
         2.05,
@@ -598,31 +611,31 @@
       "ensuite_front": [
         3.25,
         6.1,
-        5.83,
-        6.25
+        5.819999999999999,
+        6.28
       ],
       "ensuite_divider": [
-        4.465,
-        6.25,
-        4.615,
-        8.35
+        4.475,
+        6.28,
+        4.595,
+        8.32
       ],
       "ensuite_rear": [
         3.25,
-        8.35,
-        5.83,
+        8.32,
+        5.819999999999999,
         8.5
       ],
       "passage_spine": [
-        3.1,
+        3.07,
         2.3,
         3.25,
         6.1
       ],
       "north_bedroom_front": [
         3.25,
-        2.375,
-        5.83,
+        2.405,
+        5.819999999999999,
         2.525
       ]
     }
@@ -631,26 +644,26 @@
     "g-kitchen": [
       0.15,
       0.22,
-      3.1,
-      2.15
+      3.03,
+      2.08
     ],
     "g-living": [
       3.25,
-      1.35,
+      1.42,
       5.779999999999999,
       6.1
     ],
     "g-bed": [
       0.15,
-      6.25,
-      3.1,
+      6.32,
+      3.03,
       9.55
     ],
     "g-bath": [
       3.25,
-      6.25,
-      4.465,
-      8.35
+      6.32,
+      4.475,
+      8.32
     ],
     "g-sit": [
       3.25,
@@ -665,10 +678,10 @@
       9.77
     ],
     "g-route": [
-      4.615,
+      4.595,
       6.1,
       5.779999999999999,
-      8.35
+      8.32
     ],
     "g-stair": [
       0.15,
@@ -678,33 +691,33 @@
     ],
     "f-study": [
       0.15,
-      0.17,
-      3.1,
+      0.18,
+      3.07,
       2.3
     ],
     "f-master": [
       0.15,
-      6.25,
-      3.1,
+      6.28,
+      3.07,
       9.55
     ],
     "f-child": [
       3.25,
       2.525,
-      5.83,
+      5.819999999999999,
       6.1
     ],
     "f-bath2": [
       3.25,
-      6.25,
-      4.465,
-      8.35
+      6.28,
+      4.475,
+      8.32
     ],
     "f-bath3": [
-      4.615,
-      6.25,
-      5.83,
-      8.35
+      4.595,
+      6.28,
+      5.819999999999999,
+      8.32
     ],
     "f-balcony": [
       3.25,
@@ -715,14 +728,14 @@
     "f-drying": [
       3.25,
       8.5,
-      5.83,
-      9.719999999999999
+      5.819999999999999,
+      9.729999999999999
     ],
     "f-gallery": [
       3.25,
-      1.35,
-      5.83,
-      2.375
+      1.38,
+      5.819999999999999,
+      2.405
     ],
     "f-stair": [
       0.15,
@@ -731,9 +744,9 @@
       6.1
     ],
     "f-passage": [
-      2.2,
+      2.17,
       2.3,
-      3.1,
+      3.07,
       6.1
     ]
   },
@@ -741,7 +754,7 @@
     "g-living": [
       [
         3.25,
-        1.35,
+        1.42,
         5.779999999999999,
         6.1
       ],
@@ -755,9 +768,9 @@
     "f-gallery": [
       [
         3.25,
-        1.35,
-        5.83,
-        2.375
+        1.38,
+        5.819999999999999,
+        2.405
       ]
     ]
   },
@@ -768,11 +781,11 @@
   "ground_envelope_m2": 59.3039,
   "ground_envelope_sqft": 638.34,
   "first_envelope_m": [
-    6.02,
-    9.72
+    6.03,
+    9.73
   ],
-  "first_envelope_m2": 58.5144,
-  "first_envelope_sqft": 629.84,
+  "first_envelope_m2": 58.6719,
+  "first_envelope_sqft": 631.54,
   "setbacks_m": {
     "north_path": 1.0,
     "front_yard": 3.0,
@@ -781,36 +794,31 @@
   },
   "gross_envelope_m2_by_floor": {
     "ground": 59.3039,
-    "first": 58.5144
+    "first": 58.6719
   },
   "gross_envelope_sqft_by_floor": {
     "ground": 638.34,
-    "first": 629.84
+    "first": 631.54
   },
-  "both_floors_sqft": 1268.19,
-  "both_floors_m2": 117.8183,
-  "bedroom_sw_clear_m2": 9.735,
-  "child_clear_m2": 9.2235,
+  "both_floors_sqft": 1269.88,
+  "both_floors_m2": 117.9758,
+  "bedroom_sw_clear_m2": 9.3024,
+  "child_clear_m2": 9.18775,
   "front_sitout_balcony_clear_m2": 3.036,
   "rear_work_drying_clear_m2": 3.2131,
   "ensuite_count": 3,
-  "ensuite_clear_m": [
-    1.215,
-    2.1
-  ],
-  "ensuite_clear_m2_each": 2.5515,
   "ensuite_clear_sizes_m": {
     "GF_Ensuite1": [
-      1.215,
-      2.1
+      1.225,
+      2.0
     ],
     "FF_Ensuite2": [
-      1.215,
-      2.1
+      1.225,
+      2.04
     ],
     "FF_Ensuite3": [
-      1.215,
-      2.1
+      1.225,
+      2.04
     ]
   },
   "bedroom_bathroom_pairs": {
@@ -840,52 +848,52 @@
     "wall_above_top_m": 2.85
   },
   "room_clear_areas_m2": {
-    "g-kitchen": 5.6935,
-    "g-living": 16.0075,
-    "g-bed": 9.735,
-    "g-bath": 2.5515,
+    "g-kitchen": 5.3568,
+    "g-living": 15.8304,
+    "g-bed": 9.3024,
+    "g-bath": 2.45,
     "g-sit": 3.036,
     "g-work": 3.2131,
-    "g-route": 2.62125,
+    "g-route": 2.6307,
     "g-stair": 7.22,
-    "f-study": 6.2835,
-    "f-master": 9.735,
-    "f-child": 9.2235,
-    "f-bath2": 2.5515,
-    "f-bath3": 2.5515,
+    "f-study": 6.1904,
+    "f-master": 9.5484,
+    "f-child": 9.18775,
+    "f-bath2": 2.499,
+    "f-bath3": 2.499,
     "f-balcony": 2.82,
-    "f-drying": 3.1476,
-    "f-gallery": 2.6445,
+    "f-drying": 3.1611,
+    "f-gallery": 2.63425,
     "f-stair": 7.22,
     "f-passage": 3.42
   },
   "room_clear_areas_sqft": {
-    "g-kitchen": 61.28,
-    "g-living": 172.3,
-    "g-bed": 104.79,
-    "g-bath": 27.46,
+    "g-kitchen": 57.66,
+    "g-living": 170.4,
+    "g-bed": 100.13,
+    "g-bath": 26.37,
     "g-sit": 32.68,
     "g-work": 34.59,
-    "g-route": 28.21,
+    "g-route": 28.32,
     "g-stair": 77.72,
-    "f-study": 67.64,
-    "f-master": 104.79,
-    "f-child": 99.28,
-    "f-bath2": 27.46,
-    "f-bath3": 27.46,
+    "f-study": 66.63,
+    "f-master": 102.78,
+    "f-child": 98.9,
+    "f-bath2": 26.9,
+    "f-bath3": 26.9,
     "f-balcony": 30.35,
-    "f-drying": 33.88,
-    "f-gallery": 28.47,
+    "f-drying": 34.03,
+    "f-gallery": 28.35,
     "f-stair": 77.72,
     "f-passage": 36.81
   },
   "named_clear_zone_totals_m2": {
-    "ground": 50.07785,
-    "first": 49.5971
+    "ground": 49.0394,
+    "first": 49.1799
   },
   "named_clear_zone_totals_sqft": {
-    "ground": 539.03,
-    "first": 533.86
+    "ground": 527.86,
+    "first": 529.37
   },
   "clear_area_basis": "Named clear zones to plastered wall faces; stairs and covered outdoor zones included; removed study/stair partition band included; remaining wall bands/door reveals and the stair guard reserve excluded. Not a statutory carpet-area measurement.",
   "bathroom_layout_m": {
@@ -894,46 +902,46 @@
         "room": "ensuite_main",
         "box": [
           3.25,
-          6.25,
-          4.465,
-          8.35
+          6.32,
+          4.475,
+          8.32
         ],
         "shower": [
           3.25,
-          7.449999999999999,
-          4.465,
-          8.35
+          7.42,
+          4.475,
+          8.32
         ],
         "shower_entry_width_m": 0.6,
         "wc": [
-          4.465,
-          6.99,
+          4.475,
+          7.003,
           "-x",
           0.55,
           0.36
         ],
         "wc_box": [
-          3.915,
-          6.8100000000000005,
-          4.465,
-          7.17
+          3.925,
+          6.823,
+          4.475,
+          7.183
         ],
         "basin": [
           3.6,
-          6.25,
+          6.32,
           0.4,
           0.28,
           "y0"
         ],
         "basin_box": [
           3.4,
-          6.25,
+          6.32,
           3.8,
-          6.53
+          6.6000000000000005
         ],
-        "wc_front_clear_m": 0.665,
-        "wc_centre_to_shower_m": 0.445,
-        "wc_centre_to_basin_m": 0.46
+        "wc_front_clear_m": 0.675,
+        "wc_centre_to_shower_m": 0.402,
+        "wc_centre_to_basin_m": 0.403
       }
     ],
     "FF": [
@@ -941,91 +949,91 @@
         "room": "ensuite_main",
         "box": [
           3.25,
-          6.25,
-          4.465,
-          8.35
+          6.28,
+          4.475,
+          8.32
         ],
         "shower": [
           3.25,
-          7.449999999999999,
-          4.465,
-          8.35
+          7.42,
+          4.475,
+          8.32
         ],
         "shower_entry_width_m": 0.6,
         "wc": [
-          4.465,
-          6.99,
+          4.475,
+          6.982,
           "-x",
           0.55,
           0.36
         ],
         "wc_box": [
-          3.915,
-          6.8100000000000005,
-          4.465,
-          7.17
+          3.925,
+          6.8020000000000005,
+          4.475,
+          7.162
         ],
         "basin": [
           3.6,
-          6.25,
+          6.28,
           0.4,
           0.28,
           "y0"
         ],
         "basin_box": [
           3.4,
-          6.25,
+          6.28,
           3.8,
-          6.53
+          6.5600000000000005
         ],
-        "wc_front_clear_m": 0.665,
-        "wc_centre_to_shower_m": 0.445,
-        "wc_centre_to_basin_m": 0.46
+        "wc_front_clear_m": 0.675,
+        "wc_centre_to_shower_m": 0.423,
+        "wc_centre_to_basin_m": 0.422
       },
       {
         "room": "ensuite_north",
         "box": [
-          4.615,
-          6.25,
-          5.83,
-          8.35
+          4.595,
+          6.28,
+          5.819999999999999,
+          8.32
         ],
         "shower": [
-          4.615,
-          7.449999999999999,
-          5.83,
-          8.35
+          4.595,
+          7.42,
+          5.819999999999999,
+          8.32
         ],
         "shower_entry_width_m": 0.6,
         "wc": [
-          5.83,
-          7.03,
+          5.819999999999999,
+          7.025,
           "-x",
           0.55,
           0.36
         ],
         "wc_box": [
-          5.28,
-          6.8500000000000005,
-          5.83,
-          7.21
+          5.27,
+          6.845000000000001,
+          5.819999999999999,
+          7.205
         ],
         "basin": [
-          4.615,
-          6.43,
+          4.595,
+          6.46,
           0.35,
           0.28,
           "x0"
         ],
         "basin_box": [
-          4.615,
-          6.255,
-          4.8950000000000005,
-          6.605
+          4.595,
+          6.285,
+          4.875,
+          6.635
         ],
-        "wc_front_clear_m": 0.665,
-        "wc_centre_to_shower_m": 0.405,
-        "wc_centre_to_basin_m": 0.425
+        "wc_front_clear_m": 0.675,
+        "wc_centre_to_shower_m": 0.38,
+        "wc_centre_to_basin_m": 0.39
       }
     ]
   },
@@ -1037,17 +1045,29 @@
   },
   "comfort_clearances_mm": {
     "first_passage": 900,
-    "ground_service_route": 1165,
-    "southwest_bed_sides": [
-      625,
-      625
-    ],
-    "southwest_bed_foot": 865,
-    "southwest_bed_foot_to_wall": 900,
+    "ground_service_route": 1185,
+    "southwest_bed_sides": {
+      "GF": [
+        590,
+        590
+      ],
+      "FF": [
+        610,
+        610
+      ]
+    },
+    "southwest_bed_foot": {
+      "GF": 795,
+      "FF": 835
+    },
+    "southwest_bed_foot_to_wall": {
+      "GF": 830,
+      "FF": 870
+    },
     "north_bed_to_wardrobe": 625,
     "north_bed_rear": 600,
-    "north_bed_foot": 580,
-    "bathroom_wc_front": 665,
+    "north_bed_foot": 570,
+    "bathroom_wc_front": 675,
     "shower_depth": 900,
     "shower_entry": 600,
     "rear_work_counter_aisle": 820
@@ -1093,9 +1113,9 @@
     },
     "scope": "User-requested rear opening enlargement; bedroom furniture, room clear dimensions, directions, frame and gross areas retained. Lintel and fixing details require coordination."
   },
-  "roof_enclosure_m2": 9.02,
-  "total_including_roof_m2": 126.8383,
-  "total_including_roof_sqft": 1365.28,
+  "roof_enclosure_m2": 9.4016,
+  "total_including_roof_m2": 127.3774,
+  "total_including_roof_sqft": 1371.08,
   "roof_landing_m": 6.45,
   "roof_cover_top_m": 9.0,
   "roof_clear_landing_height_m": 2.4,
@@ -1134,7 +1154,7 @@
     "partition_mm": 150,
     "partition_basis": "finished thickness including plaster",
     "full_height_removal_assumed": false,
-    "status": "Coordinated R10 headed opening, retained through R17; partition widened to 150 mm finished. A full-height removal with no header is not assumed and must not be inferred; it requires separate structural and architectural verification. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
+    "status": "Coordinated R10 headed opening, retained through R17; stair-side wall stays 150 mm finished. A full-height removal with no header is not assumed and must not be inferred; it requires separate structural and architectural verification. TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER."
   },
   "under_stair_composition": {
     "under_flight": "lower/west flight",
@@ -1300,7 +1320,7 @@
             5.6
           ],
           "firstRear": [
-            0.13,
+            0.12,
             5.07
           ]
         },
@@ -1501,27 +1521,27 @@
               ],
               [
                 "L",
-                0.5625,
+                0.5525,
                 6.26
               ],
               [
                 "C",
-                0.3625,
+                0.3525,
                 6.26,
-                0.23,
+                0.22,
                 6.1475,
-                0.23,
+                0.22,
                 5.9475
               ],
               [
                 "L",
-                0.23,
+                0.22,
                 3.52
               ]
             ]
           }
         },
-        "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window.",
+        "rearNote": "18 Dec 2026, user review of photographs 20 and 22 against the front and sheet 12: the rear frame was 0.21 m thick against 0.145 m at the front, and its south leg stood on the very corner. It is now 0.145 m like the front frames, and the leg stands 0.15 m in from the south face (outer face x = 0.13) with the oak panel running past it to the corner. The front legs are set in 0.34 m; the same at the rear would crowd the master's window at x = 0.50, which keeps 0.225 m from the leg. The oak rises to the frame's top edge (+6.36), so no white strip shows under the band or outside the curve. Projection stays 0.60 m. Later the same day, against the October picture the owner prefers (exterior-concept.png): the north end is a short soft curl, 0.38 m wide and 0.32 m deep overall, that stops where the curve ends. It no longer hangs straight down to +5.60. 19 Dec 2026, owner: the plans and the model must match the accepted rear photographs 20 and 22, so the rear band is 0.20 m thick; the front frames stay 0.145 m. Outer edges, inset, curl depth and projection are unchanged, so the band grows inward: the underside drops to +6.16 and the leg keeps 0.17 m from the master's window. 24 Dec 2026 (wall thicknesses from the builder plan): the first-floor walls are 180 mm, so the south and rear faces stand 10 mm further out. The leg moved 10 mm with the corner (outer face x = 0.12) and keeps its 0.15 m inset.",
         "groundNote": "23 Dec 2026: the ground frame's north leg runs straight down into the sit-out planter (exterior.sitoutPlanter), as in photographs 01, 19 and 21. The short curl at its foot (to x = 5.80 at the sit-out floor) hung 0.46 m over the yard with nothing under it.",
         "groundReturn": {
           "date": "2026-12-23",
@@ -1656,7 +1676,7 @@
           3.25
         ],
         "firstCharcoal": [
-          -0.02,
+          -0.03,
           3.25
         ],
         "groundTop": 2.85,
@@ -1672,8 +1692,8 @@
         "box": [
           3.25,
           8.5,
-          5.83,
-          9.72
+          5.82,
+          9.73
         ],
         "bottom": 2.695,
         "top": 2.85,
@@ -1682,9 +1702,9 @@
         "underFrame": {
           "box": [
             3.25,
-            9.72,
+            9.73,
             4.6,
-            10.29
+            10.3
           ],
           "thickness": 0.015
         }
@@ -1757,10 +1777,10 @@
     "rearScreen": {
       "level": "first",
       "box": [
-        5.83,
+        5.82,
         8.5,
         6.0,
-        9.72
+        9.73
       ],
       "top": 2.695,
       "blade": [
@@ -1788,20 +1808,20 @@
           [
             2.3,
             0.22,
-            2.75,
+            2.68,
             0.57
           ],
           [
-            2.9,
-            1.6,
-            3.1,
-            1.72
+            2.85,
+            1.53,
+            3.03,
+            1.7
           ],
           [
-            2.75,
+            2.68,
             0.22,
-            3.1,
-            1.6
+            3.03,
+            1.53
           ]
         ],
         "light": "warm concealed strip under the north uppers"
@@ -1815,31 +1835,31 @@
             0.15,
             0.22,
             0.5,
-            1.5
+            1.43
           ],
           [
             0.15,
-            1.5,
+            1.43,
             0.8,
-            2.15
+            2.08
           ],
           [
             0.5,
             0.22,
-            2.75,
+            2.68,
             0.57
           ],
           [
-            2.75,
+            2.68,
             0.22,
-            3.1,
-            1.6
+            3.03,
+            1.53
           ],
           [
-            2.9,
-            1.6,
-            3.1,
-            2.15
+            2.85,
+            1.53,
+            3.03,
+            2.08
           ]
         ],
         "note": "Continuous loft row around the upper perimeter, bridging the east window above its +2.15 m head and continuing over the fridge housing. Tops at +2.50 m, 50 mm under the indicative beam soffit."
@@ -1849,19 +1869,19 @@
           0.15,
           0.82,
           0.5,
-          1.5
+          1.43
         ],
         "top": 2.15,
         "doors": 2,
         "finish": "muted oak tall doors, recessed charcoal pulls, plinth matching the base units",
-        "note": "Shallow 350 mm full-height pantry on the south end wall between the counter return and the fridge housing. Its face at x = 0.50 stays 0.20 m short of the hob."
+        "note": "Shallow 350 mm full-height pantry on the south end wall between the counter return and the fridge housing. Its face at x = 0.50 stays 0.20 m short of the hob. 24 Dec 2026 (wall thicknesses from the builder plan): the pantry is 0.61 m wide (was 0.68 m); the fridge keeps its full niche."
       },
       "fridgeHousing": {
         "box": [
           0.15,
-          1.5,
+          1.43,
           0.8,
-          2.15
+          2.08
         ],
         "top": 2.15,
         "panel": 0.018,
@@ -1903,16 +1923,16 @@
         ],
         "note": "Over the existing two-burner hob in front of the east window, rising into the loft bridge above the window head. Extract duct route through the external wall above the lintel TO BE COORDINATED."
       },
-      "aisleM": 1.33,
+      "aisleM": 1.26,
       "excluded": "The washable cotton runner, plants and accessories are staging.",
       "door": {
         "opening": [
-          2.1,
-          2.15
+          2.05,
+          2.08
         ],
-        "hinge": "south side, x = 2.10",
-        "opens": "180 degrees, flat against the kitchen side of the passage wall, x = 1.30-2.10",
-        "note": "23 Dec 2026, owner decision: hinged on the south side and folded right back on the free wall beside it, so no open leaf stands in front of the sink run. Needs hinges that clear the frame for a full 180 degree opening, and a magnetic holder on the wall. With the door folded back the fridge door (hinged on the wall side) opens to about 80 degrees; with the hinges on the pantry side it opens fully."
+        "hinge": "south side, x = 2.05",
+        "opens": "180 degrees, flat against the kitchen side of the passage wall, x = 1.25-2.05",
+        "note": "23 Dec 2026, owner decision: hinged on the south side and folded right back on the free wall beside it, so no open leaf stands in front of the sink run. Needs hinges that clear the frame for a full 180 degree opening, and a magnetic holder on the wall. With the door folded back the fridge door (hinged on the wall side) opens to about 80 degrees; with the hinges on the pantry side it opens fully. 24 Dec 2026 (wall thicknesses from the builder plan): the central wall is 70 mm thicker towards the kitchen, so the door moved 50 mm south, to x = 2.05-2.85, in line with the first stair step."
       },
       "base": {
         "top": 0.9,
@@ -1920,53 +1940,53 @@
         "main": [
           0.15,
           0.22,
-          3.1,
+          3.03,
           0.82
         ],
         "sinkRun": [
           [
-            2.5,
+            2.45,
             0.82
           ],
           [
-            2.5,
-            1.4
+            2.45,
+            1.3
           ],
           [
-            2.9,
-            1.72
+            2.85,
+            1.7
           ],
           [
-            3.1,
-            1.72
+            3.03,
+            1.7
           ],
           [
-            3.1,
+            3.03,
             0.82
           ]
         ],
         "sink": [
-          2.62,
+          2.56,
           0.86,
-          2.98,
+          2.92,
           1.28
         ],
         "tap": [
-          3.04,
+          2.98,
           1.07
         ],
-        "note": "23 Dec 2026: the sink run was 0.48 m long beyond the corner and is now 0.58 m at the front and 0.90 m at the wall. Its end is cut at an angle because the opening door swings past it; it stays at least 0.83 m from the door hinge, for a 0.80 m leaf. A square end up to the wall would block half of the doorway."
+        "note": "23 Dec 2026: the sink run was 0.48 m long beyond the corner and is now 0.58 m at the front and 0.90 m at the wall. Its end is cut at an angle because the opening door swings past it; it stays at least 0.83 m from the door hinge, for a 0.80 m leaf. A square end up to the wall would block half of the doorway. 24 Dec 2026 (wall thicknesses from the builder plan): the kitchen is 2.88 x 1.86 m. The run is 0.48 m long at the front and 0.88 m at the wall, 0.58 m deep, and still clears the door hinge by 0.83 m."
       },
       "slimUnit": {
         "box": [
-          2.9,
-          1.72,
-          3.1,
-          2.15
+          2.85,
+          1.7,
+          3.03,
+          2.08
         ],
         "top": 2.15,
         "finish": "muted oak door, recessed charcoal pull, plinth matching the base units",
-        "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90)."
+        "note": "23 Dec 2026: 0.20 m deep full-height cupboard for jars and spices, from the end of the sink run to the passage wall. It stands beside the doorway, not in front of it (the opening ends at x = 2.90). 24 Dec 2026 (wall thicknesses from the builder plan): now 0.18 m deep and 0.38 m wide; the opening ends at x = 2.85."
       }
     },
     "dining": {
@@ -2146,21 +2166,21 @@
       "sofa": {
         "back": [
           5.62,
-          1.35,
+          1.42,
           5.78,
           3.5
         ],
         "main": [
           5.12,
-          2.01,
+          2.08,
           5.78,
           3.5
         ],
         "chaise": [
           4.3,
-          1.35,
+          1.42,
           5.78,
-          2.01
+          2.08
         ],
         "arm": [
           5.12,
@@ -2174,7 +2194,7 @@
         "backTop": 0.95,
         "armTop": 0.72,
         "finish": "oatmeal textured-linen L-shaped corner sofa: three-seat run against the north wall and a backless chaise along the front wall into the northeast corner",
-        "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise."
+        "note": "Added 25 Oct 2026 at the user's request; replaces the straight sofa and the northeast prayer niche, which is removed. Chaise cushions top out at +0.57 m, below the +0.75 m front-window sill, and the back stays clear of the window at x >= 5.62. The chaise starts at x = 4.30, 0.12 m beyond the front-door opening, and leaves 0.375 m to the coffee table. 15 Dec 2026: the three-seat run along the north wall is 0.30 m shorter (it now ends at y = 3.50, two 0.60 m seats plus the corner) so the dining table can grow to seat six without moving the 0.85 m rear route. Later on 15 Dec 2026: the chaise is narrowed from 0.80 to 0.66 m, the same overall depth as the main run, so both legs read as one sofa; the main run's two seats widen to 0.67 m and the coffee table gains 0.14 m in front of the chaise. 24 Dec 2026 (wall thicknesses from the builder plan): the front wall of the living room is 220 mm, so the corner starts at y = 1.42. The chaise keeps its 0.66 m depth, the two seats are 0.63 m each and the coffee table stands 0.445 m from the chaise. Table, benches, divider and rear route do not move."
       },
       "lighting": "Evening scheme from the accepted 02-living-evening image: dimmable dining pendant, the TV-plinth strip and basin wall light on their own switches, and a switched socket in the window corner for the floor lamp. Ceiling downlights are a separate circuit so they can stay off. The mushroom lamps are cordless and rechargeable; no wiring. Electrical layout to be coordinated.",
       "staging": "Cushions, throw, walnut stool, mushroom lamps, vases, mirrors and the kitchen canister shelf in the 25 Oct images are loose decor and are not scheduled.",
@@ -2184,41 +2204,41 @@
       "date": "2026-12-23",
       "level": "first",
       "bench": [
-        5.38,
-        1.36,
-        5.83,
-        2.365
+        5.37,
+        1.39,
+        5.82,
+        2.395
       ],
       "benchZ": [
         0.25,
         0.33
       ],
       "cushion": [
-        5.4,
-        1.38,
-        5.8,
-        2.345
+        5.39,
+        1.41,
+        5.79,
+        2.375
       ],
       "seat": 0.45,
       "back": [
-        5.8,
-        1.36,
-        5.83,
-        2.365
+        5.79,
+        1.39,
+        5.82,
+        2.395
       ],
       "backTop": 0.72,
       "ledge": [
-        4.75,
-        2.17,
-        5.38,
-        2.375
+        4.74,
+        2.2,
+        5.37,
+        2.405
       ],
       "ledgeZ": [
         0.62,
         0.76
       ],
       "mirror": {
-        "centreY": 1.9,
+        "centreY": 1.93,
         "width": 0.56,
         "height": 0.8,
         "bottom": 1.02,
@@ -2226,7 +2246,7 @@
         "frame": 0.012
       },
       "finish": "wall-hung muted oak bench with a low oak back and an oatmeal cushion, a matching wall-hung oak side ledge, and an uneven pebble-shaped mirror in a thin dark bronze frame, as in photograph 17",
-      "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging."
+      "note": "23 Dec 2026, owner decision: the small sitting area at the north end of the front gallery in photograph 17 is part of the design, not photo staging. Sizes are the ones the photograph was traced from. The seat is for one person, 1.00 m wide and 0.45 m deep and high. The gallery stays 0.82 m wide beside the ledge, and the bench is clear of the Bedroom 3 door and of the balcony slider's south half, which is the half that opens. It stands 0.12 m in front of the fixed glass. Wall fixings for the hung bench to be sized by the joiner. Vase, lamp, loose cushions, throw, runner and curtain remain staging. 24 Dec 2026 (wall thicknesses from the builder plan): the seat moved 30 mm rearwards and 10 mm south with its walls; sizes are unchanged."
     },
     "bathrooms": {
       "vanity": "wall-hung oak vanity with two drawers, pale stone counter and slim rectangular under-counter basin, within the published basin footprint",
@@ -2299,7 +2319,7 @@
       "waterYard": {
         "box": [
           0.15,
-          6.25,
+          6.28,
           2.08,
           9.525
         ],
@@ -2364,7 +2384,7 @@
           3.0,
           7.15
         ],
-        "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard."
+        "note": "18 Dec 2026: 6 people x 150 litres = 900 litres a day, so one 1,000 litre tank holds about one day. Tank sizes are typical catalogue sizes (about 1.11 m across and 1.24 m high); confirm with the supplier. The 1.65 m screen hides the 1.39 m tank top from the terrace. The 50 mm gap under the gate lets the yard drain to the north-east outlet. A full tank weighs about 1,030 kg, about 7.6 kN/m2 on its base: ROOF SLAB, BASE AND ANY SECOND TANK TO BE DESIGNED / VERIFIED BY STRUCTURAL ENGINEER. The tank sits barely above the first-floor shower heads, so allow a pressure pump in the yard. 24 Dec 2026 (wall thicknesses from the builder plan): the stair room walls are 180 mm, so the yard starts at y = 6.28. Tank, gate and screen do not move."
       },
       "bench": {
         "boxes": [
@@ -2474,7 +2494,7 @@
       ],
       "lights": {
         "upDown": {
-          "x": 2.2,
+          "x": 2.23,
           "y": [
             3.97,
             5.23
@@ -2502,6 +2522,24 @@
       },
       "floor": "matte warm pale sand outdoor tiles, R11 anti-skid, 600 x 600 mm or smaller",
       "excluded": "The outdoor rug and festoon lights are staging; any lighting is an outdoor-rated electrical installation."
+    },
+    "wallThickness": {
+      "date": "2026-12-24",
+      "ground_mm": {
+        "outside": 220,
+        "mainInside": 220,
+        "ensuiteRear": 180,
+        "lightPartition": 120
+      },
+      "first_mm": {
+        "outside": 180,
+        "mainInside": 180,
+        "ensuiteRear": 180,
+        "lightPartition": 120
+      },
+      "roofStairRoom_mm": 180,
+      "stairSideHeader_mm": 150,
+      "note": "24 Dec 2026, owner decision: only the wall thicknesses are taken from the builder plan (HENSAL PLAN FINAL); its room sizes, dining place and longer kitchen wall are not. All values include plaster. The extra thickness comes out of the bedrooms, kitchen, study and ensuites; the stair, the living side of the central wall, the facades and the 0.90 m first-floor passage stay. The builder also draws the south wall beside the upper stairs at 220 mm; here it is 180 mm like the rest of that floor. Block sizes (about 200, 150 and 100 mm) are to be confirmed with the builder."
     }
   }
 }

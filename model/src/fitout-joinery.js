@@ -18,7 +18,7 @@ export function addKitchenJoinery({parent,z,box,rod,materials}){
  // 23 Dec 2026: the sink run goes on to an angled end that the opening door swings past, and a slim
  // full-height cupboard fills the rest up to the passage wall (owner decision).
  const kb=k.base,run=kb.sinkRun,prism=(pts,lo,hi,m,name)=>{const o=new THREE.Mesh(new THREE.ExtrudeGeometry(new THREE.Shape(pts.map(([x,y])=>new THREE.Vector2(x-3,y))),{depth:hi-lo,bevelEnabled:false}),m);o.rotation.x=-Math.PI/2;o.position.set(0,z+lo,4.85);o.castShadow=o.receiveShadow=true;o.name=name;g.add(o);};
- prism([[2.53,.79],[2.53,1.387],[2.912,1.69],[3.1,1.69],[3.1,.79]],0,.08,materials.noir,'sink run plinth');prism(run,.08,kb.top-kb.counter,materials.oak,'sink run base');prism(run,kb.top-kb.counter,kb.top,materials.stone,'sink run counter');
+ {const [,a,c,d]=run;prism([[a[0]+.03,.79],[a[0]+.03,a[1]-.013],[c[0]+.012,c[1]-.03],[d[0],d[1]-.03],[d[0],.79]],0,.08,materials.noir,'sink run plinth');}prism(run,.08,kb.top-kb.counter,materials.oak,'sink run base');prism(run,kb.top-kb.counter,kb.top,materials.stone,'sink run counter');
  const sk=kb.sink,[tx,ty]=kb.tap;box(g,...sk,z+kb.top,z+kb.top+.003,materials.metal).name='kitchen sink rim';box(g,sk[0]+.02,sk[1]+.02,sk[2]-.02,sk[3]-.02,z+kb.top+.003,z+kb.top+.005,materials.dark).name='kitchen sink bowl';
  rod(g,[tx,ty,z+kb.top],[tx,ty,z+kb.top+.30],.013,materials.metal).name='kitchen tap';rod(g,[tx,ty,z+kb.top+.30],[tx-.20,ty,z+kb.top+.30],.013,materials.metal).name='kitchen tap spout';
  const su=k.slimUnit,sb=su.box;box(g,sb[0]+.03,sb[1],sb[2],sb[3],z,z+.08,materials.noir).name='slim cupboard plinth';box(g,...sb,z+.08,z+su.top,materials.oak).name='slim cupboard';
