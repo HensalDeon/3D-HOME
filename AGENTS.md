@@ -65,7 +65,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=~/Library/Caches/ms-playwright/chromium-1194/chro
 - **Chromium:** if the path above is missing, `ls ~/Library/Caches/ms-playwright/`.
 - **Playwright scripts** must sit inside `model/` to resolve `@playwright/test`. Copy a script in, run it, then delete it.
 - **Dev server:** `npm run dev` uses port 5173, which the owner often has open. Start your own on another port (`npx vite --host 127.0.0.1 --port 5174 --strictPort`) and stop only that one.
-- **Stale check:** `revision-browser-check.mjs` is stale (it asserts on old R14 dialog text). Don't treat its failure as a regression.
+- **Removed files:** the 24 Dec 2026 clean-up took out the September scripts, old geometry guides and old screenshots. Each one is listed with its Git commit under `project_cleanup_2026_12_24` in `interiors/.source/image-release.json`.
 
 **Sheet text overflows silently.** After editing any sheet body text, render the PNG and look at the bottom of the text column. Apostrophes inside the single-quoted Python strings break the build, so reword instead.
 

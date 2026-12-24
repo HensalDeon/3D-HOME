@@ -216,7 +216,7 @@ npm run build
 
 `extract_plan.py` refreshes plan data from the drawing sources. `make_assets.py` embeds the current sheet images and PDF. `revision-review.mjs` refreshes the embedded stair detail and façade reference. `npm run build` creates the Vite output and the standalone explorer. Run the drawing sources first: each artefact embeds the previous one, so the sheets must be rebuilt before `extract_plan.py` refreshes the PDF hash that `browser-check.mjs` asserts against.
 
-`node scripts/browser-check.mjs` verifies the standalone explorer. `node scripts/revision-browser-check.mjs` checks the published revision UI. `node scripts/under-stair-visual-check.mjs` renders the `qa/R15-under-stair-*` views and needs a dev server; it honours `DEV_SERVER` if port 5173 is already taken.
+`node scripts/browser-check.mjs` verifies the standalone explorer. `node scripts/under-stair-visual-check.mjs` renders the `qa/R15-under-stair-*` views and needs a dev server; it honours `DEV_SERVER` if port 5173 is already taken.
 
 ## Retained source and limits
 

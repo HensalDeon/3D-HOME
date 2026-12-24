@@ -5,6 +5,7 @@
  "cameras": "model/scripts/interior-references.mjs --set photos; model/scripts/exterior-v2-guides.mjs --v1 for 14, 15, 17 and 18",
  "layout_sha256": "9e47ec00f58d2d75effc3fc3a1aa3e2a893d7fa300a816b20081d7a21846ae7a",
  "status": "all placed",
+ "replaced": "24 Dec 2026: the folders of the nine photographs that the new layout replaced (02 x3, 03, 04, 05, 06-kitchen-wide, 07-bedroom1-opposite, 16) were removed; in Git at 36b21a4.",
  "views": {
   "02-living-wide.png": {
    "batch": 1,

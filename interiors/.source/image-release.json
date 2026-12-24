@@ -2212,7 +2212,7 @@
       "path_at_commit": ".source/geometry/08-bedroom2-opposite.png"
     }
   ],
-  "current_geometry_references": {
+  "superseded_geometry_references": {
     "08-bedroom2-opposite.png": {
       "file": ".source/geometry/08-bedroom2-opposite.png",
       "sha256": "58e7dd7e7176c2297110cf9805b8723194c37e6b781e8d451a90261cbfa79d83",
@@ -31331,5 +31331,778 @@
       },
       "result": "placed 2026-12-24"
     }
-  ]
+  ],
+  "project_cleanup_2026_12_24": {
+    "note": "24 Dec 2026, owner request: files that no current photograph, drawing, model or test uses were removed. Every one is in Git at the commit given. The owner reference pictures, the original plans, the family study picture and the -v2 bedroom variants stay.",
+    "removed": [
+      {
+        "path": "interiors/.source/geometry/02-ground-floor-overview-wide.png",
+        "sha256": "b9e9a61d13ce0c0664cb6fd954efe74cce347d78ce721a0b61e16824f005c6a8",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/02-ground-floor-overview-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/02-living-wide.png",
+        "sha256": "427272ec3a7378680fb200c1f5b969cfb1a66abd586824d4a24bcbab1cb31ea6",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/02-living-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/07-bedroom1-wide.png",
+        "sha256": "b6dd43d86be6ad981802a351139ca0e3001688ab3ca90ea83a9be23b21abb24c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/07-bedroom1-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/08-bedroom2-opposite.png",
+        "sha256": "58e7dd7e7176c2297110cf9805b8723194c37e6b781e8d451a90261cbfa79d83",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/08-bedroom2-opposite.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/10-passage-wide.png",
+        "sha256": "c7a8fa1d3e042526e4cf89478955e89ec230893e4862e32f8602815f170d6db1",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/10-passage-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/10-study-storage.png",
+        "sha256": "67a66faed57124cccd36509124f5dfb0a6a27b4f52c3ea262c00c33742712fa3",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/10-study-storage.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-divider-options-2026-12-23/notes.json",
+        "sha256": "17cfcc6a02cc663513fa56d3d265e909533b820568bd9d6d44cabbcd9827940b",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/dining-divider-options-2026-12-23/notes.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+        "sha256": "42c3b85016bf0c1ade6f270ccc331959be47662d1d51df31b425c51a575725b0",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/dining-six-2026-12-15/02-ground-floor-overview-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "sha256": "7aa175b87a6316e146496623e6338d1ee2c3de7c52d9e21d25f2c4f2d30dfda4",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/dining-six-2026-12-15/02-living-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/dining-six-2026-12-15/audit.json",
+        "sha256": "3a5a381abdc1fca99618f54025239e9c3e574beee578411bdfaee56a7d00839d",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/dining-six-2026-12-15/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/14-balcony-wide.png",
+        "sha256": "38ea14c5330d1b799f1123f7ec1259fd2fedb8989cfabd90eb265fb5813f4160",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/14-balcony-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/audit.json",
+        "sha256": "56516d00604b379004708ab9b8d4bbd295580087ab721b53b9df74fbf9d77306",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/balcony_job.py",
+        "sha256": "57dcc702f4978ce1821619a72af9ce013b38c69cac2de12efb529ca757e1d9d6",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-balcony-oak-ceiling-2026-12-19/balcony_job.py",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-gallery-true-width-2026-12-19/17-front-gallery-wide.png",
+        "sha256": "4b5244c551f17689f810f214df736a5000770fe9c13c798e016b60cabdc80783",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-gallery-true-width-2026-12-19/17-front-gallery-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-gallery-true-width-2026-12-19/audit.json",
+        "sha256": "94b3a805dcad63abf7005f2eaa1d86bf7eff414739d25fbb7a888f153f73e1fe",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-gallery-true-width-2026-12-19/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/front-gallery-true-width-2026-12-19/gallery_job.py",
+        "sha256": "62b5f17326395866c123a5d7818b01c5b20ce3fb9468fcba77dcf0e84b87a55a",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/front-gallery-true-width-2026-12-19/gallery_job.py",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+        "sha256": "cfad074de4f2e34bf92b094afe38c8496cb007afdcf934bd1d3960629f593b9b",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/projecting-frames-canopy-2026-12-17/20-exterior-rear-backyard-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+        "sha256": "7611f6a08f31054326e5568b3a1516a7bb5cf7dff2ad24d1cf0c34598620d653",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/projecting-frames-canopy-2026-12-17/22-exterior-rear-utility-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+        "sha256": "1a1d54047c9d32fbe9ec85adfd531ad056ed9040cf3cd2b71382509fc2fe53b4",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/projecting-frames-canopy-2026-12-17/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+        "sha256": "24a23746257097b494158ec79a3b017cfec736fc7603c7444bccf772b156a99a",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/projecting-frames-canopy-2026-12-17/front-balcony-oak-pier.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/projecting-frames-canopy-2026-12-17/south-oblique-frames.png",
+        "sha256": "8f7bd829972949ecc2c2b0cc9f6b7aef164516d8d0b03657cc410b453f65fc3c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/projecting-frames-canopy-2026-12-17/south-oblique-frames.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/22-raised-corner.png",
+        "sha256": "29425d2e45647936fd306240dd488cdbb5fe4281df047bad6d3450550e1fd38d",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-balcony-door-2026-12-19/22-raised-corner.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/audit.json",
+        "sha256": "f4a3a3f7e1e236ab4d7511d8be30fd410c319147182bb3048323f097aaa28c41",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-balcony-door-2026-12-19/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-balcony-door-2026-12-19/photo22_jobs.py",
+        "sha256": "bb72118147767e3634e94260cee0e96780ba8ff329b4d37aee0687fd147f413a",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-balcony-door-2026-12-19/photo22_jobs.py",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+        "sha256": "e04a87ccdd7245004a011e65f27a3970a2247638baba4d6226e445c823fa0986",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-corrected-2026-12-19/20-model-same-angle.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+        "sha256": "4a07d33d6384981598830865ab89fc589d78e22eda123e0ecdb55a2d859020d9",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-corrected-2026-12-19/22-model-same-angle.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+        "sha256": "6945e2b8c3d211c5474a68619b1fa23dd9a55048136626ba3d91d8077ccbcb8e",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-corrected-2026-12-19/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+        "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-corrected-2026-12-19/october-frame-shape.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-corrected-2026-12-19/straight-on.png",
+        "sha256": "e6202a314aef45a1cb058920533d16345c39d52e1f49d8317ac42c2657bb6bae",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-corrected-2026-12-19/straight-on.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+        "sha256": "d2127f1fc42364771d2735de80ebddd9d7f3b068beb544b1d75d95997c0c9f09",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/20-exterior-rear-backyard-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/22-exterior-rear-utility-wide.png",
+        "sha256": "75b3df7a86fd73f475c40eb1b573160293742fe02a1adb911a3610bba33f9602",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/22-exterior-rear-utility-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/audit.json",
+        "sha256": "32f7a775c7941f28e7c8eb7caea47f1613e329e86aa4d3d8ef8751bccbcb1fc1",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+        "sha256": "5bd769a1ffe1a98866f091d65f67f09e88d4aeed34ce0b81e869ece6c2f0286c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/october-frame-shape.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-from-south-west.png",
+        "sha256": "fd98b949d332c59b9e68e3374f440841c012553c29c4c96ebe0090c51c3384e0",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-from-south-west.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+        "sha256": "54c22ec9c4e2286491d1071bc847a88e77a6e5098cc0ff629ede3788519c93b3",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-frame-slim-2026-12-18/rear-frame-straight-on.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+        "sha256": "baafd85bd9676ffdaf01766647743a670f4255ba82fd87f1662f3f0781f6a4d2",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-garden-depth-2026-12-16/20-exterior-rear-backyard-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+        "sha256": "5b5cc6865eea0c6427c6e9fcb52ce3cb298f64fc6f6a70f8698158f2214a4f36",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-garden-depth-2026-12-16/22-exterior-rear-utility-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+        "sha256": "4caf5f4e0b11b3458271fc75c1867852d3d764c0b8311dbedc9c650ea36fe7a5",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/rear-garden-depth-2026-12-16/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+        "sha256": "ee14d688ac9552344f8a34228351ce50ad499f54fbb5ab794e23a1ab8412d1ba",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/stair-window-interiors-2026-12-16/02-ground-floor-overview-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+        "sha256": "56d7ed9354ce084a6f5b7f56afe2fd82d3c8d1d84493a2de1d54838de9b71105",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/stair-window-interiors-2026-12-16/03-stair-tv-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+        "sha256": "6942ac77a76f1cd8d13fe94c42ec91b07cd3f32add8162d019f204c3df2431c5",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/stair-window-interiors-2026-12-16/04-storage-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+        "sha256": "899d3dc255d8cb9265ec40fcd6146b4987f2ef4fd671d75146d5b7a759d3656e",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/stair-window-interiors-2026-12-16/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+        "sha256": "80d67a0a6953484eaf07f15b30356f09069441211f3a09d60e93ec6b106f6f25",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening-opposite.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+        "sha256": "0d97a488d0b2672fe42c78601f9f2ac9aa1535fa0d9783acbd9a696d05bc4f22",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-evening.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+        "sha256": "a6d6b3452a784f59d4d1195cb8e687a395339a4566fb18e6910a67b52aeda4b7",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/15-terrace-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+        "sha256": "01081e88377ca135ab488badd3fa607ebc0b5b5f95f1f6c7f4bb67b46780aa30",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/20-exterior-rear-backyard-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+        "sha256": "37e6aa6689fd782a49fe6f5ea6d6387b6fb6184e1ef65ec84d8b8df5d96a1690",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/22-exterior-rear-utility-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+        "sha256": "cd2ad400ec3ae9e68b27d47227dd9f35ffea1744ecc7b4d346cb4f87209051d8",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/terrace-water-yard-2026-12-18/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+        "sha256": "df6f26436e07e921d7bc3b6baeec7bb7ad141e0b2c929f627f474549dbd8a879",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/windows-vents-fans-2026-12-16/11-bathroom1-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+        "sha256": "09caeec1356165cfa9bc413f8dc05347d8c9300c589d0e46bc7a38b2c4e59f33",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/windows-vents-fans-2026-12-16/20-exterior-rear-backyard-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+        "sha256": "013eb4abe6df96bbed76274c51e6bfb663fe88882fa61c5bbaf643bcae350307",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/windows-vents-fans-2026-12-16/21-exterior-south-parking-wide.png",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+        "sha256": "7d0c6daf98dcd276d1ebed23481bc57c393c3899334ada0b03eb41afa33e7eae",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/windows-vents-fans-2026-12-16/audit.json",
+        "why": "Old model view that guided a photograph which has since been made again"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/PROMPT.txt",
+        "sha256": "039ab0c9ac7dfa6c208f4f125f525e4098846ac66f2ce5c899841e18cdae878c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/image.png",
+        "sha256": "6a10e0c0e312d13538c66be167da728603907c04f93ea1a954de4e8657d3861e",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-wide/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
+        "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/PROMPT.txt",
+        "sha256": "b1e13cb0f79769a193b5b71c22834fcbeba653cf7785fc2f814e8794e4fb92e0",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-evening/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/image.png",
+        "sha256": "2c7ff1cac6491accc0ca3293d24af103617ee1089401f85fa53a66b706da40d1",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-evening/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
+        "sha256": "48ee20c0401c1058c7edd885f72810b684643a651f1de1ea7ab77d284612eb9c",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-living-evening/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/PROMPT.txt",
+        "sha256": "95f989f2c58a14f08ba352d121a0d4e72ea7ac640b9e3ab5656559411db39e00",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/image.png",
+        "sha256": "52522ede301b4c0433523f79526c70424cff9fb6d5391378c44fe07088bf12bb",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
+        "sha256": "6a57f2345390a35fa930994550fcac006a01f9fdffd167bab81b6d08a4c6d430",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/02-ground-floor-overview-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/PROMPT.txt",
+        "sha256": "842b1c7003f53b6ef03b8d0c0fe3c2588de239514f7a01e81f89b8e6c63e628b",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/image.png",
+        "sha256": "0a163e09f2f63fa0105cb78d9bf37ad4f0e290e7577c4c6fb1733c68c1ccd6eb",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/model-view.png",
+        "sha256": "b89929663a9fb25aa636f1cdb343b3c6afd6f99c1b4b1072a9d6fc27a556c20e",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/03-stair-tv-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/PROMPT.txt",
+        "sha256": "28c83951cbfc789e33a8608b61ae8640d629b6161629d5406df62da25bbbf2fc",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/image.png",
+        "sha256": "7e3836fa8593e9ba0f7adfde9238f7299f8858624701e4b8417043ad1c08dbb5",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
+        "sha256": "ee1dc08fa21bfdebe97f02471d217c30f8d8f8f383084d6467de82ae854766ee",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/04-storage-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/PROMPT.txt",
+        "sha256": "0d00ac56e67e2cce04b222a7f37eb475abba123c81db5ea3fdbe0695e3946e90",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/model-view.png",
+        "sha256": "f86fe83a787f1a34432064c2080705f2f716d7d46981faeb0f70d4b5c874540a",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/05-wash-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/PROMPT.txt",
+        "sha256": "51f2ad97ee041e73b6f2618a83c572a3786ab7268b12fb195aaaba2b4467947b",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
+        "sha256": "e9db44c9468ceabb3009db8ef65f454a8314c90617f63249f5cf65ed4d3856ad",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/06-kitchen-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/PROMPT.txt",
+        "sha256": "6d385822addd73574d638903c27fa3b97f4dd7886dea9fed3b2b2c944cf8dfcd",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
+        "sha256": "54e80d3506c4f61f3f5c4d6efe5bcfe31d42f8ce3719f5656737c1be6aa8007b",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/07-bedroom1-opposite/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/PROMPT.txt",
+        "sha256": "5165437e44095395a0760857cafe7e46c3cc9041c0d3088f68146ab455c4dbcd",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/PROMPT.txt",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/image.png",
+        "sha256": "26ba7841c92ec5d153732685364b3a259298a8c8b8832aa1c69b844ef9dac31d",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/image.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
+        "sha256": "0cac61735596e5a0bccd43fa6ca8742919f4fb948e07e1cfabc75e457334d2ce",
+        "recover_from_git": "36b21a4:interiors/.source/geometry/one-look-2026-12-23/16-dining-wide/model-view.png",
+        "why": "Guide, prompt or Gemini original of a photograph that the new layout replaced"
+      },
+      {
+        "path": "interiors/.source/architecture-lock.json",
+        "sha256": "c2c226eac0c0b6dfc5a88408af7e7e1d8b6d278709e43107cc50aeb54d68a753",
+        "recover_from_git": "36b21a4:interiors/.source/architecture-lock.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/audit_existing.py",
+        "sha256": "7d4d8a717cd8faa73c92e5247ed6f647f9a3239a83623d91aa6245f63d32bb21",
+        "recover_from_git": "36b21a4:interiors/.source/audit_existing.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/bathroom-conflict.py",
+        "sha256": "13a5fa20c728a7a03bbf8975a65b34d6cdd8388fa20028f41d8617be2cce074b",
+        "recover_from_git": "36b21a4:interiors/.source/bathroom-conflict.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/generate.py",
+        "sha256": "c50a04c99c10dad455f0c3aa009d8693aa60b7c107f05b193133dbfb17aebe87",
+        "recover_from_git": "36b21a4:interiors/.source/generate.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/image-audit.json",
+        "sha256": "bc82d19dd7522ff48e7773f3afdb93901caa44f31323c6527fa80c1b63e2f61d",
+        "recover_from_git": "36b21a4:interiors/.source/image-audit.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/promote_image.py",
+        "sha256": "21683e07a5b769c81131812039cbbb422ea655dfd9f2eec159fa898ebfe1226c",
+        "recover_from_git": "36b21a4:interiors/.source/promote_image.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/promote_renders.py",
+        "sha256": "e49d3e1a13ab07b62f9ed904c0486b233f470711ea409f3f02ee1df773235c23",
+        "recover_from_git": "36b21a4:interiors/.source/promote_renders.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/render_interior.py",
+        "sha256": "16c8babb5aa1751b25eccd64bc11910c8d825ae58b2e51767be0c7814d905004",
+        "recover_from_git": "36b21a4:interiors/.source/render_interior.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/selected-wide.json",
+        "sha256": "7d56f29872ff6b6aea53e11fa8e979ba51a1b2530b795ee120c093741f556ae6",
+        "recover_from_git": "36b21a4:interiors/.source/selected-wide.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/build_pdf.py",
+        "sha256": "ed77fccaca59b486ec353d1b150c6ccbd3aaf732bfc05b99b97edce5c4567895",
+        "recover_from_git": "36b21a4:interiors/.source/build_pdf.py",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/design-data.json",
+        "sha256": "e1e59729e16b696bf0f705bdeab2b054a4f9e480e9a8312536d589a11be3522c",
+        "recover_from_git": "36b21a4:interiors/.source/design-data.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/document-build.json",
+        "sha256": "8d3b0ed68e065f6e6b302a97a993fbd0629ab7b7e66dc3cdc4e7a5bc9d83f2eb",
+        "recover_from_git": "36b21a4:interiors/.source/document-build.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/image-placement-audit.json",
+        "sha256": "576ab49c3678a27b8682c5082550f3841bfd28862d7e91f3ebe8e0c8017d1140",
+        "recover_from_git": "36b21a4:interiors/.source/image-placement-audit.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/capture-source.mjs",
+        "sha256": "ad757a1dc86245cf993fc463a4ed3fc20f0cfd06334006c19747d05583af8665",
+        "recover_from_git": "36b21a4:interiors/.source/capture-source.mjs",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/cameras.json",
+        "sha256": "e0f9cff1347a9f0035820fb4c39913076ac8cdb0801e3da3d73dd82dca70de64",
+        "recover_from_git": "36b21a4:interiors/.source/cameras.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/prompts.json",
+        "sha256": "24f47997ad559d23c99cf710eb3f833a16e9b6863e086315919cf9786fdea159",
+        "recover_from_git": "36b21a4:interiors/.source/prompts.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/prompts-batch2.json",
+        "sha256": "c98fc270ea9247031be4f9278cceea52ebc0daf89ddb9f559fd375916746ba95",
+        "recover_from_git": "36b21a4:interiors/.source/prompts-batch2.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/prompts-batch3.json",
+        "sha256": "ec96d5ea8d6728fd4cf1bb11d313004980212e78b792d140ec28527fddd058ca",
+        "recover_from_git": "36b21a4:interiors/.source/prompts-batch3.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs-source-corrections.json",
+        "sha256": "6be51fd5cc176aa3241ce7e5ef760ec3fb181eb7bab26925aeac9c19e73589de",
+        "recover_from_git": "36b21a4:interiors/.source/jobs-source-corrections.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs-source-corrections-2.json",
+        "sha256": "5cf7f0ab7fdb737bac380c73f0290ad68f42da51723b4c68bde5ad89bb31c0ac",
+        "recover_from_git": "36b21a4:interiors/.source/jobs-source-corrections-2.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs-source-corrections-3.json",
+        "sha256": "fd78b12f99dfb7bf12c88df7438f787fdc014ddcca2dc0b84363fa803817456d",
+        "recover_from_git": "36b21a4:interiors/.source/jobs-source-corrections-3.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs-source-corrections-4.json",
+        "sha256": "d8b2ef8c74e71fabc4b64f27b13a9cf7edcf3ef70427ffca779815b067fcf06b",
+        "recover_from_git": "36b21a4:interiors/.source/jobs-source-corrections-4.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs-user-corrections-5.json",
+        "sha256": "d9602904b7d86fe51205d87ffdfd6634f270210ec54a7d3a6bd0cb12d0e1ea2c",
+        "recover_from_git": "36b21a4:interiors/.source/jobs-user-corrections-5.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_baths.json",
+        "sha256": "964a3084b5abc6e3b31e31d14e189262cb8ba77ee21843618d8cedf82ac6b4dd",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_baths.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_corrections.json",
+        "sha256": "84ef228713dcb2a28fc3b0e9f585cd5b062d4f6e7ca9ba62fa2a7397f3a385c5",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_corrections.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_outdoor_store.json",
+        "sha256": "8c168a8466beea97b3130cd69723505522096e051714bfb6dda11937b923c0a0",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_outdoor_store.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_precision.json",
+        "sha256": "d5aa0d9ce93e2eb6232cfc181fb272e7bf18f7bf63f457ce2b0a63e9fc855af8",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_precision.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_remaining_wide.json",
+        "sha256": "518f4a167b12e759c6d107c97bcb81b71617788dd4b1d7056b8746d35a3bc595",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_remaining_wide.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/jobs_variants_a.json",
+        "sha256": "d67e06e720bd7542c65e670fff41a3bf925bd1b0ab99a67f0bacd85764845a8a",
+        "recover_from_git": "36b21a4:interiors/.source/jobs_variants_a.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/style-revision-2026-09-15/baseline.json",
+        "sha256": "db63a550800ccfab7a866c145e493c59e08ba6ad3225cf45648c6b01919bfdab",
+        "recover_from_git": "36b21a4:interiors/.source/style-revision-2026-09-15/baseline.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/style-revision-2026-09-15/qa/review-desktop.png",
+        "sha256": "2421461baaf4e7c5ec46fcd010c1ada54547c6aa5f0520d31c94bfdd045c756a",
+        "recover_from_git": "36b21a4:interiors/.source/style-revision-2026-09-15/qa/review-desktop.png",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/style-revision-2026-09-15/qa/review-mobile.png",
+        "sha256": "5d0a6cdb37e59272c2e72669c8460f3987673e8e68ecf195c863d145ab5186de",
+        "recover_from_git": "36b21a4:interiors/.source/style-revision-2026-09-15/qa/review-mobile.png",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/style-revision-2026-09-15/qa/style-desktop.png",
+        "sha256": "02c2ba4c38bc286689c86bded8f85a9aab92c8134865c6f995380140d948e94e",
+        "recover_from_git": "36b21a4:interiors/.source/style-revision-2026-09-15/qa/style-desktop.png",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/style-revision-2026-09-15/qa/style-mobile.png",
+        "sha256": "f82be4ddfea8f7d365727068b7f9e0a119c94ccdba208d80e658a77fbea9ed15",
+        "recover_from_git": "36b21a4:interiors/.source/style-revision-2026-09-15/qa/style-mobile.png",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "model/scripts/export-interior.mjs",
+        "sha256": "3227173cfb114a4e4ecff67070a30a116f85fd817ba32e5ddd2136249032e27f",
+        "recover_from_git": "36b21a4:model/scripts/export-interior.mjs",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "model/qa/interior-render-audit.json",
+        "sha256": "c3b5fb768c1f9decbf1da07463d87ba9c7aff13e8b090d670ba88d25fe9e2f78",
+        "recover_from_git": "36b21a4:model/qa/interior-render-audit.json",
+        "why": "September one-off script, job list or record that nothing uses"
+      },
+      {
+        "path": "interiors/.source/materials/README.md",
+        "sha256": "5f6c958ee541e1199edf874f5eb1f1da5193b8a041a4518820687831edcef189",
+        "recover_from_git": "36b21a4:interiors/.source/materials/README.md",
+        "why": "Downloaded oak texture (Poly Haven, CC0) used only by the removed September render script"
+      },
+      {
+        "path": "interiors/.source/materials/manifest.json",
+        "sha256": "2ea7c2ea6b398233854e667bd1f525d37f351467712235e273d007a9e5164a0e",
+        "recover_from_git": "36b21a4:interiors/.source/materials/manifest.json",
+        "why": "Downloaded oak texture (Poly Haven, CC0) used only by the removed September render script"
+      },
+      {
+        "path": "interiors/.source/materials/oak_veneer_01_diff_2k.jpg",
+        "sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4",
+        "recover_from_git": "36b21a4:interiors/.source/materials/oak_veneer_01_diff_2k.jpg",
+        "why": "Downloaded oak texture (Poly Haven, CC0) used only by the removed September render script"
+      },
+      {
+        "path": "interiors/.source/materials/oak_veneer_01_rough_2k.jpg",
+        "sha256": "5c81718ee172299c44e0754fadbe652758b6feed05a8fd88be6efff5aa70ca1e",
+        "recover_from_git": "36b21a4:interiors/.source/materials/oak_veneer_01_rough_2k.jpg",
+        "why": "Downloaded oak texture (Poly Haven, CC0) used only by the removed September render script"
+      },
+      {
+        "path": "model/scripts/revision-browser-check.mjs",
+        "sha256": "465aaae22dc2933f3b3a39269417d411363fc7864e3c85431cca45994e9bcd6f",
+        "recover_from_git": "36b21a4:model/scripts/revision-browser-check.mjs",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R7-structure.png",
+        "sha256": "7a06a131159b89e2b7fd326697250cb78bf08584d66f816a63646740fca67678",
+        "recover_from_git": "36b21a4:model/qa/R7-structure.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/approved-camera-visibility.json",
+        "sha256": "01115ccf760bde94c72bad85e2fe5b9ba1940d7ed87346c1e380101d37be197a",
+        "recover_from_git": "36b21a4:model/qa/approved-camera-visibility.json",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-front-detail.png",
+        "sha256": "02730f41fff51972b98418f5bacfc6789c89862b2e017ebf9754bacbb6aacc5e",
+        "recover_from_git": "36b21a4:model/qa/R15-front-detail.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-interior.png",
+        "sha256": "34526932191a31ed551a7714f9d7c78c0ecd616ed10fa35aca0fef3dac5a6e71",
+        "recover_from_git": "36b21a4:model/qa/R15-interior.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-media.png",
+        "sha256": "51a1fb80a184f498e64676be891571c8cd5cda3532276452af9b8a9eece6da53",
+        "recover_from_git": "36b21a4:model/qa/R15-media.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-stair-detail.png",
+        "sha256": "dd00a5f70387f7ca92c3e453bde9eddb3ca2f4607e18d3896256a3f39a729087",
+        "recover_from_git": "36b21a4:model/qa/R15-stair-detail.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-under-stair-detail.png",
+        "sha256": "7c7c2f86bde0221041f83ded1c4958270b0d5905d586c2fa0f2245dd9c1bde44",
+        "recover_from_git": "36b21a4:model/qa/R15-under-stair-detail.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-under-stair-living-eye.png",
+        "sha256": "4b96a445c03fbcd32d99ec1fe70cd076e19ea16eb6327bfdf1483f96931e3bc4",
+        "recover_from_git": "36b21a4:model/qa/R15-under-stair-living-eye.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-under-stair-panel.png",
+        "sha256": "7e41f74aefa975d88e996898726bdb0a1aba941907a9cbd33d3b377642046b6b",
+        "recover_from_git": "36b21a4:model/qa/R15-under-stair-panel.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-under-stair-wash.png",
+        "sha256": "3a1739ea99ee220ad09964587c47d98083dfd01e3143de89c73d5508600c0eee",
+        "recover_from_git": "36b21a4:model/qa/R15-under-stair-wash.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      },
+      {
+        "path": "model/qa/R15-wash.png",
+        "sha256": "7b42bb19dfc03a5a2342aeea1c0e7e75d2da1a33b09f913cf33fdd938cc106ed",
+        "recover_from_git": "36b21a4:model/qa/R15-wash.png",
+        "why": "Stale browser check of the September review page, or an old screenshot"
+      }
+    ]
+  }
 }

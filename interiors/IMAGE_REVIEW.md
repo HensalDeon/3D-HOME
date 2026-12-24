@@ -43,7 +43,7 @@ The owner wanted every old look photo made with Gemini, all in the same look. Al
 
 ### 24 December 2026
 
-The earlier photos are in Git at `4901743`. Nine were retouched by hand; Gemini's own pictures of those nine are kept as `image.png` in their folders.
+The earlier photos are in Git at `4901743`. Several were retouched by hand; Gemini's own pictures of the five of those that are still in use are kept as `image.png` in their folders. The folders of the nine photos that the new layout replaced were removed on 24 December 2026 and are in Git at `36b21a4`.
 
 | View | Visual review |
 |---|---|
@@ -138,7 +138,7 @@ The owner asked for the old look balcony photo to be made again with the oak cei
 |---|---|
 | [14-balcony-wide.png](images/14-balcony-wide.png) | Traced from a render of the v1 model. The balcony ceiling is oak as in the plans; it was white. Oak fills behind the rounded corners of the charcoal frame, and the balcony has its true 1.2 m depth, where the previous photo drew the end wall about a quarter too wide. Chairs, table, rug, plants and curtains are staging. The wall light on the end wall is kept from the previous photo and was added to the plans and model the same day. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-balcony-oak-ceiling-2026-12-19/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). Geometry audit (removed; in Git at `36b21a4`).
 
 ## Front gallery at its true width, photo 17 · 19 December 2026
 
@@ -148,7 +148,7 @@ The old photo 17 drew the 1.03 m wide front gallery more than twice too wide. Th
 |---|---|
 | [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | New camera at the gallery entrance, traced from a render of the v1 model. The gallery has its true 1.03 m width; the previous photo showed it more than twice as wide. The oak end wall, oak balcony ceiling, round-cornered charcoal frame and glass rail follow the model. The bench, side ledge and mirror are in the plan and model since 23 Dec 2026 (fitout.gallerySeat). Vase, lamp, cushions, throw, runner, curtain and plant are staging and are not scheduled. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/front-gallery-true-width-2026-12-19/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). Geometry audit (removed; in Git at `36b21a4`).
 
 ## Drying balcony door in photo 22 · 19 December 2026
 
@@ -158,7 +158,7 @@ The owner found that photo 22 showed no door on the drying balcony and no room o
 |---|---|
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | New raised north-west corner camera, traced from a render of the v1 model. The master's oak door stands in the drying balcony's plain south side wall, with the 1.22 m deep floor clear in front of it. The charcoal frame starts part way along the balcony with a short curl. The side path with its stones is inside the boundary wall. The refuse bins are hidden behind that wall. Neighbouring houses are context only. |
 
-Assistant visual review complete. Accepted by the owner on 19 December 2026. [Exact prompts, references and hashes](.source/image-release.json). [Geometry audit](.source/geometry/rear-balcony-door-2026-12-19/audit.json).
+Assistant visual review complete. Accepted by the owner on 19 December 2026. [Exact prompts, references and hashes](.source/image-release.json). Geometry audit (removed; in Git at `36b21a4`).
 
 ## Rear charcoal frame, second pass · 19 December 2026
 
@@ -175,7 +175,7 @@ The photographic design uses a 0.20 m charcoal front face across the right 70% o
 | Fixtures and work canopy | Two balcony downlights at their source positions. | Both sets of two downlights at their source positions. Lower drip edge visible from the left return to the front tip. |
 | Original pixels outside the edit bounds | Identical | Identical |
 
-Both photographs have completed assistant visual review. User acceptance pending. [Exact prompts, input roles, measured values and hashes](.source/image-release.json). Second-pass brief (removed; in Git at `6cfad42`). [Targets and geometry audit](.source/geometry/rear-frame-corrected-2026-12-19/audit.json).
+Both photographs have completed assistant visual review. User acceptance pending. [Exact prompts, input roles, measured values and hashes](.source/image-release.json). Second-pass brief (removed; in Git at `6cfad42`). Targets and geometry audit (removed; in Git at `36b21a4`).
 
 ## Superseded first rear-frame pass · 19 December 2026
 
@@ -186,7 +186,7 @@ The first-floor rear frame follows the October profile, with a slim charcoal fac
 | [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The projected frame has a short left curl, a broader right curve and a separate darker return. Oak wraps to the south corner behind the leg and lines the balcony ceiling with both lights visible. The approximately 15–16 px face is slightly slimmer than the brief’s 20 px estimate. The top edge is about y = 187–188 and the short left curl ends around y = 233 with clear wall above the vent. |
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The low angle shows the lit oak balcony ceiling up to the fascia and a distinct charcoal return over the bedroom. The slim face reads about 8–11 px across the three checkpoints. Oak is visible beyond the inset leg, and the short curl clears the left vent. The sloped top edge follows the source closely over the bedroom and sits a few pixels lower toward the balcony. |
 
-Assistant visual review complete. Rejected by the owner on 19 December 2026. [Exact prompts, references and image hashes](.source/image-release.json). [Model geometry audit](.source/geometry/rear-frame-slim-2026-12-18/audit.json).
+Assistant visual review complete. Rejected by the owner on 19 December 2026. [Exact prompts, references and image hashes](.source/image-release.json). Model geometry audit (removed; in Git at `36b21a4`).
 
 ## Terrace water-tank yard · 18 December 2026
 
@@ -200,7 +200,7 @@ The terrace views show the screened 1,000 litre water-tank yard, a closed slatte
 | [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | The left roof guard rises to a visibly higher line and steps down at the stair room. The pergola and the oak band remain visible. The tank stays concealed and the rear house and garden retain their original composition. |
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | The cropped roof guard shows a step down to the right. The drying balcony, white canopy, washer and garden retain their original composition. The tank remains out of sight. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). Edit brief (removed; in Git at `b0ff3c5`). [Model geometry audit](.source/geometry/terrace-water-yard-2026-12-18/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and hashes](.source/image-release.json). Edit brief (removed; in Git at `b0ff3c5`). Model geometry audit (removed; in Git at `36b21a4`).
 
 ## Projecting frames, rear canopy and balcony cladding · 17 December 2026
 
@@ -214,7 +214,7 @@ This pass added the 0.60 m projection. The slim rear frame revision sets the cur
 | [14-balcony-wide.png](images/14-balcony-wide.png) | Horizontal honey-oak cladding covers the north end wall from floor to ceiling between the sliding-door side and the charcoal frame. The sconce stays mounted in place, and the seating, glass railing, lights and palm view remain visually consistent. |
 | [17-front-gallery-wide.png](images/17-front-gallery-wide.png) | The balcony end wall visible through the slider uses the same horizontal honey-oak boards as the balcony view. The interior gallery, glazing, charcoal frame and furnishings remain visually consistent with the source. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `bef4583`). [Model geometry audit](.source/geometry/projecting-frames-canopy-2026-12-17/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `bef4583`). Model geometry audit (removed; in Git at `36b21a4`).
 
 ## Stair window in the interior photos · 16 December 2026
 
@@ -227,7 +227,7 @@ The ground-floor stair landing has one 0.80 × 1.20 m two-panel window with a sl
 | [02-ground-floor-overview-wide.png](images/02-ground-floor-overview-wide.png) | One left-cropped window sits above the landing, clear of the first baluster, in the wall perspective. The visible slice is about 70 px wide compared with about 104 px in the guide. The original room composition and two-bench layout are visually retained. The generated view is slightly warmer than the source. |
 | [10-passage-wide.png](images/10-passage-wide.png) | Continuous warm-ivory plaster fills the small high opening at the top right. The stair configuration and distant study window and Roman blind are visually retained. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `65b3506`). [Model camera audit](.source/geometry/stair-window-interiors-2026-12-16/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed; in Git at `65b3506`). Model camera audit (removed; in Git at `36b21a4`).
 
 ## Rear garden depth · 16 December 2026
 
@@ -238,7 +238,7 @@ The two rear photographs depict the planned 4.03 m setback with the narrow 1.00 
 | [20-exterior-rear-backyard-wide.png](images/20-exterior-rear-backyard-wide.png) | Raised view includes the full rear boundary cap, stair room and compact lawn, with a narrow north path and wider twin wheel tracks. Bins and pit occupy opposite rear corners. The flush inspection lid is at the corner of the paved pad by the steps, next to the north path. The washer and the two stacked frosted cowls are visible. The terrace pergola is cropped at the top, as in the camera guide. |
 | [22-exterior-rear-utility-wide.png](images/22-exterior-rear-utility-wide.png) | Standing-height diagonal view shows the washer, sink, stairs and stacked frosted fan vents. Bins are partly cropped beside the north path and the brick pit reads clearly at the south end. The flush inspection lid appears at the edge of the pad by the steps, as in the overview. |
 
-Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed). [Model camera audit](.source/geometry/rear-garden-depth-2026-12-16/audit.json).
+Assistant visual review complete. User acceptance pending. [Exact prompts, references and image hashes](.source/image-release.json). Edit brief (removed). Model camera audit (removed; in Git at `36b21a4`).
 
 ## Stair windows, ensuite vents and exhaust fans · 16 December 2026
 
@@ -615,7 +615,7 @@ The right/west fridge wall and skirting remain straight, as drawn on PDF page 3.
 
 [Bedroom 1 wide](images/07-bedroom1-wide.png) uses a level entrance-side camera showing the bed, wardrobe and two perpendicular windows together. The user requested a better angle following the other bedroom wide views and chose to enlarge the actual rear opening. It is now 1200 × 1200 mm, sill +1.00 m and head +2.20 m; the side window remains 1400 × 1200 mm. The shared drawing schedule governs the PDF, rear elevation and model. Bed orientation, fitted storage, plank flooring and floor areas are retained.
 
-[Rear backyard](images/20-exterior-rear-backyard-wide.png) and [rear utility](images/22-exterior-rear-utility-wide.png) carry the same local window enlargement. The native Bedroom 1 camera guide is retained in `.source/geometry/07-bedroom1-wide.png`; the source photographs, including the preceding floor reference, are recoverable from `abe0fd7`. Exact built-in imagegen prompts, input roles/hashes and reviews are under `bedroom1_window_camera_generation_history` in [the release manifest](.source/image-release.json). Assistant visual review passed; user acceptance of the new photographs is pending. The rear exterior photographs remain in the image library. The other 30 canonical room images are unchanged from `abe0fd7`.
+[Rear backyard](images/20-exterior-rear-backyard-wide.png) and [rear utility](images/22-exterior-rear-utility-wide.png) carry the same local window enlargement. The native Bedroom 1 camera guide was `.source/geometry/07-bedroom1-wide.png` (removed 24 Dec 2026; in Git at `36b21a4`); the source photographs, including the preceding floor reference, are recoverable from `abe0fd7`. Exact built-in imagegen prompts, input roles/hashes and reviews are under `bedroom1_window_camera_generation_history` in [the release manifest](.source/image-release.json). Assistant visual review passed; user acceptance of the new photographs is pending. The rear exterior photographs remain in the image library. The other 30 canonical room images are unchanged from `abe0fd7`.
 
 ## Bedroom flooring · 8 October 2026
 
@@ -631,7 +631,7 @@ The user accepted the straight living wall and rear passage, then selected [grou
 
 The user rejected the earlier living edits for tilted frontage and incorrect rear-route positioning. Those rejected photographs and the prior oblique camera remain recoverable from `92f83e5` and `7b52dc7`; their feedback is recorded in the release manifest. This replacement uses the native model as the photographic base instead of retaining the rejected image composition. The measured stair/header, TV/basin bay and furnishings are seen from the new camera. [Ground-floor overview](images/02-ground-floor-overview-wide.png) is unchanged in this follow-up.
 
-The measured plan/model already contained this orthogonal L-shaped boundary, so dimensions and gross area remain unchanged. The new living geometry/camera view is retained in `.source/geometry/02-living-wide.png`, with numerical verification that its front wall projects horizontally. The overview geometry view remains a footprint reference for its earlier photograph. Exact built-in imagegen prompts, input roles/hashes, camera records, user feedback and output hashes are under `wall_corner_generation_history` in [the release manifest](.source/image-release.json). The projection verification applies to the native model guide; the finished photo remains illustrative. The user accepted this wall/passage; that preceding photograph is recoverable from `9c3f2f8`. At that release, the other 32 canonical room images retained their `9c3f2f8` hashes; the later bedroom floor edits are recorded above.
+The measured plan/model already contained this orthogonal L-shaped boundary, so dimensions and gross area remain unchanged. The new living geometry/camera view was `.source/geometry/02-living-wide.png` (removed 24 Dec 2026; in Git at `36b21a4`), with numerical verification that its front wall projects horizontally. The overview geometry view remains a footprint reference for its earlier photograph. Exact built-in imagegen prompts, input roles/hashes, camera records, user feedback and output hashes are under `wall_corner_generation_history` in [the release manifest](.source/image-release.json). The projection verification applies to the native model guide; the finished photo remains illustrative. The user accepted this wall/passage; that preceding photograph is recoverable from `9c3f2f8`. At that release, the other 32 canonical room images retained their `9c3f2f8` hashes; the later bedroom floor edits are recorded above.
 
 ## Open stair passage and corrected views · R19
 
@@ -643,7 +643,7 @@ The first-floor stair-side partition is open below the retained 2550–2850 mm o
 | [Passage](images/10-passage-wide.png) | Previous photographic staircase/railings retained at user request; corrected distant tailoring room |
 | [Bedroom 2 / opposite](images/08-bedroom2-opposite.png) | Doorway looks down the actual passage with stair guards and the distant study |
 
-These are built-in imagegen presentations reviewed with the actual model camera exports in `.source/geometry/`. The passage keeps the earlier photographic staircase appearance at the user’s request; its stair silhouette is illustrative. Measured stair geometry remains in the PDF/model. The original kitchen wide/detail remain the finish references. Exact prompts, input roles/hashes, camera records and final hashes are in [the release manifest](.source/image-release.json). Assistant visual review is complete; user acceptance of the new photographs is pending. The other 30 canonical room images retain their dev-baseline hashes. Earlier R18 entries below describe the retained storage design; R19 supersedes its study and master doorway photographs.
+These are built-in imagegen presentations reviewed with the actual model camera exports (removed 24 Dec 2026; in Git at `36b21a4`). The passage keeps the earlier photographic staircase appearance at the user’s request; its stair silhouette is illustrative. Measured stair geometry remains in the PDF/model. The original kitchen wide/detail remain the finish references. Exact prompts, input roles/hashes, camera records and final hashes are in [the release manifest](.source/image-release.json). Assistant visual review is complete; user acceptance of the new photographs is pending. The other 30 canonical room images retain their dev-baseline hashes. Earlier R18 entries below describe the retained storage design; R19 supersedes its study and master doorway photographs.
 
 [Stair/passage layout](../model/src/stair-passage-layout.json) governs the measured opening and guards. Support, guard loads, fixings and rail connections require engineering coordination. Superseded R18 photographs and geometry are recoverable from commit `65c5704`; no bulky working revision folder is needed.
 
@@ -689,7 +689,7 @@ The user requested the house’s original photographic style. Assistant visual r
 - [Exact generation prompts](.source/style-revision-2026-09-15/prompts.json)
 - [Output hashes and unchanged-source audit](.source/style-revision-2026-09-15/audit.json)
 
-The other room images and all model source files were left unchanged. `.source/image-inventory.json` and `.source/image-release.json` record the new image hashes and review status. `.source/selected-wide.json` continues to use the canonical numbered filenames.
+The other room images and all model source files were left unchanged. `.source/image-inventory.json` and `.source/image-release.json` record the new image hashes and review status. `.source/selected-wide.json` was removed on 24 December 2026 (in Git at `36b21a4`).
 
 ## Bedroom doorway correction · 8 October 2026
 
